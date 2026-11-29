@@ -36,3 +36,8 @@
 - Requested 8 URLs (9 requests): Europa wiring harness, Europa coil-plug misfires (requested twice by mistake), W460 diesel won't shut off, G 63 6×6 turbo oil lines, coolant tank, oil consumption, W461 propshaft angle, W461 glow plugs. Quota Exceeded on the 10th (W460 propshaft clunk, still todo).
 - Already on Google (marked indexed): Europa M104 head gasket; 4×4² seven-speed service, diff locks, frame rust; 500GE diff locks.
 - Pages report: added 82 Discovered URLs not in the queue to the top; 0 previously-indexed URLs reopened as todo; 17 are deliberately noindexed.
+
+## Nov 29, 2026 (14:4x–15:1x ET; run started late)
+- Search Console: 1.39K indexed, 159 not indexed (unchanged from Nov 27: 106 Discovered, 21 Crawled-not-indexed, 26 alternate canonical, 3 noindex, 3 redirect).
+- Requested 10 (all "URL is not on Google", Discovered): 4Runner 1st–6th gen maintenance; Bronco II and sixth-gen Bronco maintenance; K5 Blazer 1st gen and K5 Blazer maintenance. Quota Exceeded on the 11th (Square-body Suburban maintenance, still todo).
+- Pages report: all 106 Discovered URLs and the visible Crawled-not-indexed URLs are already in the queue; nothing new to add.
