@@ -433,6 +433,63 @@
      "url": "https://www.rockauto.com/en/catalog/jeep,1979,cherokee"
     }
    ]
+  },
+  {
+   "title": "Running hot: work through the cooling system",
+   "diff": "3 / 5",
+   "time": "An afternoon to a full day",
+   "cost": "A thermostat and sender are cheap; a water pump and fan clutch cost more",
+   "symptoms": "The temperature gauge climbs on the highway, in traffic or with the A/C on, or reads high and erratic. One FSJ owner's write-up found the cause on two trucks: a leaking water pump and a rusty radiator on a 360 V8 J10, and a heat-riser valve fitted upside down on a Wagoneer, which made it overheat after 15–20 minutes of driving but not at idle.",
+   "fix": "Rule out the gauge first: test the temperature sender's resistance from its top terminal to engine ground and compare it with the gauge. Then check the thermostat (stock is 195°F) and look for a weeping water pump. Flush the radiator; the author used vinegar, letting it sit about 24 hours, warming the engine and draining it. Check that the heat-riser valve on the exhaust is fitted the right way up and moves freely. Fit a fan shroud if the truck doesn't have one, and replace a weak fan clutch. Finally, look for causes outside the cooling system: a lean carburetor (white plugs), vacuum leaks and a clogged catalytic converter all add heat.",
+   "tools": "Multimeter · socket set · drain pan · gasket scraper · anti-seize",
+   "parts": [],
+   "know": [
+    "The author measured the sender at about 73 ohms cold, 36 ohms at the start of the gauge's green band and 13 ohms at the end of it.",
+    "A 180°F thermostat won't fix an engine that is running past 240°F, the author says.",
+    "He fitted a Hayden 2797 extreme-duty fan clutch, notching its mounting holes to line up.",
+    "Replacing the water pump on the 360 means removing the fan, radiator, A/C compressor, alternator, power steering pump and any air pump.",
+    "He found that replacing the gauge voltage regulator with a 7805-type regulator made the gauges slow and the temperature read high; a NOS regulator fixed it.",
+    "A high-flow water pump can make a standard thermostat oscillate."
+   ],
+   "mistakes": [
+    "Replacing the radiator before testing the sender and gauge.",
+    "Overlooking the heat-riser valve when the truck only overheats on the road."
+   ],
+   "refs": [
+    {
+     "name": "Electronix and More: FSJ cooling notes",
+     "url": "https://electronixandmore.com/resources/automobiles/jeep/cooling.html"
+    }
+   ]
+  },
+  {
+   "title": "Power window drops into the door: replace the flex-track",
+   "diff": "2 / 5",
+   "time": "≈ 30 minutes to an hour per door",
+   "cost": "A flex-track, plus an adapter on pre-1984 trucks",
+   "symptoms": "You hear a clunk while lowering a power window, and the next time it goes down it stays down inside the door. On a 1988 Grand Wagoneer, IFSJA's Jeff Hess traced this to a broken flex-track, the toothed nylon strip that moves the glass.",
+   "fix": "Remove the door trim. Loosen the roughly nine screws that hold the flex-track, regulator and motor assembly. Unbolt the top of the flex-track from the window, then twist the assembly enough to expose the end of the metal track. Slide the old flex-track off and the new one on, running the motor briefly if you need to get it past the regulator gear. Bolt the top back to the glass, tighten the screws and test the window before refitting the trim.",
+   "tools": "Phillips and Torx drivers · 7/16 in wrench (the author's best recollection) · trim tools",
+   "parts": [],
+   "know": [
+    "Hess's screws were Phillips on an '83 and Torx on an '88, so check yours first.",
+    "He bought the flex-track from a Chrysler dealer for about $9 and did the job in about 30 minutes.",
+    "IFSJA notes that flex-tracks for pre-1984 trucks are no longer stocked. The 1984-on part fits with an adapter (a nylon nut and a pin or bolt) at the window end; one member made his from a 1 in bolt, a 1/2 in nylon spacer, a nylon washer and a nylon-insert locknut for $0.80 a door."
+   ],
+   "mistakes": [
+    "Forcing the window up by hand after the flex-track breaks, which can damage the regulator.",
+    "Ordering a flex-track for a pre-1984 truck without planning for the adapter."
+   ],
+   "refs": [
+    {
+     "name": "IFSJA: Power window flex-track replacement (1988 Grand Wagoneer)",
+     "url": "https://ifsja.org/tech/electrical/flextrac.html"
+    },
+    {
+     "name": "IFSJA: Pre-'84 power window flex-track adapter",
+     "url": "https://ifsja.org/tech/electrical/flextracadapter.html"
+    }
+   ]
   }
  ],
  "baseline_service": {

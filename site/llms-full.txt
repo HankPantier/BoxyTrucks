@@ -9717,6 +9717,18 @@ Symptoms: Oil dripping where the engine meets the transmission, with nothing wet
 Fix: Rule out the valve covers, intake and oil-pressure sender first, because oil runs back to the bellhousing. Drain the oil and drop the pan; on a full-size Jeep the front axle and crossmember make this the hard part. Remove the rear main cap, roll out both seal halves, fit the new seal, refit the cap to factory torque, and refit the pan with a new gasket.
 Tools: Floor jack and stands · engine support · torque wrench · seal pick · RTV per seal instructions · factory manual for torque specs (check your manual)
 
+#### Running hot: work through the cooling system
+Difficulty 3 / 5 · time An afternoon to a full day · cost A thermostat and sender are cheap; a water pump and fan clutch cost more
+Symptoms: The temperature gauge climbs on the highway, in traffic or with the A/C on, or reads high and erratic. One FSJ owner's write-up found the cause on two trucks: a leaking water pump and a rusty radiator on a 360 V8 J10, and a heat-riser valve fitted upside down on a Wagoneer, which made it overheat after 15–20 minutes of driving but not at idle.
+Fix: Rule out the gauge first: test the temperature sender's resistance from its top terminal to engine ground and compare it with the gauge. Then check the thermostat (stock is 195°F) and look for a weeping water pump. Flush the radiator; the author used vinegar, letting it sit about 24 hours, warming the engine and draining it. Check that the heat-riser valve on the exhaust is fitted the right way up and moves freely. Fit a fan shroud if the truck doesn't have one, and replace a weak fan clutch. Finally, look for causes outside the cooling system: a lean carburetor (white plugs), vacuum leaks and a clogged catalytic converter all add heat.
+Tools: Multimeter · socket set · drain pan · gasket scraper · anti-seize
+
+#### Power window drops into the door: replace the flex-track
+Difficulty 2 / 5 · time ≈ 30 minutes to an hour per door · cost A flex-track, plus an adapter on pre-1984 trucks
+Symptoms: You hear a clunk while lowering a power window, and the next time it goes down it stays down inside the door. On a 1988 Grand Wagoneer, IFSJA's Jeff Hess traced this to a broken flex-track, the toothed nylon strip that moves the glass.
+Fix: Remove the door trim. Loosen the roughly nine screws that hold the flex-track, regulator and motor assembly. Unbolt the top of the flex-track from the window, then twist the assembly enough to expose the end of the metal track. Slide the old flex-track off and the new one on, running the motor briefly if you need to get it past the regulator gear. Bolt the top back to the glass, tighten the screws and test the window before refitting the trim.
+Tools: Phillips and Torx drivers · 7/16 in wrench (the author's best recollection) · trim tools
+
 ### Baseline service
 Every SJ in this range is over 40 years old, so treat every fluid, hose and ignition part as original unless there are receipts. The drivetrain changed so often that the first job is identifying it: Quadra-Trac, Dana 20, NP208, NP219 and NP229 each need different fluid. We couldn't find a sourced factory capacity table for these years, so engine and axle capacities are marked for confirmation.
 - Engine oil & filter: AMC 258 I6 or 360/401 V8 · grade and capacity (check your manual) · Baseline now; then per your owner's manual (Filters are listed by engine and year: 4.2 L 1974–80 and 1981–86, V8 1974–83.)
@@ -10857,6 +10869,18 @@ Difficulty 3 / 5 · time Half a day (tank drop) · cost Parts plus labor; one 19
 Symptoms: Hesitation, low fuel pressure, stalling or a crank-no-start, and replacement pumps that keep failing. Fuel-pump complaints to NHTSA cluster on 1995–96 trucks. Several owners were told debris from inside the plastic tank had clogged the pump (ODI 756730, 8001105, 758045).
 Fix: Confirm low pressure with a gauge before you condemn the pump. Run the tank low, support it, disconnect the lines and straps, lower it and pull the pump module. Look inside the tank: if the lining is flaking or there's sediment, clean or replace the tank, or the new pump will clog too. Several owners went through multiple pumps before the tank was dealt with. Fit a new strainer with the pump and replace rusty straps. While the tank is down, check that recall 13V-252 (rear-impact fuel tank protection) was done.
 Tools: Fuel-pressure gauge · floor jack and tank support · fuel-line disconnect tools · sockets · drain can
+
+#### Power window won't move: switch, wiring, motor or regulator
+Difficulty 2 / 5 · time ≈ 1–3 hours · cost Often a wire repair; a motor and regulator if they've failed
+Symptoms: A window won't go up or down, or works only some of the time. On ZJ and WJ Grand Cherokees, Cherokee Forum's how-to lists a worn motor, a worn regulator, a failing master switch, and broken or corroded wiring as the usual causes. Wiring problems are often in the door-jamb harness, including its black ground wire.
+Fix: Start with power. Pull the door panel and check the wiring looms for damage, then use a voltmeter on the wires feeding the motor while someone works the switch. If there's no power at the motor, check the master switch: if it isn't getting or passing power, replace it. Then inspect the harness that runs through the door jamb, including the black ground wire. Repair a broken wire by removing the kick panel for access, cutting out the damaged section and crimping in new wire. If the motor gets power but won't move, it's probably worn out. Replace the motor and regulator together: unbolt and unplug the old unit, transfer the connections to the new one, bolt it in, and test the window before you refit the door panel.
+Tools: Trim panel tools · voltmeter or test light · basic sockets · wire, crimp connectors and heat-shrink
+
+#### Leaking heater core: plan for the dash to come out
+Difficulty 4 / 5 · time A long day or a weekend · cost A new core is cheap; the labor is the bill
+Symptoms: A sweet coolant smell inside, a damp passenger floor, fogging glass or coolant loss with no outside leak point to the heater core. Cherokee Forum members say that on a ZJ the core is reached by removing the whole dash, not from under the hood.
+Fix: Confirm the leak first: check the heater hoses at the firewall and look for coolant on the passenger floor. Have a shop evacuate the A/C system, because the heater box can't come out with the system charged. Then remove the A-pillar trim, kick panels and center console, drop the steering column, unplug the dash wiring, and unbolt the dash at each end, at the center tunnel and along the windshield. Pull the heater box, swap in a new core, and reassemble. While it's apart, replace the heater hoses and the O-rings at the A/C evaporator, then have the A/C recharged.
+Tools: Full socket set and extensions · trim tools · steering-column tools · labeled bags for fasteners · A/C evacuation and recharge (shop)
 
 ### Baseline service
 Most ZJs have done 150,000 miles or more and been through several owners, so assume nothing has been done. ExtremeTerrain's ZJ capacity guide gives the factory fluids and capacities below. For engine oil, ExtremeTerrain and AMSOIL's application guide disagree on every engine's capacity, so fill to the dipstick and check your owner's manual. Service the transfer case and both axles even if the seller says they were done.

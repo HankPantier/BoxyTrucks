@@ -562,9 +562,10 @@
   },
   {
    "gen": "jeep/grand-cherokee-zj",
-   "status": "todo",
+   "status": "done",
    "deepened": 3,
-   "note": "OffroadXtreme sourced; no factory schedule yet"
+   "note": "OffroadXtreme sourced; no factory schedule yet; 2 new guides Nov 29; maintenance schedule still to source",
+   "done": "2026-11-29"
   },
   {
    "gen": "jeep/grand-wagoneer",
@@ -610,8 +611,10 @@
   },
   {
    "gen": "jeep/sj-wagoneer",
-   "status": "todo",
-   "deepened": 1
+   "status": "done",
+   "deepened": 1,
+   "done": "2026-11-29",
+   "note": "2 new guides Nov 29; maintenance schedule still to source"
   },
   {
    "gen": "jeep/tj-unlimited",
