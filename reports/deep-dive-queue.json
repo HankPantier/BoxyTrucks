@@ -652,12 +652,18 @@
   },
   {
    "gen": "land-cruiser/fj25",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-11-30",
+   "new_guides": 1,
+   "note": "1 new guide (camshaft rocker oil feed, FJ25 build thread); no sourced FJ25 maintenance schedule found"
   },
   {
    "gen": "land-cruiser/fj45-fj55",
-   "status": "todo",
-   "deepened": 2
+   "status": "done",
+   "deepened": 2,
+   "date": "2026-11-30",
+   "new_guides": 2,
+   "note": "2 new guides (drip-rail reseal, rear wheel cylinder placement); no FJ45/FJ55 owner's-manual schedule found online, maintenance still to source"
   },
   {
    "gen": "land-cruiser/fj60",
@@ -677,14 +683,19 @@
   },
   {
    "gen": "land-cruiser/mega-cruiser",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-11-30",
+   "new_guides": 0,
+   "note": "No new sourced repair material found in English; guides left as they are; maintenance still to source"
   },
   {
    "gen": "land-rover/defender-l663",
-   "status": "todo",
+   "status": "done",
    "deepened": 3,
-   "note": "Coolant loss and steering gaiter sourced; 3 thin left; maintenance from JLRNA prepaid plan brochure",
-   "maintenance": true
+   "note": "2 new guides (front air spring leak SSM 75281, 12 V battery drain); maintenance already present",
+   "maintenance": true,
+   "date": "2026-11-30",
+   "new_guides": 2
   },
   {
    "gen": "land-rover/discovery-1",

@@ -334,6 +334,30 @@
      "url": "https://sor.com/search?q=028-01"
     }
    ]
+  },
+  {
+   "title": "Dry rocker arms after a rebuild: check the camshaft oil feed",
+   "diff": "4 / 5",
+   "time": "A day or more; the cam can come out without pulling the engine",
+   "cost": "A correct camshaft, or machining to drill the old one",
+   "symptoms": "After an engine rebuild, the rocker arms are dry or noisy and no oil reaches the rocker assembly.",
+   "fix": "On IH8MUD's 1960 FJ25 build thread, tahoe40/45 found dry rockers after a rebuild and traced it to a camshaft with no oil holes to feed the rocker assembly. He planned to replace or drill the cam. whitey45 confirmed the cam can be swapped without pulling the engine. hdjtachtig had drilled a hole in a later camshaft and said it works. 65swb45 recommended drilling the already-run cam rather than fitting a new one, because the lifters had already broken in against it.",
+   "tools": "Engine hand tools · drill and machinist help if you drill the cam",
+   "parts": [],
+   "know": [
+    "Check the camshaft for the rocker oil feed before you assemble a rebuilt F engine, especially if the cam came from a different year.",
+    "fwed suggested cutting an oil groove around the cam instead; hdjtachtig questioned whether that would send too much oil to the rockers."
+   ],
+   "mistakes": [
+    "Assuming any F-engine cam will interchange without checking for the oil feed hole.",
+    "Running the engine on with dry rockers."
+   ],
+   "refs": [
+    {
+     "name": "IH8MUD: 1960 DOA FJ25 build thread",
+     "url": "https://forum.ih8mud.com/threads/1960-doa-fj25.1117823/page-6"
+    }
+   ]
   }
  ],
  "faq": [

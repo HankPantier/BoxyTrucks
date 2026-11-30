@@ -400,6 +400,64 @@
      "url": "https://www.amazon.com/s?k=white+lithium+grease"
     }
    ]
+  },
+  {
+   "title": "Reseal the rain gutters and drip rails before the roof rusts",
+   "diff": "3 / 5",
+   "time": "A weekend, plus paint time",
+   "cost": "Seam sealer, rust converter, epoxy primer and paint",
+   "symptoms": "A wet headliner, water inside after rain, cracked or missing sealer along the roof seams, or surface rust bubbling above the doors.",
+   "fix": "On IH8MUD's 60-series forum, reddog90 chipped out the old sealer with a flathead screwdriver and mallet, wire-wheeled the rails clean with a Dremel and treated bare metal with rust converter. He laid down two coats of epoxy primer, then ran 3M self-leveling seam sealer into the seam in sections about a wingspan long, smoothing it with a gloved finger. He pulled the tape while the sealer was curing but not yet hard, then primed and painted. Where the applicator wouldn't fit the A-pillar rails, he let gravity and a popsicle stick work the sealer into the seam.",
+   "tools": "Flathead screwdriver and mallet · Dremel or wire wheel · masking tape · seam-sealer gun · gloves",
+   "parts": [],
+   "know": [
+    "On an FJ55 pre-purchase thread, Devils Paw 80 called roof and body rust the biggest concern on a 55, and greenbeast warned that roof rust leads to bigger problems because of how water runs through the body.",
+    "greenbeast also says body parts for 55s are pretty much nonexistent, so rust repair often means fabrication. That makes keeping water out of the seams worth the effort.",
+    "3M's self-leveling sealer gave reddog90 about 8 minutes of working time; GLTHFJ60 used SEM flowable seam sealer with no issues, though it needs its own gun."
+   ],
+   "mistakes": [
+    "Using ordinary auto caulk: MarkBC's shrank, cracked and failed within about a year.",
+    "Rigging the wrong gun for a two-part sealer, which gave MarkBC the wrong ratio so it never set properly."
+   ],
+   "refs": [
+    {
+     "name": "IH8MUD: Rain gutter seam and drip rail reseal",
+     "url": "https://forum.ih8mud.com/threads/rain-gutter-seam-and-drip-rail-reseal.818338/page-4"
+    },
+    {
+     "name": "IH8MUD: FJ55 pre-purchase questions",
+     "url": "https://forum.ih8mud.com/threads/fj55-pre-purchase-questions.1326291"
+    }
+   ]
+  },
+  {
+   "title": "Rear drum brakes that adjust backwards: check the wheel cylinder placement",
+   "diff": "2 / 5",
+   "time": "≈ 2–3 hours for the rear axle",
+   "cost": "Wheel cylinders, shoes and hardware as needed",
+   "symptoms": "The star adjusters tighten the wrong way compared with the book, the brakes won't stay adjusted, or the truck pulls to one side after rear brake work.",
+   "fix": "Check that each rear wheel cylinder is in the right position before you blame the shoes. On IH8MUD, charliemeyer007 explains that on these trucks a cylinder's up or down position decides which way the adjuster turns to tighten the shoes. If cylinders were swapped, the brakes still work but adjust backwards. Confirm the correct layout for your year from a parts catalog diagram (dlzadl pointed an owner to the orientation picture on SOR.com), fit the cylinders in their proper places, then adjust the shoes and bleed the brakes.",
+   "tools": "Brake spoon · flare-nut wrenches · drum puller if stuck · bleeder hose",
+   "parts": [],
+   "know": [
+    "On an FJ55 pre-purchase thread, charliemeyer007 spotted swapped rear wheel cylinders and noted the adjusters would work backwards from the book. He put four correct cylinders at about $200.",
+    "charliemeyer007 says on his 72 FJ40 the fronts are single-acting and the rears double-acting, with different bore sizes, so don't mix them up.",
+    "He believes the right side mirrors the left; check your parts diagram to be sure."
+   ],
+   "mistakes": [
+    "Fitting cylinders by whatever looks right instead of checking the parts diagram.",
+    "Adjusting harder when the adjuster seems to do nothing; it may be turning the wrong way."
+   ],
+   "refs": [
+    {
+     "name": "IH8MUD: Wheel cylinder placement, FJ40",
+     "url": "https://forum.ih8mud.com/threads/wheel-cylinder-placement-fj40.1334580/"
+    },
+    {
+     "name": "IH8MUD: FJ55 pre-purchase questions",
+     "url": "https://forum.ih8mud.com/threads/fj55-pre-purchase-questions.1326291"
+    }
+   ]
   }
  ],
  "faq": [

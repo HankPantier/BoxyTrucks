@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-11-29
+Source: https://boxytrucks.com/ · generated 2026-11-30
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -13333,6 +13333,12 @@ Symptoms: Stumbling, rich running or a truck that won't start after sitting.
 Fix: One IH8MUD owner got a truck that had sat for 15 years running again by cleaning the carburetor, blowing out the fuel lines and adding fresh fuel. For a full rebuild, the FJ25 part list says an F-engine Keyster kit works, but its main metering rod and jet are wrong for the FJ25. Keep the original jet and rod, or source FJ25-correct ones. Specter Off-Road's 1961–62 kit is discontinued and its 1963–68 kits remain listed. Replace the metal-bowl fuel filter element and check the mechanical pump.
 Tools: Carb cleaner · screwdrivers · float gauge · fuel line
 
+#### Dry rocker arms after a rebuild: check the camshaft oil feed
+Difficulty 4 / 5 · time A day or more; the cam can come out without pulling the engine · cost A correct camshaft, or machining to drill the old one
+Symptoms: After an engine rebuild, the rocker arms are dry or noisy and no oil reaches the rocker assembly.
+Fix: On IH8MUD's 1960 FJ25 build thread, tahoe40/45 found dry rockers after a rebuild and traced it to a camshaft with no oil holes to feed the rocker assembly. He planned to replace or drill the cam. whitey45 confirmed the cam can be swapped without pulling the engine. hdjtachtig had drilled a hole in a later camshaft and said it works. 65swb45 recommended drilling the already-run cam rather than fitting a new one, because the lifters had already broken in against it.
+Tools: Engine hand tools · drill and machinist help if you drill the cam
+
 ### Baseline service
 Any FJ25 is now more than 65 years old, so assume nothing has been done and service everything. Toyota's capacities below are for the F engine as fitted to the 40 and 55 Series (compiled on IH8MUD from Toyota publications). The FJ25's own gearbox and transfer case aren't in that table, so check its figures in an FJ25 manual.
 - Engine oil & filter: F engine: 7 L, API SD in Toyota's table · canister (cartridge) filter element, Toyota 04152-60060 · Baseline now; then per the owner's manual (Early F engines use a canister filter, not a spin-on. An IH8MUD member says the dealer element comes with its gasket and washer. Use a modern oil suited to a flat-tappet engine.)
@@ -13803,6 +13809,18 @@ Difficulty 3 / 5 · time An afternoon to a weekend · cost Often only cleaning, 
 Symptoms: The rear glass won't go up or down from the dash switch or the key. It may work only with the tailgate down. Or you hear the motor clunk while the glass stays put.
 Fix: IH8MUD members work from the simple stuff inwards. The tailgate has a safety switch: the motor won't run unless its plunger is pushed in. Slop in the gate or a broken plastic actuator can leave the switch open. Next, check the power strip and the harness where it flexes at the hinge; one owner found his strip 'rotten' and replaced it. A meter will tell you whether power reaches the motor when you press the dash switch. If the motor runs on direct battery power but the glass doesn't move, suspect a stripped regulator gear. Members say the glass tray has to be separated from the regulator by driving out two clips, and that the mechanism is often packed with old grime. Be gentle with the glass: one owner broke a donor truck's window getting it down.
 Tools: Screwdrivers · multimeter · jumper leads and a 12 V battery · drift and hammer for the tray clips · grease
+
+#### Reseal the rain gutters and drip rails before the roof rusts
+Difficulty 3 / 5 · time A weekend, plus paint time · cost Seam sealer, rust converter, epoxy primer and paint
+Symptoms: A wet headliner, water inside after rain, cracked or missing sealer along the roof seams, or surface rust bubbling above the doors.
+Fix: On IH8MUD's 60-series forum, reddog90 chipped out the old sealer with a flathead screwdriver and mallet, wire-wheeled the rails clean with a Dremel and treated bare metal with rust converter. He laid down two coats of epoxy primer, then ran 3M self-leveling seam sealer into the seam in sections about a wingspan long, smoothing it with a gloved finger. He pulled the tape while the sealer was curing but not yet hard, then primed and painted. Where the applicator wouldn't fit the A-pillar rails, he let gravity and a popsicle stick work the sealer into the seam.
+Tools: Flathead screwdriver and mallet · Dremel or wire wheel · masking tape · seam-sealer gun · gloves
+
+#### Rear drum brakes that adjust backwards: check the wheel cylinder placement
+Difficulty 2 / 5 · time ≈ 2–3 hours for the rear axle · cost Wheel cylinders, shoes and hardware as needed
+Symptoms: The star adjusters tighten the wrong way compared with the book, the brakes won't stay adjusted, or the truck pulls to one side after rear brake work.
+Fix: Check that each rear wheel cylinder is in the right position before you blame the shoes. On IH8MUD, charliemeyer007 explains that on these trucks a cylinder's up or down position decides which way the adjuster turns to tighten the shoes. If cylinders were swapped, the brakes still work but adjust backwards. Confirm the correct layout for your year from a parts catalog diagram (dlzadl pointed an owner to the orientation picture on SOR.com), fit the cylinders in their proper places, then adjust the shoes and bleed the brakes.
+Tools: Brake spoon · flare-nut wrenches · drum puller if stuck · bleeder hose
 
 ### Baseline service
 Every FJ45 or FJ55 is now 40 to 60 years old, so start from zero: change every fluid, grease every fitting and set the valves. Fluid types and capacities below are from Toyota publications as compiled on IH8MUD for the 40 and 55 series; the FJ55 shares the FJ40's F/2F engine and driveline lubricants.
@@ -17717,6 +17735,18 @@ Difficulty 1 / 5 · time An hour per arch · cost Price of tape and adhesion pro
 Symptoms: The outer edge of a dealer-fitted arch extension peeling away from the body.
 Fix: The extensions' outer edge is held by double-sided tape, so most failures are preparation. Remove the extension, clean both surfaces thoroughly, use adhesion promoter and refit with fresh tape; a member suggests 3M VHB-type foam mounting tape.
 Tools: Trim tools, cleaner, adhesion promoter · 3M 5925 VHB tape (25 mm)
+
+#### Front sits low after parking: check the front air springs (SSM 75281)
+Difficulty 3 / 5 · time ≈ 30 minutes to test; strut replacement is a dealer or specialist job · cost Leak-detection spray to test; a front air spring and damper assembly if it's leaking
+Symptoms: The front of the truck leans or sits low after it's been parked overnight or for a few days. You may also see a suspension fault message or lose height changes.
+Fix: Land Rover's service bulletin SSM 75281 covers this on the L663 Defender and L462 Discovery. Raise the truck to off-road height and spray leak-detection solution around the top of each front air spring. Bubbles confirm a leak, and the fix is to replace that front shock absorber air spring assembly. If you find no leak, read the date-of-manufacture label on both front struts: Land Rover says to replace the assembly if the date falls between 1 August 2020 and 20 November 2020. If there's no leak and the dates are outside that range, the bulletin sends technicians to the Vehicle Dynamic Suspension diagnostics instead.
+Tools: Leak-detection spray · flashlight · a way to raise the truck to off-road height
+
+#### Low battery warnings and an overnight 12-volt drain
+Difficulty 2 / 5 · time ≈ 1 hour to log and test; longer if a module has to be found · cost A battery monitor or multimeter; a module replacement is a dealer job
+Symptoms: Low-battery warnings, a 12-volt battery that reads low after the truck sits locked overnight, or a battery that never seems to recover on short drives.
+Fix: Start by measuring. On AULRO, Toiny logged a 2020 P400 with a Bluetooth battery monitor and saw it drain overnight while locked: about 14.3 V with the ignition on and the driver's door open, dropping to about 12.6 V and then 12.3 V once the door closed. Pull any aftermarket accessories, then give the battery a long, slow charge and a load test (drivesafe suggested 12 hours or more on a smart charger rather than a quick top-up). Ask the dealer whether the truck's software is current: Land Rover's OS 2.0.8 update for 2020–21 Defenders lists failed software updates causing a quiescent drain through the telematics control unit (TCU). If the drain continues after that, it needs dealer diagnosis.
+Tools: Bluetooth battery monitor or multimeter · smart charger · battery load tester
 
 ### Baseline service
 The L663 tells you when it wants a service, but its oil-life counter and the 21,000-mile/two-year headline interval are optimistic for how most owners use their trucks, and many used examples have only ever had dealer visits. Baseline the fluids, check every recall campaign is closed, and reset the service counters with a diagnostic tool afterwards.
