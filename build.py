@@ -855,7 +855,11 @@ def main():
         # Nov 9, 2026 (Search Console: sub-pages "crawled, not indexed" because they copy the guide). Pilot: on these guides the
         # year-by-year, wheels & tires and buying-checks sections become short summaries that link to the sub-page, so each topic
         # has one home. Roll out to every generation if these get indexed (scheduled check ~Nov 23).
-        env.globals['SPLIT'] = {'land-cruiser/80-series', 'g-class/g500', '4runner/3rd-gen'}
+        # Nov 30, 2026 (Hank approved after the Nov 21 Google drop): rolled out to every generation, so no guide repeats its
+        # tires / years / problems sub-pages word for word. The template still falls back to the full section when a sub-page doesn't exist.
+        class _All:
+            def __contains__(self, k): return True
+        env.globals['SPLIT'] = _All()
         env.globals['yt_short'] = lambda fam, gen: _yt.get(f'{fam}/{gen}')
         env.globals['YT_CHANNEL'] = 'https://www.youtube.com/@BoxyTrucks'
         env.globals['newsletter'] = NEWSLETTER
@@ -2061,6 +2065,32 @@ def main():
             hashes[u] = hashlib.sha1((head + '|' + text).encode()).hexdigest()[:16]
     hashes['_v'] = 2  # content-only hashing (Nov 5, 2026)
     (SITE / 'page-hashes.json').write_text(json.dumps(hashes, indent=0))
+
+    # ---- Honest modified dates (Nov 30, 2026, after the Nov 21 Google drop) ----
+    # Every build used to stamp every page's JSON-LD dateModified and sitemap <lastmod> with today's date, so Google saw
+    # ~1,500 pages "updated" every day. Now a page's date only moves when its content hash changes. data/page_dates.json
+    # keeps {url: [hash, date]}; local builds commit it, CI reuses it.
+    _pd_file = DATA / 'page_dates.json'
+    _pd = jload(_pd_file) or {}
+    _today = datetime.date.today().isoformat()
+    _mod = {}
+    for u, h in hashes.items():
+        if u == '_v':
+            continue
+        prev = _pd.get(u)
+        _mod[u] = prev[1] if prev and prev[0] == h else _today
+        _pd[u] = [h, _mod[u]]
+    _pd_file.write_text(json.dumps(dict(sorted(_pd.items())), indent=0))
+    _dm = re.compile(r'"dateModified": "' + _today + '"')
+    for u, d in _mod.items():
+        if d == _today:
+            continue
+        f = SITE / (u[len(SITE_URL):] + 'index.html')
+        h0 = f.read_text()
+        h1 = _dm.sub(f'"dateModified": "{d}"', h0)
+        if h1 != h0:
+            f.write_text(h1)
+    (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{_mod.get(u, _today)}</lastmod></url>\n' for u in sorted(set(SITEMAP))) + '</urlset>\n')
 
     n = sum(1 for _ in SITE.rglob('*.html'))
     full = sum(len(v) for v in pages.values())
