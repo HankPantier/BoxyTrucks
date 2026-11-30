@@ -14,6 +14,14 @@
 Adopted Nov 1, 2026 at Hank's request: keep the single-image posts, but stop making them the only format. The goal is followers who come to the site, so every post earns a save, a share or a click.
 
 
+## Week of Dec 1, 2026: changes that must ship this week (Hank, Nov 30: "make sure that we do the social media changes this week")
+From the Nov 30 scoreboard. The weekly planning run (Dec 1) applies these first, and the Dec 7 scoreboard checks each one:
+1. **Years-to-avoid Shorts: 3 this week** (Tue, Thu, Sat), the best format: 364 average YouTube views over 11 Shorts vs 279 for tire Shorts and 185 for checks. Already rendered: #11 FJ Cruiser, #12 4th Gen 4Runner, #13 Land Cruiser 100 Series (social/shorts-years.json, status queued). The queue now has 7 more (W463, L322, L405, 200 Series, 1st Gen 4Runner, Europa G; the GX 460 is held for photos). Post each to YouTube, Instagram Reel, Pinterest and TikTok.
+2. **YouTube Experiment A**: the next 4 tire Shorts (Unimog U1300L, Prado 120, CJ-8, Bronco II) carry warning/"why" titles, tagged yt_experiment EXP-A1…A4 in social/shorts.json. The evening tire Short run posts them as written. Score on Dec 7 (or at 7 days): views vs the 279 tire-Short average.
+3. **TikTok: no bulk re-uploads** (TIKTOK_PROCEDURE.md, Nov 30). New posts only.
+4. **Field notes: Reel/Short + TikTok + a Story with the /r/ link, no Instagram feed carousel** (FIELD_NOTES.md, Nov 30).
+5. Keep the daily tire Short, the weekly "From Hank's garage" post and reader rigs.
+
 ## Refinement, Nov 9, 2026: grow followers AND send people to the site
 **What the first scoreboard showed:** 4,436 YouTube/TikTok views → 0 site visits. That's not a content problem: **links in Shorts descriptions and comments aren't clickable** (YouTube policy), TikTok bio links need 1,000 followers or a Business account, and Instagram captions don't link. Views come from Shorts; visits come only from places where a link can be tapped. So every post now has a job: *Shorts and Reels earn followers; a clickable surface turns them into visits.*
 

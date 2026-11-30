@@ -41,7 +41,7 @@ Hank OK'd extra social posts on note days. Each one is on top of the regular dai
    - a carousel spec in `social/carousels/fn-<slug>.json` (3 slides plus an end card; `node social/carousels/make_carousel.js …`);
    - a reel spec in `social/reels/fn-<slug>.json` (about 15s; `node social/reels/make_reel.js …`).
 3. **Post:**
-   - Instagram carousel, per IG_POST_PROCEDURE.md (verify @boxytrucks first);
+   - ~~Instagram carousel~~ **Changed Nov 30, 2026 (scoreboard, Hank: "make sure we do the social changes this week"): no Instagram feed carousel.** Field-note carousels got 29–49 IG views, but the same stories got 253–268 on YouTube and 140–187 on TikTok, and /r/grenadier-us sent the most visits of any post. Post the reel as an **Instagram Reel** instead (per IG_POST_PROCEDURE.md, verify @boxytrucks first, with the /r/ short link in the first caption line) and ask Hank to share it to Stories with a link sticker to the /r/ code;
    - (no X post: X is a weekly round-up only since Nov 14, 2026; the note goes in Friday's round-up)
    - a Pinterest pin of slide 1 linking to the note;
    - the reel to YouTube Shorts (Boxy Trucks channel only) and TikTok (then switch it to Everyone).

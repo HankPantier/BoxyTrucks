@@ -29,3 +29,6 @@ promotional posts. Rules from now on:
 - Remaining backlog: FJ Cruiser checks, Hummer H1 tires, G 500 three lockers, Pajero gen3 tires, Riverhouse 110, Delica L300 tires, LR3 2005 complaints, 100 Series checks, Pinzgauer tires, Jeep JK checks, Unimog 404 tires.
 
 - Nov 24: posted FJ Cruiser checks, Hummer H1 tires, G 500 three lockers, Pajero gen3 tires and Riverhouse 110 (about 2 minutes apart, all appeared). TikTok bio has no link, so captions say boxytrucks.com instead of "link in bio", and Instagram @handles are written as plain names. Remaining: Delica L300 tires, LR3 2005 complaints, 100 Series checks, Pinzgauer tires, Jeep JK checks, Unimog 404 tires.
+
+## Nov 30, 2026: no re-uploads (weekly scoreboard)
+Never re-upload old videos to TikTok in bulk. The 35 videos re-uploaded Nov 23–25 got 536 views in total (22 got zero), while the 12 new posts from Nov 26 averaged 166. TikTok seems to bury duplicates and bursts. Post only each day's new video, one or two a day, spaced out. Old videos that never went to TikTok stay off it.

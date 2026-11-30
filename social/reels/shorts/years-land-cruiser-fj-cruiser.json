@@ -6,12 +6,14 @@
   {
    "photo": "site/img/land-cruiser/fj-cruiser-mountain-ledge.jpg",
    "pos": "68% 62%",
-   "dur": 2.4,
-   "eyebrow": "Before you buy",
-   "title": "Toyota FJ Cruiser: the years to avoid",
+   "dur": 2.0,
+   "align": "top",
+   "hook": true,
+   "eyebrow": "Before you buy one",
+   "title": "Don't buy these Toyota FJ Cruiser years",
    "zoom": [
-    1.05,
-    1.14
+    1.0,
+    1.18
    ]
   },
   {
@@ -20,7 +22,7 @@
    "dur": 3.4,
    "eyebrow": "Avoid",
    "title": "2007",
-   "body": "Launch: 239-hp 1GR-FE on premium, six-speed manual (full-time 4WD) or five-speed automatic; 3,200 TRD Special…",
+   "body": "CarGurus says owners report far more problems with 2007s than any other year, and inner fender aprons on early trucks can bulge and crack.",
    "zoom": [
     1.05,
     1.15
@@ -32,7 +34,7 @@
    "dur": 3.4,
    "eyebrow": "The sweet spot",
    "title": "2010",
-   "body": "Dual VVT-i 1GR-FE: 259 hp on regular fuel, slightly better economy, and a slightly larger rear diff.",
+   "body": "CarGurus ties the fender-apron bulge mainly to 2007–09 trucks, so 2010–14 are the years owners usually steer buyers toward.",
    "zoom": [
     1.05,
     1.15
@@ -41,27 +43,16 @@
   {
    "photo": "site/img/land-cruiser/fj-cruiser-autumn-trail.jpg",
    "pos": "50% 50%",
-   "dur": 2.6,
+   "dur": 3.0,
+   "eyebrow": "boxytrucks.com/models/land-cruiser/fj-cruiser/years",
    "title": "Every year, with the reasons.",
-   "body": "boxytrucks.com/models/land-cruiser/fj-cruiser/years",
+   "body": "Follow for a new truck every day.",
    "cta": true,
    "zoom": [
     1.04,
-    1.1
-   ]
-  },
-  {
-   "photo": "site/img/land-cruiser/fj-cruiser-mountain-ledge.jpg",
-   "pos": "68% 62%",
-   "dur": 2.0,
-   "eyebrow": "Boxy Trucks",
-   "title": "Follow for a new truck every day.",
-   "body": "Tomorrow: another boxy 4x4.",
-   "cta": true,
-   "zoom": [
-    1.1,
-    1.14
+    1.12
    ]
   }
- ]
+ ],
+ "badge": "#11"
 }

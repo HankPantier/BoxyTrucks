@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_tire_shorts import ROOT, ORDER, TAGS, first_sentence, label  # noqa: E402
 
 QUEUE = ROOT / 'social' / 'shorts-years.json'
-WHY = re.compile(r'fail|crack|problem|gremlin|issue|recall|complain|avoid|stay away|steer clear|skip|reliab|sweet spot|the pick|recommend|rates|to have|desirable|sorted|fixed|resolved|dependable|leak|burns|known for|fewer|most', re.I)
+WHY = re.compile(r'fail|crack|problem|gremlin|issue|recall|complain|avoid|stay away|steer clear|skip|reliab|sweet spot|the pick|recommend|rates|to have|desirable|sorted|fixed|resolved|dependable|leak|burns|known for|fewer|most|better buy|picks|trouble|less common|drawback|steer buyers|prefer', re.I)  # widened Nov 30, 2026
 
 
 def reason(change, n=110):
@@ -35,9 +35,9 @@ def items():
             continue
         fam = d['family']
         for g in fam.get('generations', []):
-            if not g.get('has_page'):
-                continue
             px = ROOT / 'data' / 'pages' / fam['slug'] / f'{g["slug"]}.json'
+            if not g.get('has_page') and not px.exists():  # has_page lags for generations with their own data/pages file (Nov 30, 2026)
+                continue
             page = json.loads(px.read_text()) if px.exists() else (d.get('page') if (d.get('page') or {}).get('slug') == g['slug'] else None)
             xx = ROOT / 'data' / 'extra' / fam['slug'] / f'{g["slug"]}.json'
             if not page or not xx.exists():
