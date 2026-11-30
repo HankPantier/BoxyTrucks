@@ -363,6 +363,64 @@
      "url": "https://www.defender2.net/forum/post910206.html"
     }
    ]
+  },
+  {
+   "title": "Front sits low after parking: check the front air springs (SSM 75281)",
+   "diff": "3 / 5",
+   "time": "≈ 30 minutes to test; strut replacement is a dealer or specialist job",
+   "cost": "Leak-detection spray to test; a front air spring and damper assembly if it's leaking",
+   "symptoms": "The front of the truck leans or sits low after it's been parked overnight or for a few days. You may also see a suspension fault message or lose height changes.",
+   "fix": "Land Rover's service bulletin SSM 75281 covers this on the L663 Defender and L462 Discovery. Raise the truck to off-road height and spray leak-detection solution around the top of each front air spring. Bubbles confirm a leak, and the fix is to replace that front shock absorber air spring assembly. If you find no leak, read the date-of-manufacture label on both front struts: Land Rover says to replace the assembly if the date falls between 1 August 2020 and 20 November 2020. If there's no leak and the dates are outside that range, the bulletin sends technicians to the Vehicle Dynamic Suspension diagnostics instead.",
+   "tools": "Leak-detection spray · flashlight · a way to raise the truck to off-road height",
+   "parts": [],
+   "know": [
+    "The bulletin lists no part number and tells dealers to use the latest air spring assembly in Land Rover's parts catalogue.",
+    "On landroverforums.com, monterey206 heard a loud pop and hissing while loading a 2020 Defender at about 6,000 miles, then got a normal-height-only warning. The dealer found an air hose had popped out of its fitting behind the front fender, reseated it and replaced nothing.",
+    "Other owners on the same thread reported suspension faults that cleared after a restart, so log when and how it happens before you book it in."
+   ],
+   "mistakes": [
+    "Replacing a strut without first spraying the top of the air spring to confirm the leak.",
+    "Ignoring a pop and hiss under load: check the air lines behind the front fenders as well as the springs."
+   ],
+   "refs": [
+    {
+     "name": "NHTSA: Land Rover SSM 75281, Defender and Discovery front air spring air leak",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10188074-0001.pdf"
+    },
+    {
+     "name": "LandRoverForums: 2020 Defender suspension fault",
+     "url": "https://landroverforums.com/forum/2020-defender-60/2020-defender-suspension-fault-106263/"
+    }
+   ]
+  },
+  {
+   "title": "Low battery warnings and an overnight 12-volt drain",
+   "diff": "2 / 5",
+   "time": "≈ 1 hour to log and test; longer if a module has to be found",
+   "cost": "A battery monitor or multimeter; a module replacement is a dealer job",
+   "symptoms": "Low-battery warnings, a 12-volt battery that reads low after the truck sits locked overnight, or a battery that never seems to recover on short drives.",
+   "fix": "Start by measuring. On AULRO, Toiny logged a 2020 P400 with a Bluetooth battery monitor and saw it drain overnight while locked: about 14.3 V with the ignition on and the driver's door open, dropping to about 12.6 V and then 12.3 V once the door closed. Pull any aftermarket accessories, then give the battery a long, slow charge and a load test (drivesafe suggested 12 hours or more on a smart charger rather than a quick top-up). Ask the dealer whether the truck's software is current: Land Rover's OS 2.0.8 update for 2020–21 Defenders lists failed software updates causing a quiescent drain through the telematics control unit (TCU). If the drain continues after that, it needs dealer diagnosis.",
+   "tools": "Bluetooth battery monitor or multimeter · smart charger · battery load tester",
+   "parts": [],
+   "know": [
+    "In Toiny's case, JLR found a faulty NFSM module (sensors and cameras) left with an open circuit after a recall and software update, and replacing it stopped the drain.",
+    "Grappler, a D300 owner on the same thread, stopped his warnings by arming the alarm when parked and installing OS 4.2.1, which lists improved protection of the 12-volt battery during long cranking.",
+    "The mild-hybrid trucks also carry a 48-volt lithium battery and a DC-DC converter that feeds the 12-volt system (jwb on AULRO)."
+   ],
+   "mistakes": [
+    "Replacing the 12-volt battery without logging the drain first.",
+    "Topping up for an hour with a small charger and calling it fixed."
+   ],
+   "refs": [
+    {
+     "name": "AULRO: L663 odd battery drain issue",
+     "url": "https://www.aulro.com/afvb/archive/index.php/t-299446.html"
+    },
+    {
+     "name": "NHTSA: Land Rover OS 2.0.8 SOTA update for 20–21MY Defender (TCU quiescent drain)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190006-0001.pdf"
+    }
+   ]
   }
  ],
  "faq": [
