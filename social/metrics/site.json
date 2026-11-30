@@ -654,5 +654,221 @@
   "value": 1,
   "period": "Nov 16–22",
   "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "search_clicks",
+  "label": "Search clicks",
+  "value": 3,
+  "period": "Nov 22–28",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "search_impressions",
+  "label": "Search impressions",
+  "value": 363,
+  "period": "Nov 22–28 (down from ~6,450; collapse began Nov 21)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "search_position",
+  "label": "Average search position",
+  "value": 37.6,
+  "period": "Nov 22–28",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "pages_indexed",
+  "label": "Pages indexed",
+  "value": 1410,
+  "period": "as of Nov 30 (shown as 1.41K; 159 not indexed)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "page_views",
+  "label": "Page views",
+  "value": 345,
+  "period": "Nov 23–29 (81 are /tires/ from 1 user)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "users",
+  "label": "Users",
+  "value": 158,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_instagram",
+  "label": "Sessions from Instagram",
+  "value": 20,
+  "period": "Nov 23–29 (instagram 11 + ig 9)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_x",
+  "label": "Sessions from X",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_pinterest",
+  "label": "Sessions from Pinterest",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_youtube",
+  "label": "Sessions from YouTube",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_tiktok",
+  "label": "Sessions from TikTok",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_reddit",
+  "label": "Sessions from Reddit",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_google",
+  "label": "Sessions from Google",
+  "value": 4,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "sessions_chatgpt",
+  "label": "Sessions from ChatGPT",
+  "value": 51,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "affiliate_clicks",
+  "label": "Affiliate clicks",
+  "value": 2,
+  "period": "Nov 23–29 (2 users)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "newsletter_signups",
+  "label": "Newsletter signups",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "deal_clicks",
+  "label": "Deal clicks",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "deal_code_copies",
+  "label": "Deal code copies",
+  "value": 0,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "form_submits",
+  "label": "Form submits",
+  "value": 0,
+  "period": "Nov 23–29 (1 form_start)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/pinzgauer/pinzgauer-710-712/",
+  "value": 1,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/lexus/gx470/tires/",
+  "value": 1,
+  "period": "Nov 23–29",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/grenadier-us",
+  "value": 4,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/bronco",
+  "value": 2,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/zj",
+  "value": 2,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/cj7",
+  "value": 1,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/prado150",
+  "value": 1,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-11-30",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/xj",
+  "value": 1,
+  "period": "Nov 23–29 (utm_campaign)",
+  "source": "GA4"
  }
 ]
