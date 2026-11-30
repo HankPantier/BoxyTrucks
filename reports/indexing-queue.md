@@ -41,3 +41,8 @@
 - Search Console: 1.39K indexed, 159 not indexed (unchanged from Nov 27: 106 Discovered, 21 Crawled-not-indexed, 26 alternate canonical, 3 noindex, 3 redirect).
 - Requested 10 (all "URL is not on Google", Discovered): 4Runner 1st–6th gen maintenance; Bronco II and sixth-gen Bronco maintenance; K5 Blazer 1st gen and K5 Blazer maintenance. Quota Exceeded on the 11th (Square-body Suburban maintenance, still todo).
 - Pages report: all 106 Discovered URLs and the visible Crawled-not-indexed URLs are already in the queue; nothing new to add.
+
+## Nov 30, 2026 (run started about 1 hr late; Chrome approval stall)
+- Search Console: 1.41K indexed (up from 1.39K on Nov 29), 159 not indexed; Crawled-currently-not-indexed down from 21 to 10.
+- Requested 10 confirmed ("URL is not on Google", Discovered): square-body Suburban, G55 AMG, G550, G63 AMG, W463, Grenadier Quartermaster, Grenadier Station Wagon, H2, Cherokee XJ and Gladiator JT maintenance. H1 maintenance: Request was clicked but the Chrome tab closed before the dialog could be read; logged as requested (likely). Quota Exceeded on JK Unlimited maintenance (still todo).
+- Pages report: no new not-indexed URLs beyond the queue.
