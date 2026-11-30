@@ -1,5 +1,12 @@
 # Model deep dive: procedure (Hank, Nov 20, 2026)
 
+> **Google recovery rules (Nov 30, 2026; Hank approved).** Google's impressions fell about 94% from Nov 21, during the Nov 10–24 core update and the day after 248 pages went live in 48 hours. Until Search Console impressions are back above 500 a day:
+> - **No new pages in bulk.** At most 2 new repair guides a day across the whole site, and none in the same push as a sitewide template change.
+> - **A new guide stays noindexed** (add it to `data/repair_noindex.json` and don't put it in the indexing queue) until it has 600+ words, 2+ named sources and at least one detail a parts-counter guide wouldn't have: a torque value, a part number, an owner's symptom or a mistake to avoid.
+> - **Deepen before you add.** Spend most of the run deepening guides that already get impressions (Search Console → Pages, repair URLs with impressions), not adding new ones.
+> - No new maintenance-schedule pages (88 exist; 5 had any impressions in 90 days).
+
+
 Hank asked for a deep dive on every model: find common problems online (oil leaks, mechanical, electrical, interior, body/rust), fill the gaps in our repair and maintenance guides, add maintenance intervals, and give repairs more detail.
 
 His choices (Nov 20): order by search traffic; add missing problems first, and deepen thin guides on the same generation in the same pass; a new maintenance page per generation; write and publish without pre-approval (sourced facts only); a daily summary.
