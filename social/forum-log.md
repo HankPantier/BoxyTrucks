@@ -20,3 +20,9 @@ No drafts this week: nothing fresh, open and unanswered could be confirmed.
 - 4Runner6G: any-regrets-buying-the-6th-gen-vs-5th-gen.10539 (May–Sep), price-and-what-trim-to-go-with.9934 (Apr), looking-for-ownership-feedbacks...11856 (Aug, quiet since), trd-pro-tire-options...11404 (Jul), largest-tire-size-on-stock-sr5-rims.10661 (Jun), one-piece-of-advice...8909 (Feb, sponsor-led)
 - Expedition Portal: need-advice.252069 (Aug, camper choice, not our topic), vehicle-advice-offroad-vehicle-with-low-horsepower...250382 (Feb, answered)
 - Could not load at all this run: Toyota-4Runner.org, ClubGWagen, MBWorld (site errors); Reddit search was refused by the search proxy
+
+## Checked and skipped (2026-11-30)
+No drafts this week: nothing fresh, open and unanswered could be confirmed.
+- IH8MUD: 2006-lc100-143k-miles-how-concerning-is-this-frame-rust-buying-advice.1384745 (Sep 2–3, answered, OP passed); 80-series-current-market-value-update-discussion.1384646 (Aug 31–Sep, price chat); pic-request-lc100-oem-18-wheel-tire-and-lift-setups.1386044 (Oct 21, 30 replies, answered); which-drawer-and-bed-systems.1386147 (vendor products); 100-series-patch-panels.1386167, unleveled-high-beam.1386260, 1hd-fte-coolant-replacement.1385904, trd-supercharger-ecu.1385950 (not topics our guides cover); 100-series-buying-selling-advice-rust-check-post-here.1385364 (sticky, Sep 25) and fresh-bait-03-lc-owners-first-post.1386765 (Nov 19) could not be read this run, so not suggested; worth a look next week
+- MBWorld, ClubGWagen, Toyota-4Runner.org, 4Runner6G, Expedition Portal: forum listing pages could not be loaded this run; search results only returned threads from 2025 or earlier
+- Reddit: subreddit pages could not be loaded and Reddit search was refused by the search proxy
