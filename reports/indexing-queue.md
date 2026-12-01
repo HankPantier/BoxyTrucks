@@ -46,3 +46,8 @@
 - Search Console: 1.41K indexed (up from 1.39K on Nov 29), 159 not indexed; Crawled-currently-not-indexed down from 21 to 10.
 - Requested 10 confirmed ("URL is not on Google", Discovered): square-body Suburban, G55 AMG, G550, G63 AMG, W463, Grenadier Quartermaster, Grenadier Station Wagon, H2, Cherokee XJ and Gladiator JT maintenance. H1 maintenance: Request was clicked but the Chrome tab closed before the dialog could be read; logged as requested (likely). Quota Exceeded on JK Unlimited maintenance (still todo).
 - Pages report: no new not-indexed URLs beyond the queue.
+
+## Dec 1, 2026 (run at 15:30 ET at Hank's request)
+- Requested (all showed "URL is not on Google"): 7 Jeep maintenance pages (JK Unlimited, JK, JL Unlimited, JL, TJ Unlimited, TJ, YJ), Land Cruiser 100, 250 and 300 Series maintenance, and the new Red5 reader-rig field note.
+- Land Cruiser 70 Series maintenance: request clicked, but the tab closed before the dialog could be read (logged as requested, likely).
+- No "Quota Exceeded" before the tab closed.
