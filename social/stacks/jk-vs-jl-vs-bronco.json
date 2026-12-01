@@ -1,0 +1,59 @@
+{
+ "slug": "jk-vs-jl-vs-bronco",
+ "eyebrow": "Spec stack · Two-door 4x4s",
+ "title": "Wrangler JK, JL or Bronco?",
+ "url": "boxytrucks.com/compare",
+ "sources": ["data/compare/jk-vs-jl.json", "data/compare/wrangler-jl-vs-bronco.json"],
+ "trucks": [
+  {
+   "name": "Wrangler JK",
+   "years": "2007–2018",
+   "photo": "site/img/jeep/jk-liwa-desert-dune.jpg",
+   "pos": "50% 40%",
+   "credit": "K4urram · CC BY-SA 4.0",
+   "specs": [
+    ["engine", "3.6 V6 285 hp (2012–18) · 3.8 V6 202 hp"],
+    ["gears", "6-spd manual · 4- or 5-spd auto"],
+    ["axle", "Solid axles front and rear on coils"],
+    ["lock", "Rubicon: front and rear electric lockers"],
+    ["tow", "2,000 lb towing (2-door)"],
+    ["tire", "33 in, no lift"],
+    ["price", "$12k–20k driver · $20k–33k best Rubicons"]
+   ]
+  },
+  {
+   "name": "Wrangler JL",
+   "years": "2018–",
+   "photo": "site/img/jeep/jl-johnson-valley-trail.jpg",
+   "pos": "100% 50%",
+   "credit": "Jesse Pluim, BLM California · Public domain",
+   "specs": [
+    ["engine", "3.6 V6 285 hp · 2.0 turbo I4 270 hp"],
+    ["gears", "6-spd manual · 8-spd auto"],
+    ["axle", "Solid axles front and rear on coils"],
+    ["lock", "Rubicon: front and rear electric lockers"],
+    ["tow", "2,000 lb towing (2-door)"],
+    ["tire", "33 in · 35 in on Rubicon w/ bump-stop spacers"],
+    ["price", "$17k–27k early Sport · $27k–50k Rubicon"]
+   ],
+   "blur": [[356, 290, 52, 30]]
+  },
+  {
+   "name": "Bronco",
+   "years": "2021–",
+   "photo": "site/img/bronco/b6-beach-sand-track.jpg",
+   "pos": "50% 50%",
+   "credit": "Thomas Tucker / Unsplash",
+   "specs": [
+    ["engine", "2.3 turbo I4 300 hp · 2.7 V6 330 hp"],
+    ["gears", "7-spd manual (6 + crawler) · 10-spd auto"],
+    ["axle", "Independent front · solid Dana rear"],
+    ["lock", "Front and rear electric lockers, optional"],
+    ["tow", "3,500 lb towing · Raptor 4,500 lb"],
+    ["tire", "285/75R17 (≈33.8 in) · Sasquatch 35s"],
+    ["price", "$38k–56k 2021–23 upper trims"]
+   ],
+   "blur": [[236, 162, 50, 22]]
+  }
+ ]
+}
