@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-nissan-patrol-y60",
+ "image": "social/specsheets/img/specsheet-nissan-patrol-y60.jpg",
+ "title": "Patrol Y60 (GQ)",
+ "subtitle": "Nissan Patrol · 1987–1997",
+ "tagline": "Y60 / GQ · TD42 4.2 DIESEL I6",
+ "hero": "site/img/nissan-patrol/y60-budapest-bamako-sahara.jpg",
+ "hero_pos": "62% 50%",
+ "tiles": [
+  {
+   "photo": "site/img/nissan-patrol/y60-tibet-everest-ford.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame · SWB 2,400 mm / LWB 2,970 mm"
+  },
+  {
+   "photo": "site/img/nissan-patrol/y60-swat-snow.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT SUSPENSION",
+   "text": "Live axle, three-link, coil springs"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "4.2 L OHV diesel I6"
+  ],
+  [
+   "Rear suspension",
+   "Live axle, five-link, coil springs"
+  ],
+  [
+   "4WD system",
+   "Part-time, two-speed transfer case"
+  ],
+  [
+   "Stock tire",
+   "265/70R16 · 6x139.7"
+  ],
+  [
+   "Towing",
+   "2,800 kg"
+  ],
+  [
+   "Price today",
+   "$12k–20k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust first, everything else second",
+  "Look for oil on the swivel hubs",
+  "Drive it at 70–80 km/h (45–50 mph)",
+  "Know which engine, and which rocker cover",
+  "Open and close every door"
+ ],
+ "owner": "The coil-sprung Patrol that beat Toyota to the punch by three years and never stopped reminding Land Cruiser owners about it.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Andrewszabo · CC BY-SA 4.0 · Mario Biondi · CC BY-SA 3.0 · Hasan Ruvi Zaman · CC BY-SA 3.0",
+ "url_label": "boxytrucks.com/models/nissan-patrol/y60",
+ "number": "38"
+}

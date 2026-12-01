@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-bronco-early-bronco",
+ "image": "social/specsheets/img/specsheet-bronco-early-bronco.jpg",
+ "title": "Early Bronco",
+ "subtitle": "Ford Bronco · 1966–1977",
+ "tagline": "U13 ROADSTER · U14 HALF-CAB · U15 WAGON",
+ "hero": "site/img/bronco/eb-liberty-camp-washington.jpg",
+ "hero_pos": "72% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/bronco/eb-moon-rocks-nevada.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Box-section ladder frame"
+  },
+  {
+   "photo": "site/img/bronco/eb-stampede-arizona.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT SUSPENSION",
+   "text": "Coils, radius arms, track bar"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "170 I6 · 289 V8 / 170 I6 · 302 V8"
+  ],
+  [
+   "Axles",
+   "Dana 30 → Dana 44 · Ford 9-inch"
+  ],
+  [
+   "Transfer case",
+   "Dana 20, gear-driven"
+  ],
+  [
+   "Stock tire",
+   "G78-15 and similar bias-ply sizes"
+  ],
+  [
+   "Biggest, no lift",
+   "30x9.50R15"
+  ],
+  [
+   "Price today",
+   "$41.5k–70k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust, everywhere, even in dry states",
+  "Cut or uncut rear fenders",
+  "Frame at the steering box",
+  "Does it drive straight?",
+  "VIN and data plate"
+ ],
+ "owner": "A 92-inch tin box with flat glass, a column shifter and a coil-sprung front axle that the Jeep didn't have.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: BLM Oregon & Washington · CC BY 2.0 · BLM Nevada · CC BY 2.0 · Chris English · CC BY-SA 3.0",
+ "url_label": "boxytrucks.com/models/bronco/early-bronco",
+ "number": "09"
+}

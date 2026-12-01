@@ -1,0 +1,71 @@
+{
+ "id": "specsheet-lexus-gx470",
+ "image": "social/specsheets/img/specsheet-lexus-gx470.jpg",
+ "title": "GX 470",
+ "subtitle": "Lexus LX & GX · 2003–2009",
+ "tagline": "UZJ120 · 2UZ-FE 4.7 V8 · LOCKING CENTER DIFF",
+ "hero": "site/img/lexus/gx470-silver-2004.jpg",
+ "hero_pos": "62% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/lexus/gx470-white-2007.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame, J120"
+  },
+  {
+   "photo": "site/img/lexus/gx470-white-2008.jpg",
+   "pos": "50% 55%",
+   "label": "ENGINE",
+   "text": "2UZ-FE 4.7 V8"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "2UZ-FE 4.7 V8 / 2UZ-FE 4.7 V8 VVT-i"
+  ],
+  [
+   "Driveline",
+   "Full-time 4WD"
+  ],
+  [
+   "Front",
+   "Independent, coilover"
+  ],
+  [
+   "Stock tire",
+   "P265/65R17 110S · 6x139.7"
+  ],
+  [
+   "Biggest, no lift",
+   "265/70R17"
+  ],
+  [
+   "Towing",
+   "6,500 lb"
+  ],
+  [
+   "Fuel",
+   "EPA 14 city / 18 hwy / 15 combined"
+  ],
+  [
+   "Price today",
+   "$12k–25k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Frame rust",
+  "Rear air suspension",
+  "Timing belt history",
+  "Cold-start tick",
+  "Steering rack"
+ ],
+ "owner": "A Prado in a dinner jacket with a V8 that refuses to die.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Mr.choppers · CC BY-SA 3.0 · Btotanes · CC BY-SA 4.0 · IFCAR · Public domain",
+ "url_label": "boxytrucks.com/models/lexus/gx470",
+ "number": "10"
+}

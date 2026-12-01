@@ -1,0 +1,74 @@
+{
+ "id": "specsheet-land-rover-lr4",
+ "image": "social/specsheets/img/specsheet-land-rover-lr4.jpg",
+ "title": "Land Rover LR4 / Discovery 4",
+ "subtitle": "Land Rover · 2009–2016",
+ "tagline": "L319 · INTEGRATED BODY FRAME",
+ "hero": "site/img/land-rover/lr4-korla-desert.jpg",
+ "hero_pos": "70% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/land-rover/lr4-oman-wadi.jpg",
+   "pos": "50% 55%",
+   "label": "CONSTRUCTION",
+   "text": "Integrated Body Frame"
+  },
+  {
+   "photo": "site/img/land-rover/lr4-uae-campsite.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Independent, cross-linked air"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "5.0 V8 / 3.0 supercharged V6"
+  ],
+  [
+   "4WD",
+   "Permanent, two-speed with locking centre diff"
+  ],
+  [
+   "Rear diff",
+   "Optional electronic locker"
+  ],
+  [
+   "Stock tire",
+   "255/50R19 · 5x120"
+  ],
+  [
+   "Biggest, no lift",
+   "265/50R20 · 265/65R18 on…"
+  ],
+  [
+   "Towing",
+   "7,716 lb"
+  ],
+  [
+   "Fuel",
+   "EPA 12–13 city / 17 hwy"
+  ],
+  [
+   "Price today",
+   "$11k–24k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": [
+  "2010–13 MY",
+  "5.0 V8 timing-chain tensioners and levers wear: bulletin LTB00474 covers 2010–12 trucks in VIN range…"
+ ],
+ "checks": [
+  "Coolant smell, coolant top-ups, crossover…",
+  "5.0 V8: cold-start rattle",
+  "Air suspension: the overnight test",
+  "Which drivetrain do you have?",
+  "3.0 SC V6: supercharger rattle"
+ ],
+ "owner": "The last Discovery with a ladder frame under it, air springs that cross-link like beam axles, and Terrain Response at the twist of a dial.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Land Rover MENA · CC BY 2.0",
+ "url_label": "boxytrucks.com/models/land-rover/lr4",
+ "number": "44"
+}

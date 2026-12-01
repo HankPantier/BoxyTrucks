@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-suzuki-lj-series",
+ "image": "social/specsheets/img/specsheet-suzuki-lj-series.jpg",
+ "title": "LJ series",
+ "subtitle": "Suzuki Samurai & Jimny · 1970–1981",
+ "tagline": "LJ10 · LJ20 · LJ50 · LJ80 · 359–797 CC",
+ "hero": "site/img/suzuki/lj20-folzalm-hut-track.jpg",
+ "hero_pos": "55% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/suzuki/lj80-tuscany-gravel.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame"
+  },
+  {
+   "photo": "site/img/suzuki/lj80-beach-yogyakarta.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Leaf springs, rigid axles"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "FB 359 cc air-cooled 2-stroke I2"
+  ],
+  [
+   "Gearbox",
+   "4-speed manual"
+  ],
+  [
+   "Wheels",
+   "16-in (LJ10)"
+  ],
+  [
+   "Stock tire",
+   "16-in wheels"
+  ],
+  [
+   "Biggest, no lift",
+   "Stock size"
+  ],
+  [
+   "Price today",
+   "$4k–8k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust in sills, corner posts and floors",
+  "Which LJ is it really?",
+  "Two-stroke health",
+  "Leaf springs and bushings",
+  "Brakes are drums all round"
+ ],
+ "owner": "A kei-car 4x4 with a 359 cc two-stroke, built as a work tool for Japanese surveyors and foresters, that accidentally made Suzuki a global car company.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Schreckgespenst · CC BY-SA 4.0 · Rutger van der Maar · CC BY 2.0 · Andreanrama · CC BY-SA 4.0",
+ "url_label": "boxytrucks.com/models/suzuki/lj-series",
+ "number": "15"
+}

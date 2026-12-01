@@ -99,8 +99,8 @@ def build(fam, g, page, x):
     buy = next((t for t in tl if t.get('flag') == 'buy' and '–' in str(t.get('year'))), None) or next((t for t in tl if t.get('flag') == 'buy'), None)
     avoid = next((t for t in tl if t.get('flag') == 'avoid'), None)
     checks = [cut(c['head'], 48) for c in (page.get('buying_checks') or [])][:5]
-    if not buy or len(checks) < 4:
-        return None
+    if len(checks) < 4:
+        return None  # Dec 1, 2026 (Hank: a spec-sheet pin for every generation): a sourced buy year is optional now
     specs = []
     engines = []
     for row in page.get('generations_table') or []:
@@ -152,7 +152,7 @@ def build(fam, g, page, x):
         'tiles': [{'photo': f'site/img/{fam["slug"]}/{p["file"]}', 'pos': '50% 55%', 'label': e['k'].upper(), 'text': cut(e['v'], 52)}
                   for p, e in zip(used[1:3], eng[:2])],
         'specs': specs,
-        'buy': [year_word(buy), cut(buy['change'], 105)],
+        'buy': [year_word(buy), cut(buy['change'], 105)] if buy else None,
         'avoid': [year_word(avoid), cut(avoid['change'], 105)] if avoid else None,
         'checks': checks,
         'owner': owner, 'owner_label': owner_label,
@@ -161,14 +161,16 @@ def build(fam, g, page, x):
     }
     hashtag = TAGS.get(fam['slug'], '#4x4')
     av = f' Skip {spec["avoid"][0]}.' if spec['avoid'] else ''
+    yrs = ([f'the years to buy ({spec["buy"][0]})'] if spec['buy'] else []) + ([f'the years to skip ({spec["avoid"][0]})'] if spec['avoid'] else [])
+    yrs_txt = (', '.join(yrs) + ', ') if yrs else ''
+    pin_yrs = ' and '.join(([f'the years to buy ({spec["buy"][0]})'] if spec['buy'] else []) + ([f'avoid ({spec["avoid"][0]})'] if spec['avoid'] else []))
     social = {
-        'ig_caption': f'Spec sheet: {lab}.\n\nThe years to buy ({spec["buy"][0]}),{" the years to skip (" + spec["avoid"][0] + ")," if spec["avoid"] else ""} what to check and what it costs today, on one page. Save it for when you go look at one.\n\n'
+        'ig_caption': f'Spec sheet: {lab}.\n\n{yrs_txt[:1].upper() + yrs_txt[1:] if yrs_txt else ""}{"w" if yrs_txt else "W"}hat to check and what it costs today, on one page. Save it for when you go look at one.\n\n'
                       f'Which would you buy, and why?\n\nFull guide: link in bio.\n\n{spec["credit"]}\n\n{hashtag} #offroad #4x4 #overland',
-        'x_text': f'Spec sheet: {lab}. Buy {spec["buy"][0]}.{av} Five things to check before you hand over the money. Save it.',
+        'x_text': f'Spec sheet: {lab}.' + (f' Buy {spec["buy"][0]}.' if spec['buy'] else '') + f'{av} Five things to check before you hand over the money. Save it.',
         'x_reply': f'The full guide, with sources: {link}?utm_source=x&utm_medium=social',
-        'pin_title': f'{lab} spec sheet: best years, specs, what to check',
-        'pin_description': f'One-page {lab} spec sheet: engine, tires, towing, today\'s prices, the years to buy ({spec["buy"][0]})'
-                           + (f' and avoid ({spec["avoid"][0]})' if spec['avoid'] else '') + ', and five things to check before buying.',
+        'pin_title': f'{lab} spec sheet: ' + ('best years, specs, what to check' if spec['buy'] else 'specs, prices, what to check'),
+        'pin_description': f'One-page {lab} spec sheet: engine, tires, towing, today\'s prices, ' + (pin_yrs + ', ' if pin_yrs else '') + 'and five things to check before buying.',
         'pin_link': f'{link}?utm_source=pinterest&utm_medium=social',
         'link': link,
     }
@@ -177,6 +179,12 @@ def build(fam, g, page, x):
 
 def queue():
     old = {q['id']: q for q in json.loads(QUEUE.read_text())} if QUEUE.exists() else {}
+    oldnum = {}
+    for q in old.values():
+        try:
+            oldnum[q['id']] = json.loads((ROOT / q['spec']).read_text()).get('number')
+        except Exception:
+            pass
     fams = load()
     rows, n = [], 1
     # G 500 first: Hank's own truck, hand-made sheet
@@ -209,10 +217,17 @@ def queue():
         o = old.get(r['id'])
         if o and o.get('status') in ('posted', 'hold'):
             r.update({k: v for k, v in o.items() if k not in ('spec',)})
-    for i, r in enumerate(rows, 1):
+    # Numbered series: posted/held sheets keep their number; queued ones continue after the highest posted number (Dec 1, 2026)
+    nxt = max([int(oldnum.get(r['id']) or 0) for r in rows if r.get('status') == 'posted'] or [0]) + 1
+    for r in rows:
+        if r.get('status') in ('posted', 'hold'):
+            if oldnum.get(r['id']):
+                sp = ROOT / r['spec']; s = json.loads(sp.read_text()); s['number'] = oldnum[r['id']]
+                sp.write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n')
+            continue
         spec_path = ROOT / r['spec']
         s = json.loads(spec_path.read_text())
-        s['number'] = f'{i:02d}'
+        s['number'] = f'{nxt:02d}'; nxt += 1
         spec_path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n')
     QUEUE.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n')
     print(f'{len(rows)} spec sheets queued')

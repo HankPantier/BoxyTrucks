@@ -1,0 +1,59 @@
+{
+ "id": "specsheet-pajero-pajero-gen1",
+ "image": "social/specsheets/img/specsheet-pajero-pajero-gen1.jpg",
+ "title": "Pajero / Montero",
+ "subtitle": "Mitsubishi Pajero / Montero · 1982–1991",
+ "tagline": "L040 · L140 · 4G54 2.6 · 6G72 3.0 V6 · 4D55",
+ "hero": "site/img/pajero/pajero-gen1-mud-bulgaria.jpg",
+ "hero_pos": "45% 55%",
+ "tiles": [
+  {
+   "photo": "site/img/pajero/pajero-gen1-misiones-lodge.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame · SWB 2,350 mm (92.5 in), LWB 2,695 mm…"
+  },
+  {
+   "photo": "site/img/pajero/pajero-gen1-swb-gravel.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT SUSPENSION",
+   "text": "Double wishbones on torsion bars"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "2.6 L SOHC I4 / 2.0 L I4"
+  ],
+  [
+   "Rear axle",
+   "Live axle: leaf springs, then three-link coils"
+  ],
+  [
+   "4WD system",
+   "Part-time, two-speed transfer case"
+  ],
+  [
+   "Stock tire",
+   "15-inch steel or optional alloy wheels"
+  ],
+  [
+   "Price today",
+   "$6.5k–12k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust: windshield frame, roof and floors",
+  "Steering linkage",
+  "Listen for chain rattle on the 2.6",
+  "Test the hubs and 4WD",
+  "Check the paperwork and the odometer"
+ ],
+ "owner": "Planned as a long shot, it won Paris–Dakar at its third attempt and kicked off Japan's RV boom.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Biser Todorov · CC BY 3.0 · Phillip Capper · CC BY 2.0 · photobeppus · CC BY-SA 2.0",
+ "url_label": "boxytrucks.com/models/pajero/pajero-gen1",
+ "number": "17"
+}

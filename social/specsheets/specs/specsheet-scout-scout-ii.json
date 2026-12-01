@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-scout-scout-ii",
+ "image": "social/specsheets/img/specsheet-scout-scout-ii.jpg",
+ "title": "Scout II",
+ "subtitle": "International Scout · 1971–1980",
+ "tagline": "SV-345 / SV-304 V8",
+ "hero": "site/img/scout/scout-ii-wolford-rock-crawl.jpg",
+ "hero_pos": "55% 45%",
+ "tiles": [
+  {
+   "photo": "site/img/scout/scout-ii-lake-pleasant-trail.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame"
+  },
+  {
+   "photo": "site/img/scout/scout-ii-1976-farm.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Leaf springs, live axles"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "196 I4 · 232 then 258 I6"
+  ],
+  [
+   "Axles",
+   "Dana 30 / 44 → Dana 44 / 44"
+  ],
+  [
+   "Transfer case",
+   "Dana 20 · Dana 300 (1980)"
+  ],
+  [
+   "Stock tire",
+   "10-15LT · 5x139.7"
+  ],
+  [
+   "Biggest, no lift",
+   "30–31 in (31s marginal)"
+  ],
+  [
+   "Price today",
+   "$18k–35k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Structural rust first",
+  "Look under bedliners and fresh paint",
+  "Frame cracks at the steering box",
+  "Panel gaps aren't always crash damage",
+  "VIN tags, title and line ticket"
+ ],
+ "owner": "Built by a tractor company, designed to beat the Jeep, and rustier than a shipwreck.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Vanessa Lacayo, Bureau of Land Management · CC BY 2.0 · Rshphx1 · CC BY-SA 4.0 · Greg Gjerdingen · CC BY 2.0",
+ "url_label": "boxytrucks.com/models/scout/scout-ii",
+ "number": "28"
+}

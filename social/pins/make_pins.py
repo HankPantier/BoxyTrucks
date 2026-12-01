@@ -111,6 +111,9 @@ def queue():
             r.update({k: prev[k] for k in ('status', 'posted', 'url', 'hold_reason', 'pin_id', 'pin_url', 'note') if k in prev})
             r.setdefault('status', 'queued')
             rows.append(r)
+    # keep hand-added rows (v2 pins etc., Hank Dec 1, 2026) that the generator doesn't produce
+    have = {r['id'] for r in rows}
+    rows += [o for o in old.values() if o['id'] not in have]
     rows.sort(key=lambda r: r['status'] != 'posted')
     Q.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(f'{len(rows)} pins queued ({sum(r["status"] == "posted" for r in rows)} posted)')

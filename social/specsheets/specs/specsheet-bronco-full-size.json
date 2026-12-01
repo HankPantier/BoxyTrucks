@@ -1,0 +1,55 @@
+{
+ "id": "specsheet-bronco-full-size",
+ "image": "social/specsheets/img/specsheet-bronco-full-size.jpg",
+ "title": "Full-size Bronco",
+ "subtitle": "Ford Bronco · 1978–1996",
+ "tagline": "104 / 104.7 IN WHEELBASE · 300 I6 · 302 · 351",
+ "hero": "site/img/bronco/fs-1989-mud-bog.jpg",
+ "hero_pos": "50% 42%",
+ "tiles": [
+  {
+   "photo": "site/img/bronco/fs-silver-lake-dunes.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame · 104 in (1978–86) / 104.7 in…"
+  },
+  {
+   "photo": "site/img/bronco/fs-1978-lifted-snow.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT AXLE",
+   "text": "Dana 44 solid, coil springs (1978–79) · Dana 44 TTB…"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "351M V8 · 400 V8"
+  ],
+  [
+   "Rear axle",
+   "Ford 9-inch, leaf springs → Ford 8.8"
+  ],
+  [
+   "Transfer case",
+   "NP205 / NP203 (1978–79) · NP208 or BW1345…"
+  ],
+  [
+   "Biggest, no lift",
+   "33 in (e.g"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust in Ford's favorite places",
+  "Run the tailgate glass both ways",
+  "Read the tires before the TTB",
+  "E4OD fluid and the O/D light",
+  "Try 4-High and 4-Low"
+ ],
+ "owner": "Ford took an F-Series four-by-four, cut a foot out of it and bolted on a roof you could lift off, and in doing so built the Bronco most people still picture.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: David Luders · CC BY 2.0 · Mtxchevy (English Wikipedia) · Public domain · dave_7 · CC BY 2.0",
+ "url_label": "boxytrucks.com/models/bronco/full-size",
+ "number": "24"
+}

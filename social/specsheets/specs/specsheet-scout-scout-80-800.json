@@ -1,0 +1,55 @@
+{
+ "id": "specsheet-scout-scout-80-800",
+ "image": "social/specsheets/img/specsheet-scout-scout-80-800.jpg",
+ "title": "Scout 80 / 800",
+ "subtitle": "International Scout · 1961–1971",
+ "tagline": "SCOUT 80 · 800 · 800A · 800B",
+ "hero": "site/img/scout/scout800a-autumn-woods.jpg",
+ "hero_pos": "55% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/scout/scout80-camper-panamerican.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame, 100-in wheelbase"
+  },
+  {
+   "photo": "site/img/scout/scout80-riverbank.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Leaf springs front and rear"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "152 cu in / 152 four; 152 turbo"
+  ],
+  [
+   "Axles",
+   "Dana 27 front and rear; later Dana 44 rear"
+  ],
+  [
+   "Transfer case",
+   "Dana 18, then Dana 20"
+  ],
+  [
+   "Price today",
+   "$16k–35k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust is the whole story",
+  "Count the big panels",
+  "Is it really a 4x4?",
+  "Confirm the year and the engine",
+  "Listen to the driveline"
+ ],
+ "owner": "A tractor company was told to build something to replace the horse, and ten years later it was selling V8 wagons with bucket seats.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Cor2ran · CC0 · PhilipOutYo · CC BY 2.5 · Dutchtower · Public domain",
+ "url_label": "boxytrucks.com/models/scout/scout-80-800",
+ "number": "13"
+}

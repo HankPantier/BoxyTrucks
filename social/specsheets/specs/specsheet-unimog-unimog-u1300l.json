@@ -1,0 +1,67 @@
+{
+ "id": "specsheet-unimog-unimog-u1300l",
+ "image": "social/specsheets/img/specsheet-unimog-unimog-u1300l.jpg",
+ "title": "Unimog U1300L (435)",
+ "subtitle": "Mercedes Unimog · 1975–1993",
+ "tagline": "435.115 · OM 352 5.7 I6 / OM 366 6.0",
+ "hero": "site/img/unimog/u1300l-estonia-field.jpg",
+ "hero_pos": "65% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/unimog/u1300l-egypt-desert.jpg",
+   "pos": "50% 55%",
+   "label": "FRAME",
+   "text": "Cranked U-section ladder frame"
+  },
+  {
+   "photo": "site/img/unimog/u1300l-truck-trial.jpg",
+   "pos": "50% 55%",
+   "label": "AXLES",
+   "text": "Portal axles on coil springs"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "OM 352 5.7 I6 diesel, naturally aspirated"
+  ],
+  [
+   "Driveline",
+   "Part-time 4WD, front and rear locking diffs"
+  ],
+  [
+   "Gearbox",
+   "8-speed synchromesh with double reduction"
+  ],
+  [
+   "Stock tire",
+   "20-in wheels · 6-lug"
+  ],
+  [
+   "Biggest, no lift",
+   "365/80R20 (≈ 42.9 in)"
+  ],
+  [
+   "Towing",
+   "1.5-tonne trailers or towed…"
+  ],
+  [
+   "Fuel",
+   "17.5–19 L/100 km"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Portal hub oil level",
+  "Breather pumping and diff overfill",
+  "Gearbox",
+  "Which engine is fitted",
+  "Military spec vs civilian"
+ ],
+ "owner": "The Bundeswehr's 2-tonne mule became the dream base for expedition campers: portal axles, lockers everywhere, 440 mm under the diffs and a cab like a phone box.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Kaitseliit · CC BY 2.0 · SSgt Patricia Bunting, U.S. Air Force · Public domain · Reise Reise · CC BY-SA 3.0",
+ "url_label": "boxytrucks.com/models/unimog/unimog-u1300l",
+ "number": "34"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "specsheet-land-rover-discovery-2",
+ "image": "social/specsheets/img/specsheet-land-rover-discovery-2.jpg",
+ "title": "Land Rover Discovery Series II",
+ "subtitle": "Land Rover · 1998–2004",
+ "tagline": "L318 · 100-IN WHEELBASE · 5-DOOR · TD5",
+ "hero": "site/img/land-rover/disco2-td5-roof-tent-camp.jpg",
+ "hero_pos": "65% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/land-rover/disco2-forest-mud-track.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Steel ladder frame, 100-in wheelbase"
+  },
+  {
+   "photo": "site/img/land-rover/disco2-green-forest-trail.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT AXLE",
+   "text": "Beam axle, coil springs, ball joints"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "Td5 2.5 I5 / 4.0 Thor V8"
+  ],
+  [
+   "Rear axle",
+   "Beam axle, Watts linkage"
+  ],
+  [
+   "4WD",
+   "Permanent, LT230 two-speed"
+  ],
+  [
+   "Stock tire",
+   "215/75R16 · 5x120"
+  ],
+  [
+   "Biggest, no lift",
+   "245/75R16"
+  ],
+  [
+   "Towing",
+   "7,716 lb"
+  ],
+  [
+   "Fuel",
+   "EPA 12 city / 16 hwy / 13 combined"
+  ],
+  [
+   "Price today",
+   "$8k–15k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": [
+  "1998–2000",
+  "Early Td5 oil-pump drive and head-stud ('head shuffle') problems, fixed within two years; ACE pipe and…"
+ ],
+ "checks": [
+  "Rear chassis and crossmember",
+  "Sills, arches, boot floor and body mounts",
+  "Td5 head, fuel in the oil",
+  "Oil in the ECU plug",
+  "Diesel leak at the back of the Td5"
+ ],
+ "owner": "The last Discovery with a proper ladder frame and two live axles, smothered in BMW-era electronics that range from clever (ACE) to cursed (an injector loom that pipes engine oil into the….",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Harald Hansen · Public domain · Harald Hansen · CC BY 2.0 · George Sultan",
+ "url_label": "boxytrucks.com/models/land-rover/discovery-2",
+ "number": "26"
+}

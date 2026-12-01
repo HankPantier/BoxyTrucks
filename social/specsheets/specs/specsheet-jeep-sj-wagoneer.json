@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-jeep-sj-wagoneer",
+ "image": "social/specsheets/img/specsheet-jeep-sj-wagoneer.jpg",
+ "title": "Jeep Wagoneer & Cherokee (SJ)",
+ "subtitle": "Jeep · 1963–1983",
+ "tagline": "SJ PLATFORM · AMC 258 I6 · 360 / 401 V8",
+ "hero": "site/img/jeep/sj-cherokee-s-beach.jpg",
+ "hero_pos": "62% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/jeep/sj-wagoneer-shotgun-creek.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "SJ ladder frame, 108.7 in wheelbase"
+  },
+  {
+   "photo": "site/img/jeep/sj-cherokee-dirt-night.jpg",
+   "pos": "50% 55%",
+   "label": "ENGINES (1974–83)",
+   "text": "AMC 258 I6 · 360 V8 (2- or 4-bbl) · 401 V8"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "Tornado 230 OHC I6"
+  ],
+  [
+   "Transmissions",
+   "T-18 4-speed · TH400 (to 1979) · TorqueFlite…"
+  ],
+  [
+   "4WD systems",
+   "Dana 20 · Quadra-Trac BW 13-39 · NP208 /…"
+  ],
+  [
+   "Stock tire",
+   "225/75R15 · 6x139.7"
+  ],
+  [
+   "Fuel",
+   "EPA 18 city / 25 hwy"
+  ],
+  [
+   "Price today",
+   "$12k–28k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust first",
+  "Find out which 4WD system it has",
+  "Listen in tight turns",
+  "Check the Chief is a Chief",
+  "Drive it cold and hot"
+ ],
+ "owner": "The original Wagoneer invented the luxury 4x4 before anyone had a word for it, and the two-door Cherokee is the same truck with the family sent home and a 401 under the hood.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Plasticboob · CC BY-SA 3.0 · Carlos Velez, Salem Jeepers, for BLM Oregon & Washington · CC BY 2.0",
+ "url_label": "boxytrucks.com/models/jeep/sj-wagoneer",
+ "number": "36"
+}

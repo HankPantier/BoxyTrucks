@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-chevrolet-k5-blazer-1st",
+ "image": "social/specsheets/img/specsheet-chevrolet-k5-blazer-1st.jpg",
+ "title": "Chevrolet K5 Blazer",
+ "subtitle": "Chevy K5 Blazer & Suburban · 1969–1972",
+ "tagline": "K5 BLAZER · GMC JIMMY (1970–72)",
+ "hero": "site/img/chevrolet/k5-blazer-1st-bahrain.jpg",
+ "hero_pos": "55% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/chevrolet/k5-blazer-1st-1970-field.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Shortened K10 ladder frame, 104 in wheelbase"
+  },
+  {
+   "photo": "site/img/chevrolet/k5-blazer-1st-1970-topless.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT AXLE",
+   "text": "Dana 44, leaf springs"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "250 I6 · 307 V8 · 350 V8 / + 292 I6"
+  ],
+  [
+   "Rear axle",
+   "GM 12-bolt, semi-floating"
+  ],
+  [
+   "Transfer case",
+   "Dana 20 or NP205, part-time"
+  ],
+  [
+   "Stock tire",
+   "7.35-15 · 6x139.7"
+  ],
+  [
+   "Biggest, no lift",
+   "33x12.50R15"
+  ],
+  [
+   "Price today",
+   "$24k–45k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust first, drivetrain second",
+  "Inspect the frame at the steering box",
+  "Is the top there, and does it fit?",
+  "Work out what has been swapped",
+  "Read the SPID decal"
+ ],
+ "owner": "Chevrolet showed up late to the Bronco-and-Scout party, so it brought a bigger truck: a half-ton pickup with the back cut off and the roof made optional.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: ToyGTone · CC0 · Greg Gjerdingen · CC BY 2.0",
+ "url_label": "boxytrucks.com/models/chevrolet/k5-blazer-1st",
+ "number": "14"
+}

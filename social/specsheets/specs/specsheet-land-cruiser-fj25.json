@@ -1,0 +1,59 @@
+{
+ "id": "specsheet-land-cruiser-fj25",
+ "image": "social/specsheets/img/specsheet-land-cruiser-fj25.jpg",
+ "title": "J20 / J25 (FJ25)",
+ "subtitle": "Toyota Land Cruiser · 1955–1960",
+ "tagline": "FJ25 · FJ28 · F 3.9 I6",
+ "hero": "site/img/land-cruiser/fj25-export-dockside.jpg",
+ "hero_pos": "55% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/land-cruiser/fj25-green-softtop.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame · 2,285 mm (FJ25) / 2,430 mm (FJ28)"
+  },
+  {
+   "photo": "site/img/land-cruiser/fj25l-toyota-museum.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Solid axles, leaf springs front and rear"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "B 3.4 L OHV I6 / F 3.9 L OHV I6"
+  ],
+  [
+   "4WD system",
+   "Part-time, single-speed transfer case"
+  ],
+  [
+   "Gearbox",
+   "4-speed manual, floor shift"
+  ],
+  [
+   "Stock tire",
+   "16-in six-lug steel wheels"
+  ],
+  [
+   "Biggest, no lift",
+   "No forum consensus"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Prove it's really a 25",
+  "Match the numbers",
+  "Know where it was restored",
+  "Original engine or a 2F?",
+  "Wheels and FJ25-only parts"
+ ],
+ "owner": "The FJ25 is the Land Cruiser before anyone knew what a Land Cruiser was: one gear in the transfer case, drums at every corner and a 3.9-litre six that Toyota sold against the Jeep on….",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Maersk Line · CC BY-SA 2.0 · Alex V · CC BY 2.0 · Rikita · CC BY-SA 4.0",
+ "url_label": "boxytrucks.com/models/land-cruiser/fj25",
+ "number": "09"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "specsheet-nissan-patrol-160-mq",
+ "image": "social/specsheets/img/specsheet-nissan-patrol-160-mq.jpg",
+ "title": "Patrol 160 / MQ",
+ "subtitle": "Nissan Patrol · 1980–1989",
+ "tagline": "160 / 161 · SD33 · SD33T · L28 · P40",
+ "hero": "site/img/nissan-patrol/patrol160-mud-recovery.jpg",
+ "hero_pos": "45% 62%",
+ "tiles": [
+  {
+   "photo": "site/img/nissan-patrol/patrol160-rocky-trail.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame · 2,350 mm SWB / 2,970 mm LWB"
+  },
+  {
+   "photo": "site/img/nissan-patrol/patrol160-clifftop.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Live axles on leaf springs, front and rear"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "SD33 3.2 L OHV I6 diesel"
+  ],
+  [
+   "4WD system",
+   "Part-time, two-speed offset transfer case"
+  ],
+  [
+   "Axles",
+   "C200 front · H233 rear (H260 on some utes)"
+  ],
+  [
+   "Stock tire",
+   "205/80R16"
+  ],
+  [
+   "Biggest, no lift",
+   "31x10.50"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Rust: where to look",
+  "Turbo or not?",
+  "24 or 12 volts",
+  "Which diff is under it",
+  "Can you undo the plugs and grease it?"
+ ],
+ "owner": "The MQ is the Patrol that went soft, though only by 1980 standards: carpets, colours and graphics on top, and leaf springs, a C200 front diff and a slow, tough diesel six underneath.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Wolfgang Weiser · Quique251 · CC BY-SA 3.0 · Daniel J Schwarz",
+ "url_label": "boxytrucks.com/models/nissan-patrol/160-mq",
+ "number": "27"
+}

@@ -41,8 +41,8 @@ const page = `<!doctype html><html><head><meta charset="utf-8"><link href="https
 <div class="no mono">SPEC SHEET · ${esc(r.number)}</div><h1>${esc(r.title)}</h1><div class="sub">${esc(r.subtitle)}</div><div class="tag mono">${esc(r.tagline)}</div></div>
 <div class="tiles">${r.tiles.map(t => `<div class="tile" style="background-image:url(${img(t.photo)});background-position:${t.pos || '50% 50%'}"><div><div class="l mono">${esc(t.label)}</div><div class="t">${esc(t.text)}</div></div></div>`).join('')}</div>
 <div class="grid"><div><div class="h mono">SPECIFICATIONS</div>${r.specs.map(([k, v]) => `<div class="spec"><span class="k mono">${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join('')}</div>
-<div><div class="h mono">WHICH YEAR</div>
-<div class="yr"><span class="badge mono" style="color:#6FAE80;border-color:#6FAE80">BUY</span><div><b>${esc(r.buy[0])}</b><span>${esc(r.buy[1])}</span></div></div>
+<div>${(r.buy || r.avoid) ? `<div class="h mono">WHICH YEAR</div>` : ""}
+${r.buy ? `<div class="yr"><span class="badge mono" style="color:#6FAE80;border-color:#6FAE80">BUY</span><div><b>${esc(r.buy[0])}</b><span>${esc(r.buy[1])}</span></div></div>` : ""}
 ${r.avoid ? `<div class="yr"><span class="badge mono" style="color:#D5684C;border-color:#D5684C">AVOID</span><div><b>${esc(r.avoid[0])}</b><span>${esc(r.avoid[1])}</span></div></div>` : ''}
 <div class="chk"><div class="h mono">CHECK BEFORE YOU BUY</div><ol>${r.checks.map(c => `<li>${esc(c)}</li>`).join('')}</ol></div></div></div>
 ${r.owner ? `<div class="owner"><div class="l mono">${esc(r.owner_label || 'OWNER NOTE')}</div>${esc(r.owner)}</div>` : ''}

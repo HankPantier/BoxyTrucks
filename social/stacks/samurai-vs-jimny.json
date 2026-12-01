@@ -1,0 +1,77 @@
+{
+ "slug": "samurai-vs-jimny",
+ "eyebrow": "Spec stack · Little Suzukis",
+ "title": "Samurai or Jimny JB74?",
+ "url": "boxytrucks.com/compare",
+ "sources": [
+  "data/compare/samurai-vs-jimny.json"
+ ],
+ "trucks": [
+  {
+   "name": "Samurai",
+   "years": "1986–95 (US)",
+   "photo": "site/img/suzuki/samurai-chappie-shasta-trail.jpg",
+   "pos": "50% 50%",
+   "credit": "Bureau of Land Management California · Public domain",
+   "specs": [
+    [
+     "engine",
+     "1.3 I4, 64 hp / 74 lb-ft"
+    ],
+    [
+     "gears",
+     "5-spd manual"
+    ],
+    [
+     "axle",
+     "Solid axles on leaf springs"
+    ],
+    [
+     "lock",
+     "No lockers stock; aftermarket Spartan, ARB"
+    ],
+    [
+     "tire",
+     "215/75R15, no lift"
+    ],
+    [
+     "price",
+     "$8k–17k driver (US)"
+    ]
+   ]
+  },
+  {
+   "name": "Jimny JB74",
+   "years": "2018– (not sold in US)",
+   "photo": "site/img/suzuki/jimny-jb74-iceland-fagradalsfjall.jpg",
+   "pos": "50% 50%",
+   "credit": "Jakub Hałun · CC BY-SA 4.0",
+   "specs": [
+    [
+     "engine",
+     "1.5 I4, 102 PS / 96 lb-ft"
+    ],
+    [
+     "gears",
+     "5-spd manual · 4-spd auto"
+    ],
+    [
+     "axle",
+     "Solid axles on coils, 3-link"
+    ],
+    [
+     "lock",
+     "Brake-LSD traction control; ARB lockers aftermarket"
+    ],
+    [
+     "tire",
+     "215/75R15, no lift"
+    ],
+    [
+     "price",
+     "A$36,490–42,490 new (Australia, 3-door)"
+    ]
+   ]
+  }
+ ]
+}

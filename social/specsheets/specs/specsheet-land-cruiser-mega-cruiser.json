@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-land-cruiser-mega-cruiser",
+ "image": "social/specsheets/img/specsheet-land-cruiser-mega-cruiser.jpg",
+ "title": "Mega Cruiser",
+ "subtitle": "Toyota Land Cruiser · 1995–2001",
+ "tagline": "BXD10 (JGSDF HMV) · BXD20V (CIVILIAN)",
+ "hero": "site/img/land-cruiser/mega-hmv-jgsdf-field.jpg",
+ "hero_pos": "35% 60%",
+ "tiles": [
+  {
+   "photo": "site/img/land-cruiser/mega-bxd10-philippines.jpg",
+   "pos": "50% 55%",
+   "label": "FRAME",
+   "text": "Ladder frame, 3,395 mm (133.7 in) wheelbase"
+  },
+  {
+   "photo": "site/img/land-cruiser/mega-hmv-missile-carrier.jpg",
+   "pos": "50% 55%",
+   "label": "ENGINE",
+   "text": "15B-FT 4.1 L I4 turbo-diesel"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "15B-FT 4.1 L I4 TD / 15B-FTE 4.1 L I4 TD"
+  ],
+  [
+   "Driveline",
+   "4-speed lockup auto, 2-speed transfer"
+  ],
+  [
+   "Suspension",
+   "Independent, torsion bars"
+  ],
+  [
+   "Stock tire",
+   "37x12.50R17.5 LT 8PR"
+  ],
+  [
+   "Biggest, no lift",
+   "37x12.50 (factory)"
+  ],
+  [
+   "Fuel",
+   "≈22 mpg at a constant 37 mph"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Civilian or military?",
+  "Do the 4WS and tire deflation work?",
+  "Underbody rust",
+  "24-volt electrics",
+  "Parts supply"
+ ],
+ "owner": "Toyota's answer to the Humvee: 2.17 metres wide, portal hubs, four-wheel steering and three locking diffs, driven by a 4.1-litre four-cylinder diesel from a truck.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Z3144228 · CC BY-SA 4.0 · Ethan Llamas · CC BY-SA 4.0",
+ "url_label": "boxytrucks.com/models/land-cruiser/mega-cruiser",
+ "number": "35"
+}

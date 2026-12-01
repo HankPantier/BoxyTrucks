@@ -1,0 +1,70 @@
+{
+ "id": "specsheet-jeep-jl-unlimited",
+ "image": "social/specsheets/img/specsheet-jeep-jl-unlimited.jpg",
+ "title": "Wrangler JL Unlimited",
+ "subtitle": "Jeep · 2018–present",
+ "tagline": "JL UNLIMITED · 118.4 IN WHEELBASE · 3.6 · 2.0T",
+ "hero": "site/img/jeep/jlu-eagle-arch-san-rafael.jpg",
+ "hero_pos": "58% 70%",
+ "tiles": [
+  {
+   "photo": "site/img/jeep/jlu-pinkham-canyon-rock.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame, 118.4 in wheelbase"
+  },
+  {
+   "photo": "site/img/jeep/jlu-clear-lake-overlook.jpg",
+   "pos": "50% 55%",
+   "label": "AXLES",
+   "text": "Dana M186/M200 · Rubicon & 392: M210/M220 Dana 44s"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "3.6 L Pentastar V6 / 2.0 L turbo I4"
+  ],
+  [
+   "4WD",
+   "Command-Trac · Selec-Trac · Rock-Trac 4:1"
+  ],
+  [
+   "4xe hybrid",
+   "17 kWh lithium-ion battery"
+  ],
+  [
+   "Stock tire",
+   "P245/75R17 · 5x127"
+  ],
+  [
+   "Biggest, no lift",
+   "33 in; 35 in on gas Rubicon with…"
+  ],
+  [
+   "Towing",
+   "3,500 lb"
+  ],
+  [
+   "Fuel",
+   "EPA 22 mpg combined"
+  ]
+ ],
+ "buy": null,
+ "avoid": [
+  "2018",
+  "JL launch (four-door production from November 2017, two-door from early 2018): 3.6 Pentastar with a…"
+ ],
+ "checks": [
+  "Run the VIN for every recall",
+  "4xe: test the charging",
+  "EcoDiesel: fuel and emissions history",
+  "392: it's a different 4WD system",
+  "Steering feel"
+ ],
+ "owner": "The four-door JL is the Wrangler with a choice of engines: a diesel, a plug-in hybrid and a 470-hp Hemi V8, all with solid axles and doors that come off.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: BLM Utah · Public domain · NPS / Emily Hassell · Public domain · Tim Pananos, BLM California · Public domain",
+ "url_label": "boxytrucks.com/models/jeep/jl-unlimited",
+ "number": "58"
+}

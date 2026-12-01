@@ -1,0 +1,74 @@
+{
+ "id": "specsheet-jeep-tj",
+ "image": "social/specsheets/img/specsheet-jeep-tj.jpg",
+ "title": "Wrangler TJ",
+ "subtitle": "Jeep · 1997–2006",
+ "tagline": "TJ · 4.0 I6 · COIL SPRINGS · 4 LINKS",
+ "hero": "site/img/jeep/tj-shotgun-creek-rocks.jpg",
+ "hero_pos": "58% 55%",
+ "tiles": [
+  {
+   "photo": "site/img/jeep/tj-cow-mountain-trail.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Ladder frame, 93.4 in (2,372 mm) wheelbase"
+  },
+  {
+   "photo": "site/img/jeep/tj-rubicon-rock-crawl.jpg",
+   "pos": "50% 55%",
+   "label": "SUSPENSION",
+   "text": "Coil springs and control arms, front and rear"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "4.0 L AMC I6 / 2.5 L AMC I4"
+  ],
+  [
+   "Axles",
+   "Dana 30 front · Dana 35 or 44 rear"
+  ],
+  [
+   "Transfer case",
+   "NP231 Command-Trac · NV241OR Rock-Trac…"
+  ],
+  [
+   "Stock tire",
+   "205/75R15, 215/75R15 or 225/75R15"
+  ],
+  [
+   "Biggest, no lift",
+   "31 in"
+  ],
+  [
+   "Towing",
+   "2,000 lb"
+  ],
+  [
+   "Fuel",
+   "EPA 15 city / 18 hwy"
+  ],
+  [
+   "Price today",
+   "$10k–20k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": [
+  "1997–99",
+  "Early-TJ teething: SlashGear notes seven recalls for 1997 and early engine-computer, fuel-system and…"
+ ],
+ "checks": [
+  "Frame rust, especially the rear control-arm…",
+  "Floors and the early cowl leak",
+  "Ask about the OPDA on 2005–06 4.0s",
+  "Drive it at 30–50 mph",
+  "Oil leaks are normal; puddles aren't"
+ ],
+ "owner": "Round headlights back, leaf springs gone, the 4.0 straight-six carried over, and from 2003 a Rubicon with lockers from the factory.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Carlos Velez, Salem Jeepers, via BLM Oregon & Washington · Public domain (as tagged on Commons) · BLM California · Public domain · Mtxchevy at English Wikipedia · Public domain",
+ "url_label": "boxytrucks.com/models/jeep/tj",
+ "number": "54"
+}

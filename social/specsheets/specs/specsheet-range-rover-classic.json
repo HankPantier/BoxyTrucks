@@ -1,0 +1,71 @@
+{
+ "id": "specsheet-range-rover-classic",
+ "image": "social/specsheets/img/specsheet-range-rover-classic.jpg",
+ "title": "Range Rover Classic",
+ "subtitle": "Range Rover · 1970–1996",
+ "tagline": "100-IN / 108-IN LWB · ROVER V8 3.5 · 3.9 · 4.2",
+ "hero": "site/img/range-rover/range-rover-classic-carasa-marsh.jpg",
+ "hero_pos": "68% 65%",
+ "tiles": [
+  {
+   "photo": "site/img/range-rover/range-rover-classic-muddy-lane.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Steel ladder frame"
+  },
+  {
+   "photo": "site/img/range-rover/range-rover-classic-in-guezzam-dunes.jpg",
+   "pos": "50% 55%",
+   "label": "BODY",
+   "text": "Aluminium panels on a steel frame"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "3.5 V8, carburettors / 3.5 V8, Lucas EFI"
+  ],
+  [
+   "Suspension",
+   "Coil springs, live axles"
+  ],
+  [
+   "Drivetrain",
+   "Permanent 4WD, two-speed"
+  ],
+  [
+   "Stock tire",
+   "205R16 · 5x165.1"
+  ],
+  [
+   "Biggest, no lift",
+   "245/75R16"
+  ],
+  [
+   "Towing",
+   "3.5 tons"
+  ],
+  [
+   "Fuel",
+   "EPA 11 city / 15 hwy / 13 combined"
+  ],
+  [
+   "Price today",
+   "$16k–28k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Get under it before you look at the paint",
+  "Lift the carpets and open the boot",
+  "Listen to the V8",
+  "Test the viscous coupling (1989-on)",
+  "Interrogate the air suspension"
+ ],
+ "owner": "The original luxury 4x4, with the soul of a farm truck.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: LBM1948 · CC BY-SA 4.0 · Lewis Collard · Public domain · Fastestkid · CC BY-SA 4.0",
+ "url_label": "boxytrucks.com/models/range-rover/classic",
+ "number": "11"
+}

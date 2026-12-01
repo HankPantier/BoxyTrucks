@@ -1,0 +1,63 @@
+{
+ "id": "specsheet-jeep-cj-7",
+ "image": "social/specsheets/img/specsheet-jeep-cj-7.jpg",
+ "title": "CJ-7",
+ "subtitle": "Jeep · 1976–1986",
+ "tagline": "CJ-7 · AMC 258 4.2 I6 · DANA 30 · AMC 20",
+ "hero": "site/img/jeep/cj7-hardtop-mud.jpg",
+ "hero_pos": "55% 58%",
+ "tiles": [
+  {
+   "photo": "site/img/jeep/cj7-rock-ledge.jpg",
+   "pos": "50% 55%",
+   "label": "CHASSIS",
+   "text": "Twin C-section rails, 93.5 in wheelbase"
+  },
+  {
+   "photo": "site/img/jeep/cj7-mt-hood-trail.jpg",
+   "pos": "50% 55%",
+   "label": "FRONT AXLE",
+   "text": "Dana 30, open knuckle, 5 x 5.5 in"
+  }
+ ],
+ "specs": [
+  [
+   "Engine",
+   "232 I6 / GM 151 I4"
+  ],
+  [
+   "Rear axle",
+   "AMC 20, 8⅞ in ring gear, 29-spline"
+  ],
+  [
+   "Transfer case",
+   "Dana 20 → Dana 300 (1980)"
+  ],
+  [
+   "Stock tire",
+   "205/75R15 · 5x139.7"
+  ],
+  [
+   "Biggest, no lift",
+   "31x10.50R15"
+  ],
+  [
+   "Price today",
+   "$13k–26k for a driver"
+  ]
+ ],
+ "buy": null,
+ "avoid": null,
+ "checks": [
+  "Frame first, everything else second",
+  "Look for cracks around the steering box",
+  "Tub, floors and windshield frame",
+  "Know which gearbox you're buying",
+  "Inspect the AMC 20's two-piece shafts"
+ ],
+ "owner": "The CJ-7 is the classic Jeep that still makes sense: a longer wheelbase, real doors, AMC's unkillable 258 six and a gear-driven transfer case.",
+ "owner_label": "THE SHORT VERSION",
+ "credit": "Photos: Nevit Dilmen · CC BY-SA 3.0 · Yoyo500 · Public domain · U.S. Forest Service, Pacific Northwest Region · Public domain",
+ "url_label": "boxytrucks.com/models/jeep/cj-7",
+ "number": "23"
+}
