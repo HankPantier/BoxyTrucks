@@ -326,6 +326,29 @@
      "url": "https://www.warn.com/"
     }
    ]
+  },
+  {
+   "title": "P40 six floods on steep climbs: the carburettor fix",
+   "diff": "3 / 5",
+   "time": "Half a day to a day",
+   "cost": "A replacement carburettor and adapter if you swap it",
+   "symptoms": "The 4.0 P40 runs rich, stumbles or floods when the nose is pointed up a steep climb.",
+   "fix": "On the NissanPatrol.com.au forum, Crankshaft says the P40's original carburettor overfuels with the nose up. He fitted a Holden carburettor for steep terrain; it still overfuels on climbs, but less than the original. For setting idle without a tachometer, he chalk-marked the flywheel and used the idle screw while counting revs by eye. Another owner (via GQ TANK) fitted a Megasquirt fuel injection setup in New Zealand and reported a large power gain, though that claim is unverified.",
+   "tools": "Carburettor tools · chalk · timing light if you have one",
+   "parts": [],
+   "know": [
+    "The P40 is a 4.0 petrol straight six with a two-barrel carburettor (GQ TANK quotes 85 kW at 3,600 rpm and 270 Nm at 2,000 rpm, DIN).",
+    "GQ TANK notes the 60-series P40 isn't the same engine as the rare MQ P40, so check parts against your engine."
+   ],
+   "mistakes": [
+    "Rebuilding the original carburettor and expecting it to stop flooding on climbs; owners say it's the design."
+   ],
+   "refs": [
+    {
+     "name": "NissanPatrol.com.au: P40 engine info",
+     "url": "https://www.nissanpatrol.com.au/forums/archive/index.php/t-10601.html"
+    }
+   ]
   }
  ],
  "faq": [

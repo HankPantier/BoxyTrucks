@@ -445,6 +445,30 @@
       "url": "https://www.rockauto.com/en/catalog/mitsubishi,1995,montero,3.0l+v6,1207831,body+&+lamp+assembly"
      }
     ]
+   },
+   {
+    "title": "V6 idles badly or stalls: check the idle control, TPS and airflow sensor",
+    "diff": "2 / 5",
+    "time": "≈ 1–2 hours to test",
+    "cost": "A sensor or idle control valve if one has failed",
+    "symptoms": "Rough or hunting idle, stalling at lights, or hesitation on the 3.0 V6.",
+    "fix": "On ExplorOz, V6 Pajero owners list the sensor faults they've had to fix: Yonnee (a '91 NH) replaced the idle control solenoid and throttle position sensor and had an ECU injector fault; Graeme (a '90 NG) replaced the airflow sensor and idle sensor. Start by reading any stored fault codes, then clean the throttle body and idle air passages and test the throttle position sensor and airflow sensor against the service manual values before buying parts.",
+    "tools": "Multimeter · throttle-body cleaner · service manual",
+    "parts": [],
+    "know": [
+     "Norm, who had several V6 Pajeros through his workshop, also lists three water pumps, three ECUs and an O-ring on a water pipe at the back of the pump, so check for coolant leaks there too.",
+     "Graeme's mechanics told him the V6 heads are fine until a gasket fails, but warp fairly easily, so fix overheating causes early (see the head gasket guide)."
+    ],
+    "mistakes": [
+     "Throwing parts at it before reading codes and testing.",
+     "Ignoring a coolant leak at the back of the water pump on a truck with a known head-gasket risk."
+    ],
+    "refs": [
+     {
+      "name": "ExplorOz: V6 Pajero heads",
+      "url": "https://www.exploroz.com/forum/1621/v6-pajero-heads"
+     }
+    ]
    }
   ],
   "baseline_service": {

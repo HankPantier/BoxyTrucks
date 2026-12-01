@@ -1,857 +1,869 @@
 {
- "_paused": "PAUSED Nov 30, 2026 (Hank approved, Google recovery): don't add new guides or maintenance pages. If a deep-dive run fires, follow the recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md (deepen guides that already get impressions only) and don't reschedule yourself.",
- "note": "Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
- "queue": [
-  {
-   "gen": "nissan-patrol/y61",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 4,
-   "deepened": 0,
-   "maintenance": true
-  },
-  {
-   "gen": "nissan-patrol/y60",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No GQ factory schedule online; baseline + owner intervals"
-  },
-  {
-   "gen": "lexus/gx550",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/gx470",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "land-cruiser/prado-150",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/lx470",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "4runner/3rd-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
-  },
-  {
-   "gen": "lexus/gx460",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Rear air and crawl-control guides still thin"
-  },
-  {
-   "gen": "land-cruiser/prado-120",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Rear air springs guide still thin"
-  },
-  {
-   "gen": "land-cruiser/prado-90",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Maintenance page only; brake interchange guide still thin; no new well-sourced gaps found"
-  },
-  {
-   "gen": "jeep/yj",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Existing guides already cover the known YJ weak points; added refs to the thin one"
-  },
-  {
-   "gen": "hummer/h2",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Factory mileage table not readable online; hub bearing guide still thin"
-  },
-  {
-   "gen": "land-cruiser/80-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "hummer/h1",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Fuel shutoff solenoid guide still thin"
-  },
-  {
-   "gen": "lexus/lx570",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true,
-   "note": "Water pump, starter and spark plug guides still thin"
-  },
-  {
-   "gen": "chevrolet/k5-blazer-1st",
-   "status": "done",
-   "deepened": 4,
-   "note": "; wheel bearings sourced (ck5.com / Chiltons); maintenance (purchase baseline; no GM schedule online); +1 guide; Nov 22: hardtop reseal + rust repair deepened (ck5.com, AMD, Ecklers, Brothers Trucks)",
-   "maintenance": true,
-   "date": "2026-11-22"
-  },
-  {
-   "gen": "suzuki/samurai",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "No Suzuki schedule online; rear bearing, clutch, brakes guides still thin"
-  },
-  {
-   "gen": "unimog/unimog-u1300l",
-   "status": "done",
-   "date": "2026-11-22",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "diff-lock reseal + correct oils guides; air dryer deepened; maintenance from 1982 operating instructions (partly illegible scan) + purchase baseline"
-  },
-  {
-   "gen": "chevrolet/k5-blazer",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No GM schedule online; purchase baseline page. Leaf spring guide still thin"
-  },
-  {
-   "gen": "g-class/g55-amg",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Mounts, diff locks, axle seal, steering damper guides still thin"
-  },
-  {
-   "gen": "jeep/tj",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "grenadier/station-wagon",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Ineos does not publish per-service item lists; thin recall guides left as-is"
-  },
-  {
-   "gen": "land-cruiser/200-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "KDSS, oil cap, helper springs guides still thin"
-  },
-  {
-   "gen": "land-cruiser/fj40",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Carb and floor pan guides still thin; factory schedule not quotable online"
-  },
-  {
-   "gen": "4runner/5th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already strong; UCA guide still thin"
-  },
-  {
-   "gen": "land-cruiser/70-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/lx600",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "range-rover/l405",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Lift rods and aux battery guides still thin"
-  },
-  {
-   "gen": "suzuki/jimny-jb74",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Lift and locker guides still thin"
-  },
-  {
-   "gen": "trooper/trooper-2",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No Isuzu schedule online; 4L30-E, actuator, CV guides still thin"
-  },
-  {
-   "gen": "g-class/g500",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Front axle seal and steering damper guides still thin"
-  },
-  {
-   "gen": "range-rover/l322",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "trooper/trooper-1",
-   "status": "done",
-   "deepened": 2,
-   "note": "; timing belt sourced (Gates); Nov 22: head gasket/cracked head guide; cooling refresh deepened; maintenance purchase baseline + Gates belt interval. Wheel studs, hubs, CV, hinges still thin (no reliable sources found)",
-   "date": "2026-11-22",
-   "added": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "chevrolet/suburban-square",
-   "status": "done",
-   "deepened": 4,
-   "note": "; frame-at-steering-box guide sourced (ck5.com); maintenance (purchase baseline; no GM schedule online); +2 guides",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "pajero/pajero-gen1",
-   "status": "done",
-   "date": "2026-11-23",
-   "added": 3,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No full factory schedule online; Mitsubishi EU oil/brake-fluid via Liqui Moly + Gates 4D56"
-  },
-  {
-   "gen": "land-cruiser/300-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "land-rover/defender-90-110",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Swivel top-up, LT230 seal, outrigger and bulkhead guides still thin"
-  },
-  {
-   "gen": "land-cruiser/fj-cruiser",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Guides already strong; wheel hub guide still thin"
-  },
-  {
-   "gen": "4runner/1st-gen",
-   "status": "done",
-   "deepened": 1,
-   "note": "; solid-axle guide sourced (Trail-Gear); no factory schedule found online; maintenance (1993 Toyota schedule for same engines, framed); +1 guide",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "4runner/2nd-gen",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1993 Pickup/4Runner manual",
-   "deepened": 2,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "4runner/4th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Rear air, hub and VSC guides still thin"
-  },
-  {
-   "gen": "4runner/6th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "bronco/bronco-ii",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance (purchase baseline; no Ford schedule online); +2 guides",
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "bronco/early-bronco",
-   "status": "done",
-   "date": "2026-11-23",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "No factory schedule online; 1967 owner manual Bronco items + baseline"
-  },
-  {
-   "gen": "bronco/full-size",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "E4OD guide still thin"
-  },
-  {
-   "gen": "bronco/sixth-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Shock reservoir, hardtop, 35s, flares guides still thin"
-  },
-  {
-   "gen": "delica/delica-l300",
-   "status": "done",
-   "date": "2026-11-23",
-   "deepened": 1,
-   "note": "Deepened (not thin) timing-belt guide with Gates; no factory schedule online",
-   "added": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "delica/delica-space-gear",
-   "status": "done",
-   "deepened": 0,
-   "date": "2026-11-23",
-   "added": 3,
-   "maintenance": true,
-   "note": "No factory schedule online; Delica.ca owner intervals"
-  },
-  {
-   "gen": "g-class/4x4-squared",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 3,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "; maintenance from the M176 Canadian booklet plus an owner portal-hub interval"
-  },
-  {
-   "gen": "g-class/500ge",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "; no factory schedule online, baseline plus PistonHeads intervals"
-  },
-  {
-   "gen": "g-class/europa",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "; no factory schedule online, baseline plus PistonHeads and PeachParts"
-  },
-  {
-   "gen": "g-class/g550",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true
-  },
-  {
-   "gen": "g-class/g63-6x6",
-   "status": "done",
-   "date": "2026-11-25",
-   "added": 3,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "M157 turbo oil lines, expansion tank, oil consumption/scoring; plugs guide deepened (7G deepened, still noindex); maintenance from MY2016 G-Class booklet + Euro Premium Parts"
-  },
-  {
-   "gen": "g-class/g63-amg",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true
-  },
-  {
-   "gen": "g-class/second-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Transfer seal, hinge, infotainment, 9-speed guides still thin"
-  },
-  {
-   "gen": "g-class/w460",
-   "status": "done",
-   "deepened": 1,
-   "date": "2026-11-25",
-   "added": 2,
-   "maintenance": true,
-   "note": "OM616/617 vacuum shutoff, propshaft clunk/shudder; steering box deepened (cooling deepened, still noindex); maintenance as purchase baseline (no factory schedule online)"
-  },
-  {
-   "gen": "g-class/w461",
-   "status": "done",
-   "date": "2026-11-25",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "OM602 glow plugs/relay, propshaft shudder and lifted front shaft angle; steering box deepened; maintenance as purchase baseline + W463 Service B items"
-  },
-  {
-   "gen": "g-class/w463",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "grenadier/quartermaster",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance shared with the Station Wagon (Ineos + Auto Express)",
-   "deepened": 5,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "jeep/cherokee-xj",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Jeep 2001 XJ service manual L&M section",
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "jeep/cj-5",
-   "status": "done",
-   "deepened": 0,
-   "date": "2026-11-26",
-   "added": 2,
-   "maintenance": true,
-   "note": "Dana 30 hubs/bearings (ported, 4 sources), fuel gauge/sender; maintenance from 1979 CJ-5 manual + 1981 TSM"
-  },
-  {
-   "gen": "jeep/cj-7",
-   "status": "done",
-   "date": "2026-11-26",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "clutch bellcrank (ported), fuel gauge/sender; maintenance from 1981 TSM"
-  },
-  {
-   "gen": "jeep/cj-8",
-   "status": "done",
-   "deepened": 1,
-   "date": "2026-11-26",
-   "added": 2,
-   "maintenance": true,
-   "note": "Dana 30 hubs/bearings, fuel gauge/sender; T-5 deepened (out of noindex); maintenance from 1981 TSM"
-  },
-  {
-   "gen": "jeep/comanche-mj",
-   "status": "done",
-   "deepened": 4,
-   "maintenance": "2026-11-27",
-   "note": "maintenance done Nov 27; 2 new guides Nov 28",
-   "done": "2026-11-28"
-  },
-  {
-   "gen": "jeep/gladiator-jt",
-   "status": "done",
-   "deepened": 3,
-   "note": "Deepened Pentastar housing, EcoDiesel pump, rear springs; no fetchable factory schedule yet; maintenance from Jeep 2023 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/grand-cherokee-zj",
-   "status": "done",
-   "deepened": 3,
-   "note": "OffroadXtreme sourced; no factory schedule yet; 2 new guides Nov 29; maintenance schedule still to source",
-   "done": "2026-11-29"
-  },
-  {
-   "gen": "jeep/grand-wagoneer",
-   "status": "done",
-   "deepened": 1,
-   "maintenance": "2026-11-27",
-   "note": "maintenance done Nov 27; 2 new guides Nov 28",
-   "done": "2026-11-28"
-  },
-  {
-   "gen": "jeep/jk",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Clockspring recall and axle truss guides sourced; maintenance from 2010 and 2012 owner manuals"
-  },
-  {
-   "gen": "jeep/jk-unlimited",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already full; maintenance from 2010 and 2012 owner manuals"
-  },
-  {
-   "gen": "jeep/jl",
-   "status": "done",
-   "deepened": 4,
-   "note": "Deepened Pentastar housing, 2.0T hoses, hub and ball joints; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/jl-unlimited",
-   "status": "done",
-   "deepened": 1,
-   "note": "Pentastar housing sourced; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/sj-wagoneer",
-   "status": "done",
-   "deepened": 1,
-   "done": "2026-11-29",
-   "note": "2 new guides Nov 29; maintenance schedule still to source"
-  },
-  {
-   "gen": "jeep/tj-unlimited",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Shares the TJ maintenance page content (Haynes)"
-  },
-  {
-   "gen": "jeep/wagoneer-ws",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Jeep 2025 Wagoneer handbook",
-   "deepened": 1,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/100-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Torsion bar guide still thin"
-  },
-  {
-   "gen": "land-cruiser/250-series",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 2024 guide",
-   "deepened": 6,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/fj25",
-   "status": "done",
-   "date": "2026-11-30",
-   "new_guides": 1,
-   "note": "1 new guide (camshaft rocker oil feed, FJ25 build thread); no sourced FJ25 maintenance schedule found"
-  },
-  {
-   "gen": "land-cruiser/fj45-fj55",
-   "status": "done",
-   "deepened": 2,
-   "date": "2026-11-30",
-   "new_guides": 2,
-   "note": "2 new guides (drip-rail reseal, rear wheel cylinder placement); no FJ45/FJ55 owner's-manual schedule found online, maintenance still to source"
-  },
-  {
-   "gen": "land-cruiser/fj60",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1986 LC maintenance manual",
-   "deepened": 3,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/fj62",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1989 FJ62 owner manual",
-   "deepened": 4,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/mega-cruiser",
-   "status": "done",
-   "date": "2026-11-30",
-   "new_guides": 0,
-   "note": "No new sourced repair material found in English; guides left as they are; maintenance still to source"
-  },
-  {
-   "gen": "land-rover/defender-l663",
-   "status": "done",
-   "deepened": 3,
-   "note": "2 new guides (front air spring leak SSM 75281, 12 V battery drain); maintenance already present",
-   "maintenance": true,
-   "date": "2026-11-30",
-   "new_guides": 2
-  },
-  {
-   "gen": "land-rover/discovery-1",
-   "status": "done",
-   "deepened": 4,
-   "note": "IACV and propshaft coupler sourced; maintenance from LRNA 96-97 schedule",
-   "maintenance": true,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-rover/discovery-2",
-   "status": "done",
-   "deepened": 1,
-   "note": "Three amigos guide sourced; no detailed factory schedule found yet; maintenance from LRNA schedule",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "land-rover/lr3",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
-  },
-  {
-   "gen": "land-rover/lr4",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already full; maintenance from LR 2014MY check sheet + Rimmer Bros"
-  },
-  {
-   "gen": "land-rover/series",
-   "status": "todo",
-   "deepened": 4
-  },
-  {
-   "gen": "lexus/lx450",
-   "status": "done",
-   "deepened": 4,
-   "note": "Unsealed 4X4 sourced three guides; maintenance shared with the 80 Series (Toyota 1997 US guide)",
-   "date": "2026-11-20",
-   "added": 0,
-   "maintenance": true
-  },
-  {
-   "gen": "nissan-patrol/160-mq",
-   "status": "todo"
-  },
-  {
-   "gen": "nissan-patrol/patrol-60",
-   "status": "todo",
-   "deepened": 2
-  },
-  {
-   "gen": "nissan-patrol/y62",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Nissan NZ Y62 schedule",
-   "deepened": 6,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "niva/niva",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Niva maintenance manual",
-   "deepened": 2,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "pajero/pajero-gen2",
-   "status": "todo"
-  },
-  {
-   "gen": "pajero/pajero-gen3",
-   "status": "todo",
-   "deepened": 1
-  },
-  {
-   "gen": "pinzgauer/pinzgauer-710-712",
-   "status": "todo"
-  },
-  {
-   "gen": "pinzgauer/pinzgauer-716-718",
-   "status": "todo",
-   "maintenance": true,
-   "note": "; maintenance from UK MoD Vector schedule (FOI)",
-   "deepened": 1
-  },
-  {
-   "gen": "ramcharger/ramcharger-1st",
-   "status": "todo",
-   "deepened": 1
-  },
-  {
-   "gen": "ramcharger/ramcharger-2nd",
-   "status": "todo"
-  },
-  {
-   "gen": "range-rover/classic",
-   "status": "todo",
-   "deepened": 4,
-   "note": "Viscous coupling sourced (AULRO)"
-  },
-  {
-   "gen": "range-rover/l460",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from JLRNA prepaid plan brochure",
-   "deepened": 3,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "range-rover/p38",
-   "status": "todo",
-   "deepened": 5,
-   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left"
-  },
-  {
-   "gen": "scout/scout-80-800",
-   "status": "todo",
-   "deepened": 2
-  },
-  {
-   "gen": "scout/scout-ii",
-   "status": "todo",
-   "deepened": 1
-  },
-  {
-   "gen": "scout/scout-motors",
-   "status": "todo"
-  },
-  {
-   "gen": "suzuki/jimny-jb23",
-   "status": "todo",
-   "maintenance": true,
-   "note": "; maintenance from BigJimny wiki (Suzuki manual figures)",
-   "deepened": 3
-  },
-  {
-   "gen": "suzuki/lj-series",
-   "status": "todo"
-  },
-  {
-   "gen": "unimog/unimog-404",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from owner-compiled 404.1 schedule",
-   "deepened": 1,
-   "date": "2026-11-21"
-  }
- ]
+  "_paused": "PAUSED Nov 30, 2026 (Hank approved, Google recovery): don't add new guides or maintenance pages. If a deep-dive run fires, follow the recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md (deepen guides that already get impressions only) and don't reschedule yourself.",
+  "note": "Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
+  "queue": [
+    {
+      "gen": "nissan-patrol/y61",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 4,
+      "deepened": 0,
+      "maintenance": true
+    },
+    {
+      "gen": "nissan-patrol/y60",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No GQ factory schedule online; baseline + owner intervals"
+    },
+    {
+      "gen": "lexus/gx550",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/gx470",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "land-cruiser/prado-150",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/lx470",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "4runner/3rd-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No Toyota 1996\u20132002 schedule found online; owner/specialist intervals stated as such"
+    },
+    {
+      "gen": "lexus/gx460",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Rear air and crawl-control guides still thin"
+    },
+    {
+      "gen": "land-cruiser/prado-120",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Rear air springs guide still thin"
+    },
+    {
+      "gen": "land-cruiser/prado-90",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Maintenance page only; brake interchange guide still thin; no new well-sourced gaps found"
+    },
+    {
+      "gen": "jeep/yj",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Existing guides already cover the known YJ weak points; added refs to the thin one"
+    },
+    {
+      "gen": "hummer/h2",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Factory mileage table not readable online; hub bearing guide still thin"
+    },
+    {
+      "gen": "land-cruiser/80-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "hummer/h1",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Fuel shutoff solenoid guide still thin"
+    },
+    {
+      "gen": "lexus/lx570",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true,
+      "note": "Water pump, starter and spark plug guides still thin"
+    },
+    {
+      "gen": "chevrolet/k5-blazer-1st",
+      "status": "done",
+      "deepened": 4,
+      "note": "; wheel bearings sourced (ck5.com / Chiltons); maintenance (purchase baseline; no GM schedule online); +1 guide; Nov 22: hardtop reseal + rust repair deepened (ck5.com, AMD, Ecklers, Brothers Trucks)",
+      "maintenance": true,
+      "date": "2026-11-22"
+    },
+    {
+      "gen": "suzuki/samurai",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "No Suzuki schedule online; rear bearing, clutch, brakes guides still thin"
+    },
+    {
+      "gen": "unimog/unimog-u1300l",
+      "status": "done",
+      "date": "2026-11-22",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "diff-lock reseal + correct oils guides; air dryer deepened; maintenance from 1982 operating instructions (partly illegible scan) + purchase baseline"
+    },
+    {
+      "gen": "chevrolet/k5-blazer",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No GM schedule online; purchase baseline page. Leaf spring guide still thin"
+    },
+    {
+      "gen": "g-class/g55-amg",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Mounts, diff locks, axle seal, steering damper guides still thin"
+    },
+    {
+      "gen": "jeep/tj",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "grenadier/station-wagon",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Ineos does not publish per-service item lists; thin recall guides left as-is"
+    },
+    {
+      "gen": "land-cruiser/200-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "KDSS, oil cap, helper springs guides still thin"
+    },
+    {
+      "gen": "land-cruiser/fj40",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Carb and floor pan guides still thin; factory schedule not quotable online"
+    },
+    {
+      "gen": "4runner/5th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already strong; UCA guide still thin"
+    },
+    {
+      "gen": "land-cruiser/70-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/lx600",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "range-rover/l405",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Lift rods and aux battery guides still thin"
+    },
+    {
+      "gen": "suzuki/jimny-jb74",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Lift and locker guides still thin"
+    },
+    {
+      "gen": "trooper/trooper-2",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No Isuzu schedule online; 4L30-E, actuator, CV guides still thin"
+    },
+    {
+      "gen": "g-class/g500",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Front axle seal and steering damper guides still thin"
+    },
+    {
+      "gen": "range-rover/l322",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "trooper/trooper-1",
+      "status": "done",
+      "deepened": 2,
+      "note": "; timing belt sourced (Gates); Nov 22: head gasket/cracked head guide; cooling refresh deepened; maintenance purchase baseline + Gates belt interval. Wheel studs, hubs, CV, hinges still thin (no reliable sources found)",
+      "date": "2026-11-22",
+      "added": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "chevrolet/suburban-square",
+      "status": "done",
+      "deepened": 4,
+      "note": "; frame-at-steering-box guide sourced (ck5.com); maintenance (purchase baseline; no GM schedule online); +2 guides",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "pajero/pajero-gen1",
+      "status": "done",
+      "date": "2026-11-23",
+      "added": 3,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No full factory schedule online; Mitsubishi EU oil/brake-fluid via Liqui Moly + Gates 4D56"
+    },
+    {
+      "gen": "land-cruiser/300-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "land-rover/defender-90-110",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Swivel top-up, LT230 seal, outrigger and bulkhead guides still thin"
+    },
+    {
+      "gen": "land-cruiser/fj-cruiser",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Guides already strong; wheel hub guide still thin"
+    },
+    {
+      "gen": "4runner/1st-gen",
+      "status": "done",
+      "deepened": 1,
+      "note": "; solid-axle guide sourced (Trail-Gear); no factory schedule found online; maintenance (1993 Toyota schedule for same engines, framed); +1 guide",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "4runner/2nd-gen",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1993 Pickup/4Runner manual",
+      "deepened": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "4runner/4th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Rear air, hub and VSC guides still thin"
+    },
+    {
+      "gen": "4runner/6th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "bronco/bronco-ii",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance (purchase baseline; no Ford schedule online); +2 guides",
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "bronco/early-bronco",
+      "status": "done",
+      "date": "2026-11-23",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "No factory schedule online; 1967 owner manual Bronco items + baseline"
+    },
+    {
+      "gen": "bronco/full-size",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "E4OD guide still thin"
+    },
+    {
+      "gen": "bronco/sixth-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Shock reservoir, hardtop, 35s, flares guides still thin"
+    },
+    {
+      "gen": "delica/delica-l300",
+      "status": "done",
+      "date": "2026-11-23",
+      "deepened": 1,
+      "note": "Deepened (not thin) timing-belt guide with Gates; no factory schedule online",
+      "added": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "delica/delica-space-gear",
+      "status": "done",
+      "deepened": 0,
+      "date": "2026-11-23",
+      "added": 3,
+      "maintenance": true,
+      "note": "No factory schedule online; Delica.ca owner intervals"
+    },
+    {
+      "gen": "g-class/4x4-squared",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 3,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "; maintenance from the M176 Canadian booklet plus an owner portal-hub interval"
+    },
+    {
+      "gen": "g-class/500ge",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "; no factory schedule online, baseline plus PistonHeads intervals"
+    },
+    {
+      "gen": "g-class/europa",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "; no factory schedule online, baseline plus PistonHeads and PeachParts"
+    },
+    {
+      "gen": "g-class/g550",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true
+    },
+    {
+      "gen": "g-class/g63-6x6",
+      "status": "done",
+      "date": "2026-11-25",
+      "added": 3,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "M157 turbo oil lines, expansion tank, oil consumption/scoring; plugs guide deepened (7G deepened, still noindex); maintenance from MY2016 G-Class booklet + Euro Premium Parts"
+    },
+    {
+      "gen": "g-class/g63-amg",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true
+    },
+    {
+      "gen": "g-class/second-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Transfer seal, hinge, infotainment, 9-speed guides still thin"
+    },
+    {
+      "gen": "g-class/w460",
+      "status": "done",
+      "deepened": 1,
+      "date": "2026-11-25",
+      "added": 2,
+      "maintenance": true,
+      "note": "OM616/617 vacuum shutoff, propshaft clunk/shudder; steering box deepened (cooling deepened, still noindex); maintenance as purchase baseline (no factory schedule online)"
+    },
+    {
+      "gen": "g-class/w461",
+      "status": "done",
+      "date": "2026-11-25",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "OM602 glow plugs/relay, propshaft shudder and lifted front shaft angle; steering box deepened; maintenance as purchase baseline + W463 Service B items"
+    },
+    {
+      "gen": "g-class/w463",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "grenadier/quartermaster",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance shared with the Station Wagon (Ineos + Auto Express)",
+      "deepened": 5,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "jeep/cherokee-xj",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Jeep 2001 XJ service manual L&M section",
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "jeep/cj-5",
+      "status": "done",
+      "deepened": 0,
+      "date": "2026-11-26",
+      "added": 2,
+      "maintenance": true,
+      "note": "Dana 30 hubs/bearings (ported, 4 sources), fuel gauge/sender; maintenance from 1979 CJ-5 manual + 1981 TSM"
+    },
+    {
+      "gen": "jeep/cj-7",
+      "status": "done",
+      "date": "2026-11-26",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "clutch bellcrank (ported), fuel gauge/sender; maintenance from 1981 TSM"
+    },
+    {
+      "gen": "jeep/cj-8",
+      "status": "done",
+      "deepened": 1,
+      "date": "2026-11-26",
+      "added": 2,
+      "maintenance": true,
+      "note": "Dana 30 hubs/bearings, fuel gauge/sender; T-5 deepened (out of noindex); maintenance from 1981 TSM"
+    },
+    {
+      "gen": "jeep/comanche-mj",
+      "status": "done",
+      "deepened": 4,
+      "maintenance": "2026-11-27",
+      "note": "maintenance done Nov 27; 2 new guides Nov 28",
+      "done": "2026-11-28"
+    },
+    {
+      "gen": "jeep/gladiator-jt",
+      "status": "done",
+      "deepened": 3,
+      "note": "Deepened Pentastar housing, EcoDiesel pump, rear springs; no fetchable factory schedule yet; maintenance from Jeep 2023 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/grand-cherokee-zj",
+      "status": "done",
+      "deepened": 3,
+      "note": "OffroadXtreme sourced; no factory schedule yet; 2 new guides Nov 29; maintenance schedule still to source",
+      "done": "2026-11-29"
+    },
+    {
+      "gen": "jeep/grand-wagoneer",
+      "status": "done",
+      "deepened": 1,
+      "maintenance": "2026-11-27",
+      "note": "maintenance done Nov 27; 2 new guides Nov 28",
+      "done": "2026-11-28"
+    },
+    {
+      "gen": "jeep/jk",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Clockspring recall and axle truss guides sourced; maintenance from 2010 and 2012 owner manuals"
+    },
+    {
+      "gen": "jeep/jk-unlimited",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already full; maintenance from 2010 and 2012 owner manuals"
+    },
+    {
+      "gen": "jeep/jl",
+      "status": "done",
+      "deepened": 4,
+      "note": "Deepened Pentastar housing, 2.0T hoses, hub and ball joints; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/jl-unlimited",
+      "status": "done",
+      "deepened": 1,
+      "note": "Pentastar housing sourced; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/sj-wagoneer",
+      "status": "done",
+      "deepened": 1,
+      "done": "2026-11-29",
+      "note": "2 new guides Nov 29; maintenance schedule still to source"
+    },
+    {
+      "gen": "jeep/tj-unlimited",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Shares the TJ maintenance page content (Haynes)"
+    },
+    {
+      "gen": "jeep/wagoneer-ws",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Jeep 2025 Wagoneer handbook",
+      "deepened": 1,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/100-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Torsion bar guide still thin"
+    },
+    {
+      "gen": "land-cruiser/250-series",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 2024 guide",
+      "deepened": 6,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/fj25",
+      "status": "done",
+      "date": "2026-11-30",
+      "new_guides": 1,
+      "note": "1 new guide (camshaft rocker oil feed, FJ25 build thread); no sourced FJ25 maintenance schedule found"
+    },
+    {
+      "gen": "land-cruiser/fj45-fj55",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-11-30",
+      "new_guides": 2,
+      "note": "2 new guides (drip-rail reseal, rear wheel cylinder placement); no FJ45/FJ55 owner's-manual schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "land-cruiser/fj60",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1986 LC maintenance manual",
+      "deepened": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/fj62",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1989 FJ62 owner manual",
+      "deepened": 4,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/mega-cruiser",
+      "status": "done",
+      "date": "2026-11-30",
+      "new_guides": 0,
+      "note": "No new sourced repair material found in English; guides left as they are; maintenance still to source"
+    },
+    {
+      "gen": "land-rover/defender-l663",
+      "status": "done",
+      "deepened": 3,
+      "note": "2 new guides (front air spring leak SSM 75281, 12 V battery drain); maintenance already present",
+      "maintenance": true,
+      "date": "2026-11-30",
+      "new_guides": 2
+    },
+    {
+      "gen": "land-rover/discovery-1",
+      "status": "done",
+      "deepened": 4,
+      "note": "IACV and propshaft coupler sourced; maintenance from LRNA 96-97 schedule",
+      "maintenance": true,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-rover/discovery-2",
+      "status": "done",
+      "deepened": 1,
+      "note": "Three amigos guide sourced; no detailed factory schedule found yet; maintenance from LRNA schedule",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "land-rover/lr3",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "ZF pan guide sourced; maintenance from Land Rover 2006\u201309 schedule"
+    },
+    {
+      "gen": "land-rover/lr4",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already full; maintenance from LR 2014MY check sheet + Rimmer Bros"
+    },
+    {
+      "gen": "land-rover/series",
+      "status": "done",
+      "deepened": 4,
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (bulkhead footwell, Rovers North); no factory Series schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "lexus/lx450",
+      "status": "done",
+      "deepened": 4,
+      "note": "Unsealed 4X4 sourced three guides; maintenance shared with the 80 Series (Toyota 1997 US guide)",
+      "date": "2026-11-20",
+      "added": 0,
+      "maintenance": true
+    },
+    {
+      "gen": "nissan-patrol/160-mq",
+      "status": "done",
+      "date": "2026-12-01",
+      "new_guides": 2,
+      "note": "2 new guides (rust spots, sliding window frames; ExplorOz); no MQ factory schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "nissan-patrol/patrol-60",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (P40 carb overfuelling, NissanPatrol.com.au); no G60 factory schedule online, maintenance still to source"
+    },
+    {
+      "gen": "nissan-patrol/y62",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Nissan NZ Y62 schedule",
+      "deepened": 6,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "niva/niva",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Niva maintenance manual",
+      "deepened": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "pajero/pajero-gen2",
+      "status": "done",
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (V6 idle/TPS/airflow sensors, ExplorOz); auto-abc schedule rejected (unreliable aggregator), maintenance still to source"
+    },
+    {
+      "gen": "pajero/pajero-gen3",
+      "status": "todo",
+      "deepened": 1
+    },
+    {
+      "gen": "pinzgauer/pinzgauer-710-712",
+      "status": "todo"
+    },
+    {
+      "gen": "pinzgauer/pinzgauer-716-718",
+      "status": "todo",
+      "maintenance": true,
+      "note": "; maintenance from UK MoD Vector schedule (FOI)",
+      "deepened": 1
+    },
+    {
+      "gen": "ramcharger/ramcharger-1st",
+      "status": "todo",
+      "deepened": 1
+    },
+    {
+      "gen": "ramcharger/ramcharger-2nd",
+      "status": "todo"
+    },
+    {
+      "gen": "range-rover/classic",
+      "status": "todo",
+      "deepened": 4,
+      "note": "Viscous coupling sourced (AULRO)"
+    },
+    {
+      "gen": "range-rover/l460",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from JLRNA prepaid plan brochure",
+      "deepened": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "range-rover/p38",
+      "status": "todo",
+      "deepened": 5,
+      "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left"
+    },
+    {
+      "gen": "scout/scout-80-800",
+      "status": "todo",
+      "deepened": 2
+    },
+    {
+      "gen": "scout/scout-ii",
+      "status": "todo",
+      "deepened": 1
+    },
+    {
+      "gen": "scout/scout-motors",
+      "status": "todo"
+    },
+    {
+      "gen": "suzuki/jimny-jb23",
+      "status": "todo",
+      "maintenance": true,
+      "note": "; maintenance from BigJimny wiki (Suzuki manual figures)",
+      "deepened": 3
+    },
+    {
+      "gen": "suzuki/lj-series",
+      "status": "todo"
+    },
+    {
+      "gen": "unimog/unimog-404",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from owner-compiled 404.1 schedule",
+      "deepened": 1,
+      "date": "2026-11-21"
+    }
+  ]
 }

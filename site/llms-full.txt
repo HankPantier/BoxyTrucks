@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-11-30
+Source: https://boxytrucks.com/ · generated 2026-12-01
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -17206,6 +17206,12 @@ Symptoms: The lever pops out of gear, often second or fourth, on the overrun or 
 Fix: Start with the cheap checks that Rovers North forum members suggest. Look for play in the gear lever and its mounting: one owner tightened it and it 'totally' stopped jumping out of second. The same owner also found a dragging, bent clutch disc. Next, take off the top PTO cover and check the mainshaft nut for free play; an overdrive has to come off to reach it. With the cover off, inspect the selector forks and detent springs. Worn forks, a loose circlip on the gear cluster or worn synchros mean the box comes out. If the speedo also wanders and transfer-box oil leaks between the handbrake drum and its backing plate, one member says the rear output shaft nut has backed off. It gets 90 ft-lb.
 Tools: Spanners and sockets · torque wrench · top cover gasket · transmission jack if the box has to come out
 
+#### Replace a rotten bulkhead footwell
+Difficulty 4 / 5 · time A weekend or more per side · cost Footwell repair panels, welding consumables and rust protection
+Symptoms: Rot in the flat floor section of the footwell, holes behind the pedals or under the floor board, or a badly rusted doghouse flange.
+Fix: On the Rovers North Series forum, greenmeanie describes the full repair: remove the front wing, steering box and splash guard, drill out the spot welds, make a long horizontal cut across the footwell, trim the new panel to fit, clamp it and weld it in. If the rot is small and no holes cross the stiffening ribs, he suggests cutting out only the bad section and welding in local patches. thixon recommends waiting until the new panel is in hand before deciding where to cut, and plug welding everywhere except the doghouse flange. Treat the finished repair: kevkon suggests POR-15 on prepared outside surfaces and a cavity wax such as Waxoyl, sprayed with a long wand, inside the box sections.
+Tools: Drill and spot-weld cutter · cutting wheel · clamps · MIG welder · wire brushes
+
 ### Baseline service
 A Series truck has no service computer and no idea when it was last looked after, so assume nothing: change every oil, grease every nipple and adjust every brake before you trust it. The Series Land Rover owner's 'green bible' (workshop manual) lists the full service schedule; the items below are what owners on LandyZone and Rovers North treat as the catch-up.
 - Engine oil & filter: 20W-50 mineral oil (the period handbook specified a 20W grade) · 2.25: about 1.9 US gal (≈7.2 L) including the filter (Series123); one owner's shop manual gives 13 pints plus 1.8 pints for the filter, which he works out as 7.4 US qt (≈7 L) · Then per manual (check your manual) (Owners stick with mineral oil; one warns that semi-synthetics can loosen old deposits in a worn engine. Petrol and diesel 2.25s use element-type or spin-on filters depending on year.)
@@ -22165,6 +22171,12 @@ Symptoms: Bubbling at the sills and rear wheel arches, flaking chassis rails and
 Fix: Get the truck on stands, wash the underside and scrape off loose underseal. Probe the sills, the rear chassis rails and the spring mounts with a pick or screwdriver. Surface rust can be ground or blasted back, treated, primed and painted. Holed sills have to be cut out and replaced with new sections: weld-through primer on the joint faces, short stitch welds, then seam sealer and paint. Rotten chassis or spring-mount metal is structural and is a job for a fabricator. Finish by spraying a cavity coating inside the sills and rails.
 Tools: Jack stands · pick or screwdriver · angle grinder · MIG welder · panel clamps · seam sealer · cavity-spray wand.
 
+#### V6 idles badly or stalls: check the idle control, TPS and airflow sensor
+Difficulty 2 / 5 · time ≈ 1–2 hours to test · cost A sensor or idle control valve if one has failed
+Symptoms: Rough or hunting idle, stalling at lights, or hesitation on the 3.0 V6.
+Fix: On ExplorOz, V6 Pajero owners list the sensor faults they've had to fix: Yonnee (a '91 NH) replaced the idle control solenoid and throttle position sensor and had an ECU injector fault; Graeme (a '90 NG) replaced the airflow sensor and idle sensor. Start by reading any stored fault codes, then clean the throttle body and idle air passages and test the throttle position sensor and airflow sensor against the service manual values before buying parts.
+Tools: Multimeter · throttle-body cleaner · service manual
+
 ### Baseline service
 Assume nothing has been done without receipts. On a 3.0 or 3.5 V6 the big item is the timing belt with its idlers and water pump. Then do every gear oil, because the transfer case, both diffs and any factory limited-slip are rarely serviced. Capacities below are AMSOIL's lookup figures for US 1993 3.0 and 1997 3.5 Monteros; Liqui Moly's lookup gives matching diff and transfer-case figures for the 3.5, and supplies the oil and brake-fluid intervals. Confirm them for your engine and gearbox, especially on diesel imports.
 - Engine oil & filter: SAE 5W-30 preferred (10W-30 above −18 °C) · ≈5.2 US qt with filter (US 3.0 and 3.5) · Every 7,500 mi or 12 months, or every 3,000 mi or 3 months in severe use (US Montero 3.5, Liqui Moly lookup). Mitsubishi's European schedule for the 3.0 and 3.5 is 15,000 km or 12 months. (AMSOIL lists a WIX 51334 filter for both V6s. Diesel 4D56/4M40 capacities differ.)
@@ -22712,6 +22724,12 @@ Symptoms: A dead speedometer after fitting free-wheeling hubs, or a stripped spe
 Fix: Early trucks (before about 1966) drove the speedometer from the very front of the transfer case with a crush-sleeve pinion, which only worked because there were no free-wheeling hubs. SNLC says Nissan redesigned it around 1966 with a splined pinion behind the 4WD flange in the transfer nose cone, and he upgraded his 1964 to that later design for Warn hubs. Pinion tooth counts also changed with tyre size, so match the gear to your tyres.
 Tools: Transfer-case tools · seal driver · correct speedo pinion for your tyre size
 
+#### P40 six floods on steep climbs: the carburettor fix
+Difficulty 3 / 5 · time Half a day to a day · cost A replacement carburettor and adapter if you swap it
+Symptoms: The 4.0 P40 runs rich, stumbles or floods when the nose is pointed up a steep climb.
+Fix: On the NissanPatrol.com.au forum, Crankshaft says the P40's original carburettor overfuels with the nose up. He fitted a Holden carburettor for steep terrain; it still overfuels on climbs, but less than the original. For setting idle without a tachometer, he chalk-marked the flywheel and used the idle screw while counting revs by eye. Another owner (via GQ TANK) fitted a Megasquirt fuel injection setup in New Zealand and reported a large power gain, though that claim is unverified.
+Tools: Carburettor tools · chalk · timing light if you have one
+
 ### Baseline service
 Every 60 is at least 45 years old, and most have had several owners and at least one hard life. Assume every fluid is old, every grease point is dry and every rubber part has hardened. We couldn't find a factory manual for the 60 online. The capacities below come from Penrite's lookup for the Australian G60 (P engine, 1968–1980) and are approximate, so check grades in a Nissan workshop manual and fill to the level plug.
 - Engine oil & filter: About 5.3 L service refill (Penrite lookup, G60; it doesn't say whether that includes the filter) · (confirm grade and filter type in your manual) · Baseline now (Check for sludge on the first change and look for leaks at the rocker cover and sump gaskets, which are catalogued and cheap.)
@@ -22933,6 +22951,18 @@ Difficulty 4 / 5 · time ≈ A day · cost Parts plus labor
 Symptoms: Lifting a rear wheel on cross-axle ruts and losing drive, even with the LSD.
 Fix: Identify the diff first. Members say the MQ wagon's bolt-in-centre H233 (plate code HG) isn't the GQ/GU H233B, and that lockers made for the H233B (ARB RD135/RD136) don't fit it. One member gives the ARB Air Locker for the MQ H233 as RD04; confirm it against ARB's current application chart. Utes with the H260 need a different unit. Have the carrier set up by a diff shop if you aren't equipped to set backlash and preload.
 Tools: Diff shop or bearing puller, dial indicator, torque wrench · air compressor and lines for an Air Locker
+
+#### Find the rust before you buy: the MQ's hidden spots
+Difficulty 1 / 5 · time ≈ 30–60 minutes · cost A magnet and a flashlight
+Symptoms: Bubbling paint at the bottoms of the doors and tailgate, soft floors near the body mounts, or filler hiding in the rear guards.
+Fix: Work around the truck with a magnet to find body filler. On ExplorOz, owners list the places MQs rot: Mickl names the bottoms of the doors, the tailgate, the rear guards and the front body mounts near the radiator; Red Rover adds the cab mounts under the carpet, the radiator supports, the rear quarters and the roof. On a second ExplorOz thread, Mick adds the firewall join, the floor near the body-mount bolts and the roof gutters, and mh (a 1984 SWB owner) adds the wheel arches and where the removable hardtop bolts to the body. Lift the carpets and mats; that's where the expensive rust hides.
+Tools: Magnet · flashlight · a screwdriver for gentle probing
+
+#### Replace rusted rear sliding window frames
+Difficulty 2 / 5 · time An afternoon · cost New frames from a marine or auto trimmer
+Symptoms: Rusted or seized rear sliding window frames, leaks around the rear side glass.
+Fix: On ExplorOz, Mike had marine trimmers make aluminium replacement frames for about $400 for the pair (AUD, four or five years before his post), which he said was about half the price of steel Nissan originals. Red Rover adds that one-piece frames from a GQ Patrol fit a long-wheelbase MQ, but not a short-wheelbase one.
+Tools: Trim tools · basic hand tools
 
 ### Baseline service
 Every 160 is at least 37 years old and most have worked hard, so assume every oil is old and every grease point is dry. We couldn't find factory capacities published for the 160 online. Treat the specs below as types, and check quantities in the Nissan 160/61-series workshop manual.
