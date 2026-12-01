@@ -67,20 +67,30 @@ Borrowed from @the_landcruisers_official ("FROM JAPAN #026"). Every recurring fo
 - Reels get more than 4x the interactions.
 - Reels are ranked mostly on watch time. Sends (shares) matter most for reaching non-followers. 30–60 seconds is the sweet spot.
 
-> **Nov 24, 2026 mix change (weekly planning, from the Nov 23 scoreboard): Instagram gets Reels only.** Spec sheets, spec stacks and single-image posts go to Pinterest only, not Instagram, because 15 singles averaged 44 IG views and 17 carousels 58, against 2,227 for the 2 reader-rig Reels, 884 for the 3 data-hook Reels, 141 for 9 years Reels and 117 for 17 tire Reels. Targets per week: 3 reader-rig Reels (when owners submit), 2 data-hook Reels ("By the numbers #NN": one surprising, sourced number from our pages, voice B), and years-to-avoid Reels. Carousels stay only for Hank's own trucks. This overrides the weekly rhythm table below until the Nov 30 rebalance.
+## Weekly rhythm, rebalanced Dec 1, 2026 (four weeks of data, Nov 2–29)
+Instagram stays **Reels only**, now as the standing rule rather than an interim one. Every Reel also goes to YouTube Shorts, TikTok and a Pinterest video pin. Spec sheets, spec stacks and single images go to Pinterest only. **X stays off** (paused Nov 24). The Nov 24 plan update still applies: an /r/ short link in every caption, Collab invites for every featured rig, and Hank's weekly garage clip.
 
-## Weekly rhythm (7 posts: 3 singles, 2 carousels, 2 Reels)
-| Day | Format | What |
-|---|---|---|
-| Mon | Single image | One sharp buyer's fact: best years, a tire size, a known fault |
-| Tue | Carousel | A list from the site: years by generation, a head-to-head, "5 checks" |
-| Wed | Reel | Motion graphics (`social/reels/make_reel.js`), or Hank's own footage when there is some |
-| Thu | Single image or carousel | **From Hank's garage** (weekly, from Nov 5): Hank's own trucks, repairs or trucks he spotted. If Hank hasn't sent material, ask him on Monday, and fall back to a reader rig or a question. Only run "show us your rig" posts when a real submission can be featured (and invite that owner as a Collab). |
-| Fri | Carousel | Comparison or problems list |
-| Sat | Reel | Hank's footage first (G500, 4Runner, lockers, repairs); otherwise motion graphics |
-| Sun | Single image | A great off-road photo plus a question that invites comments |
+| Day | Daily Reel (Instagram, YouTube, TikTok, Pinterest) | Evening | Pinterest |
+|---|---|---|---|
+| Mon | **By the numbers #NN** (one sourced number, voice B) | Tire Short | 5 pins |
+| Tue | **Years to avoid #NN** | Tire Short | 5 pins + spec sheet |
+| Wed | **Reader rig** (Collab invite), else **"Which would you buy?"** comparison (EXP-B) | Tire Short | 5 pins |
+| Thu | **From Hank's garage #NN** (his own trucks; face-to-camera tip if he sends one) | Tire Short | 5 pins |
+| Fri | **Field note / news / price** as a Short with a price or news title (EXP-C), plus a Story with the /r/ link | Tire Short | 5 pins |
+| Sat | **Years to avoid #NN** | Tire Short | 5 pins + spec sheet |
+| Sun | **Reader rig**, else **By the numbers** | Tire Short | 5 pins |
 
-**X is a weekly round-up only (Hank, Nov 14, 2026)**: nothing posts to X day to day; one Friday post sums up the week (see `X_POST_PROCEDURE.md`). **Every day goes to the other four channels: Instagram, Pinterest, YouTube and TikTok** (Hank, Nov 2 and Nov 4, 2026). Image-only days get a short video version for YouTube and TikTok: pins for every guide post (`PINTEREST_PROCEDURE.md`), plus every Reel as a Short (`YOUTUBE_PROCEDURE.md`) and a TikTok (`TIKTOK_PROCEDURE.md`). On X, carousels post as up to 4 images and Reels as the MP4.
+**Why (numbers behind it):**
+- Years-to-avoid Shorts are the best format: **364** average YouTube views over 11 posts, against **279** for 27 tire Shorts and **185** for 9 "5 checks" Shorts. They also hold viewers best (LR3 years: 64.5% stayed to watch). So they go from 1–2 a week to 2 fixed slots, plus a third when photos allow.
+- Reader-rig Reels are the biggest Instagram reach and follow driver: **2,227** average for the first 2, and the Riverhouse 110 Reel added 995 views and 12 follows in its second week. So they get 2 slots, filled when owners submit.
+- Data hooks ("By the numbers") averaged **884** IG views over 3 Reels but only 62–181 on YouTube. They stay weekly on Monday, and the surprising fact also goes on the first on-screen line of other Shorts.
+- Single images (**44** IG views over 15) and carousels (**58** over 17) are cut from Instagram. Field-note carousels got **29–30** IG views, but the same stories got **253–268** on YouTube and **140–187** on TikTok, and the Grenadier link sent 4 site visits. So field notes and news become Friday Shorts.
+- "5 checks" Shorts (185 average) are dropped from the rotation.
+- TikTok: new posts only. 35 bulk re-uploads averaged **15** views, against **166** for 12 new posts.
+- YouTube experiments: Experiment A (warning/"why" titles, series number in the description) runs on the next tire Shorts (EXP-A1 XJ posted Nov 30, A2 Y61, A3 square-body Suburban, A4 Jimny JB74) and on the next years Short (A5, 200 Series). B ("Which would you buy?") takes the Wednesday slot when there's no reader rig. C (price/news hook) takes Friday. The Monday scoreboard scores each one at 7 days, against 279 (tire average) and 364 (years average).
+- **Photo rule bottleneck (Dec 1):** of 9 years Shorts rendered for this week, 6 were held (campsite, show field, rally lineup, parked street and lot shots, a readable plate, a press photo). Licensed off-road driving photos for the held trucks are now the main limit on output. See social/README.md for the list.
+
+**X is paused (Nov 24, 2026); before that it was a weekly round-up only (Hank, Nov 14, 2026)**: nothing posts to X day to day; one Friday post sums up the week (see `X_POST_PROCEDURE.md`). **Every day goes to the other four channels: Instagram, Pinterest, YouTube and TikTok** (Hank, Nov 2 and Nov 4, 2026). Image-only days get a short video version for YouTube and TikTok: pins for every guide post (`PINTEREST_PROCEDURE.md`), plus every Reel as a Short (`YOUTUBE_PROCEDURE.md`) and a TikTok (`TIKTOK_PROCEDURE.md`). On X, carousels post as up to 4 images and Reels as the MP4.
 
 ## Content pillars
 1. **Buy it right:** best years, years to avoid, what to check. This is the core, and it links to the guides.
