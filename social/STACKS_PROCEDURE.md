@@ -26,7 +26,8 @@ allows, not just 2. Inspired by the "1993 Bronco / K5 / Ramcharger / Yukon" spec
 3. Mark the row posted with the date and URLs, commit, push. Tell Hank only if something went wrong.
 
 ## Dec 1, 2026: "Which would you buy?" pin series (Hank)
-Hank wants the comparison stacks as a running Pinterest series. The daily Pinterest pins run posts each rendered stack (rows with `kind: stack` in social/pins/queue.json). Render the next stack in the order below whenever none is queued, and add its row there.
+Hank wants the comparison stacks as a running Pinterest series. The daily Pinterest pins run posts each rendered stack (rows with `kind: stack` in social/pins/queue.json). Render the next stack in the order below whenever none is queued, and add its row there. Skip rows marked blocked.
+**Tuesday weekly run (from Dec 1):** the daily pins run now handles Pinterest. On Tuesdays, first give any stack posted to Pinterest that week without a YouTube Community post its Community post (log the URL in the row). If no stack went out that week, render and post the next one as before. Never post the same stack twice.
 
 ## Order
 | # | Stack | Trucks | Source | Status |
