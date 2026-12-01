@@ -108,7 +108,7 @@ def queue():
         if byfam.get(f):
             r = byfam[f].pop(0)
             prev = old.get(r['id']) or {}
-            r.update({k: prev[k] for k in ('status', 'posted', 'url') if k in prev})
+            r.update({k: prev[k] for k in ('status', 'posted', 'url', 'hold_reason', 'pin_id', 'pin_url', 'note') if k in prev})
             r.setdefault('status', 'queued')
             rows.append(r)
     rows.sort(key=lambda r: r['status'] != 'posted')
