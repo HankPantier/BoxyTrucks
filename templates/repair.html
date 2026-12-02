@@ -10,6 +10,7 @@
 <div class="wrap section" style="padding-top:40px"><div class="rp-grid">
   <article class="rp-main">
     <section><h2 class="h-section">Symptoms</h2><div class="prose"><p>{{ r.symptoms|lk }}</p></div></section>
+    {% include "_verdict.html" %}
     {# Site audit Nov 18, 2026: repair pages earn most affiliate clicks, but the parts list sat at the bottom. Show the parts up top too. #}
     {% if r.parts %}<aside class="rp-quickparts" aria-label="Parts for this job"><span class="eyebrow">Parts for this job</span>
       {% for pt in r.parts[:3] %}{% set q = amz_q(pt, model) %}<div class="rp-qp"><span class="nm">{{ pt.name }}</span><span class="links">{% if q %}<a class="btn solid" href="https://www.amazon.com/s?k={{ q|urlencode }}" target="_blank" rel="noopener sponsored" data-track="repair-top-parts">Amazon ↗</a>{% else %}<a class="btn solid" href="{{ pt.url }}" target="_blank" rel="noopener" data-track="repair-top-parts">{{ pt.supplier or 'Buy' }} ↗</a>{% endif %}</span></div>{% endfor %}

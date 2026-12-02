@@ -818,10 +818,12 @@ def main():
     env.globals['deals_on'] = bool(DEALS)
     env.globals['active_deals'] = DEALS
 
+    VERDICTS = {k: v for k, v in (json.loads((ROOT / 'data/verdicts.json').read_text()) if (ROOT / 'data/verdicts.json').exists() else {}).items() if not k.startswith('_')}
     def render(tpl, out, root, **ctx):
         # Hand-written search snippets for pages that rank 6-7 with no clicks (site audit Nov 18, 2026): lead with the answer.
         if out in DESC_OVERRIDE:
             ctx['description'] = DESC_OVERRIDE[out]
+        ctx.setdefault('verdict', VERDICTS.get(out))  # Hank's first-hand "What I'd buy" lines (data/verdicts.json)
         def lk(text):
             if text is None:
                 return ''

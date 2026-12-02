@@ -1,0 +1,4 @@
+{% if verdict %}<aside class="own-note hank-verdict" aria-label="{{ verdict.label }}"{% if verdict_style %} style="{{ verdict_style }}"{% endif %}>
+  <div class="own-head"><span class="eyebrow">{{ verdict.label }}</span><a class="own-who" href="{{ root }}about/index.html">Hank, BoxyTrucks founder →</a></div>
+  <p class="hv-text">{{ verdict.text|lk }}</p>
+</aside>{% endif %}

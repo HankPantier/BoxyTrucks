@@ -1207,3 +1207,5 @@ main section.rep-sec { contain-intrinsic-size: auto 56px; }
 .ht-go{font-size:14px;color:#6b5a32;padding:4px 12px 12px}
 html[data-hv=a] .ht-section{display:none}
 @media (max-width:640px){.ht-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ht-name{font-size:16px}html:not([data-hv=a]) .hero-lede{display:none}html:not([data-hv=a]) .hero{min-height:0!important}}
+.hank-verdict { margin: 24px 0; }
+.hank-verdict .hv-text { margin: 0; font-family: var(--serif, Georgia, serif); font-size: 1.12rem; line-height: 1.55; }
