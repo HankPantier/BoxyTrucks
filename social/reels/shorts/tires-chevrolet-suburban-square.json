@@ -1,7 +1,7 @@
 {
  "out": "social/posts/shorts/tires-chevrolet-suburban-square.mp4",
  "url": "boxytrucks.com/models/chevrolet/suburban-square/tires",
- "credit": "Photos: The Greater Southwestern Exploration Company · CC BY 2.0 · dave_7 · CC BY 2.0",
+ "credit": "Photo: The Greater Southwestern Exploration Company · CC BY 2.0",
  "scenes": [
   {
    "photo": "site/img/chevrolet/suburban-square-hat-knoll.jpg",
@@ -10,7 +10,7 @@
    "align": "top",
    "hook": true,
    "eyebrow": "No lift. No cutting.",
-   "title": "Biggest tire on a stock Chevrolet/GMC Suburban (1973–1991 square body)?",
+   "title": "Biggest tire #32 on a stock square-body Suburban?",
    "zoom": [
     1.0,
     1.18
@@ -29,12 +29,12 @@
    ]
   },
   {
-   "photo": "site/img/chevrolet/suburban-square-snow.jpg",
-   "pos": "50% 55%",
+   "photo": "site/img/chevrolet/suburban-square-hat-knoll.jpg",
+   "pos": "14% 52%",
    "dur": 3.0,
    "eyebrow": "With a 3 in F / 4 in R lift",
    "title": "33x12.50R15",
-   "body": "Offroad Design's '88 Suburban ran these on 15x8 steel wheels with a 3 in front and 4 in rear lift, including Moab's…",
+   "body": "Offroad Design ran these on its '88 Suburban, on 15x8 steel wheels, on Moab's Hell's Revenge.",
    "zoom": [
     1.05,
     1.15
@@ -42,7 +42,7 @@
   },
   {
    "photo": "site/img/chevrolet/suburban-square-hat-knoll.jpg",
-   "pos": "50% 55%",
+   "pos": "8% 50%",
    "dur": 3.0,
    "eyebrow": "With a 6 in lift",
    "title": "35x12.50",
@@ -54,7 +54,7 @@
   },
   {
    "photo": "site/img/chevrolet/suburban-square-hat-knoll.jpg",
-   "pos": "50% 50%",
+   "pos": "8% 50%",
    "dur": 3.0,
    "eyebrow": "boxytrucks.com/models/chevrolet/suburban-square/tires",
    "title": "Every size, every lift.",
@@ -65,5 +65,6 @@
     1.12
    ]
   }
- ]
+ ],
+ "badge": "#32"
 }
