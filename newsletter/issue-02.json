@@ -1,0 +1,37 @@
+{
+ "number": 2,
+ "date": "2026-12-02",
+ "subject": "Dispatch No. 02: four trucks to watch, a camp-kitchen G-Class, why 80s sell",
+ "preview": "An FZJ80, a no-reserve LX470, a 1960 Series II and a no-reserve 4Runner, all ending this week.",
+ "greeting": "Hi,",
+ "picks_file": "data/for-sale/2026-12-02.json",
+ "picks": ["1997-toyota-land-cruiser-fzj80-290", "2000-lexus-lx470-87", "1960-land-rover-88-series-ii-13", "2002-toyota-4runner-179"],
+ "picks_more": "See all eight picks",
+ "rig": {
+  "kicker": "Reader rig",
+  "title": "Red5, a 2021 G-Class",
+  "photo": "img/rigs/red5-g/red5-g-snow-road.jpg",
+  "credit": "Photo: Ferdinand (@retired_veteran21)",
+  "text": "Ferdinand (<a href=\"https://www.instagram.com/retired_veteran21/\">@retired_veteran21</a>) runs his G-Class at stock height on 285/55R20 Mickey Thompson Baja Boss all-terrains. Instead of a lift he put the money into an AMG big brake kit, a custom front bumper, belly pan plates, and a one-of-one two-drawer kitchen with a 45-liter National Luna fridge and a Joolca hot-water system. It has been to Moab, Sedona and King of the Hammers.",
+  "url": "https://boxytrucks.com/field-notes/reader-rig-red5-g-class/",
+  "cta": "See Red5"
+ },
+ "takeaway": {
+  "kicker": "From the market report",
+  "title": "The 80 and 100 Series sell",
+  "stat": "17 of 18",
+  "stat_label": "Land Cruiser 80 Series sold on Bring a Trailer in November",
+  "text": "Median $26,500. All 15 100 Series sold too (median $22,250). Compare classic Defenders: only 16 of 33 met reserve.",
+  "url": "https://boxytrucks.com/market-report/2026-11/",
+  "cta": "Read the November market report"
+ },
+ "deal": {
+  "kicker": "Reader deal",
+  "title": "5% off Eurowise G-Class parts",
+  "code": "BOXYTRUCKS5",
+  "text": "5% off the G-Class parts Eurowise makes, through Jan 3, 2027. It doesn't stack with their Black Friday sale.",
+  "url": "https://shop.eurowise.com/pages/shop-by-vehicle",
+  "cta": "Shop by vehicle"
+ },
+ "signoff": "See you next week,"
+}
