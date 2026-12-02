@@ -261,7 +261,7 @@
    "title": "Front disc brake conversion (pre-1976 trucks)",
    "diff": "3 / 5 (bolt-on kit); 4 / 5 (knuckle swap)",
    "time": "≈ 4 hours with a bolt-on kit",
-   "cost": "Kits about $550–700; a mini-truck parts swap about $800",
+   "cost": "Bolt-on kits $549.95–579.95 (JoeTLC, Dec 2026); Trail-Gear knuckle swap from $2,799.99; a mini-truck parts swap about $800",
    "symptoms": "Drum brakes that pull to one side, fade on long descents or need constant adjustment on a 1960–1975 FJ40, FJ45 or FJ55. Toyota fitted front discs from the 1976 model year; anything older left the factory with drums at all four corners.",
    "fix": "Read the kit instructions and decide whether your master cylinder and booster need changing before you start. Jack up and support the front of the truck on stands, remove the wheels and back off or remove the drum brake shoes. Remove the locking hub or drive flange cover, the snap ring and the axle nuts, then pull the drum and hub together. Unbolt the backing plate and old wheel cylinder, and cap the brake line. Bolt the caliper bracket to the knuckle and torque it to the kit's figure. Test-fit the rotor on the hub. Off-Road.com's install had to grind the hub slightly to clear it; grind only to the casting mark and no further. Clean and repack the wheel bearings with new seals while the hub is off, refit the hub and rotor, and set the bearing preload as the factory manual describes. Mount the caliper and pads, then run new hard lines and flexible hoses to the calipers. Remove the residual valves from an early master cylinder and fit the proportioning valve if your kit or truck needs one. Bleed the brakes, starting at the wheel furthest from the master cylinder, and check for leaks at every fitting. Pump the pedal to seat the pads, then bed them in with a series of moderate stops from about 30 mph before you drive normally.",
    "tools": "Hub tools · grinder · flare-nut wrenches · brake bleeder · Cruiser Corps kit A151 (front, 8/1970–9/1975) or similar",
@@ -279,10 +279,12 @@
    ],
    "know": [
     "Pick a route first. A bolt-on bracket kit keeps your knuckles and is the quickest (about 4 hours). A knuckle swap with factory 1976-and-later disc parts is the most original. A 1979–85 Hilux/4Runner knuckle swap is the cheap junkyard route, and a full aftermarket knuckle kit such as Trail-Gear's adds high steer and costs the most.",
+    "The kits compared (prices checked Dec 2026): JoeTLC's bolt-on kit (FDBKIT870975) is $549.95 with rubber knuckle lines or $579.95 with stainless. It's for 8/1970–9/1975 FJ40s and FJ55s and brings backing plates, vented rotors, loaded calipers, hoses, hardware and a laser-cut bracket that bolts to the knuckle at the spindle; you still grind the hub's outer edge to fit inside the rotor, and stock drum-style wheels with hubcaps won't clear. Trail-Gear's knuckle swap starts at $2,799.99 and replaces the knuckles with its own (with Birfields, high steer and discs), needs welding and your own high-steer box, and its axle seals won't fit pre-1968 axles.",
     "Check when your truck was built. Cruiserparts.net says trucks from 1968 to June 1970 have no brake booster, so a disc conversion also needs a booster, a booster adapter and a dual-port master cylinder, and the old lines use 9 mm fittings where later Toyota parts use 10 mm.",
     "Trucks from 1968 and earlier also have coarse-spline inner axles. For a factory knuckle swap Cruiserparts.net lists a fine-spline differential (spider gears) to take the later inner shafts.",
     "Early master cylinders (1975 and older) hold residual pressure (about 10 psi) for the drums. IH8MUD's tech page says to remove both residual valves when you add front discs, or the calipers can drag.",
-    "Fit a proportioning valve from a disc-brake truck so the front and rear brakes stay balanced. Cruiserparts.net sells used factory valves for about $75."
+    "Fit a proportioning valve from a disc-brake truck so the front and rear brakes stay balanced. Cruiserparts.net sells used factory valves for about $75.",
+    "Is the big kit worth it? On IH8MUD in July 2026, an owner chasing a soft pedal on drums asked about the Trail-Gear kit; Pighead called it \"an awfully big kit to fix a really small problem\", and the thread's fixes were the residual valves, bleeding and shoe adjustment. AZMoonshadow went to discs for bigger tires and higher speeds and says to change the master cylinder too (his Man-a-Fre dual unit \"has been great\")."
    ],
    "mistakes": [
     "Leaving the residual valves in an early master cylinder, which keeps the new calipers dragging and the rotors hot.",
@@ -320,6 +322,18 @@
     {
      "name": "Yotamasters: Trail-Gear FJ40 knuckle swap kit",
      "url": "https://yotamasters.com/shop/brakes/trail-gear-fj40-knuckle-swap-kit"
+    },
+    {
+     "name": "JoeTLC: front disc brake conversion kit (FDBKIT870975)",
+     "url": "https://www.joetlc.com/products/front-disc-brake-conversion-kit-for-toyota-land-cruiser-fj40-fj45-fj55-drums"
+    },
+    {
+     "name": "Trail-Gear: FJ40 knuckle swap kit",
+     "url": "https://trail-gear.com/fj40-knuckle-swap.html"
+    },
+    {
+     "name": "IH8MUD: thoughts on the Trail-Gear FJ40 knuckle swap kit (Jul 2026)",
+     "url": "https://forum.ih8mud.com/threads/advice-needed-thoughts-on-trail-gear-fj40-knuckle-swap-kit-for-disc-brake-swap.1383249/"
     }
    ],
    "seo_title": "FJ40 Disc Brake Conversion Kits Compared + DIY Install",

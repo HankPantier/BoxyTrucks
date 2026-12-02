@@ -1,6 +1,6 @@
 {
-  "_paused": "PAUSED Nov 30, 2026 (Hank approved, Google recovery): don't add new guides or maintenance pages. If a deep-dive run fires, follow the recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md (deepen guides that already get impressions only) and don't reschedule yourself.",
-  "note": "Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
+  "_paused": false,
+  "note": "RESUMED Dec 2, 2026 (Hank: \"i want the deep dive back in the daily schedule\"). Runs daily at 10:23 ET under the Google-recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md: deepen indexed and thin guides first (600+ words, 2+ named sources, then remove from noindex and add to the indexing queue), at most 2 new guides a day (noindexed until they meet the bar), no new maintenance pages. Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
   "queue": [
     {
       "gen": "nissan-patrol/y61",

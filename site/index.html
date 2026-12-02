@@ -70,6 +70,11 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
 </header>
 <main>
 
+
+<script>(function(){var v;try{v=localStorage.getItem('bt_home_ab')}catch(e){}if(v!=='a'&&v!=='b'){v=Math.random()<.5?'a':'b';try{localStorage.setItem('bt_home_ab',v)}catch(e){}}
+document.documentElement.setAttribute('data-hv',v);
+function ev(n){if(window.gtag)gtag('event',n,{home_variant:v});}
+ev('home_'+v);var sent=false;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||sent)return;var h=a.getAttribute('href');if(/^(https?:)?\/\//.test(h)&&h.indexOf('boxytrucks.com')<0)return;sent=true;ev('home_'+v+'_click');},true);})();</script>
 <section class="hero" style="min-height:600px">
   <img src="/img/home/lc80-georgia.jpg" alt="A Toyota Land Cruiser 80 Series with a roof rack on a grassy hillside under a stormy sky" fetchpriority="high" srcset="/img/_r/home/lc80-georgia-480.webp 480w, /img/_r/home/lc80-georgia-800.webp 800w, /img/_r/home/lc80-georgia-1280.webp 1280w, /img/home/lc80-georgia.jpg 1800w" sizes="100vw" decoding="async">
   <div class="wrap">
@@ -77,7 +82,7 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
     <div class="hero-panel" style="max-width:640px">
       <div class="eyebrow brass">Buyer’s guides to boxy 4x4s &amp; SUVs</div>
       <h1 style="font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-0.02em">For the love of right angles.</h1>
-      <p class="serif" style="margin:0;font-size:20px;line-height:31px;color:var(--on-dark)">The trucks that never chased the wind tunnel — their stories, their quirks, how to fix them, the builders who do them right, and the one you’ll own someday.</p>
+      <p class="serif hero-lede" style="margin:0;font-size:20px;line-height:31px;color:var(--on-dark)">The trucks that never chased the wind tunnel — their stories, their quirks, how to fix them, the builders who do them right, and the one you’ll own someday.</p>
       <form class="hero-years" action="/garage/" onsubmit="var v=this.f.value;if(v){location.href=v;return false}">
         <label for="hero-yr" class="eyebrow brass">Years to avoid, and the best years to buy</label>
         <div class="hero-years-row"><select id="hero-yr" name="f" onchange="if(this.value)location.href=this.value"><option value="">Pick a truck…</option><option value="models/4runner/best-years.html">4Runner</option><option value="models/chevrolet/best-years.html">K5 Blazer</option><option value="models/ramcharger/best-years.html">Ramcharger</option><option value="models/bronco/best-years.html">Bronco</option><option value="models/g-class/best-years.html">G-Wagon</option><option value="models/grenadier/best-years.html">Grenadier</option><option value="models/hummer/best-years.html">Hummer H1 &amp; H2</option><option value="models/scout/best-years.html">Scout</option><option value="models/trooper/best-years.html">Isuzu Trooper</option><option value="models/jeep/best-years.html">Jeep</option><option value="models/niva/best-years.html">Lada Niva</option><option value="models/land-cruiser/best-years.html">Land Cruiser</option><option value="models/land-rover/best-years.html">Land Rover</option><option value="models/lexus/best-years.html">Lexus LX &amp; GX</option><option value="models/unimog/best-years.html">Unimog</option><option value="models/delica/best-years.html">Delica</option><option value="models/pajero/best-years.html">Pajero / Montero</option><option value="models/nissan-patrol/best-years.html">Nissan Patrol</option><option value="models/pinzgauer/best-years.html">Pinzgauer</option><option value="models/range-rover/best-years.html">Range Rover</option><option value="models/suzuki/best-years.html">Samurai &amp; Jimny</option></select><button class="btn light" type="submit">Show me</button></div>
@@ -86,6 +91,19 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
     </div>
   </div>
   <div class="hero-tag">LAND CRUISER 80 SERIES · CAUCASUS, GEORGIA</div>
+</section>
+
+
+<section class="wrap section ht-section">
+  <div class="sec-head"><div style="display:flex;flex-direction:column;gap:8px"><span class="eyebrow">Start with your truck</span><h2>The years to buy, and the ones to skip</h2></div></div>
+  <div class="ht-grid">
+    <a class="ht-card" href="/models/g-class/best-years/" data-track="home-truck-card"><img src="/img/_r/rigs/red5-g/red5-g-snow-road-480.webp" alt="A red Mercedes G-Class on a snowy mountain road" width="480" height="320" loading="eager"><span class="ht-name">G-Wagon</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="/models/land-cruiser/best-years/" data-track="home-truck-card"><img src="/img/_r/land-cruiser/lc80-hillside-480.webp" alt="A Land Cruiser 80 Series on a hillside" width="480" height="320" loading="eager"><span class="ht-name">Land Cruiser</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="/models/bronco/best-years/" data-track="home-truck-card"><img src="/img/_r/bronco/eb-moon-rocks-nevada-480.webp" alt="An early Ford Bronco climbing rocks" width="480" height="320" loading="eager"><span class="ht-name">Bronco</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="/models/4runner/best-years/" data-track="home-truck-card"><img src="/img/_r/4runner/gen3-mount-charleston-480.webp" alt="A third-generation 4Runner on a mountain trail" width="480" height="320" loading="eager"><span class="ht-name">4Runner</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="/models/jeep/best-years/" data-track="home-truck-card"><img src="/img/_r/jeep/xj-shotgun-creek-climb-480.webp" alt="A Jeep Cherokee XJ climbing a creek trail" width="480" height="320" loading="eager"><span class="ht-name">Jeep</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="/models/hummer/best-years/" data-track="home-truck-card"><img src="/img/_r/hummer/h1-river-crossing-480.webp" alt="A Hummer H1 crossing a river" width="480" height="320" loading="eager"><span class="ht-name">Hummer H1</span><span class="ht-go">Years to avoid →</span></a>
+  </div>
 </section>
 
 <section class="wrap section" style="padding-top:32px;padding-bottom:56px">

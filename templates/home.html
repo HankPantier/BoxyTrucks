@@ -1,5 +1,13 @@
 {% extends "base.html" %}
 {% block content %}
+{# Home A/B test (Hank, Dec 2, 2026: "can we do some A/B testing of home page layouts?"). Each visitor gets layout A (the
+   original: full hero, no truck cards) or B (short hero on phones + six truck cards), kept in localStorage so returning visitors
+   see the same one. GA4 gets plain event names, no custom dimensions needed: home_a / home_b on view, home_a_click / home_b_click
+   on the first internal link click. Compare clicks / views per variant in Reports > Engagement > Events. #}
+<script>(function(){var v;try{v=localStorage.getItem('bt_home_ab')}catch(e){}if(v!=='a'&&v!=='b'){v=Math.random()<.5?'a':'b';try{localStorage.setItem('bt_home_ab',v)}catch(e){}}
+document.documentElement.setAttribute('data-hv',v);
+function ev(n){if(window.gtag)gtag('event',n,{home_variant:v});}
+ev('home_'+v);var sent=false;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||sent)return;var h=a.getAttribute('href');if(/^(https?:)?\/\//.test(h)&&h.indexOf('boxytrucks.com')<0)return;sent=true;ev('home_'+v+'_click');},true);})();</script>
 <section class="hero" style="min-height:600px">
   <img src="{{ root }}img/home/lc80-georgia.jpg" alt="A Toyota Land Cruiser 80 Series with a roof rack on a grassy hillside under a stormy sky" fetchpriority="high">
   <div class="wrap">
@@ -7,7 +15,7 @@
     <div class="hero-panel" style="max-width:640px">
       <div class="eyebrow brass">Buyer’s guides to boxy 4x4s &amp; SUVs</div>
       <h1 style="font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-0.02em">For the love of right angles.</h1>
-      <p class="serif" style="margin:0;font-size:20px;line-height:31px;color:var(--on-dark)">The trucks that never chased the wind tunnel — their stories, their quirks, how to fix them, the builders who do them right, and the one you’ll own someday.</p>
+      <p class="serif hero-lede" style="margin:0;font-size:20px;line-height:31px;color:var(--on-dark)">The trucks that never chased the wind tunnel — their stories, their quirks, how to fix them, the builders who do them right, and the one you’ll own someday.</p>
       <form class="hero-years" action="{{ root }}garage/index.html" onsubmit="var v=this.f.value;if(v){location.href=v;return false}">
         <label for="hero-yr" class="eyebrow brass">Years to avoid, and the best years to buy</label>
         <div class="hero-years-row"><select id="hero-yr" name="f" onchange="if(this.value)location.href=this.value"><option value="">Pick a truck…</option>{% for f in fam_list %}<option value="{{ root }}models/{{ f.slug }}/best-years.html">{{ fname(f.slug, True) or mlabel(f.maker, f.name) }}</option>{% endfor %}</select><button class="btn light" type="submit">Show me</button></div>
@@ -16,6 +24,20 @@
     </div>
   </div>
   <div class="hero-tag">LAND CRUISER 80 SERIES · CAUCASUS, GEORGIA</div>
+</section>
+
+{# Dec 2, 2026 audit: home engagement fell to 2 s (35 users, mostly first visits). Test: on phones, a shorter hero and six photo
+   cards for the most-searched trucks right under it, so the first screen offers trucks to tap, not a paragraph. #}
+<section class="wrap section ht-section">
+  <div class="sec-head"><div style="display:flex;flex-direction:column;gap:8px"><span class="eyebrow">Start with your truck</span><h2>The years to buy, and the ones to skip</h2></div></div>
+  <div class="ht-grid">
+    <a class="ht-card" href="{{ root }}models/g-class/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/rigs/red5-g/red5-g-snow-road-480.webp" alt="A red Mercedes G-Class on a snowy mountain road" width="480" height="320" loading="eager"><span class="ht-name">G-Wagon</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="{{ root }}models/land-cruiser/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/land-cruiser/lc80-hillside-480.webp" alt="A Land Cruiser 80 Series on a hillside" width="480" height="320" loading="eager"><span class="ht-name">Land Cruiser</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="{{ root }}models/bronco/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/bronco/eb-moon-rocks-nevada-480.webp" alt="An early Ford Bronco climbing rocks" width="480" height="320" loading="eager"><span class="ht-name">Bronco</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="{{ root }}models/4runner/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/4runner/gen3-mount-charleston-480.webp" alt="A third-generation 4Runner on a mountain trail" width="480" height="320" loading="eager"><span class="ht-name">4Runner</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="{{ root }}models/jeep/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/jeep/xj-shotgun-creek-climb-480.webp" alt="A Jeep Cherokee XJ climbing a creek trail" width="480" height="320" loading="eager"><span class="ht-name">Jeep</span><span class="ht-go">Years to avoid →</span></a>
+    <a class="ht-card" href="{{ root }}models/hummer/best-years.html" data-track="home-truck-card"><img src="{{ root }}img/_r/hummer/h1-river-crossing-480.webp" alt="A Hummer H1 crossing a river" width="480" height="320" loading="eager"><span class="ht-name">Hummer H1</span><span class="ht-go">Years to avoid →</span></a>
+  </div>
 </section>
 
 <section class="wrap section" style="padding-top:32px;padding-bottom:56px">

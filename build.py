@@ -1160,7 +1160,11 @@ def main():
         faq_ld = [{'@type': 'Question', 'name': f'What are the best {g["title"]} years to buy?', 'acceptedAnswer': {'@type': 'Answer', 'text': LINK_RE.sub(lambda m: m.group(3), g['answer'])}} for g in gens if g['answer']]
         if _avd_a: faq_ld.insert(0, {'@type': 'Question', 'name': f'What {_short} years should I avoid?', 'acceptedAnswer': {'@type': 'Answer', 'text': _avd_a}})
         if _rel_a: faq_ld.insert(0, {'@type': 'Question', 'name': f'What year {_short} is most reliable?', 'acceptedAnswer': {'@type': 'Answer', 'text': _rel_a}})
-        render('best_years.html', f'models/{slug}/best-years.html', '../../', fam=fam, gens=gens, lead=lead, compares=fam_compares, active='models', rel_buy=_rel_buy, rel_avoid=_rel_avoid, short=_short,
+        # Dec 2, 2026 (Hank: "i like the first hand notes"): show Hank's own-truck notes on the family best-years page too.
+        _own_owned = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500'}
+        _own_g = next((g for g in gens if f"{slug}/{g['slug']}" in _own_owned), None)
+        _own = {'g': {'slug': _own_g['slug']}, 'owned': _own_owned[f"{slug}/{_own_g['slug']}"], 'notes': (pages[slug].get(_own_g['slug']) or {}).get('owner_notes') or [], 'title': _own_g['title']} if _own_g else None
+        render('best_years.html', f'models/{slug}/best-years.html', '../../', fam=fam, gens=gens, lead=lead, compares=fam_compares, active='models', rel_buy=_rel_buy, rel_avoid=_rel_avoid, short=_short, own=_own,
                crumbs=[('Models', 'models/'), (label, f'models/{slug}/'), ('Best years', f'models/{slug}/best-years.html')],
                jsonld=([{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': faq_ld}] if faq_ld else []),
                title=({'g-class': 'G-Wagon Years to Avoid (2002–04) & Best Years (2005–08)'}.get(slug) or fit_title(f'{fname(slug, True)} Years to Avoid (and the Best Years to Buy)', f'{fname(slug, True)} Years to Avoid (and the Best to Buy)', f'{fname(slug, True)} Years to Avoid & Best Years')),
@@ -1709,8 +1713,11 @@ def main():
         for n in NOTES:
             if n.get('category') == 'rig' and n.get('image'):
                 out.append({'id': 'note-' + n['slug'], 'date': str(n.get('date', '')), 'kind': 'Reader rig', 'title': n.get('title', ''), 'href': f"field-notes/{n['slug']}/", 'src': 'site/' + n['image']})
+        # Same-day ties (2-3 posts a day): within a source, later list entries were posted later, so keep that order.
+        for _i, _it in enumerate(out):
+            _it['seq'] = _i - (100000 if _it['kind'] == 'Spec sheet' else 0)  # spec sheets are Pinterest-only; same-day Reels come first
         seen, feed = set(), []
-        for it in sorted(out, key=lambda i: i['date'], reverse=True):
+        for it in sorted(out, key=lambda i: (i['date'], i['seq']), reverse=True):
             if not it['href'] or it['id'] in seen or not (SITE / it['href'] / 'index.html').exists():
                 continue
             seen.add(it['id'])
