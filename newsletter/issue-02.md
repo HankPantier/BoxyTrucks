@@ -1,6 +1,6 @@
 # The Boxy Dispatch No. 02 (draft for Hank)
 
-Status: drafted Dec 2, 2026 from the Dec 2 picks. Waiting on Hank's approval. Not sent.
+Status: sent Dec 2, 2026 (10:38 ET) to all subscribers after Hank approved. Kit broadcast 27421728.
 
 **Subject:** Dispatch No. 02: four trucks to watch, a camp-kitchen G-Class, why 80s sell
 
