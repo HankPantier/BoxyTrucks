@@ -51,3 +51,6 @@
 - Requested (all showed "URL is not on Google"): 7 Jeep maintenance pages (JK Unlimited, JK, JL Unlimited, JL, TJ Unlimited, TJ, YJ), Land Cruiser 100, 250 and 300 Series maintenance, and the new Red5 reader-rig field note.
 - Land Cruiser 70 Series maintenance: request clicked, but the tab closed before the dialog could be read (logged as requested, likely).
 - No "Quota Exceeded" before the tab closed.
+
+## Dec 2, 2026
+- Quota Exceeded on the first request (80 Series maintenance page, still "Discovered - currently not indexed"). Yesterday's requests are still in the rolling 24-hour window. No other URLs requested; 152 todo remain.
