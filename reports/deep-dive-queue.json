@@ -58,7 +58,7 @@
       "added": 1,
       "deepened": 1,
       "maintenance": true,
-      "note": "No Toyota 1996\u20132002 schedule found online; owner/specialist intervals stated as such"
+      "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
     },
     {
       "gen": "lexus/gx460",
@@ -721,7 +721,7 @@
       "added": 0,
       "deepened": 1,
       "maintenance": true,
-      "note": "ZF pan guide sourced; maintenance from Land Rover 2006\u201309 schedule"
+      "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
     },
     {
       "gen": "land-rover/lr4",
@@ -789,24 +789,36 @@
     },
     {
       "gen": "pajero/pajero-gen3",
-      "status": "todo",
-      "deepened": 1
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "note": "Recovery run: deepened HBB/accumulator guide (US recall 01V254001, NHTSA RQ06-007, AU REC-003136, Expedition Portal) to 600+ words and indexed it; no new guides; no new maintenance page (recovery rules)"
     },
     {
       "gen": "pinzgauer/pinzgauer-710-712",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "deepened": 1,
+      "note": "Recovery run: deepened split axle boot guide (4 Real4x4 threads, Expedition Imports) and indexed it; no new guides"
     },
     {
       "gen": "pinzgauer/pinzgauer-716-718",
-      "status": "todo",
+      "status": "done",
       "maintenance": true,
-      "note": "; maintenance from UK MoD Vector schedule (FOI)",
-      "deepened": 1
+      "note": "Recovery run: deepened D24T timing belt guide (Volvo Owners Club FAQ, Real4x4) and indexed it; replaced the [TO RESEARCH] time; no new guides",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0
     },
     {
       "gen": "ramcharger/ramcharger-1st",
-      "status": "todo",
-      "deepened": 1
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "note": "Recovery run: deepened NP203 service/reseal guide (Torque King, 2 GMSquareBody threads) and indexed it; no new guides"
     },
     {
       "gen": "ramcharger/ramcharger-2nd",

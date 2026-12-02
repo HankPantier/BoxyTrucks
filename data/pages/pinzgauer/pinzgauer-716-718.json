@@ -150,11 +150,11 @@
   {
    "title": "Timing belt and water pump (D24T)",
    "diff": "3 / 5",
-   "time": "[TO RESEARCH]",
+   "time": "Not given by our sources",
    "cost": "Parts plus labor",
-   "symptoms": "Usually none until it fails. The D24T's camshaft is belt-driven, so a truck without belt receipts should be treated as due. Refurbished trucks sold recently list a new cam belt and water pump among the first jobs.",
-   "fix": "Take off the engine cover to reach the front of the engine. Replace the timing belt with its tensioner and pulley, then the water pump and seal while the front of the engine is open. Follow the VW/Volvo D24 procedure and the belt interval in your manual. Owners source most engine service parts as Volvo 740 turbo-diesel or VW LT items.",
-   "tools": "Engine locking tools for the D24 · coolant · basic metric hand tools",
+   "symptoms": "Usually none until it fails. The D24T's camshaft is belt-driven, so a truck without belt receipts should be treated as due. Refurbished trucks sold recently list a new cam belt and water pump among the first jobs. This is the VW-designed 2.4 diesel also used in Volvo 240 and 740 diesels, and Volvo owners describe two belts: the front camshaft belt and a rear belt that drives the injection pump. A howling belt can mean it's overtightened.",
+   "fix": "Take off the engine cover to reach the front of the engine. Owners source most engine service parts as Volvo 740 turbo-diesel or VW LT items, and the Volvo Owners Club's diesel FAQ covers the same engine in detail. Its contributors disagree on the interval: one quotes VW's 80,000 km (about 50,000 miles), another says 80,000 miles, and Ross Winberg changes it at least every 60,000 miles. Use the shortest one if there's no record, and check your own manual. Change the tensioner and idler with the belt. Mark Stites points out that the water pump is the tensioner on the front belt (you move the pump to set tension), so replace the pump, belt and idler together, with a new pump O-ring, and change the rear injection-pump belt at the same time. The crank pulley bolt is the hard part: Winberg found his torqued to over 250 ft-lb with thread locker and needed a chain wrench and a long breaker bar. He also removed the power-steering pump for access and used a mirror to see the TDC mark. To lock the cam, he took off the rear cam sprocket, pinned the injection pump at TDC and removed the last two valve-cover studs, because the manual doesn't show how to fit the locking tool. Then retime the injection pump. Robert Ludwick warns to count on retiming the whole engine after any belt work and says it needs special tools and the factory manual; Peter KL Milne recommends a Sykes-Pickavant timing set.",
+   "tools": "Crank and cam locking tools for the D24 · injection-pump timing pin and dial gauge (Sykes-Pickavant set) · chain wrench and long breaker bar · belt tension gauge · mirror · coolant · basic metric hand tools",
    "parts": [
     {
      "name": "Timing belt, Volvo 740 2.4 TD (D24T)",
@@ -170,6 +170,30 @@
      "name": "Water pump, Volvo 740 2.4 TD",
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/volvo,1985,740,2.4l+l6+diesel+turbocharged,1446426,cooling+system,water+pump,2208"
+    }
+   ],
+   "know": [
+    "It's an interference engine. On the Volvo Owners Club FAQ, Andreas Buchmueller says a snapped belt lets the pistons hit the valves, and Milne says it will almost certainly need at least a new cylinder head.",
+    "A broken rear (injection-pump) belt won't wreck the engine, Stites says, but it will leave you stranded.",
+    "On the Real4x4 Pinzgauer forum, Peter calls the D24T \"quite a solid motor\" but warns never to overheat it, so treat the water pump and coolant as part of this job, not an extra.",
+    "The VW belt-tension gauge costs over $100, Winberg says; without it, err on the side of slightly loose rather than tight.",
+    "A new belt won't cure a tired engine. On the Real4x4 forum, Phil fitted one and his 718 still blew black smoke and used oil; a compression test showed 250–320 psi against his 28 bar (about 406 psi) limit, so it needed a rebuild. Test compression before you spend on the front of the engine."
+   ],
+   "mistakes": [
+    "Changing the front belt and leaving an old rear pump belt on.",
+    "Reusing the old water pump, which is also the front belt's tensioner.",
+    "Skipping the injection-pump timing afterwards. Ludwick says swapped water pumps often leave the engine refusing to start until it's retimed.",
+    "Fighting the crank bolt with a short wrench and rounding it, instead of locking the crank and using a long breaker bar."
+   ],
+   "cost_note": "Our sources don't give a shop price. Parts are Volvo 740 2.4 TD items (links below); the VW tension gauge alone is over $100, per Winberg.",
+   "refs": [
+    {
+     "name": "Volvo Owners Club: Diesel engine FAQ (D24/D24T timing belts)",
+     "url": "https://volvoclub.org.uk/faq/EngineDiesel.html"
+    },
+    {
+     "name": "Real4x4 Pinzgauer forum: Engine rebuild (716/718 D24T)",
+     "url": "https://www.real4x4forums.com/PinzgauerBBS/viewtopic.php?p=70649"
     }
    ]
   },

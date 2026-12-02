@@ -193,8 +193,8 @@
    "diff": "3 / 5",
    "time": "≈ 1 hour for a fluid change; a reseal takes much longer",
    "cost": "Torque King's NP203 gasket and seal kit is $59.98",
-   "symptoms": "Oil dripping from the case or the output seals, a low fluid level, or a chain that has worn noisy. One forum veteran says the 203 is 'perfectly adequate and strong if the chain and sprockets are not worn out'.",
-   "fix": "Torque King's Dodge transfer case chart, compiled from factory shop manuals, calls for SAE 10W-30 engine oil in the 1974–79 Ramcharger's NP203, with a capacity of 9 pints. Drain it, check the magnet and fluid for metal, and refill to the fill plug. If it's weeping, reseal the case with a gasket and seal kit, following the factory shop manual. A bearing kit is available if the case comes apart. If it seeps after a switch to synthetic oil, Torque King points out that old seals may not like the additives, so reseal it first.",
+   "symptoms": "Oil dripping from the case or the output seals, a low fluid level, or a chain that has worn noisy. One forum veteran says the 203 is 'perfectly adequate and strong if the chain and sprockets are not worn out'. On GMSquareBody, where owners run the same NP203 behind Chevy V8s, the usual drips are the output-shaft seals and the speedometer cable fitting.",
+   "fix": "Torque King's Dodge transfer case chart, compiled from factory shop manuals, calls for SAE 10W-30 engine oil in the 1974–79 Ramcharger's NP203, with a capacity of 9 pints. Drain it, check the magnet and fluid for metal, and refill to the fill plug. If it seeps after a switch to synthetic oil, Torque King points out that old seals may not like the additives, so reseal it first. Find the leak before you buy parts. Clean the case and drive it: on GMSquareBody, Chris64's 203 leaked from the output shaft area and from the speedometer cable. edgephoto says the speedo adapter has its own small seal that's an easy swap, and that a leaking output seal is most likely riding in a groove worn into the yoke or flange. A new seal on a grooved yoke won't last, so either replace the yoke or use a kit with a repair sleeve for the output, which he says is simple to fit and works well. bucket's test for the seal is that it \"should slip on and fit just slightly snug\" on the yoke or flange. One owner's rear seal went back to leaking within 200 miles, then 30 miles, after he fitted a flanged driveshaft, so check that the seal matches the flange you're running and that the case vent line is clear. If it's weeping from the case joints rather than the seals, take it apart and reseal it with a gasket and seal kit, following the factory shop manual. ali_c20 says the NP203 is easy to work on and needs no special tools, and edgephoto suggests practising on a cheap spare case first if you can find one. A bearing kit is available if the case is already open.",
    "tools": "Drain pan · socket set · fluid pump · seal puller and drivers · factory shop manual",
    "parts": [
     {
@@ -211,6 +211,33 @@
      "name": "Small parts kit for 1973–79 NP203 full-time cases (QU50294)",
      "supplier": "Torque King 4x4",
      "url": "https://torqueking.com/products/50294-qu50294-small-parts-kit-for-1973-1979-np203-full-time-transfer-cases"
+    }
+   ],
+   "know": [
+    "Used NP203s are cheap. On GMSquareBody, Old Guy Bill says they're usually advertised for $100–400, and Chris64 found one for about $100, so a worn or cracked case can be swapped rather than rebuilt.",
+    "If you buy a used case, match it first: 75gmck25 warns the spline count and left- or right-hand drop vary between units, and Old Guy Bill says you need the same spline count to keep your transmission and adapter.",
+    "While the case is open, look hard at the chain and sprockets: the forum veteran quoted above rates the 203 as strong only if they aren't worn out, and a stretched chain is what makes these cases noisy.",
+    "Running a part-time conversion changes how the case is lubricated. AuroraGirl's advice is to set the kit up properly so the chain still gets oil; our part-time conversion guide covers the kit."
+   ],
+   "mistakes": [
+    "Fitting a new output seal on a grooved yoke without a repair sleeve.",
+    "Chasing the output seal when the drip is actually the speedometer fitting.",
+    "Changing to synthetic without resealing old seals, which Torque King says may weep afterwards.",
+    "Buying a used case with the wrong spline count or drop for your truck."
+   ],
+   "cost_note": "Torque King's NP203 gasket and seal kit is $59.98; used cases run about $100–400 on the forums. Our sources don't give a shop price for a reseal.",
+   "refs": [
+    {
+     "name": "Torque King 4x4: NP203 gasket and seal kit (QU50371)",
+     "url": "https://torqueking.com/products/50371-qu50371-np203-gasket-and-seal-kit"
+    },
+    {
+     "name": "GMSquareBody: NP203 leaking. Replace or fix?",
+     "url": "https://www.gmsquarebody.com/threads/np203-leaking-replace-or-fix.46780/post-994018"
+    },
+    {
+     "name": "GMSquareBody: NP203 rear output seal leak",
+     "url": "https://www.gmsquarebody.com/goto/post?id=295897"
     }
    ]
   },
