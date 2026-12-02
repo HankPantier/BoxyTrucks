@@ -5630,9 +5630,12 @@
   "url_label": "boxytrucks.com/models/delica/delica-l300/tires",
   "image": "social/pins/img/pin-tires-delica-delica-l300-v2.jpg",
   "pin_link": "https://boxytrucks.com/models/delica/delica-l300/tires/?utm_source=pinterest&utm_medium=social&utm_campaign=pin-v2-tires",
-  "status": "queued",
+  "status": "posted",
   "v2_of": "pin-tires-delica-delica-l300",
-  "note": "v2 of a top pin (Pinterest analytics Nov 1-Dec 1): new photo and title, Hank Dec 1"
+  "note": "v2 of a top pin (Pinterest analytics Nov 1-Dec 1): new photo and title, Hank Dec 1",
+  "posted": "2026-12-02",
+  "pin_id": "1128292512947648865",
+  "pin_url": "https://www.pinterest.com/pin/1128292512947648865/"
  },
  {
   "kind": "problems",
@@ -5712,9 +5715,12 @@
   "url_label": "boxytrucks.com/models/land-rover/lr3/years",
   "image": "social/pins/img/pin-years-land-rover-lr3-v2.jpg",
   "pin_link": "https://boxytrucks.com/models/land-rover/lr3/years/?utm_source=pinterest&utm_medium=social&utm_campaign=pin-v2-years",
-  "status": "queued",
+  "status": "posted",
   "v2_of": "pin-years-land-rover-lr3",
-  "note": "v2 of a top pin (Pinterest analytics Nov 1-Dec 1): new photo and title, Hank Dec 1"
+  "note": "v2 of a top pin (Pinterest analytics Nov 1-Dec 1): new photo and title, Hank Dec 1",
+  "posted": "2026-12-02",
+  "pin_id": "1128292512947648909",
+  "pin_url": "https://www.pinterest.com/pin/1128292512947648909/"
  },
  {
   "kind": "tires",
@@ -5836,5 +5842,20 @@
   "note": "Which would you buy? series (Hank Dec 1); stack #7 in STACKS_PROCEDURE",
   "posted": "2026-12-01",
   "url": "https://www.pinterest.com/pin/1128292512947593203/"
+ },
+ {
+  "id": "pin-stack-early-bronco-vs-fj40",
+  "kind": "stack",
+  "fam": "bronco",
+  "status": "posted",
+  "image": "social/posts/stack-early-bronco-vs-fj40.jpg",
+  "spec": "social/stacks/early-bronco-vs-fj40.json",
+  "pin_title": "Early Ford Bronco or Land Cruiser FJ40? Which would you buy",
+  "pin_description": "Spec stack: the early Ford Bronco (1966–77) against the Land Cruiser FJ40. Engines, gearboxes, axles, brakes, biggest tire with no lift and driver prices. Pick the Bronco if you want V8 power, a coil-sprung front axle, an automatic or power steering from 1973 and you're ready for Bronco prices; the FJ40 if you want a bulletproof straight-six, leaf springs and Birfield knuckles, and a good driver for not much more than half the price of a good Bronco.",
+  "pin_link": "https://boxytrucks.com/compare/early-bronco-vs-fj40/?utm_source=pinterest&utm_medium=social&utm_campaign=pin-stack",
+  "link": "compare/early-bronco-vs-fj40/",
+  "posted": "2026-12-02",
+  "pin_id": "1128292512947648833",
+  "pin_url": "https://www.pinterest.com/pin/1128292512947648833/"
  }
 ]

@@ -1,0 +1,77 @@
+{
+ "slug": "early-bronco-vs-fj40",
+ "eyebrow": "Spec stack · Classic short wheelbase",
+ "title": "Early Bronco or FJ40?",
+ "url": "boxytrucks.com/compare",
+ "sources": [
+  "data/compare/early-bronco-vs-fj40.json"
+ ],
+ "trucks": [
+  {
+   "name": "Early Bronco",
+   "years": "1966–77",
+   "photo": "site/img/bronco/eb-moon-rocks-nevada.jpg",
+   "pos": "50% 60%",
+   "credit": "BLM Nevada · CC BY 2.0",
+   "specs": [
+    [
+     "engine",
+     "170/200 I6 or 289/302 V8"
+    ],
+    [
+     "gears",
+     "3-spd manual; C4 auto from '73"
+    ],
+    [
+     "axle",
+     "Dana 30/44 on coils; 9-inch rear on leaves"
+    ],
+    [
+     "brakes",
+     "Drums; power front discs '76–77"
+    ],
+    [
+     "tire",
+     "30x9.50R15, no lift"
+    ],
+    [
+     "price",
+     "$41.5k–70k driver"
+    ]
+   ]
+  },
+  {
+   "name": "Land Cruiser FJ40",
+   "years": "1960–83",
+   "photo": "site/img/land-cruiser/fj40-bromo-green.jpg",
+   "pos": "70% 60%",
+   "credit": "Yazidh Syarifuddin",
+   "specs": [
+    [
+     "engine",
+     "3.9 F I6; 4.2 2F I6, 135 hp"
+    ],
+    [
+     "gears",
+     "3-spd; 4-spd from '75 (US)"
+    ],
+    [
+     "axle",
+     "Solid axles on leaves, Birfield knuckles"
+    ],
+    [
+     "brakes",
+     "Drums; front discs from '76 (US)"
+    ],
+    [
+     "tire",
+     "31x10.50R15, no lift"
+    ],
+    [
+     "price",
+     "$22k–42k driver"
+    ]
+   ]
+  }
+ ]
+}
