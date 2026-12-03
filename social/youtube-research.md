@@ -64,3 +64,7 @@ Weekly, per social/METRICS_PROCEDURE.md "YouTube Research". Newest at the bottom
 **Last week's experiments (A titles, B "which would you buy", C price hook):** none of them ran this week. They were set to start Dec 1, and no Short was numbered as an experiment, so there's no result yet. The closest examples were above average: news/price titles 253–268 vs 222.
 
 **YouTube change for next week:** Run Experiment A for real. Retitle the next 4 tire Shorts as a warning or a "why" question built on the chart's own fact, e.g. "Why 33s rub on a stock G 63" or "The tire size that ruins a stock Jimny". Keep "#NN" in the description only. Also make 2 more "years to avoid" Shorts, the best format at 364 average. Measure: 7-day views on the 4 retitled tire Shorts vs 279 (tire average) and vs 207 (this week's tires). Tag them EXP-A1…A4 in shorts.json so next Monday can score them.
+
+## Dec 3, 2026: Creator Insider update (Hank shared it)
+"New! Custom Shorts thumbnails, Ask Studio multitasking, multi-track editing in YouTube Create" (Creator Insider, Nov 27, 2026, about 1 minute). The only Shorts-relevant item: custom thumbnails for Shorts, uploaded at upload time or later; or pick a suggested frame. Keep important parts inside the centre 2:3 of the 9:16 image because grids and shelves crop it. No A/B testing for Shorts thumbnails yet. The rest (Ask Studio multitasking, YouTube Create multi-track editing) doesn't change our workflow. Turned into **Experiment D** in social/STRATEGY.md.
+

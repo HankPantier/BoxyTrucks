@@ -14,6 +14,13 @@
 Adopted Nov 1, 2026 at Hank's request: keep the single-image posts, but stop making them the only format. The goal is followers who come to the site, so every post earns a save, a share or a click.
 
 
+## Dec 3, 2026: YouTube Experiment D, custom Shorts thumbnails (Hank: "adjust our strategy if you feel something in the video is worth experimenting with")
+Source: Creator Insider, Nov 27, 2026 ("New! Custom Shorts thumbnails…", youtube.com/watch?v=D-FBTLrVsTM). Shorts can now have a custom thumbnail (Studio app, and the desktop Studio edit page has the same "Upload file" option). Thumbnails are 9:16, but grids and shelves crop them, so everything important stays inside the centre 2:3 area (y 150–1770 on 1080x1920). No A/B testing for Shorts thumbnails yet, so we alternate.
+- **Why it might matter for us:** the Shorts feed autoplays and ignores thumbnails, but our channel page, search results and the Shorts shelf show them. Our Shorts currently get YouTube's auto-picked frame, which is often a half-faded transition.
+- **How:** `python3 scripts/make_short_thumb.py <site photo> "<kicker>" "<yt_title or hook>" social/thumbs/<id>.jpg [focus_x]`, then Studio → the video's edit page → Thumbnail → Upload file (stage through social-upload like videos) → Save. Check the image for plates first.
+- **Arms:** the next 6 tire Shorts alternate, tagged `yt_thumb` custom/auto plus `EXP-D` in social/shorts.json: Jimny JB74 (custom), FJ Cruiser (auto), Bronco 6G (custom), LR4 (auto), Patrol Y62 (custom), Prado 150 (auto). Every "years to avoid" and "What I'd buy" Short gets a custom one (first: What I'd buy #1 G-Wagon, Dec 3).
+- **Measure at 7 days per Short:** total views, and the share of views from outside the Shorts feed (Studio → Analytics → the video → Reach → Traffic source: YouTube search, Channel pages, Browse features). Custom-thumbnail tire Shorts vs the auto ones, and both vs the 279 tire-Short average. Score on Dec 14 in the weekly scoreboard. If custom wins on non-feed views or total views, make it standard for every Short.
+
 ## Week of Dec 1, 2026: changes that must ship this week (Hank, Nov 30: "make sure that we do the social media changes this week")
 From the Nov 30 scoreboard. The weekly planning run (Dec 1) applies these first, and the Dec 7 scoreboard checks each one:
 1. **Years-to-avoid Shorts: 3 this week** (Tue, Thu, Sat), the best format: 364 average YouTube views over 11 Shorts vs 279 for tire Shorts and 185 for checks. Already rendered: #11 FJ Cruiser, #12 4th Gen 4Runner, #13 Land Cruiser 100 Series (social/shorts-years.json, status queued). The queue now has 7 more (W463, L322, L405, 200 Series, 1st Gen 4Runner, Europa G; the GX 460 is held for photos). Post each to YouTube, Instagram Reel, Pinterest and TikTok.
