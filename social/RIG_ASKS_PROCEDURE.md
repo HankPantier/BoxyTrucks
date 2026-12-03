@@ -10,6 +10,7 @@ Claude posts it from @boxytrucks.
    #internationalscout, #4runner, #lx470, #jeepcj, #nissanpatrol, #ineosgrenadier, #rangeroverclassic), rotating families.
    - Owners, not dealers or shops. Good photos of a clean or well-built truck. A post in the last ~6 weeks. Roughly 500–20K followers.
    - Never anyone already in the outreach tracker (doc ids `ig-<handle>`), never wrecks or crash content.
+   - **Check the tracker for every candidate before drafting** (ArtifactData get `shops/ig-<handle>`; not found = OK). The drafts files in social/rig-asks/ only go back to Nov 11, so they are not enough on their own. Dec 3: @mortysgarage got a second ask on the same post because only the drafts files were checked.
 3. Look at the post and caption, then draft a short comment that names something specific about their truck, then:
    "We feature readers' rigs on boxytrucks.com and would love to show yours, credited to you. If you're up for it: boxytrucks.com/submit".
    No invented facts; only what their profile or caption shows.
