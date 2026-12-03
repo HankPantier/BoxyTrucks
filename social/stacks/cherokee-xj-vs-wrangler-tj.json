@@ -1,0 +1,13 @@
+{
+ "slug": "cherokee-xj-vs-wrangler-tj",
+ "eyebrow": "Spec stack · 4.0 Jeeps",
+ "title": "Cherokee XJ or Wrangler TJ?",
+ "url": "boxytrucks.com/compare",
+ "sources": ["data/compare/cherokee-xj-vs-wrangler-tj.json"],
+ "trucks": [
+  {"name": "Cherokee XJ", "years": "1984–2001", "photo": "site/img/jeep/xj-shotgun-creek-climb.jpg", "pos": "50% 60%", "credit": "BLM Oregon & Washington · Public domain",
+   "specs": [["build", "Unibody 'Uniframe'"], ["engine", "4.0 I6, 190 hp / 225 lb-ft (HO)"], ["springs", "Coils front · leafs rear"], ["lockers", "None (Trac-Lok on some)"], ["tow", "5,000 lb (2001 4.0)"], ["price", "$8k–16k driver"]]},
+  {"name": "Wrangler TJ", "years": "1997–2006", "photo": "site/img/jeep/tj-rubicon-rock-crawl.jpg", "pos": "50% 60%", "credit": "Mtxchevy at English Wikipedia · Public domain",
+   "specs": [["build", "Ladder frame"], ["engine", "4.0 I6, 190 hp / 235 lb-ft (2000–06)"], ["springs", "Coils at both ends"], ["lockers", "F+R air lockers ('03–06 Rubicon)"], ["tow", "2,000 lb (4.0)"], ["price", "$10k–20k driver"]]}
+ ]
+}

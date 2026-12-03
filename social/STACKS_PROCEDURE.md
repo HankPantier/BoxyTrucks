@@ -39,6 +39,6 @@ Hank wants the comparison stacks as a running Pinterest series. The daily Pinter
 | 5 | gx470-vs-100-series + LX470 | GX 470, 100 Series, LX 470 | compare pages | blocked Dec 1: every GX 470 photo is parked on a street or driveway; needs an off-road GX 470 photo |
 | 6 | early-bronco-vs-fj40 + CJ-5 + Scout 800 | Early Bronco, FJ40, CJ-5, Scout | compare + gen data | posted Dec 2 to Pinterest https://www.pinterest.com/pin/1128292512947648833/ as a 2-truck stack (spec `early-bronco-vs-fj40.json`; CJ-5/Scout skipped: no compare table) · YouTube Community still to do on Tuesday |
 | 7 | samurai-vs-jimny | Samurai, Jimny | compare page | posted Dec 1 to Pinterest https://www.pinterest.com/pin/1128292512947593203/ (daily pins run) |
-| 8 | cherokee-xj-vs-wrangler-tj + ZJ | XJ, TJ, ZJ | compare pages | todo |
+| 8 | cherokee-xj-vs-wrangler-tj + ZJ | XJ, TJ, ZJ | compare pages | posted Dec 3 to Pinterest https://www.pinterest.com/pin/1128292512947742744/ as a 2-truck stack (spec `cherokee-xj-vs-wrangler-tj.json`; ZJ left out to keep one compare table) · YouTube Community on Tuesday |
 | 9 | fj-cruiser-vs-4runner-5th-gen + GX460 | FJ Cruiser, 4Runner, GX 460 | compare pages | todo |
 | 10 | grenadier-vs-70-series | Grenadier, 70 Series | compare page | todo |
