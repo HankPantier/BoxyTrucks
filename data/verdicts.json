@@ -1,10 +1,35 @@
 {
  "_note": "Hank's first-hand 'What I'd buy' verdicts (approved Dec 2, 2026). Keyed by render output path. Each one stays consistent with the sourced picks on its page.",
- "models/g-class/best-years.html": {"label": "What I'd buy", "text": "A 2005–08 G500. That's the window I bought in (mine's a 2007), and it's the sweet spot owners and specialists point to. Budget for the oil filter housing gasket, and make sure the lockers engage on the test drive."},
- "best/boxy-suvs.html": {"label": "What I'd buy", "text": "For most people, a clean 100 Series Land Cruiser: a V8 Land Cruiser that's still affordable, with well-documented problems. New, I'd look at the Grenadier or a current G."},
- "models/nissan-patrol/best-years.html": {"label": "What I'd buy", "text": "A 2015–17 or 2019 Y62 (the Armada in the US), and I'd skip 2010–12. If I wanted the solid-axle truck, a 2003 Y61. I'd pass on a 2000."},
- "models/jeep/yj/specs.html": {"label": "What I'd buy", "text": "A 1991–95 YJ with the 4.0. It has fuel injection and more power than the earlier carbureted 4.2."},
- "models/jeep/tj-unlimited.html": {"label": "What I'd buy", "text": "A 2005–06 Rubicon Unlimited if the money's there: Dana 44s with lockers at both ends and a 4:1 low range. Otherwise any LJ with an unrusted frame. Check the frame before anything else."},
- "repairs/lexus/gx550/12v-battery-test-jump-start-or-replace.html": {"label": "What I'd do", "text": "Test before you buy. If it's failing, get an LN4 that meets the manual's 80 Ah / 689 CCA minimums, not just whatever fits, and keep a spare CR2032 for the key."},
- "models/suzuki/jimny-jb74/tires.html": {"label": "What I'd run", "text": "215/75R15 on the stock rims. If you want 235/75s, do the 2-inch lift first and plan on regearing."}
+ "models/g-class/best-years.html": {
+  "label": "What I'd buy",
+  "text": "A 2005–08 G500. That's the window I bought in (mine's a 2007), and it's the sweet spot owners and specialists point to. What sold me: underneath, it's very close to an 80 Series Land Cruiser, with a solid front axle and three locking differentials, but you can get a G500 ten years newer than the newest 80 Series. Budget for the oil filter housing gasket, and make sure the lockers engage on the test drive."
+ },
+ "best/boxy-suvs.html": {
+  "label": "What I'd buy",
+  "text": "For most people, a clean 100 Series Land Cruiser: a V8 Land Cruiser that's still affordable, with well-documented problems. New, I'd look at the Grenadier or a current G."
+ },
+ "models/nissan-patrol/best-years.html": {
+  "label": "What I'd buy",
+  "text": "A 2015–17 or 2019 Y62 (the Armada in the US), and I'd skip 2010–12. If I wanted the solid-axle truck, a 2003 Y61. I'd pass on a 2000."
+ },
+ "models/jeep/yj/specs.html": {
+  "label": "What I'd buy",
+  "text": "A 1991–95 YJ with the 4.0. It has fuel injection and more power than the earlier carbureted 4.2."
+ },
+ "models/jeep/tj-unlimited.html": {
+  "label": "What I'd buy",
+  "text": "A 2005–06 Rubicon Unlimited if the money's there: Dana 44s with lockers at both ends and a 4:1 low range. Otherwise any LJ with an unrusted frame. Check the frame before anything else."
+ },
+ "repairs/lexus/gx550/12v-battery-test-jump-start-or-replace.html": {
+  "label": "What I'd do",
+  "text": "Test before you buy. If it's failing, get an LN4 that meets the manual's 80 Ah / 689 CCA minimums, not just whatever fits, and keep a spare CR2032 for the key."
+ },
+ "models/suzuki/jimny-jb74/tires.html": {
+  "label": "What I'd run",
+  "text": "215/75R15 on the stock rims. If you want 235/75s, do the 2-inch lift first and plan on regearing."
+ },
+ "models/land-cruiser/best-years.html": {
+  "label": "What I'd buy",
+  "text": "If I were buying a Land Cruiser today, it would 100% be the 100 Series."
+ }
 }
