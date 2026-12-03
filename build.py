@@ -65,6 +65,8 @@ def syears(y):
 
 
 DESC_OVERRIDE = {
+    'models/suzuki/jimny-jb74/tires.html': 'Biggest tire (tyre) size on a Suzuki Jimny JB74 (2018–present): stock 215/75R15, what fits with a lift, bolt pattern, offset and the lift kits that work.',
+    'repairs/lexus/gx550/12v-battery-test-jump-start-or-replace.html': 'Where the Lexus GX 550 12V battery is (under the engine compartment cover), how to jump-start it, and the LN4, 80 Ah, 689 CCA battery to replace it with.',
     'models/lexus/lx470/years.html': 'Best Lexus LX 470 years: 2003–05 (five-speed automatic, new dash). Cheaper runner-up: 2000–02. 2006–07 add VVT-i but a costly air-injection system.',
     'models/unimog/unimog-u1300l/specs.html': 'Unimog U1300L (435) fluids: gearbox 75W-85 GL-4 to MB 235.4 (ex-Bundeswehr: 10W engine oil, MB 231.3); diffs GL-5 75W-90, about 2.5 L each.',
 }
@@ -1032,8 +1034,11 @@ def main():
                         _its = [i for i in _svc if re.search(_rx, i.get('item', ''), re.I) and i.get('spec') and not any(i['item'] == q.get('item') for q in _qa)]
                         for _it in (_its[:2] if _lab == 'Differentials' else _its[:1]):
                             _qa.append({'label': (_it['item'].split(' (')[0].replace(' & ', ' and ') if _lab == 'Differentials' else _lab), 'item': _it['item'], 'spec': LINK_RE.sub(lambda m: m.group(3), _it['spec'])})
+                    _eng = next((e for e in page.get('engineering', []) if e.get('k', '').upper() in ('ENGINES', 'ENGINE') and e.get('v')), None)
+                    if _eng and _qa:  # GSC Dec 3: "jeep yj engine options" lands on specs pages
+                        _qa.insert(0, {'label': 'Engine options', 'item': 'engines', 'spec': LINK_RE.sub(lambda m: m.group(3), _eng['v'])})
                     _sn2 = sname(slug, g) or _m
-                    _qa_ld = [{'@type': 'Question', 'name': (f'How much oil does a {_sn2} take?' if q['label'] == 'Engine oil' else f'What fluid does the {_sn2} {q["label"].lower()} take?'), 'acceptedAnswer': {'@type': 'Answer', 'text': q['spec']}} for q in _qa]
+                    _qa_ld = [{'@type': 'Question', 'name': (f'What engines did the {_sn2} come with?' if q['label'] == 'Engine options' else f'How much oil does a {_sn2} take?' if q['label'] == 'Engine oil' else f'What fluid does the {_sn2} {q["label"].lower()} take?'), 'acceptedAnswer': {'@type': 'Answer', 'text': q['spec']}} for q in _qa]
                     render('specs.html', f'models/{slug}/{g["slug"]}/specs.html', '../../../', fam=fam, g=g, p=page, x=x, model=_m, quick_ans=_qa, og_image=(f'img/{slug}/{page["hero_photo"]}' if page.get('hero_photo') else None),
                            gen_href=f'../../../models/{slug}/{g["slug"]}.html', active='models', og_type='article',
                            crumbs=[('Models', 'models/'), (f'{mlabel(fam["maker"], fam["name"])}', f'models/{slug}/'), (page['title'], f'models/{slug}/{g["slug"]}/'), ('Specs & fluids', f'models/{slug}/{g["slug"]}/specs/')],
