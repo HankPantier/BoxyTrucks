@@ -1,6 +1,8 @@
 # Featured Build pitches: drafts for Hank's approval (Nov 25, 2026)
 
-**Status: DRAFTS. Nothing has been sent.** Hank approves each one, then it goes from boxytrucks@gmail.com, or as an Instagram DM from @boxytrucks where noted.
+**Status (Dec 3, 2026): Hank approved all 8.** Sent as Instagram DMs from @boxytrucks: #1 RiverHouse, #2 Velocity, #3 ECD, #4 Arkonik, #5 ICON, #6 Duncan Imports (@duncanimportsandclassics); the five without a confirmed public email went by DM at Hank's choice. #7 Cruiser Corps and #8 Slee are Gmail reply drafts in their Nov 22 threads for Hank to send. All logged in the outreach tracker; follow-ups due Dec 10. Figures re-checked against data/market/2026-11.json before sending.
+
+~~Status: DRAFTS. Nothing has been sent.~~ Hank approves each one, then it goes from boxytrucks@gmail.com, or as an Instagram DM from @boxytrucks where noted.
 
 - **Offer (Hank, Nov 25):** Featured Build, $250 per feature. Founding rate is $187.50 for the first three partners. It includes:
   - a Reel on Instagram (with the partner as a Collab), YouTube Shorts, TikTok and Pinterest
