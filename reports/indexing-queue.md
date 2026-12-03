@@ -54,3 +54,6 @@
 
 ## Dec 2, 2026
 - Quota Exceeded on the first request (80 Series maintenance page, still "Discovered - currently not indexed"). Yesterday's requests are still in the rolling 24-hour window. No other URLs requested; 152 todo remain.
+
+## Dec 3, 2026
+11 requested before Quota Exceeded on the 12th (Prado 120 maintenance, retry tomorrow). 8 were already indexed but changed today (4 query-match pages and 4 deep-dive guides), so re-crawls were requested; 3 maintenance pages were not on Google (80 Series and FJ40 "Discovered – currently not indexed", FJ62 "URL is unknown to Google"). Indexing > Pages scan skipped today (quota reached; 148 todo still queued).

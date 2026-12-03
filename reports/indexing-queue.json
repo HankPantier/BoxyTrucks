@@ -1,51 +1,67 @@
 [
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx550/12v-battery-test-jump-start-or-replace/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "Dec 3: updated to match its Search Console queries; re-request"
+  "note": "Dec 3: updated to match its Search Console queries; re-request",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/models/jeep/tj-unlimited/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "Dec 3: updated to match its Search Console queries; re-request"
+  "note": "Dec 3: updated to match its Search Console queries; re-request",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/models/jeep/yj/specs/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "Dec 3: updated to match its Search Console queries; re-request"
+  "note": "Dec 3: updated to match its Search Console queries; re-request",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/models/suzuki/jimny-jb74/tires/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "Dec 3: updated to match its Search Console queries; re-request"
+  "note": "Dec 3: updated to match its Search Console queries; re-request",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/ramcharger/ramcharger-2nd/diagnose-and-fix-cad-4wd-engagement/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/range-rover/classic/swivel-ball-seal-replacement-and-regrease/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/range-rover/p38/eas-valve-block-reseal-and-compressor-rebuild/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/scout/scout-80-800/transfer-case-pops-out-of-gear-dana-20-rebuild/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-03",
-  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 3: deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-03",
+  "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
   "url": "https://boxytrucks.com/field-notes/reader-rig-red5-g-class/",
@@ -259,27 +275,33 @@
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/80-series/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27); Dec 2: inspected, still \"Discovered - currently not indexed\"; request hit Quota Exceeded (first request of the day; Dec 1 requests still in the rolling window)"
+  "note": "GSC Discovered - not indexed (Nov 27); Dec 2: inspected, still \"Discovered - currently not indexed\"; request hit Quota Exceeded (first request of the day; Dec 1 requests still in the rolling window)",
+  "requested": "2026-12-03",
+  "result": "not on Google; indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/fj40/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-03",
+  "result": "not on Google; indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/fj62/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-03",
+  "result": "not on Google; indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/prado-120/maintenance/",
   "status": "todo",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27) · Dec 3: Quota Exceeded on request #12; retry tomorrow"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/prado-150/maintenance/",
