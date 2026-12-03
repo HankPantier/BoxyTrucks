@@ -277,6 +277,31 @@
       "supplier": "Torque King 4x4",
       "url": "https://torqueking.com/products/40090-qu40090-cad-housing-gasket-for-ram-jeep-vacuum-axle-disconnect"
      }
+    ],
+    "know": [
+     "Mopar1973Man's CAD troubleshooting guide is written for 1994–2002 Rams, which use the same vacuum disconnect idea. It explains that the switch on the transfer case only swaps vacuum between the two lines to the axle: one line has vacuum while the other is vented.",
+     "The same guide says mud is a common culprit. Blow through every line, and check the switch's ports and its large connector, before you buy parts.",
+     "Off the truck, the vacuum motor should move in and out easily when you apply vacuum by hand. If it doesn't, Mopar1973Man says replace it.",
+     "If you'd rather not chase vacuum at all, the guide suggests a cable-operated kit (it names Posi-Lok) that engages the CAD by hand. Our guide to locking the CAD covers the other options."
+    ],
+    "mistakes": [
+     "Replacing the vacuum motor before confirming that vacuum actually reaches it (Mopar1973Man).",
+     "Ordering a CAD shift fork for the wrong years. Torque King's QA4628 lists the 1985–93 Ramcharger, and Mopar1973Man notes that later Rams use different forks by year.",
+     "Skipping the rubber connectors at the switch. Torque King lists swollen connectors among the usual causes."
+    ],
+    "refs": [
+     {
+      "name": "Mopar1973Man: Central Axle Disconnect (CAD) system troubleshooting",
+      "url": "https://mopar1973man.com/cummins/articles.html/general-cummins/85_transmission-transfer-case_85/central-axle-disconnect-cad-system-troubleshooting-r353/"
+     },
+     {
+      "name": "Torque King 4x4: QU10569 transfer case vacuum switch",
+      "url": "https://torqueking.com/products/10569-qu10569-new-process-transfer-case-vacuum-switch-for-dodge-and-jeep"
+     },
+     {
+      "name": "Torque King 4x4: QA4628 CAD shift fork with pads",
+      "url": "https://torqueking.com/products/4628-qa4628-aluminum-cad-shift-fork-with-pads-for-dodge-jeep-dana-axles"
+     }
     ]
    },
    {

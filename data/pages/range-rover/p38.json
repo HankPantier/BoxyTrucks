@@ -209,6 +209,29 @@
      "supplier": "Lucky8",
      "url": "https://lucky8llc.com/products/pressure-switch-pr2-allmakes-oe"
     }
+   ],
+   "know": [
+    "On AULRO, PaulP38a says a healthy compressor should exceed 140 psi after a few minutes. You can run it on its own through EAS Unlock or with jumper wires to check.",
+    "PeterAllen found his main leak was the rubber seals at the bottom of the four air-spring solenoid shafts, not the O-rings. Two owners restored indented seals by sanding them flat (Hoges used 2000-grit wet-and-dry) instead of replacing them.",
+    "PaulP38a points out that the brass fitting on the block is the pressure relief valve and the green unit is the pressure sender. Either can cause a \"pressure constantly high\" fault.",
+    "A P38 EAS service bulletin cited on the thread says the solenoids run on 12 V and the sensors on 5 V. Test each solenoid with a brief 12 V feed before refitting; a long direct feed can burn it out.",
+    "In a second AULRO thread, Ron B. found his compressor cylinder badly scored and fitted a piston liner and seal kit. Rupert explains that the short shim under the reed holds it off the opening, so the compressor can restart against pressure without stalling: refit it where you found it."
+   ],
+   "mistakes": [
+    "An O-ring that isn't fully seated on reassembly (superquag, AULRO).",
+    "Refitting the small black piece inside a solenoid the wrong way round. PeterAllen found even slight movement from flush made a solenoid fail, and held it with a dab of gasket sealer.",
+    "Disturbing the manual-inflation T-pieces and not resealing them. Ron B.'s started leaking after the rebuild.",
+    "Using a cheap replacement cylinder sleeve. PaulP38a says one lasted less than a week."
+   ],
+   "refs": [
+    {
+     "name": "AULRO: EAS valve block rebuild (P38)",
+     "url": "https://www.aulro.com/afvb/archive/index.php/t-143260.html"
+    },
+    {
+     "name": "AULRO: EAS compressor and valve block rebuild (P38)",
+     "url": "https://www.aulro.com/afvb/p38a-range-rover/219740-eas-compressor-valve-block-rebuild.html"
+    }
    ]
   },
   {
