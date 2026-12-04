@@ -57,3 +57,8 @@
 
 ## Dec 3, 2026
 11 requested before Quota Exceeded on the 12th (Prado 120 maintenance, retry tomorrow). 8 were already indexed but changed today (4 query-match pages and 4 deep-dive guides), so re-crawls were requested; 3 maintenance pages were not on Google (80 Series and FJ40 "Discovered – currently not indexed", FJ62 "URL is unknown to Google"). Indexing > Pages scan skipped today (quota reached; 148 todo still queued).
+
+## Dec 4, 2026 (13:4x ET)
+- Search Console: 1.43K indexed, 150 not indexed (96 Discovered, 21 Crawled-not-indexed with validation failed, 26 alternate canonical, 4 noindex, 3 redirect).
+- Requested 0: the first attempt (Jimny JB23 G13BB timing belt, already on Google, re-request because it was deepened) returned Quota Exceeded. This morning's deep-dive run had already used today's quota.
+- Pages report (Discovered - not indexed, all 96): 7 new URLs added to the top of the queue: November market report, media kit, Trooper 1 head gasket, Unimog U1300L gearbox/axle/portal fluids, Unimog diff-lock pistons, Trooper 1 and Unimog U1300L maintenance. None is noindexed. The other 89 were already queued (54 todo, 24 skip-noindex, 11 requested).
