@@ -439,6 +439,36 @@
      "supplier": "BigJimny",
      "url": "https://bigjimny.com/store/jimny-gen3/jimny-gen3/parts-service/jimny-gen3/parts-service/filters-and-cooling/water-pump-g13bb"
     }
+   ],
+   "know": [
+    "Only the G13BB has a belt. On BigJimny, mlines says the engine was replaced by the chain-driven M13A in 2001; the VIN tells you which one you have (JB33 is the G13B, JB43 is the M13A), and the G13BB's belt cover is plastic where the M13A's chain cover is metal.",
+    "Change the tensioner with the belt. BigJimny member desper says more than half of the roughly ten belt or tensioner failures he has seen were tensioner bearings, and kirkynut warns that a seized tensioner bearing is \"the same as the belt snapping\". desper also found excessive play in his SJ's tensioner after only 40,000 miles.",
+    "Parts: kirkynut suggests a good motor factor for Blueprint or QH parts, and says Gates belts are often the OE part.",
+    "Access: the radiator, front covers, belts and pulleys come off first. mlines calls the job \"perhaps a touch ambitious if you have no experience\"; desper calls it easy once the radiator is out of the way.",
+    "Timing check: with the cam pulley on its mark at top dead centre and the crank pulley arrow on its arrow, No. 1 is on compression. As mickt explains, the cam turns once for every two crank turns, so the cam mark only lines up on every other crank revolution."
+   ],
+   "mistakes": [
+    "Fitting a new belt on the old tensioner.",
+    "Rotating the crank only once to check the marks. Turn it two full turns by hand and confirm both marks line up again before you refit the covers.",
+    "Losing track of how the tensioner spring and its damper fit together. Owners on BigJimny found the manual unhelpful here, so photograph the old one before you take it apart."
+   ],
+   "refs": [
+    {
+     "name": "BigJimny: Is it time for a cam belt change? (G13BB)",
+     "url": "https://www.bigjimny.com/index.php/forum/7-jimny-technical/24510-is-it-time-for-a-cam-belt-change"
+    },
+    {
+     "name": "BigJimny: Timing belt change, what to buy and where",
+     "url": "https://bigjimny.com/forum/6-jimny-chat/11139-timing-belt-change-what-to-buy-and-where?rCH=2"
+    },
+    {
+     "name": "BigJimny: Jimny SOHC G13B / G16B timing belt change",
+     "url": "https://www.bigjimny.com/forum/6-jimny-chat/56451-jimny-sohc-g13b-g16b-timing-belt-change"
+    },
+    {
+     "name": "BigJimny: G13BB timing belt tensioner spring help",
+     "url": "https://bigjimny.com/index.php/forum/7-jimny-technical/65973-g13bb-timing-belt-tensioner-spring-help"
+    }
    ]
   }
  ],

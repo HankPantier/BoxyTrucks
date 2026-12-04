@@ -858,23 +858,30 @@
   },
   {
    "gen": "scout/scout-ii",
-   "status": "todo",
-   "deepened": 1
+   "status": "done",
+   "deepened": 1,
+   "done": "2026-12-04",
+   "note": "Dec 4: rear main seal guide deepened (IHPA, Scout Parts, Loadstar)"
   },
   {
    "gen": "scout/scout-motors",
-   "status": "todo"
+   "status": "done",
+   "done": "2026-12-04",
+   "note": "Dec 4: skipped, no repair guides (truck not built yet)"
   },
   {
    "gen": "suzuki/jimny-jb23",
-   "status": "todo",
+   "status": "done",
    "maintenance": true,
-   "note": "; maintenance from BigJimny wiki (Suzuki manual figures)",
-   "deepened": 3
+   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) · Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
+   "deepened": 3,
+   "done": "2026-12-04"
   },
   {
    "gen": "suzuki/lj-series",
-   "status": "todo"
+   "status": "done",
+   "done": "2026-12-04",
+   "note": "Dec 4: chassis rust guide deepened (BigJimny wiki and forum, Auto Motor und Sport)"
   },
   {
    "gen": "unimog/unimog-404",
