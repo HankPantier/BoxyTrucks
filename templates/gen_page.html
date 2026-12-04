@@ -282,6 +282,13 @@
       </section>
       {% endif %}
 
+      {% if p.watch %}
+      <section id="watch" style="display:flex;flex-direction:column;gap:18px">
+        <h2 class="h-section">Worth watching</h2>
+        <div class="rows">{% for v in p.watch %}<a class="row" href="{{ v.url }}" target="_blank" rel="noopener"><span class="t"><span class="chip kind">VIDEO</span> {{ v.name }} ↗</span><span class="n">{{ v.channel }} · {{ v.note }}</span></a>{% endfor %}</div>
+      </section>
+      {% endif %}
+
       <section id="resources" style="display:flex;flex-direction:column;gap:22px">
         <div style="border-bottom:1px solid var(--ink);padding-bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px"><div style="display:flex;flex-direction:column;gap:10px"><span class="eyebrow">Resources</span><h2 style="font-size:34px">Channels, accounts &amp; forums</h2></div><a class="label" href="{{ root }}resources/index.html#{{ fam.slug }}" style="color:var(--ink)">All {{ fam.name }} resources →</a></div>
         {% set pres = {'youtube': yt or res.youtube[:4], 'instagram': ig or res.instagram[:4], 'forums': page.forums or res.forums[:5], 'other': []} %}
