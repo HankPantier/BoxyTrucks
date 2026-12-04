@@ -1,0 +1,13 @@
+{
+ "slug": "fj-cruiser-vs-4runner-5th-gen",
+ "eyebrow": "Spec stack · 4.0 V6 Toyotas",
+ "title": "FJ Cruiser or 5th Gen 4Runner?",
+ "url": "boxytrucks.com/compare",
+ "sources": ["data/compare/fj-cruiser-vs-4runner-5th-gen.json"],
+ "trucks": [
+  {"name": "FJ Cruiser", "years": "2007–14", "photo": "site/img/land-cruiser/fj-cruiser-river-crossing.jpg", "pos": "50% 55%", "credit": "Brice Cooper / Unsplash",
+   "specs": [["engine", "4.0 V6, 239–260 hp"], ["4wd", "Manual: full-time · Auto: part-time"], ["locker", "Rear e-locker (std w/ manual)"], ["angles", "34° / 31° ('14)"], ["cargo", "67 cu ft max ('14)"], ["price", "$26k–37k driver ('10–13)"]]},
+  {"name": "4Runner 5th Gen", "years": "2010–24", "photo": "site/img/4runner/death-valley-trench.jpg", "pos": "50% 55%", "credit": "Robson Hatsukami Morgan / Unsplash",
+   "specs": [["engine", "4.0 V6, 270 hp"], ["4wd", "Part-time · full-time on Limited"], ["locker", "Rear e-locker (Trail, TRD)"], ["angles", "30° / 26°"], ["cargo", "89.7 cu ft max ('24)"], ["price", "$25k–46k driver"]]}
+ ]
+}
