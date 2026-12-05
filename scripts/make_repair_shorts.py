@@ -17,6 +17,7 @@ from make_tire_shorts import label, TAGS, ORDER  # noqa: E402
 
 QUEUE = ROOT / 'social' / 'shorts-repair.json'
 SERIES = 'Fix it'
+BLOCK = set(json.loads((ROOT / 'social' / 'photo-blocklist.json').read_text())['files'])
 NOINDEX = set(json.loads((ROOT / 'data' / 'repair_noindex.json').read_text()).get('paths', []))
 
 
@@ -70,7 +71,7 @@ def items():
             page = json.loads(px.read_text()) if px.exists() else (d.get('page') if (d.get('page') or {}).get('slug') == g['slug'] else None)
             if not page:
                 continue
-            photos = [p for p in page.get('photos', []) if (ROOT / 'site' / 'img' / fam['slug'] / p['file']).exists()]
+            photos = [p for p in page.get('photos', []) if (ROOT / 'site' / 'img' / fam['slug'] / p['file']).exists() and f"{fam['slug']}/{p['file']}" not in BLOCK]
             hero = next((p for p in photos if p['file'] == page.get('hero_photo')), None)
             photos = ([hero] if hero else []) + [p for p in photos if p is not hero]
             if len(photos) < 2:
