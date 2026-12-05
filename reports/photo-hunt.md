@@ -23,3 +23,18 @@ Hank, Dec 4, 2026: "keep scouring the internet for more photos - you should do t
 - **Not reached today:** CJ-8, G63 6x6, Jeep pin trucks.
 
 **Next run:** CJ-8, G63 6x6, Bronco II (try Pexels and Unsplash "bronco ii trail"), K5 (Pexels "chevy blazer offroad"), H2 and Delica Space Gear.
+
+## 2026-12-04, late (Hank's tip: "tons of jeep photos" on Pexels)
+**Unblocked: Jeep Wrangler JK and Comanche MJ** (3 pins re-queued and re-rendered: JK tires, Comanche tires, Comanche problems).
+- `jeep/jk-unlimited-red-dunes.jpg`: Denys Gromov / Pexels (https://www.pexels.com/photo/red-and-black-jeep-wrangler-on-desert-13118533/). A JK Unlimited on a red dune, plate blurred. On the JK page only, because the JK tire pin is for the 2-door.
+- `jeep/jk-dusty-forest-trail.jpg`: GEORGE DESIPRIS / Pexels (https://www.pexels.com/photo/jeep-wrangler-on-a-country-road-4616443/). A modified JK on a dusty forest trail, plate blurred. Now on the JK tire pin.
+- `jeep/mj-comanche-mountain-dirt-road.jpg`: Jenny Uhling / Pexels (https://www.pexels.com/photo/jeep-comanche-on-sunlit-dirt-road-with-forest-behind-17767359/). A Comanche driving a mountain dirt road, no plate visible. It is the new Comanche page hero and goes on both Comanche pins.
+
+**Checked, nothing usable:**
+- **ZJ Grand Cherokee:** "jeep grand cherokee offroad" turns up WK/WJ trucks, not the ZJ.
+- **TJ Unlimited / LJ:** "jeep wrangler tj" shows street and event shots only.
+- **Gladiator JT:** the "offroad" search shows Wranglers, not the pickup.
+
+**Pexels Jeep leads for later:** a JL in water and two Jeeps on a dusty trail (search "jeep gladiator offroad"); "jeep in mud 14515885" and "dynamic off-road adventure in Asiago 33767596" (check the generations).
+
+**Next run:** CJ-8, Wagoneer WS, ZJ ("jeep zj" on Pexels/Unsplash), TJ Unlimited ("jeep lj"), Gladiator ("jeep gladiator trail"), G63 6x6, Bronco II, K5, H2, Delica Space Gear.
