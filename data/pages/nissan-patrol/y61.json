@@ -317,7 +317,7 @@
    "time": "≈ Half a day per side",
    "cost": "Parts plus labor",
    "symptoms": "Wet backing plate or inner rim, oily brake shoes or pads, a falling diff oil level.",
-   "fix": "Rear axle oil seals are a known GU leak. Drain or lower the diff oil, remove the wheel and brake, and undo the axle retainer. Pull the axle with a slide hammer, then replace the inner oil seal in the housing. If the bearing is rough, have the bearing and collar pressed off and on at a shop. Clean contaminated brake parts or replace them, refit the axle and refill with LSD-rated gear oil if the diff is a limited-slip. Nissan's Y61 service manual specifies Nissan Hypoid LSD gear oil (KLD31-14002), or API GL-5 SAE 140 with 10% by volume of LSD friction modifier (38469-C6000), which matches what an owner quoted on ExplorOz. A non-LSD diff takes API GL-5, with 80W-90 preferred in cold and warm climates.",
+   "fix": "Rear axle oil seals are a known GU leak. Drain or lower the diff oil, remove the wheel and caliper (hang the caliper so it isn't on its hose), and undo the six nuts that hold the axle housing plate to the axle tube. Tap or slide-hammer the axle out with the hub, then pry out the inner oil seal and drive in an oiled new one with a seal driver. On the Nissan Patrol forum, Bloodyaussie listed a 19 mm spanner for the caliper, 17 mm for the six housing nuts and a large Phillips driver for the disc plate, and said a seal-only job took him under 30 minutes on his Patrol. If the bearing is rough, have the bearing and collar pressed off and on at a shop. Clean contaminated brake parts or replace them, refit the axle and refill with LSD-rated gear oil if the diff is a limited-slip. Nissan's Y61 service manual specifies Nissan Hypoid LSD gear oil (KLD31-14002), or API GL-5 SAE 140 with 10% by volume of LSD friction modifier (38469-C6000), which matches what an owner quoted on ExplorOz. A non-LSD diff takes API GL-5, with 80W-90 preferred in cold and warm climates.",
    "tools": "Slide hammer · seal puller and driver · access to a press · brake cleaner",
    "parts": [
     {
@@ -339,6 +339,38 @@
      "name": "LSD gear oil 85W-140",
      "supplier": "Supercheap Auto (search)",
      "url": "https://www.supercheapauto.com.au/search?q=lsd+gear+oil+85w-140"
+    }
+   ],
+   "know": [
+    "A seal-only job and a bearing job are different jobs. Owners on the Nissan Patrol forum call the seal \"very straight forward\" (Bloodyaussie) and the bearing preload the hard part (Alitis007).",
+    "Oil on the rear pads or shoes means the seal has already let gear oil past. The pads soak it up, so clean the caliper and disc and plan on new pads.",
+    "If the seal lip has worn a groove in the axle's seal face, jgoose's write-up on the Nissan Patrol forum repairs it with a Speedy Sleeve rather than a new axle.",
+    "Bearing jobs mean removing the ABS tone ring, the axle nut and its tab washer and the backing plate, then removing the outer race from the housing. jgoose used heat, a brass drift and a 36 mm socket welded to a pipe for the nut.",
+    "Forum torque figures for the bearing nut disagree (240 ft-lb, \"about 350\" from memory, about 450 Nm), so take the axle-nut torque and preload check from the Nissan service manual, not a forum post."
+   ],
+   "mistakes": [
+    "Crushing or rolling the new inner seal while sliding the heavy axle back in. Parksy says lining up the spline without hurting the seal is the tricky part, so support the axle's weight and feed it straight.",
+    "Resting the axle on a newly fitted seal (jgoose).",
+    "Striking hardened steel with hardened tools or prying a chisel between the race and spacer. jgoose warns both chip parts or damage the spacer; use brass, copper or timber.",
+    "Refitting oil-soaked pads and calling it done.",
+    "Refilling a limited-slip diff with plain gear oil and no LSD additive."
+   ],
+   "cost_note": "A seal-only job is the genuine seal plus gear oil and brake cleaner. A bearing job adds the bearing kit and, unless you have a press, a shop's press time.",
+   "refs": [
+    {
+     "title": "Rear axle seals (DIY write-up, Bloodyaussie and Parksy)",
+     "source": "Nissan Patrol forum",
+     "url": "https://www.nissanpatrol.com.au/forums/archive/index.php/t-33255.html"
+    },
+    {
+     "title": "DIY rear wheel bearings & seals (jgoose, Alitis007, MudRunnerTD)",
+     "source": "Nissan Patrol forum",
+     "url": "https://www.nissanpatrol.com.au/forums/archive/index.php/t-21203.html"
+    },
+    {
+     "title": "Genuine Nissan rear axle shaft grease seal, H233 GQ/GU",
+     "source": "Patrolapart",
+     "url": "https://patrolapart.com.au/product/genuine-nissan-rear-axle-shaft-grease-seal-h233-patrol-gq-gu"
     }
    ]
   },

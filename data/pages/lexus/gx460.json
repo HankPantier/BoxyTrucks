@@ -373,16 +373,46 @@
   {
    "title": "Add Crawl Control and Multi-Terrain Select",
    "diff": "2 / 5",
-   "time": "≈ 2 hours",
+   "time": "≈ 2 hours, plus the calibration",
    "cost": "Parts only (factory switches)",
-   "symptoms": "Not a fault. Most 2010–2019 US trucks left the factory without Crawl Control or MTS.",
-   "fix": "Lift the center console trim and swap in the factory switch panels. Then run a yaw-rate sensor zero-point calibration (the OBD-wire method is covered in linked videos). Don't search parts by VIN, because you may be sent the wrong part.",
-   "tools": "Trim tools · MTS 859A1-60020 ('10–'13) or 859A1-60040 ('14–'19) · Crawl 84970-60070 (with AVS/RAHC) or 84970-60090 (without, or converted)",
+   "symptoms": "Not a fault. Most 2010–2019 US GX 460s left the factory without Crawl Control or Multi-Terrain Select (MTS). Per the IH8MUD retrofit thread, Crawl came on '10–'13 Premium trucks by special order and on '14–'19 Luxury trucks with the Driver Support Package, and MTS was never offered on US trucks, only on Canada's top trims. Both can be added to any '10–'19 GX 460.",
+   "fix": "Order by year and suspension, not by VIN; the thread warns a VIN search can send you the wrong part. MTS is a plug-in swap of the driving support switch control computer: 859A1-60020 for 2010–2013 or 859A1-60040 for 2014–2019, any trim. Crawl Control is a combination switch: 84970-60070 for trucks with adaptive suspension (AVS) or rear air suspension, or 84970-60090 for trucks without them (or with them removed). On a truck without AVS or air bags you end up with two dummy switches. To fit them, take out the console and dash trim the ClubLexus guide lists (it reuses a remote-start guide that removes the knee airbag; the FAQ says to skip its figures 1-2, 1-4 and 1-5), swap the switch panel and, for MTS, the computer behind the glovebox. Crawl also needs a zero point calibration. In the procedure posted on ClubLexus: park on level ground (under 1% slope), steering centered, shift lever in P, engine off and the truck kept completely still. Clear the stored data by bridging DLC3 terminals 12 (TS) and 4 (CG) and connecting and disconnecting them four or more times within 8 seconds (or use Techstream's Reset Memory), and check that the slip light comes on. Then with TS and CG connected, turn the ignition on without starting and keep the truck still for at least 5 seconds; the slip light comes on, then blinks quickly. Turn the ignition off, remove the jumper and drive straight at 40 km/h (25 mph) or more for at least 10 seconds.",
+   "tools": "Trim tools · 10 mm socket · a jumper wire for DLC3 TS (pin 12) and CG (pin 4), or Techstream · MTS 859A1-60020 ('10–'13) or 859A1-60040 ('14–'19) · Crawl 84970-60070 (with AVS/rear air) or 84970-60090 (without, or converted)",
    "parts": [
     {
      "name": "Crawl Control switch for trucks without AVS (84970-60090)",
      "supplier": "Lexus Genuine Parts",
      "url": "https://parts.lexus.com/search?search_str=84970-60090"
+    }
+   ],
+   "know": [
+    "MTS adds Mud & Sand, Loose Rock, Mogul and Rock modes, per the IH8MUD thread. The thread says the GX 460's 5-speed crawl matches the 2013-on Land Cruiser and LX 570; earlier LC and LX crawl had 3 speeds.",
+    "MTS can go in alone as a plug-and-play swap. Crawl can go in alone too, but it always needs the zero point calibration.",
+    "2020–2023 trucks: the thread says part numbers and whether a retrofit works are unknown, so don't buy parts on the strength of a '10–'19 write-up.",
+    "If the shift lever isn't in P during calibration, the system stores DTCs C1210 and C1336, and you have to clear and start again.",
+    "Calibration runs once per test-mode entry. If the slip light doesn't blink, or a code says it's incomplete, clear the data and repeat from the start.",
+    "A Crawl Control warning in the cluster is normal unless the truck is in P or D and in 4L, a ClubLexus member notes; a stuck VSC light was fixed by pressing the Crawl on/off button before exiting the ABS test."
+   ],
+   "mistakes": [
+    "Searching parts by VIN instead of by model year and AVS status.",
+    "Ordering the AVS crawl switch (84970-60070) for a truck without AVS or rear air, or the reverse.",
+    "Calibrating on a slope, with the wheel off-center, or with someone in the truck moving it. Keep it level, centered, in P and still.",
+    "Starting the engine during the zero point calibration. It's done with the ignition on and the engine off.",
+    "Following knee-airbag removal steps you don't need. The FAQ says to skip figures 1-2, 1-4 and 1-5 of the dash guide."
+   ],
+   "cost_note": "Factory switches and, for MTS, the switch control computer; no labor if you do it yourself. Prices vary by dealer parts site.",
+   "refs": [
+    {
+     "name": "IH8MUD: add Crawl Control and Multi-Terrain Select to 2010–2019 GX 460s, all trims",
+     "url": "https://forum.ih8mud.com/threads/460-add-crawl-control-cc-and-multi-terrain-select-mts-to-2010-2019-models-all-trims.1040976/"
+    },
+    {
+     "name": "ClubLexus: Crawl Control and MTS retrofit FAQ (PDF)",
+     "url": "https://www.clublexus.com/forums/attachments/gx-2nd-gen-2010-2023/477133d1543256569-mod-crawl-control-cc-and-multi-terrain-select-mts-crawl-faq.pdf"
+    },
+    {
+     "name": "ClubLexus: zero point and crawl control calibration procedure (PDF)",
+     "url": "https://www.clublexus.com/forums/attachments/gx-2nd-gen-2010-2023/478055d1558724377-mod-crawl-control-cc-and-multi-terrain-select-mts-zpc_crawl_control_caibration.pdf"
     }
    ]
   },

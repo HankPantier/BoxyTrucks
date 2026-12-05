@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-04
+Source: https://boxytrucks.com/ · generated 2026-12-05
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -1081,9 +1081,9 @@ Tools: OEM CV boot kit 04427-60131 · optional dust cover 41336-35020 and axle n
 
 #### Aftermarket upper control arms
 Difficulty 3 / 5 · time An afternoon with a helper · cost Arms plus a professional alignment
-Symptoms: After a lift: out-of-spec caster/camber, upper ball joint at its angle limit, or you're installing coilovers anyway.
-Fix: Grease the new arms' bushings and zerks first. Pull the wheel well splash shields, unbolt the ABS sensor brackets (10 mm) and brake-line bracket (12 mm), remove the cotter pin and 19 mm upper ball-joint nut, then the 19 mm pivot bolt (it's long; the inner fender may need bending). Fit the new arm with the correct spacers, pivot bolt front to back. Total Chaos's instructions, as followed by Trail4R: pivot bolt about 100 ft-lb, ball-joint 'king' nut about 82 ft-lb. Recheck after 100 miles and get it aligned before highway speeds.
-Tools: 10/12/14/19 mm sockets · torque wrench to 100 ft-lb · grease gun · jack stands · e.g. Total Chaos 2010–2024 4Runner UCAs
+Symptoms: After a lift: caster you can't get into spec, an upper ball joint running at its angle limit, or the factory arm hitting a coilover spring. ICON's view is that UCAs are not required: a 4Runner with less than 2.5 in of lift can be aligned on the factory arms, but above 2.5 in some trucks struggle to get caster into the factory range.
+Fix: Decide whether you need them first. ICON says the factory arms give enough adjustment to align a 4Runner with under 2.5 in of lift, so arms are a fix for more lift than that, for caster that won't come into range, or for coilover spring clearance. Grease the new arms' ball joints and bushings first if the maker asks for it. Level the truck, support the frame on stands and pull the front wheels. Unclip the ABS line from the factory arm and remove its bracket from the spindle (10 mm), and unbolt the brake-line bracket on the frame (12 mm). Pull the cotter pin and loosen the upper ball-joint castle nut without removing it, then strike the flat on the spindle to free the stud; AccuTune says to tie the spindle aside with a strap so it doesn't hang on the brake hose. Pull the two splash-guard clips and remove the 19 mm pivot (cross) bolt. It goes in front to back and is hard to reach; the inner fender may need bending, and AccuTune calls cutting the bolt head off risky. The OEM cross bolt is Toyota part 90105A0095 if you need a new one. Fit the new arm frame-side first with the maker's spacers and seals, then rotate it down onto the spindle, fit the castle nut and a new cotter pin. Route the ABS line over the cross bolt, not under it, and zip-tie it to the new arm. Torques vary by brand: Total Chaos's instructions, as followed by Trail4R, give about 100 ft-lb on the pivot bolt and about 82 ft-lb on the ball-joint nut; AccuTune's 4Runner/FJ/GX arms call for 85 ft-lb on the cross bolt and 80 ft-lb on the castle nut, then on to the next cotter-pin slot. Use the figures for the arms you bought. Get a professional alignment before highway speeds and recheck the bolts after about 100 miles.
+Tools: 10/12/19 mm sockets · 22 mm for the castle nut on AccuTune's 4Runner kit · torque wrench to 100 ft-lb · large hammer · ratchet strap · grease gun · jack stands · new cotter pins
 
 #### Brake pads and rotors
 Difficulty 2 / 5 · time ≈ 4–6 hours front and rear with two people (Trail4R) · cost Parts plus your Saturday
@@ -16462,9 +16462,9 @@ Tools: Toyota dealer check by VIN · scan tool that can command a regeneration
 
 #### EGR and intake clean
 Difficulty 3 / 5 · time Half a day to a day · cost Parts plus labor
-Symptoms: Sluggish response, smoke and DPF trouble. Unsealed 4X4 has seen diesel intake runners choked down to a hole the size of a 5-cent coin, and says the 2.8's EGR cooler likes to leak.
-Fix: Remove and clean the intake and EGR valve every 50,000–100,000 km or so, as Unsealed 4X4 suggests, and check the EGR cooler for coolant leaks while it's apart. Replace gaskets rather than reusing them.
-Tools: Basic metric tools · carbon cleaner and scrapers · new intake and EGR gaskets
+Symptoms: Sluggish response, more smoke, higher fuel use, DPF trouble or limp mode. Unsealed 4X4 says the EGR system clogs the intake by design and has seen diesel intake runners choked down to a hole the size of a 5-cent coin. On ExplorOz, owner cruza25 says 1KD intakes in photos are 'pretty choked after 50–60k' km.
+Fix: Unsealed 4X4's advice is to remove and clean the intake and EGR every 50,000–100,000 km or so. With the engine cold, remove the EGR valve and the elbow that feeds the intake manifold; ExplorOz owner cruza25 cleaned 'the caked soot from the egr valve and elbow to the inlet manifold'. For a full clean, take the intake off as Unsealed 4X4 describes. Scrape the caked soot out of the EGR valve, elbow and intake runners, then finish with solvent; 4X4 Australia's diesel clean-out found oven cleaner alone wasn't strong enough, so they scraped the paste out with a spoon and toothbrush and used solvent only as a final clean. While it's apart, check the EGR cooler for coolant leaks; Unsealed 4X4 says the 2.8's cooler 'loves to develop leaks'. Fit new gaskets, check the coolant level afterwards, and clear any codes. A walk-in shop clean is lighter: AutoGuru describes the common workshop service as a solvent sprayed into the warm running engine through the intake, throttle body or EGR, which leaves the manifold in place and won't shift heavy caked deposits.
+Tools: Basic metric tools · scrapers, old toothbrush and carbon solvent · new intake and EGR gaskets · inspection camera (optional)
 
 #### Dusted MAF on the 2.8
 Difficulty 1 / 5 · time 30 minutes · cost Air filter, MAF cleaner
@@ -20303,10 +20303,10 @@ Fix: Support the axle on stands, remove the wheels and release the air springs. 
 Tools: Floor jack · stands · basic metric sockets · coil conversion kit (e.g. Metal Tech 4x4 Stage 3 stock height, or Southern Style Offroad) or replacement air springs
 
 #### Add Crawl Control and Multi-Terrain Select
-Difficulty 2 / 5 · time ≈ 2 hours · cost Parts only (factory switches)
-Symptoms: Not a fault. Most 2010–2019 US trucks left the factory without Crawl Control or MTS.
-Fix: Lift the center console trim and swap in the factory switch panels. Then run a yaw-rate sensor zero-point calibration (the OBD-wire method is covered in linked videos). Don't search parts by VIN, because you may be sent the wrong part.
-Tools: Trim tools · MTS 859A1-60020 ('10–'13) or 859A1-60040 ('14–'19) · Crawl 84970-60070 (with AVS/RAHC) or 84970-60090 (without, or converted)
+Difficulty 2 / 5 · time ≈ 2 hours, plus the calibration · cost Parts only (factory switches)
+Symptoms: Not a fault. Most 2010–2019 US GX 460s left the factory without Crawl Control or Multi-Terrain Select (MTS). Per the IH8MUD retrofit thread, Crawl came on '10–'13 Premium trucks by special order and on '14–'19 Luxury trucks with the Driver Support Package, and MTS was never offered on US trucks, only on Canada's top trims. Both can be added to any '10–'19 GX 460.
+Fix: Order by year and suspension, not by VIN; the thread warns a VIN search can send you the wrong part. MTS is a plug-in swap of the driving support switch control computer: 859A1-60020 for 2010–2013 or 859A1-60040 for 2014–2019, any trim. Crawl Control is a combination switch: 84970-60070 for trucks with adaptive suspension (AVS) or rear air suspension, or 84970-60090 for trucks without them (or with them removed). On a truck without AVS or air bags you end up with two dummy switches. To fit them, take out the console and dash trim the ClubLexus guide lists (it reuses a remote-start guide that removes the knee airbag; the FAQ says to skip its figures 1-2, 1-4 and 1-5), swap the switch panel and, for MTS, the computer behind the glovebox. Crawl also needs a zero point calibration. In the procedure posted on ClubLexus: park on level ground (under 1% slope), steering centered, shift lever in P, engine off and the truck kept completely still. Clear the stored data by bridging DLC3 terminals 12 (TS) and 4 (CG) and connecting and disconnecting them four or more times within 8 seconds (or use Techstream's Reset Memory), and check that the slip light comes on. Then with TS and CG connected, turn the ignition on without starting and keep the truck still for at least 5 seconds; the slip light comes on, then blinks quickly. Turn the ignition off, remove the jumper and drive straight at 40 km/h (25 mph) or more for at least 10 seconds.
+Tools: Trim tools · 10 mm socket · a jumper wire for DLC3 TS (pin 12) and CG (pin 4), or Techstream · MTS 859A1-60020 ('10–'13) or 859A1-60040 ('14–'19) · Crawl 84970-60070 (with AVS/rear air) or 84970-60090 (without, or converted)
 
 #### Oil in the spark plug wells (valve cover and plug tube seals)
 Difficulty 3 / 5 · time Most of a day (estimate); the valve covers have to come off · cost Valve cover gaskets and plug tube seals, plus labor
@@ -23448,7 +23448,7 @@ Tools: Bush press or a shop press · jacks and stands · alignment afterwards
 #### Rear axle seal and bearing leak
 Difficulty 3 / 5 · time ≈ Half a day per side · cost Parts plus labor
 Symptoms: Wet backing plate or inner rim, oily brake shoes or pads, a falling diff oil level.
-Fix: Rear axle oil seals are a known GU leak. Drain or lower the diff oil, remove the wheel and brake, and undo the axle retainer. Pull the axle with a slide hammer, then replace the inner oil seal in the housing. If the bearing is rough, have the bearing and collar pressed off and on at a shop. Clean contaminated brake parts or replace them, refit the axle and refill with LSD-rated gear oil if the diff is a limited-slip. Nissan's Y61 service manual specifies Nissan Hypoid LSD gear oil (KLD31-14002), or API GL-5 SAE 140 with 10% by volume of LSD friction modifier (38469-C6000), which matches what an owner quoted on ExplorOz. A non-LSD diff takes API GL-5, with 80W-90 preferred in cold and warm climates.
+Fix: Rear axle oil seals are a known GU leak. Drain or lower the diff oil, remove the wheel and caliper (hang the caliper so it isn't on its hose), and undo the six nuts that hold the axle housing plate to the axle tube. Tap or slide-hammer the axle out with the hub, then pry out the inner oil seal and drive in an oiled new one with a seal driver. On the Nissan Patrol forum, Bloodyaussie listed a 19 mm spanner for the caliper, 17 mm for the six housing nuts and a large Phillips driver for the disc plate, and said a seal-only job took him under 30 minutes on his Patrol. If the bearing is rough, have the bearing and collar pressed off and on at a shop. Clean contaminated brake parts or replace them, refit the axle and refill with LSD-rated gear oil if the diff is a limited-slip. Nissan's Y61 service manual specifies Nissan Hypoid LSD gear oil (KLD31-14002), or API GL-5 SAE 140 with 10% by volume of LSD friction modifier (38469-C6000), which matches what an owner quoted on ExplorOz. A non-LSD diff takes API GL-5, with 80W-90 preferred in cold and warm climates.
 Tools: Slide hammer · seal puller and driver · access to a press · brake cleaner
 
 #### Fit a rear locker

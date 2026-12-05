@@ -331,9 +331,9 @@
       "diff": "3 / 5",
       "time": "An afternoon with a helper",
       "cost": "Arms plus a professional alignment",
-      "symptoms": "After a lift: out-of-spec caster/camber, upper ball joint at its angle limit, or you're installing coilovers anyway.",
-      "fix": "Grease the new arms' bushings and zerks first. Pull the wheel well splash shields, unbolt the ABS sensor brackets (10 mm) and brake-line bracket (12 mm), remove the cotter pin and 19 mm upper ball-joint nut, then the 19 mm pivot bolt (it's long; the inner fender may need bending). Fit the new arm with the correct spacers, pivot bolt front to back. Total Chaos's instructions, as followed by Trail4R: pivot bolt about 100 ft-lb, ball-joint 'king' nut about 82 ft-lb. Recheck after 100 miles and get it aligned before highway speeds.",
-      "tools": "10/12/14/19 mm sockets · torque wrench to 100 ft-lb · grease gun · jack stands · e.g. Total Chaos 2010–2024 4Runner UCAs",
+      "symptoms": "After a lift: caster you can't get into spec, an upper ball joint running at its angle limit, or the factory arm hitting a coilover spring. ICON's view is that UCAs are not required: a 4Runner with less than 2.5 in of lift can be aligned on the factory arms, but above 2.5 in some trucks struggle to get caster into the factory range.",
+      "fix": "Decide whether you need them first. ICON says the factory arms give enough adjustment to align a 4Runner with under 2.5 in of lift, so arms are a fix for more lift than that, for caster that won't come into range, or for coilover spring clearance. Grease the new arms' ball joints and bushings first if the maker asks for it. Level the truck, support the frame on stands and pull the front wheels. Unclip the ABS line from the factory arm and remove its bracket from the spindle (10 mm), and unbolt the brake-line bracket on the frame (12 mm). Pull the cotter pin and loosen the upper ball-joint castle nut without removing it, then strike the flat on the spindle to free the stud; AccuTune says to tie the spindle aside with a strap so it doesn't hang on the brake hose. Pull the two splash-guard clips and remove the 19 mm pivot (cross) bolt. It goes in front to back and is hard to reach; the inner fender may need bending, and AccuTune calls cutting the bolt head off risky. The OEM cross bolt is Toyota part 90105A0095 if you need a new one. Fit the new arm frame-side first with the maker's spacers and seals, then rotate it down onto the spindle, fit the castle nut and a new cotter pin. Route the ABS line over the cross bolt, not under it, and zip-tie it to the new arm. Torques vary by brand: Total Chaos's instructions, as followed by Trail4R, give about 100 ft-lb on the pivot bolt and about 82 ft-lb on the ball-joint nut; AccuTune's 4Runner/FJ/GX arms call for 85 ft-lb on the cross bolt and 80 ft-lb on the castle nut, then on to the next cotter-pin slot. Use the figures for the arms you bought. Get a professional alignment before highway speeds and recheck the bolts after about 100 miles.",
+      "tools": "10/12/19 mm sockets · 22 mm for the castle nut on AccuTune's 4Runner kit · torque wrench to 100 ft-lb · large hammer · ratchet strap · grease gun · jack stands · new cotter pins",
       "parts": [
         {
           "name": "Total Chaos 2010–2024 4Runner upper control arms",
@@ -349,6 +349,35 @@
           "name": "Upper control arms (search)",
           "supplier": "ToyTec",
           "url": "https://www.toytec.com/search.php?search_query=4runner+upper+control+arms"
+        }
+      ],
+      "know": [
+        "ICON, which makes 4Runner suspension, says aftermarket UCAs are not required on 2003–2019 4Runners, and that under 2.5 in of lift the factory arms align fine.",
+        "Above about 2.5 in, some trucks can't get caster into the factory range on stock arms, which is the main reason to buy them.",
+        "Aftermarket arms often come with their own alignment numbers. AccuTune tells you to ignore the factory spec and aim for 2.0°–4.0° caster and -0.5° to 0.8° camber per side, with no more than 0.3° side-to-side difference.",
+        "Ball joints on greaseable arms need attention. AccuTune says to grease theirs every 15,000 miles or once a year, one pump of lithium chassis grease, and to treat any play in the heim joints as wear.",
+        "AccuTune's install estimate is about 2 hours for both sides, not counting the alignment or any shock or coilover swap done at the same time."
+      ],
+      "mistakes": [
+        "Buying arms for a level kit or a lift under 2.5 in. The factory arms align these, so you're paying for a problem you don't have.",
+        "Leaving the spindle hanging on the brake hose after the ball joint pops free.",
+        "Routing the ABS line under the cross bolt, where it can be pinched.",
+        "Using another brand's torque figures. Total Chaos and AccuTune quote different numbers for the same bolts.",
+        "Driving any distance before the alignment. Caster and toe change when the arms change."
+      ],
+      "cost_note": "Arms vary widely in price by brand and joint type; budget for a professional alignment on top, and a new OEM cross bolt (90105A0095) if yours is seized or you cut it.",
+      "refs": [
+        {
+          "name": "ICON Vehicle Dynamics: are aftermarket upper control arms required on 2003–2019 4Runners?",
+          "url": "https://support.iconvehicledynamics.com/hc/en-us/articles/360043839274-Are-aftermarket-upper-control-arms-required-on-the-2003-2019-4Runner-systems"
+        },
+        {
+          "name": "AccuTune Off-Road: UCA installation instructions (4Runner, FJ, GX460, GX470)",
+          "url": "https://accutuneoffroad.com/wp-content/uploads/2022/06/INST-1000-009-Tacoma-4Runner-FJ-GX460-GX470-UCA.pdf"
+        },
+        {
+          "name": "Trail4R: JBA standard UCAs, install and review",
+          "url": "https://trail4runner.com/2019/07/25/jba-standard-ucas-install-review/"
         }
       ]
     },

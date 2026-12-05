@@ -293,14 +293,57 @@
    "diff": "3 / 5",
    "time": "Half a day to a day",
    "cost": "Parts plus labor",
-   "symptoms": "Sluggish response, smoke and DPF trouble. Unsealed 4X4 has seen diesel intake runners choked down to a hole the size of a 5-cent coin, and says the 2.8's EGR cooler likes to leak.",
-   "fix": "Remove and clean the intake and EGR valve every 50,000–100,000 km or so, as Unsealed 4X4 suggests, and check the EGR cooler for coolant leaks while it's apart. Replace gaskets rather than reusing them.",
-   "tools": "Basic metric tools · carbon cleaner and scrapers · new intake and EGR gaskets",
+   "symptoms": "Sluggish response, more smoke, higher fuel use, DPF trouble or limp mode. Unsealed 4X4 says the EGR system clogs the intake by design and has seen diesel intake runners choked down to a hole the size of a 5-cent coin. On ExplorOz, owner cruza25 says 1KD intakes in photos are 'pretty choked after 50–60k' km.",
+   "fix": "Unsealed 4X4's advice is to remove and clean the intake and EGR every 50,000–100,000 km or so. With the engine cold, remove the EGR valve and the elbow that feeds the intake manifold; ExplorOz owner cruza25 cleaned 'the caked soot from the egr valve and elbow to the inlet manifold'. For a full clean, take the intake off as Unsealed 4X4 describes. Scrape the caked soot out of the EGR valve, elbow and intake runners, then finish with solvent; 4X4 Australia's diesel clean-out found oven cleaner alone wasn't strong enough, so they scraped the paste out with a spoon and toothbrush and used solvent only as a final clean. While it's apart, check the EGR cooler for coolant leaks; Unsealed 4X4 says the 2.8's cooler 'loves to develop leaks'. Fit new gaskets, check the coolant level afterwards, and clear any codes. A walk-in shop clean is lighter: AutoGuru describes the common workshop service as a solvent sprayed into the warm running engine through the intake, throttle body or EGR, which leaves the manifold in place and won't shift heavy caked deposits.",
+   "tools": "Basic metric tools · scrapers, old toothbrush and carbon solvent · new intake and EGR gaskets · inspection camera (optional)",
    "parts": [
+    {
+     "name": "Genuine Toyota EGR valve 25800-0E010 (Prado 150 GDJ150, 1GD-FTV 2.8, 06/2015–12/2023)",
+     "supplier": "All Four X4",
+     "url": "https://www.allfourx4.com.au/Genuine-EGR-Valve-suitable-for-Hilux-Fortuner-Prado-150-250-25800-0E010/"
+    },
     {
      "name": "150 Series / GX460 parts catalogue (EGR components)",
      "supplier": "CruiserTeq",
      "url": "https://cruiserteq.com/150-series/"
+    }
+   ],
+   "know": [
+    "The carbon is EGR soot meeting oil vapour from the crankcase breather; 4X4 Australia calls the mix sludge.",
+    "On a 2.8 the EGR system works with the DPF. Unsealed 4X4 says failures show up from about 60,000 to 200,000 km depending on use, and short-trip trucks are worst. It suggests a highway run at least weekly and asking for a manual regeneration at each service.",
+    "Fixing a failed EGR and DPF system costs 'at least a couple grand', in Unsealed 4X4's words, and 'left unchecked these things kill engines'.",
+    "The genuine EGR valve for the 2.8 is 25800-0E010; one Australian parts seller lists it at $595.",
+    "Owners argue about catch cans. On ExplorOz, Stevemac says one 'can do no harm' and Frank P calls it beneficial after an intake clean, while cruza25 calls it a waste of money.",
+    "EGR blanking plates are sold for the 3.0 1KD, but owners report check-engine codes with some plate sizes, and blocking EGR is a tampering issue on a road-registered vehicle in many places. We don't recommend it."
+   ],
+   "mistakes": [
+    "Cleaning only the EGR valve and leaving a choked intake manifold behind it.",
+    "Ignoring a falling coolant level on a 2.8. It can be the EGR cooler leaking.",
+    "Reusing old intake and EGR gaskets.",
+    "Relying on a spray-in clean for heavy caked carbon. It's a light service, not a clean-out.",
+    "Driving only short trips afterwards. The DPF needs regular highway runs to regenerate."
+   ],
+   "cost_note": "DIY is gaskets and solvent. A genuine 2.8 EGR valve is listed at $595 in Australia; Unsealed 4X4 puts a failed EGR/DPF system at 'at least a couple grand'.",
+   "refs": [
+    {
+     "name": "Unsealed 4X4: Toyota Prado 150 problems",
+     "url": "https://unsealed4x4.com.au/toyota-prado-150-problems/"
+    },
+    {
+     "name": "ExplorOz forum: D4D/1KDFTV Prado (intake and EGR soot, plates, catch cans)",
+     "url": "https://www.exploroz.com/forum/138352/d4d1kdftv-prado"
+    },
+    {
+     "name": "4X4 Australia: how to clean carbon build-up in a diesel engine",
+     "url": "https://www.4x4australia.com.au/?p=361919"
+    },
+    {
+     "name": "AutoGuru: Toyota LandCruiser Prado diesel intake clean",
+     "url": "https://www.autoguru.com.au/repairs/diesel-intake-clean/toyota/landcruiser-prado"
+    },
+    {
+     "name": "All Four X4: genuine EGR valve 25800-0E010 (Prado 150, 1GD-FTV)",
+     "url": "https://www.allfourx4.com.au/Genuine-EGR-Valve-suitable-for-Hilux-Fortuner-Prado-150-250-25800-0E010/"
     }
    ]
   },

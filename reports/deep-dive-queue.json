@@ -891,5 +891,149 @@
    "deepened": 1,
    "date": "2026-11-21"
   }
- ]
+ ],
+ "second_pass": {
+  "note": "Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+  "queue": [
+   {
+    "path": "4runner/5th-gen/aftermarket-upper-control-arms",
+    "impr_90d": 19,
+    "status": "done",
+    "done": "2026-12-05"
+   },
+   {
+    "path": "4runner/1st-gen/sunroof-drain-and-leak-control",
+    "impr_90d": 17,
+    "status": "todo"
+   },
+   {
+    "path": "lexus/gx460/add-crawl-control-and-multi-terrain-select",
+    "impr_90d": 15,
+    "status": "done",
+    "done": "2026-12-05"
+   },
+   {
+    "path": "land-cruiser/prado-150/egr-and-intake-clean",
+    "impr_90d": 15,
+    "status": "done",
+    "done": "2026-12-05"
+   },
+   {
+    "path": "nissan-patrol/y61/rear-axle-seal-and-bearing-leak",
+    "impr_90d": 14,
+    "status": "done",
+    "done": "2026-12-05"
+   },
+   {
+    "path": "land-cruiser/prado-120/replace-a-front-wheel-bearing-hub",
+    "impr_90d": 14,
+    "status": "todo"
+   },
+   {
+    "path": "g-class/g550/diff-locks-won-t-engage",
+    "impr_90d": 14,
+    "status": "todo"
+   },
+   {
+    "path": "g-class/g500/rust-on-the-frame-and-body",
+    "impr_90d": 14,
+    "status": "todo"
+   },
+   {
+    "path": "jeep/yj/replace-the-clutch-and-internal-slave-cylinder",
+    "impr_90d": 14,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/100-series/replace-the-heater-hose-pipe-tees",
+    "impr_90d": 14,
+    "status": "todo"
+   },
+   {
+    "path": "pajero/pajero-gen2/sill-and-chassis-rust-repair",
+    "impr_90d": 12,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head",
+    "impr_90d": 12,
+    "status": "todo"
+   },
+   {
+    "path": "lexus/lx470/ahc-fluid-flush-and-bleed",
+    "impr_90d": 12,
+    "status": "todo"
+   },
+   {
+    "path": "range-rover/l405/auxiliary-stop-start-battery",
+    "impr_90d": 11,
+    "status": "todo"
+   },
+   {
+    "path": "lexus/lx570/starter-replacement",
+    "impr_90d": 11,
+    "status": "todo"
+   },
+   {
+    "path": "jeep/sj-wagoneer/fix-the-power-tailgate-window",
+    "impr_90d": 11,
+    "status": "todo"
+   },
+   {
+    "path": "g-class/g63-amg/spark-plugs-and-ignition-coils",
+    "impr_90d": 11,
+    "status": "todo"
+   },
+   {
+    "path": "jeep/yj/replace-leaf-springs-shackles-and-bushings",
+    "impr_90d": 10,
+    "status": "todo"
+   },
+   {
+    "path": "grenadier/station-wagon/door-doesn-t-latch-door-button-sticks",
+    "impr_90d": 10,
+    "status": "todo"
+   },
+   {
+    "path": "4runner/5th-gen/cv-boot-replacement",
+    "impr_90d": 10,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/80-series/re-set-the-rear-brake-proportioning-valve-after-a",
+    "impr_90d": 10,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/prado-120/clean-a-carboned-up-1kd-intake-and-egr-then",
+    "impr_90d": 10,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/prado-90/cooling-system-overhaul-on-a-1kz-te",
+    "impr_90d": 9,
+    "status": "todo"
+   },
+   {
+    "path": "land-cruiser/200-series/replace-leaking-injectors",
+    "impr_90d": 9,
+    "status": "todo"
+   },
+   {
+    "path": "land-rover/discovery-2/td5-fuel-pressure-regulator",
+    "impr_90d": 9,
+    "status": "todo"
+   },
+   {
+    "path": "lexus/gx460/p2714-p0761-cold-start-shift-problem",
+    "impr_90d": 9,
+    "status": "todo"
+   },
+   {
+    "path": "range-rover/l322/ride-height-sensor-replacement",
+    "impr_90d": 9,
+    "status": "todo"
+   }
+  ]
+ }
 }
