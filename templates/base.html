@@ -70,6 +70,7 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
     </nav>
   </div>
 </header>
+{% if brand_sp %}<div class="sp-band"><div class="wrap sp-band-in"><span class="sp-band-lead"><span class="sp-band-k">{{ brand_sp.band_label }} pages presented by</span><img src="{{ root }}{{ brand_sp.logo }}" alt="{{ brand_sp.name }}" width="180" height="27" class="sp-band-logo"><span class="sp-band-line">{{ brand_sp.band_line }}</span></span><a class="sp-band-go" href="{{ brand_sp.url }}" target="_blank" rel="sponsored noopener" data-track="sponsor_click" data-sp="band">Visit {{ brand_sp.name }} <span aria-hidden="true">↗</span></a></div></div>{% endif %}
 <main>
 {% block content %}{% endblock %}
 </main>

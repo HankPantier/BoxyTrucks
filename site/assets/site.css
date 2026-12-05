@@ -1209,3 +1209,37 @@ html[data-hv=a] .ht-section{display:none}
 @media (max-width:640px){.ht-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ht-name{font-size:16px}html:not([data-hv=a]) .hero-lede{display:none}html:not([data-hv=a]) .hero{min-height:0!important}}
 .hank-verdict { margin: 24px 0; }
 .hank-verdict .hv-text { margin: 0; font-family: var(--serif, Georgia, serif); font-size: 1.12rem; line-height: 1.55; }
+
+/* Brand sponsor (Dec 4, 2026: DVA Mechanics on Grenadier pages; colors from DVA's own brand) */
+.sp-band { background: #FFFFFF; border-bottom: 3px solid transparent; border-image: linear-gradient(90deg, #92BAF4, #01EC8F) 1; }
+.sp-band-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding-block: 8px; flex-wrap: wrap; }
+.sp-band-lead { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; min-width: 0; }
+.sp-band-k { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #5E5A5B; }
+.sp-band-logo { height: 24px; width: auto; display: block; }
+.sp-band-line { color: #231F20; font-size: 14px; padding-left: 16px; border-left: 1px solid #D9D9D9; }
+.sp-band-go { color: #231F20; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.sp-band-go span { color: #00995C; }
+.sp-band-go:hover { text-decoration: underline; }
+@media (max-width: 720px) { .sp-band-line { display: none; } .sp-band-k { font-size: 10px; letter-spacing: 1.5px; } .sp-band-logo { height: 18px; } }
+.sp-grad { height: 5px; background: linear-gradient(90deg, #92BAF4, #01EC8F); }
+.sp-card.sp-brand { padding: 0; background: #FFFFFF; border: 1px solid #E3E1DC; gap: 0; }
+.sp-brand .sp-in { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+.sp-brand .sp-k, .sp-block .sp-k { color: #5E5A5B; }
+.sp-brand .sp-logo { height: 30px; width: auto; align-self: flex-start; }
+.sp-brand .sp-blurb { color: #3A3637; font-size: 15px; line-height: 1.45; }
+.sp-go { background: #231F20; color: #FFFFFF; font-size: 14px; font-weight: 600; padding: 14px 18px; text-decoration: none; text-align: center; display: inline-block; }
+.sp-go span { color: #01EC8F; }
+.sp-go:hover { background: #000; color: #FFFFFF; }
+.sp-brand .sp-why, .sp-block .sp-why { font-size: 12px; color: #5E5A5B; }
+.sp-block { background: #FFFFFF; border: 1px solid #E3E1DC; }
+.sp-block-in { padding: 32px 36px; display: flex; flex-direction: column; gap: 24px; }
+.sp-block-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.sp-block-id { display: flex; flex-direction: column; gap: 14px; }
+.sp-block-logo { height: 46px; width: auto; max-width: 100%; }
+.sp-block-line { margin: 0; color: #3A3637; font-size: 16px; line-height: 1.5; max-width: 360px; }
+.sp-lines { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.sp-lines li { background: #F6F8FB; padding: 16px; color: #231F20; font-weight: 600; font-size: 16px; border-top: 3px solid #92BAF4; }
+.sp-lines li:nth-child(2) { border-top-color: #5AD3C0; }
+.sp-lines li:nth-child(3) { border-top-color: #01EC8F; }
+.sp-block-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+@media (max-width: 720px) { .sp-block-in { padding: 22px 18px; } .sp-lines { grid-template-columns: 1fr; } .sp-block-line { text-align: left; } .sp-go { width: 100%; box-sizing: border-box; } }

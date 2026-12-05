@@ -880,6 +880,9 @@ def main():
                     return sp
             return None
         env.globals['sponsor_for'] = sponsor_for
+        # Brand sponsor band (Dec 4, 2026: DVA Mechanics on every Grenadier page). Only sponsors with brand: true and a live date range.
+        _m = re.match(r'(?:models|repairs)/([a-z0-9-]+)[/.]', out)
+        ctx.setdefault('brand_sp', (lambda s: s if s and s.get('brand') else None)(sponsor_for(_m.group(1))) if _m else None)
         env.globals['amazon_on'] = any(p['name'] == 'Amazon Associates' and p.get('params') for p in AFFILIATES)
         env.globals['repair_folded'] = lambda fs, gs: [x.split('/')[-1] for x in REPAIR_NOINDEX if x.startswith(f'{fs}/{gs}/')]
         env.globals.update(img=lambda fs, f: f'{root}img/{fs}/{f}',

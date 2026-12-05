@@ -1,4 +1,13 @@
-{% if sp %}<div class="sp-card">
+{% if sp and sp.brand and sp.logo %}<div class="sp-card sp-brand">
+  <div class="sp-grad" aria-hidden="true"></div>
+  <div class="sp-in">
+  <span class="eyebrow sp-k">{{ 'Grenadier specialist · Sponsor' if 'grenadier' in sp.families else 'Recommended specialist · Sponsor' }}</span>
+  <img src="{{ root }}{{ sp.logo }}" alt="{{ sp.name }}" width="200" height="30" class="sp-logo">
+  <span class="sp-blurb">{{ (sp.repair_line if fam_slug is defined and fam_slug and repair_ctx is defined else sp.blurb) }}</span>
+  <a class="sp-go" href="{{ sp.url }}" target="_blank" rel="sponsored noopener" data-track="sponsor_click" data-sp="card">{{ sp.cta or ('Visit ' ~ sp.name) }} <span aria-hidden="true">↗</span></a>
+  <a class="sp-why" href="{{ root }}partner/index.html#independence">Sponsors never change what our guides say →</a>
+  </div>
+</div>{% elif sp %}<div class="sp-card">
   <span class="eyebrow sp-eyebrow">Recommended specialist · Sponsor</span>
   <strong class="sp-name">{{ sp.name }}</strong>
   {% if sp.blurb %}<span class="serif sp-blurb">{{ sp.blurb }}</span>{% endif %}

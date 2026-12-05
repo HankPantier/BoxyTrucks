@@ -24,6 +24,15 @@
         <div class="eyebrow" style="margin-bottom:20px">The family</div>
         {% for para in fam.intro %}<p{% if loop.first %} class="lead"{% endif %}>{{ para|lk }}</p>{% endfor %}
       </section>
+      {% set bsp = sponsor_for(fam.slug) %}{% if bsp and bsp.brand and bsp.logo %}
+      <section class="sp-block" aria-label="Sponsor">
+        <div class="sp-grad" aria-hidden="true"></div>
+        <div class="sp-block-in">
+          <div class="sp-block-top"><div class="sp-block-id"><span class="eyebrow sp-k">Our {{ fam.short or fam.name }} specialist · Sponsor</span><img src="{{ root }}{{ bsp.logo }}" alt="{{ bsp.name }}" width="347" height="52" class="sp-block-logo"></div><p class="sp-block-line">{{ bsp.block_line or bsp.blurb }}</p></div>
+          {% if bsp.lines %}<ul class="sp-lines">{% for l in bsp.lines %}<li>{{ l }}</li>{% endfor %}</ul>{% endif %}
+          <div class="sp-block-foot"><a class="sp-go" href="{{ bsp.url }}" target="_blank" rel="sponsored noopener" data-track="sponsor_click" data-sp="block">{{ bsp.cta or ('Visit ' ~ bsp.name) }} at {{ bsp.name.split(' ')[0] }} <span aria-hidden="true">↗</span></a><a class="sp-why" href="{{ root }}partner/index.html#independence">Sponsors never change what our guides say. How sponsorship works →</a></div>
+        </div>
+      </section>{% endif %}
 
       <section>
         <h2 class="h-section">Every generation</h2>
