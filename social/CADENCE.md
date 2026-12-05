@@ -1,0 +1,31 @@
+# Posting cadence: 3 Shorts a day (Hank, Dec 4, 2026: "yes set that up")
+
+Two-week trial from Dec 5 to Dec 18, 2026. Review on Dec 18: views per Short by slot and format, against the Nov 20–Dec 4 baseline. Keep it if the extra posts don't pull views away from the existing ones.
+
+| Slot (ET) | Format | Queue | YouTube | TikTok | Instagram | Pinterest |
+|---|---|---|---|---|---|---|
+| 8:41 am | "Fix it #NN": one repair, from the symptoms to the fix | `social/shorts-repair.json` (`scripts/make_repair_shorts.py`) | yes, with a pinned comment | yes | no | no |
+| 12:47 pm | "Years to avoid", the best-performing format. If none is queued, the next "Fix it" | `social/shorts-years.json`, else `shorts-repair.json` | yes, with a pinned comment | yes | Reel | no |
+| 6:23 pm | "Biggest tire #NN" (the existing evening run) | `social/shorts.json` | yes, with a pinned comment | yes | Reel | video pin |
+| 4:07 pm | Pinterest images (existing run, 5 a day: spec sheets, stacks, v2 pins) | `social/specsheets/queue.json`, `social/pins/queue.json` | – | – | – | 5 pins |
+| 8:17 pm | **Photo hunt** (no posting): find licensed off-road photos for held items | `reports/photo-hunt.md` | – | – | – | – |
+
+Instagram stays at 2 Reels a day, because reach per post drops when one account posts many Reels a day. YouTube Shorts and TikTok take the volume.
+
+## Rules for every slot
+- **Facts:** only from site data. Every format's generator uses whole sentences from the page data, never reworded into new claims.
+- **Photos:** every frame gets checked before posting. Hold the item (with a `hold_reason`) if a frame is parked, on a street, lot, lawn, campsite, show, event or museum, a crowd, a brand press photo or a wreck. Blur readable plates in the site/img source, delete its `_r` variants and re-render.
+- **Uploads:** copy to `/mnt/user-data/outputs/` under a new day-prefixed name (for example `d5m-<file>` for the morning slot), `device_commit_files` it to `/Users/webhank/LocalSites/BoxyTrucks/social-upload/`, `device_stage_files` it, and upload from `/mnt/user-data/uploads/BoxyTrucks/social-upload/`. Keep files under 10 MB.
+- **Accounts:** verify the account before every post (YouTube "Boxy Trucks", TikTok @boxytrucks, IG @boxytrucks, Pinterest boxytrucks). Stop on a wrong one and never switch.
+- **YouTube:** after every upload, post an in-depth comment from the /shorts/<id> URL and pin it. The comment adds detail from the page that wasn't in the video, asks a question and links the page with `utm_medium=comment`.
+- **Logging:** log URLs, `posted` and statuses in the queue file plus a line in `social/README.md`, then commit and push.
+- **Holds:** a held item never blocks the slot. Take the next one.
+
+## Photo hunt (daily, 8:17 pm ET)
+Work down the held items (`hold`/`held` in shorts.json, shorts-years.json, shorts-repair.json, specsheets/queue.json and pins/queue.json, plus the blocked stack rows in STACKS_PROCEDURE.md). For each truck, search Wikimedia Commons, Unsplash, Pexels and Openverse (Flickr CC via Openverse's proxy) for licensed photos of that exact generation actually off-road.
+- **Allowed licences:** CC0, CC BY, CC BY-SA, the Unsplash licence and the Pexels licence. No NC/ND licences, Unsplash+ or brand press photos. Never use olathetoyotaparts.com, goosegear.com, Bring a Trailer or archive.org.
+- **Same rules as posting:** no wrecks, and nothing parked, show, crowd, event, museum, lot, lawn or campsite.
+- **Adding a photo:** download it with the `BoxyTrucksBot/1.0 (+https://boxytrucks.com)` User-Agent into `site/img/<family>/`, add it to that page's `photos` with `alt`, `caption`, `credit`, `source` and `source_url`, blur any readable plate, then clear the hold (re-queue the item, swap the photo into its spec and re-render).
+- **Logging:** record what was searched and found in `reports/photo-hunt.md`, with the date, the truck, the photos added and the sources tried with no luck. Commit and push.
+- **Reporting:** tell Hank only when something unlocks a held item or a whole truck, in one line.
+- **Owner asks:** when a truck has no free photos anywhere, add it to `reports/photo-outreach.md` (the owner-photo ask list). Hank sends those.

@@ -788,7 +788,8 @@ def main():
         _h = re.sub(r'<a href="(/[^"]*)"', r'<a class="inline-link" href="\1"', _h)
         _d = _n['date'] if isinstance(_n['date'], datetime.date) else datetime.date.fromisoformat(str(_n['date']))
         _n.update(slug=_n.get('slug') or re.sub(r'^\d{4}-\d{2}-\d{2}-', '', _f.stem), body=Markup(_h), date=_d.isoformat(),
-                  date_h=f'{_d:%B} {_d.day}, {_d.year}', rfc822=_d.strftime('%a, %d %b %Y 12:00:00 -0500'))
+                  date_h=f'{_d:%B} {_d.day}, {_d.year}', date_s=f'{_d:%b} {_d.day}', rfc822=_d.strftime('%a, %d %b %Y 12:00:00 -0500'),
+                  read_min=max(1, round(len(re.sub(r'<[^>]+>', ' ', _h).split()) / 230)))
         NOTES.append(_n)
     NOTES.sort(key=lambda n: n['date'], reverse=True)
     env.globals['latest_notes'] = [n for n in NOTES if n.get('category') != 'rig'][:3]

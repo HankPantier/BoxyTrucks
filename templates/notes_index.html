@@ -1,15 +1,58 @@
 {% extends "base.html" %}
+{% macro chip(n) %}{% set k = 'RIG' if n.category == 'rig' else (n.kicker or 'NOTE')|upper %}<span class="fn-chip fn-chip-{{ k|lower|replace(' ', '-') }}">{{ 'Reader rig' if n.category == 'rig' else k|title }}</span>{% endmacro %}
+{% macro meta(n) %}<span class="fn-meta">{{ n.date_h }} · {{ n.read_min }} min read</span>{% endmacro %}
 {% block content %}
-<section class="band-night"><div class="wrap" style="padding-top:64px;padding-bottom:52px;display:flex;flex-direction:column;gap:16px">
-  <span class="eyebrow brass">Boxy Trucks Field Notes</span>
-  <h1 style="font-size:clamp(40px,5.4vw,68px);line-height:1;letter-spacing:-0.02em;max-width:820px;text-wrap:balance">{{ fn_h1 or '4x4 news, with an opinion' }}</h1>
-  <p class="fn-dek">{% if fn_lead %}{{ fn_lead }}{% else %}Short takes from Hank on the news that matters to people who buy and wrench on boxy 4x4s: concepts, recalls, new models, and what each one means if you’re shopping, plus readers’ rigs. <a class="fn-rss" href="/field-notes/feed.xml">RSS feed</a>{% endif %}</p>
-  <nav class="fn-cats" aria-label="Field Notes categories"><a href="{{ root }}field-notes/index.html"{% if not fn_cat %} aria-current="page"{% endif %}>All notes</a><a href="{{ root }}field-notes/show-us-your-rig/index.html"{% if fn_cat == 'rig' %} aria-current="page"{% endif %}>Show Us Your Rig</a><a href="{{ root }}submit/index.html">Send us your rig →</a></nav>
+{% set lead = notes[0] if notes else None %}
+{% set rest = notes[1:] %}
+{% if fn_cat == 'rig' %}{% set rigs = [] %}{% set news = rest %}{% else %}{% set rigs = rest|selectattr('category', 'equalto', 'rig')|list %}{% set news = rest|rejectattr('category', 'equalto', 'rig')|list %}{% endif %}
+<section class="fn-mast band-night"><div class="wrap fn-mast-in">
+  <div class="fn-mast-top">
+    <span class="eyebrow brass">Boxy Trucks · Field Notes</span>
+    <span class="fn-mast-date">{% if lead %}Updated {{ lead.date_h }}{% endif %} · <a href="/field-notes/feed.xml">RSS</a></span>
+  </div>
+  <h1 class="fn-mast-h">{{ fn_h1 or '4x4 news, with an opinion' }}</h1>
+  <p class="fn-mast-dek">{% if fn_lead %}{{ fn_lead }}{% else %}Hank’s take on the news that matters to people who buy and wrench on boxy 4x4s: new models, recalls, prices, and readers’ rigs.{% endif %}</p>
+  <nav class="fn-cats" aria-label="Field Notes categories"><a href="{{ root }}field-notes/index.html"{% if not fn_cat %} aria-current="page"{% endif %}>All notes</a><a href="{{ root }}field-notes/show-us-your-rig/index.html"{% if fn_cat == 'rig' %} aria-current="page"{% endif %}>Show Us Your Rig</a><a class="fn-cats-cta" href="{{ root }}submit/index.html">Send us your rig →</a></nav>
 </div></section>
-<div class="wrap section"><div class="fn-list">
-  {% for n in notes %}<a class="fn-row" href="{{ root }}field-notes/{{ n.slug }}/index.html">
-    {% if n.image %}<img src="{{ root }}{{ n.image }}" alt="" loading="lazy">{% endif %}
-    <div><span class="eyebrow">{{ n.date_h }}{% if n.kicker %} · {{ n.kicker }}{% endif %}</span><h2>{{ n.title }}</h2><p>{{ n.dek }}</p></div>
-  </a>{% else %}<p class="fn-dek" style="color:var(--body)">The first note is on its way.</p>{% endfor %}
-</div></div>
+
+<div class="wrap fn-page">
+{% if lead %}
+  <a class="fn-lead" href="{{ root }}field-notes/{{ lead.slug }}/index.html">
+    <div class="fn-lead-img">{% if lead.image %}<img src="{{ root }}{{ lead.image }}" alt="{{ lead.image_alt or '' }}">{% endif %}<span class="fn-latest">Latest</span></div>
+    <div class="fn-lead-txt">{{ chip(lead) }}<h2>{{ lead.title }}</h2><p>{{ lead.dek }}</p>{{ meta(lead) }}<span class="fn-read">Read the note →</span></div>
+  </a>
+{% endif %}
+
+{% set top = news[:2] %}
+{% if top %}<div class="fn-duo">
+  {% for n in top %}<a class="fn-card fn-card-lg" href="{{ root }}field-notes/{{ n.slug }}/index.html">
+    {% if n.image %}<div class="fn-card-img"><img src="{{ root }}{{ n.image }}" alt="" loading="lazy"></div>{% endif %}
+    <div class="fn-card-txt">{{ chip(n) }}<h3>{{ n.title }}</h3><p>{{ n.dek|truncate(170) }}</p>{{ meta(n) }}</div>
+  </a>{% endfor %}
+</div>{% endif %}
+
+{% if rigs %}
+<section class="fn-rigs" aria-labelledby="fn-rigs-h">
+  <div class="fn-rigs-head"><div><span class="eyebrow brass">Show Us Your Rig</span><h2 id="fn-rigs-h">Readers’ trucks, in their own words</h2></div><a class="fn-rigs-cta" href="{{ root }}submit/index.html">Send us yours →</a></div>
+  <div class="fn-rigs-row">{% for n in rigs[:4] %}<a class="fn-rig" href="{{ root }}field-notes/{{ n.slug }}/index.html">{% if n.image %}<img src="{{ root }}{{ n.image }}" alt="" loading="lazy">{% endif %}<span class="fn-rig-t">{{ n.title }}</span><span class="fn-rig-d">{{ n.date_h }}</span></a>{% endfor %}</div>
+</section>
+{% endif %}
+
+{% set more = news[2:] %}
+{% if more %}
+<section class="fn-more" aria-labelledby="fn-more-h">
+  <h2 class="fn-sec" id="fn-more-h">More notes</h2>
+  <div class="fn-grid">{% for n in more %}<a class="fn-card" href="{{ root }}field-notes/{{ n.slug }}/index.html">
+    {% if n.image %}<div class="fn-card-img"><img src="{{ root }}{{ n.image }}" alt="" loading="lazy"></div>{% endif %}
+    <div class="fn-card-txt">{{ chip(n) }}<h3>{{ n.title }}</h3><p>{{ n.dek|truncate(130) }}</p>{{ meta(n) }}</div>
+  </a>{% endfor %}</div>
+</section>
+{% endif %}
+{% if not notes %}<p class="fn-mast-dek" style="color:var(--body)">The first note is on its way.</p>{% endif %}
+
+<section class="fn-subscribe band-night">
+  <div><span class="eyebrow brass">The Boxy Dispatch</span><strong>Get Field Notes in your inbox.</strong><span>New notes, the best boxy trucks for sale this week and a featured reader rig. Free, weekly.</span></div>
+  <a class="btn solid" href="#nl-email">Subscribe free →</a>
+</section>
+</div>
 {% endblock %}

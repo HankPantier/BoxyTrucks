@@ -1243,3 +1243,67 @@ html[data-hv=a] .ht-section{display:none}
 .sp-lines li:nth-child(3) { border-top-color: #01EC8F; }
 .sp-block-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
 @media (max-width: 720px) { .sp-block-in { padding: 22px 18px; } .sp-lines { grid-template-columns: 1fr; } .sp-block-line { text-align: left; } .sp-go { width: 100%; box-sizing: border-box; } }
+
+/* Field Notes index, magazine layout (Hank, Dec 4, 2026: "more blog/news - more pop!") */
+.fn-mast-in { padding-block: 56px 40px; display: flex; flex-direction: column; gap: 18px; }
+.fn-mast-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid rgba(217,212,200,.25); padding-bottom: 14px; }
+.fn-mast-date { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #B9B3A6; }
+.fn-mast-date a { color: #B9B3A6; }
+.fn-mast-h { font-size: clamp(44px, 7vw, 96px); line-height: .95; letter-spacing: -0.03em; margin: 6px 0 0; max-width: 980px; text-wrap: balance; color: #F7F4EE; }
+.fn-mast-dek { max-width: 700px; font-family: var(--serif); font-size: 21px; line-height: 1.45; color: #D9D4C8; margin: 0; }
+.fn-cats .fn-cats-cta { border-color: var(--brass); color: var(--brass); }
+.fn-page { display: flex; flex-direction: column; gap: 56px; padding-block: 48px 72px; }
+.fn-chip { align-self: flex-start; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; padding: 5px 9px; background: var(--ink); color: #F7F4EE; }
+.fn-chip-news { background: #A3341F; }
+.fn-chip-recall { background: #B8611A; }
+.fn-chip-rig { background: var(--green); color: #E9E3D3; }
+.fn-chip-prices, .fn-chip-price { background: var(--brass); color: var(--ink); }
+.fn-meta { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--stone); }
+.fn-lead { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); background: var(--ink); color: #F7F4EE; text-decoration: none; min-height: 460px; }
+.fn-lead-img { position: relative; overflow: hidden; }
+.fn-lead-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.fn-lead:hover .fn-lead-img img { transform: scale(1.03); }
+.fn-latest { position: absolute; top: 18px; left: 18px; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; background: var(--brass); color: var(--ink); padding: 6px 10px; }
+.fn-lead-txt { padding: 40px 40px 36px; display: flex; flex-direction: column; gap: 16px; justify-content: center; }
+.fn-lead-txt h2 { font-size: clamp(30px, 3.4vw, 46px); line-height: 1.04; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+.fn-lead-txt p { font-family: var(--serif); font-size: 19px; line-height: 1.5; color: #D9D4C8; margin: 0; }
+.fn-lead .fn-meta { color: #B9B3A6; }
+.fn-read { font-weight: 600; color: var(--brass); }
+.fn-lead:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.fn-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.fn-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.fn-card { display: flex; flex-direction: column; gap: 0; text-decoration: none; color: var(--ink); background: #F7F4EE; border: 1px solid #D9D4C8; transition: transform .2s ease, box-shadow .2s ease; }
+.fn-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(20,21,19,.12); }
+.fn-card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+.fn-card-img { aspect-ratio: 16 / 10; overflow: hidden; background: #D9D4C8; }
+.fn-card-lg .fn-card-img { aspect-ratio: 16 / 9; }
+.fn-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fn-card-txt { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; }
+.fn-card h3 { font-size: 22px; line-height: 1.15; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.fn-card-lg h3 { font-size: 28px; }
+.fn-card p { font-family: var(--serif); font-size: 17px; line-height: 1.5; color: var(--body); margin: 0; }
+.fn-sec { font-size: 34px; margin: 0 0 22px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.fn-rigs { background: var(--green); color: #F7F4EE; padding: 32px; display: flex; flex-direction: column; gap: 22px; }
+.fn-rigs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.fn-rigs-head h2 { font-size: 30px; margin: 8px 0 0; color: #F7F4EE; }
+.fn-rigs-cta { color: var(--brass); font-weight: 600; text-decoration: none; }
+.fn-rigs-cta:hover { text-decoration: underline; }
+.fn-rigs-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.fn-rig { display: flex; flex-direction: column; gap: 8px; color: #F7F4EE; text-decoration: none; }
+.fn-rig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border: 1px solid rgba(247,244,238,.25); }
+.fn-rig-t { font-weight: 600; font-size: 16px; line-height: 1.25; }
+.fn-rig:hover .fn-rig-t { text-decoration: underline; }
+.fn-rig-d { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #B9C2B9; }
+.fn-subscribe { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding: 32px; }
+.fn-subscribe > div { display: flex; flex-direction: column; gap: 8px; max-width: 640px; }
+.fn-subscribe strong { font-size: 28px; color: #F7F4EE; }
+.fn-subscribe span:not(.eyebrow) { font-family: var(--serif); font-size: 17px; color: #D9D4C8; }
+@media (max-width: 960px) { .fn-lead { grid-template-columns: minmax(0, 1fr); } .fn-lead-img { aspect-ratio: 16 / 10; } .fn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fn-rigs-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .fn-duo, .fn-grid { grid-template-columns: minmax(0, 1fr); } .fn-lead-txt { padding: 24px 20px; } .fn-rigs { padding: 22px 18px; } .fn-page { gap: 40px; padding-block: 32px 56px; } .fn-subscribe { padding: 24px 18px; } }
+.fn-chip-factory-news { background: #A3341F; }
+.fn-chip-price-change { background: var(--brass); color: var(--ink); }
+.fn-chip-new-model-year { background: #2D4F73; }
+.fn-chip-worth-watching { background: #5A3F73; }
+a.fn-card { padding: 0; }
+a.fn-card .fn-card-img { margin: 0; border: 0; }
+a.fn-card .fn-card-img img { border: 0; margin: 0; }
