@@ -265,7 +265,7 @@
    "diff": "2 / 5",
    "time": "An afternoon",
    "cost": "Diagnosis-dependent",
-   "symptoms": "One or all locks refuse to engage or drop out, indicator lights flash or stay off. The fault is usually actuation, not the differential. On a 2005 G 500 an MBWorld owner found the centre lock vacuum-operated and the front and rear locks hydraulic, so check both circuits. Mercedes' 2013 US and 2016 Canadian booklets confirm the G 550's lock mechanism runs on brake fluid from its own reservoir; whether your year's centre lock is vacuum-operated (check your manual for your year).",
+   "symptoms": "One or all locks refuse to engage or drop out, indicator lights flash or stay off. The fault is usually actuation, not the differential. On a 2005 G 500 an MBWorld owner found the centre lock vacuum-operated and the front and rear locks hydraulic, so check both circuits. Mercedes' 2013 US and 2016 Canadian booklets confirm the G 550's lock mechanism runs on brake fluid from its own reservoir; check your manual to see whether your year's centre lock is vacuum-operated.",
    "fix": "Follow the same path MBWorld owners use on earlier W463s: confirm vacuum at the transfer case, then work back through the reservoir, lines and switchover valves with a gauge teed into each segment until you find the split line or connector. Exercise the locks regularly once fixed — disuse is their enemy.",
    "tools": "Hand vacuum pump with gauge · vacuum tees and line · replacement connectors",
    "parts": [
@@ -278,6 +278,41 @@
      "name": "Genuine Mercedes vacuum hose connector 117 078 03 81",
      "supplier": "FCP Euro",
      "url": "https://www.fcpeuro.com/products/mercedes-vacuum-hose-connector-genuine-mercedes-mer-1170780381"
+    }
+   ],
+   "know": [
+    "Since 2008, the locks generally only engage in low range, according to W109 W211 6.2L on MBWorld, who adds that there was talk of Mercedes changing this for 2016. In low range, the same owner engages them in neutral while rolling no faster than 5 mph. The manual says they can be engaged at a standstill, but they may need some movement to fully lock or unlock.",
+    "The circuits work separately. aag09 on MBWorld found that on his 2005 G 500 the centre lock is vacuum-operated and the front and rear locks are hydraulic. So if the centre lock works but the front and rear don't, he suggests a hydraulic flush and bleed before you chase vacuum.",
+    "aag09's centre-lock fault was a split plastic connector inside the rubber Y-piece under the brake booster. It's a cramped spot that's hard to see.",
+    "On a 2006 G55, 06G55 bled the locks and got the centre and rear working, but the front still didn't. Other owners pointed him to the brake booster's vacuum servo. Label the vacuum lines at the locker servos on the driver-side firewall with painter's tape before you pull any, as xxaarraa suggests.",
+    "A one-off \"differential lock malfunction\" message that clears on restart isn't proof of a failure. A 2015 G550 owner on MBWorld got one once, and his centre lock still engaged normally afterwards."
+   ],
+   "mistakes": [
+    "Assuming the differential itself has failed. On the trucks in these threads, the faults were in the actuation: a vacuum leak, or air or old fluid in the hydraulics.",
+    "Leaving the locks unused. W109 W211 6.2L says to lock them at least once a year, because unused locks can stick.",
+    "Engaging or releasing the locks at speed on pavement. A 2016 owner reported a clank and a jolt after disengaging at 20 mph.",
+    "Pulling vacuum lines without labelling them."
+   ],
+   "refs": [
+    {
+     "title": "Finally repaired my lockers (aag09, 2005 G 500)",
+     "source": "MBWorld forum",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/818902-finally-repaired-my-lockers.html"
+    },
+    {
+     "title": "Front diff lock not actuating (06G55, chassis, xxaarraa)",
+     "source": "MBWorld forum",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/876459-front-diff-lock-not-actuating.html"
+    },
+    {
+     "title": "3 questions about locking differentials, 2016 G550",
+     "source": "MBWorld forum",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/622426-i-have-3-questions-about-locking-differentials-my-2016-g550.html?nojs=1"
+    },
+    {
+     "title": "2015 G550 differential lock malfunction message",
+     "source": "MBWorld forum",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/892943-2015-g550-differential-lock-malfunction-message-squeaking-front-end-related.html"
     }
    ]
   },

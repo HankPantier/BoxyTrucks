@@ -904,7 +904,8 @@
    {
     "path": "4runner/1st-gen/sunroof-drain-and-leak-control",
     "impr_90d": 17,
-    "status": "todo"
+    "status": "todo",
+    "note": "Dec 6: skipped, no 1st-gen-specific sources found (ih8mud threads are 80 Series); retry with yotatech/toyota-4runner.org"
    },
    {
     "path": "lexus/gx460/add-crawl-control-and-multi-terrain-select",
@@ -927,12 +928,14 @@
    {
     "path": "land-cruiser/prado-120/replace-a-front-wheel-bearing-hub",
     "impr_90d": 14,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-06"
    },
    {
     "path": "g-class/g550/diff-locks-won-t-engage",
     "impr_90d": 14,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-06"
    },
    {
     "path": "g-class/g500/rust-on-the-frame-and-body",
@@ -942,12 +945,14 @@
    {
     "path": "jeep/yj/replace-the-clutch-and-internal-slave-cylinder",
     "impr_90d": 14,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-06"
    },
    {
     "path": "land-cruiser/100-series/replace-the-heater-hose-pipe-tees",
     "impr_90d": 14,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-06"
    },
    {
     "path": "pajero/pajero-gen2/sill-and-chassis-rust-repair",
