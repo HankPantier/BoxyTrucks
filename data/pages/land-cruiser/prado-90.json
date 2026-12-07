@@ -290,6 +290,35 @@
           "supplier": "HD Automotive",
           "url": "https://hdautomotive.com.au/product/timing-belt-kit-hilux-1kz/"
         }
+      ],
+      "know": [
+        "It's a known 1KZ weakness. On ExplorOz, Wizard1 describes a \"propensity\" for 1KZ-TE heads to crack on the 90 Series and early, pre-D4D 120 Series. His only symptom was rough starting, with no overheating or power loss, and the dealer found bubbles in the coolant and a radiator that pressurised quickly.",
+        "Early signs can be small. On IH8MUD, OM617YOTA lost a couple of tablespoons of coolant a week, with bubbles moving through the heater core after long high-speed runs, no external leak and no milky oil.",
+        "BiffS on IH8MUD says normal cooling-system pressure is about 5–7 psi, and that going over 13 psi when revving points to the head gasket, and most likely a bad head. OM617YOTA's cold engine reached 20 psi at idle within 10 minutes.",
+        "A combustion leak (block) test can help, but TheBussman warns that a negative result doesn't clear the head, because some leaks only show under load. He also uses oil analysis to catch slight leaks.",
+        "BiffS has also seen cracked blocks around cylinders 3 and 4, so pressure or dye test the block before you spend money on the head.",
+        "Dougal says that on a 1996 truck you should \"just order a new head\", and that cracking became less common on 2000s engines. BiffS says a new head is usually a one-time fix on a well-maintained truck."
+      ],
+      "mistakes": [
+        "Fitting a head without fixing the cause of the overheating.",
+        "Trusting a single negative combustion leak test.",
+        "Skipping the block check: a cracked block will undo a new head.",
+        "Running it hard straight away. BiffS suggests a better fan and clutch and a good exhaust for trucks that are worked hard; Dougal says that isn't needed for normal use.",
+        "Forgetting the washers under the head bolts (IH8MUD lessons-learned thread)."
+      ],
+      "refs": [
+        {
+          "name": "ExplorOz forum: Cracked Prado 1KZTE diesel heads (Wizard1, Dave)",
+          "url": "https://www.exploroz.com/forum/65882/cracked-prado-1kzte-diesel-heads"
+        },
+        {
+          "name": "IH8MUD forum: 1KZTE: what's the first sign the head is toast? (BiffS, TheBussman, Dougal)",
+          "url": "https://forum.ih8mud.com/threads/1kzte-whats-the-first-sign-head-is-toast.1379940/"
+        },
+        {
+          "name": "AustralianCar.Reviews: Toyota 1KZ-TE engine guide",
+          "url": "https://australiancar.reviews/?p=52362"
+        }
       ]
     },
     {

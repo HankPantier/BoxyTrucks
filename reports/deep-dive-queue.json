@@ -58,7 +58,7 @@
    "added": 1,
    "deepened": 1,
    "maintenance": true,
-   "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
+   "note": "No Toyota 1996\u20132002 schedule found online; owner/specialist intervals stated as such"
   },
   {
    "gen": "lexus/gx460",
@@ -721,7 +721,7 @@
    "added": 0,
    "deepened": 1,
    "maintenance": true,
-   "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
+   "note": "ZF pan guide sourced; maintenance from Land Rover 2006\u201309 schedule"
   },
   {
    "gen": "land-rover/lr4",
@@ -831,7 +831,7 @@
    "gen": "range-rover/classic",
    "status": "done",
    "deepened": 5,
-   "note": "Viscous coupling sourced (AULRO) · Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
+   "note": "Viscous coupling sourced (AULRO) \u00b7 Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
    "done": "2026-12-03"
   },
   {
@@ -846,7 +846,7 @@
    "gen": "range-rover/p38",
    "status": "done",
    "deepened": 6,
-   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left · Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
+   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left \u00b7 Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
    "done": "2026-12-03"
   },
   {
@@ -873,7 +873,7 @@
    "gen": "suzuki/jimny-jb23",
    "status": "done",
    "maintenance": true,
-   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) · Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
+   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) \u00b7 Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
    "deepened": 3,
    "done": "2026-12-04"
   },
@@ -940,7 +940,8 @@
    {
     "path": "g-class/g500/rust-on-the-frame-and-body",
     "impr_90d": 14,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-07"
    },
    {
     "path": "jeep/yj/replace-the-clutch-and-internal-slave-cylinder",
@@ -962,17 +963,20 @@
    {
     "path": "land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head",
     "impr_90d": 12,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-07"
    },
    {
     "path": "lexus/lx470/ahc-fluid-flush-and-bleed",
     "impr_90d": 12,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-07"
    },
    {
     "path": "range-rover/l405/auxiliary-stop-start-battery",
     "impr_90d": 11,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-07"
    },
    {
     "path": "lexus/lx570/starter-replacement",

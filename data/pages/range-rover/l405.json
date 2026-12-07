@@ -364,6 +364,33 @@
      "supplier": "Lucky8",
      "url": "https://lucky8llc.com/products/gap-diagnostics-iid-bluetooth-tool-g4-edition-1"
     }
+   ],
+   "know": [
+    "Not every L405 has one. On fullfatrr, moderator stan says early L405s had an auxiliary battery as standard and later trucks used it for stop/start or fitted a capacitor instead. Gremlin500's 2017 TDV6 has neither, only the main battery under the spare wheel. Check what yours has before buying a part.",
+    "Where to look: behind the right-hand boot side panel. Haylands found the second battery there on a 2014 SDV8, and adara and JCW describe the same spot on 2018–19 PHEVs (pull the boot-floor handle, then the panel or foam insert).",
+    "What it does: stan says it keeps the electrics (lights, fans and so on) going while the engine is off and helps the restart, so a flat or disconnected one stops stop/start working. JCW's stop/start quit until it was replaced.",
+    "It can fail with no warning. adara says the auxiliary battery isn't monitored. BLT Dave's 2023 P530 just clicked with the dash lit, and a CTEK charger brought it back.",
+    "Test properly. Cam-Tech-Craig on fullfatrr expects about 12 V or more with the engine off and 14–14.5 V running. Friendee warns that just putting a meter on the main battery won't tell you the condition, and suggests checking the alternator too.",
+    "Registration: diesel Dave says to tell the car about a new main battery with a diagnostic tool, because stop/start may not work until you do. adara says his auxiliary battery needed no reset."
+   ],
+   "mistakes": [
+    "Replacing the main battery and assuming stop/start will come back on its own. RR4ED's stopped working until the battery was coded to the car.",
+    "Buying an auxiliary battery for a truck that has a capacitor instead.",
+    "Diagnosing it with a plain multimeter on the main battery."
+   ],
+   "refs": [
+    {
+     "name": "fullfatrr forum: L405 auxiliary battery: location and replacement (adara, JCW, Haylands)",
+     "url": "https://www.fullfatrr.com/forum/post663171.html"
+    },
+    {
+     "name": "fullfatrr forum: L405 second battery and testing (stan, Cam-Tech-Craig, Friendee)",
+     "url": "https://www.fullfatrr.com/forum/post613642.html"
+    },
+    {
+     "name": "fullfatrr forum: 2017 L405: aux battery or capacitor? (stan, Gremlin500, diesel Dave)",
+     "url": "https://www.fullfatrr.com/forum/post717896.html"
+    }
    ]
   }
  ],
