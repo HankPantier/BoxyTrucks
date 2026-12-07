@@ -26,3 +26,12 @@ No drafts this week: nothing fresh, open and unanswered could be confirmed.
 - IH8MUD: 2006-lc100-143k-miles-how-concerning-is-this-frame-rust-buying-advice.1384745 (Sep 2–3, answered, OP passed); 80-series-current-market-value-update-discussion.1384646 (Aug 31–Sep, price chat); pic-request-lc100-oem-18-wheel-tire-and-lift-setups.1386044 (Oct 21, 30 replies, answered); which-drawer-and-bed-systems.1386147 (vendor products); 100-series-patch-panels.1386167, unleveled-high-beam.1386260, 1hd-fte-coolant-replacement.1385904, trd-supercharger-ecu.1385950 (not topics our guides cover); 100-series-buying-selling-advice-rust-check-post-here.1385364 (sticky, Sep 25) and fresh-bait-03-lc-owners-first-post.1386765 (Nov 19) could not be read this run, so not suggested; worth a look next week
 - MBWorld, ClubGWagen, Toyota-4Runner.org, 4Runner6G, Expedition Portal: forum listing pages could not be loaded this run; search results only returned threads from 2025 or earlier
 - Reddit: subreddit pages could not be loaded and Reddit search was refused by the search proxy
+
+## Checked and skipped (2026-12-07)
+No drafts this week: nothing fresh, open and unanswered could be confirmed (third empty week in a row).
+- IH8MUD: considering-a-100-looking-for-advice.1380897 (May 12, answered same day); your-thoughts-on-buying-a-80-series-in-2025.1362095, looking-to-get-into-an-80...1380606, help-me-on-my-1st-80-series-purchase.1371295 (too old); fresh-bait-03-lc-owners-first-post.1386765 and the 100/80 Series forum listings could not be fetched (fetch blocked), so not suggested
+- 4Runner6G: help-5th-or-6th-gen.9218 (Feb), max-tire-size-for-4runner-after-2-5-in-factory-lift.11181 (mid-2026, too old); whats-new listing could not be fetched
+- 4runners.com: help-5th-or-6th-gen.48434 (Feb, cross-post), 5th-gen-or-6th-gen-4runner.44019 (Mar 2025), best-5th-gen-years.46992 (too old)
+- MBWorld/ClubGWagen: search returned only 2025-or-older threads; W463 listing could not be fetched
+- Expedition Portal: Expedition Vehicles: Other listing returned a site error; search returned only older vehicle-choice threads
+- Reddit: site-restricted searches returned no Reddit results
