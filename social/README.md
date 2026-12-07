@@ -185,3 +185,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-07 afternoon: Instagram back on @boxytrucks; G500 Fix it #05 Reel posted (DgqOTlruUWJ), no duplicates.
 - 2026-12-07 pins prep: held Mega Cruiser sheet (lawn display hero); stack #10 Grenadier vs 70 blocked (both Grenadier photos parked on lawns, Goodwood blocklisted); v2 tire pins for Samurai and Scout II rendered.
 - 2026-12-07 pins: 4 rendered and staged (SJ Wagoneer sheet #17, Discovery 2 sheet #18, Samurai and Scout II v2 tire pins) but not posted: Pinterest pin-creation-tool hangs the page tools (find/read_page wait forever for document_idle), same as TikTok Studio. Post them next run.
+- 2026-12-07 rig asks: 4 posted after Hank's OK (passthatwrench, greg_racey, randy_the_landy_3s, aceoverland), logged in tracker, followup_due Dec 14. Stack #10 Grenadier vs 70 Series rendered (Hank OK'd parked Grenadier photo) and queued.
