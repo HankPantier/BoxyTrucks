@@ -62,3 +62,6 @@
 - Search Console: 1.43K indexed, 150 not indexed (96 Discovered, 21 Crawled-not-indexed with validation failed, 26 alternate canonical, 4 noindex, 3 redirect).
 - Requested 0: the first attempt (Jimny JB23 G13BB timing belt, already on Google, re-request because it was deepened) returned Quota Exceeded. This morning's deep-dive run had already used today's quota.
 - Pages report (Discovered - not indexed, all 96): 7 new URLs added to the top of the queue: November market report, media kit, Trooper 1 head gasket, Unimog U1300L gearbox/axle/portal fluids, Unimog diff-lock pistons, Trooper 1 and Unimog U1300L maintenance. None is noindexed. The other 89 were already queued (54 todo, 24 skip-noindex, 11 requested).
+
+## 2026-12-06 (run at ~7:50 pm after Chrome approval stalls held the 1:37 slot)
+Requested (11): 100 Series heater tees, YJ clutch, G550 diff locks, Prado 120 front hub, Y61 rear axle seal, Prado 150 EGR, GX460 crawl control, 4Runner 5th-gen UCAs (deep dives, already on Google, re-requested), Jimny JB23 timing belt, LJ chassis rust (re-requests), /market-report/2026-11/ (not on Google). Quota Exceeded on /media-kit/ (retry first tomorrow).
