@@ -848,7 +848,7 @@ def main():
         env.globals['pg_fams'] = {'4runner','bronco','chevrolet','ramcharger','trooper','hummer','lexus','land-cruiser','jeep','g-class','range-rover','land-rover','suzuki'}  # Parts Geek (CJ) carries these US-market makes
         env.globals['OWNED_PHOTO'] = {'g-class/g500': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.'), 'g-class/w463': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.')}
         env.globals['HANK_VIDEOS'] = hank_videos()
-        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ'}
+        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ', 'land-cruiser/fj60': 'owned a 1985 FJ60'}
         # "Watch on YouTube" CTA (Hank, Nov 6, 2026): link the truck's own posted Short when there is one, else the channel.
         _yt = {}
         try:
