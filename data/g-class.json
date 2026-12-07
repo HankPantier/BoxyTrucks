@@ -1490,8 +1490,12 @@
   "hero_focus": "45% 60%",
   "owner_notes": [
    {
+    "topic": "My truck",
+    "text": "I bought my 2007 G500 in September 2026: a one-owner California truck with about 108,000 miles, shipped across the country to me. I've put about 1,000 miles on it since. It's rust-free and mostly it's been good. The first thing I did was change the fluids, just to set a maintenance baseline, and I've done every fix on it myself so far."
+   },
+   {
     "topic": "Oil filter housing gasket",
-    "text": "On my 2007 G500 the classic oil filter housing / oil cooler gasket leak has been my biggest issue. It's a simple, inexpensive fix; it just takes some time to complete.",
+    "text": "The classic oil filter housing / oil cooler gasket leak has been the main repair so far. It's a simple, inexpensive fix: the gaskets were under $10. It just takes some time to complete.",
     "link": {
      "name": "The video walkthrough I recommend",
      "url": "https://www.youtube.com/watch?v=2MI3UQ5MWOw"
@@ -1499,7 +1503,15 @@
    },
    {
     "topic": "Lockers",
-    "text": "I'm still working through the lockers on mine. It's most likely that the system needs to be bled or the lines need to be replaced."
+    "text": "The front and rear lockers on mine don't work. I have new lines to put in and I'm hopeful that fixes it. It doesn't seem to be a hard fix, but from what I've seen, lockers that aren't engaged often are prone to seizing up."
+   },
+   {
+    "topic": "Power steering",
+    "text": "It looks like mine might have a power steering fluid leak. I'm still tracking down the source before I dive in on a fix."
+   },
+   {
+    "topic": "What I'd check before buying one",
+    "text": "1. Rust, above everything. If you find any, there's almost always more than you can see; mine is rust-free. 2. The lockers: engage all three on the test drive. 3. Maintenance records. Get whatever reports the seller has, and be ready to do the fluid changes yourself so you know your baseline."
    }
   ]
  }
