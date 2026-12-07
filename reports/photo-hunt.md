@@ -38,3 +38,16 @@ Hank, Dec 4, 2026: "keep scouring the internet for more photos - you should do t
 **Pexels Jeep leads for later:** a JL in water and two Jeeps on a dusty trail (search "jeep gladiator offroad"); "jeep in mud 14515885" and "dynamic off-road adventure in Asiago 33767596" (check the generations).
 
 **Next run:** CJ-8, Wagoneer WS, ZJ ("jeep zj" on Pexels/Unsplash), TJ Unlimited ("jeep lj"), Gladiator ("jeep gladiator trail"), G63 6x6, Bronco II, K5, H2, Delica Space Gear.
+
+## 2026-12-07 (morning; the Dec 6 evening run didn't start because the session was paused)
+**Unblocked: Discovery 2 spec sheet** (re-queued).
+- `land-rover/disco2-snow-track.jpg`: Nur / Pexels (https://www.pexels.com/photo/4x4-off-road-adventure-in-snowy-forest-30414786/). A lifted 2003–04 facelift Discovery 2 (twin round headlamps) on a snow-walled mountain track, plate blurred. New D2 hero; the campsite shot (disco2-td5-roof-tent-camp.jpg) is now blocklisted and moved to the end of the gallery.
+- `land-rover/disco1-mud-run.jpg`: Alexandra Bakhareva / Pexels (https://www.pexels.com/photo/land-rover-driving-on-the-mud-8605090/). A modified facelift Discovery 1 ploughing through a muddy forest track, plate blurred. Added to the D1 gallery (it had 2 photos).
+- Spec sheets now skip blocklisted photos (scripts/make_specsheets.py), and a queue rebuild never drops a row: posted rows keep their history and unbuildable queued rows become holds (Comanche MJ and Gladiator JT now held for too few usable photos).
+- Blocklisted: patrol160-clifftop (parked lookout), patrol160-ute-paddock (parked in a paddock), scout-ii-1976-farm (parked by a barn).
+
+**Checked, nothing usable:**
+- **Discovery 2 (more):** Pexels "land rover discovery 2" is mostly Discovery 3/4 ("EA54 OKJ") and Defenders; the red D2 in deep mud (27555108) is at an event with spectators.
+- **Scout II:** Pexels "international scout" shows a parked rust-red Scout (15646742) and unrelated scouting photos.
+
+**Next run:** Patrol 160/MQ (need 1 more off-road photo; try Commons "Nissan Patrol 160" and Openverse "patrol mq"), Scout II (need 1 more; Commons "International Scout II off-road"), Comanche MJ and Gladiator JT (1 more each), Niva (event mini), Bronco full-size, G63 6x6, CJ-8, ZJ, TJ Unlimited.

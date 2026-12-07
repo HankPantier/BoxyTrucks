@@ -83,7 +83,8 @@ def subtitle_for(fam, g):
 
 
 def build(fam, g, page, x):
-    photos = [p for p in page.get('photos', []) if (ROOT / 'site' / 'img' / fam['slug'] / p['file']).exists()]
+    _block = set(json.loads((ROOT / 'social' / 'photo-blocklist.json').read_text())['files'])
+    photos = [p for p in page.get('photos', []) if (ROOT / 'site' / 'img' / fam['slug'] / p['file']).exists() and f"{fam['slug']}/{p['file']}" not in _block]
     hank = [p for p in photos if 'hank' in (p.get('credit') or '').lower()]
     hero = next((p for p in photos if p['file'] == page.get('hero_photo')), None)
     order = hank + ([hero] if hero and hero not in hank else []) + [p for p in photos if p not in hank and p is not hero]
@@ -213,6 +214,15 @@ def queue():
                 sp.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
                 rows.append({'id': spec['id'], 'label': label(fam, page, g), 'spec': str(sp.relative_to(ROOT)), 'image': spec['image'], 'status': 'queued', **social})
                 break
+    # Never drop a row the rebuild skipped (Dec 7, 2026): posted rows keep their history, and queued rows that can no longer be
+    # built (e.g. fewer than 3 usable photos once social/photo-blocklist.json is applied) are kept as holds.
+    built = {r['id'] for r in rows}
+    for oid, o in old.items():
+        if oid in built:
+            continue
+        if o.get('status') not in ('posted', 'hold', 'held'):
+            o = {**o, 'status': 'hold', 'hold_reason': o.get('hold_reason') or 'fewer than 3 usable photos after the photo blocklist, or missing page data'}
+        rows.append(o)
     for r in rows:
         o = old.get(r['id'])
         if o and o.get('status') in ('posted', 'hold'):
