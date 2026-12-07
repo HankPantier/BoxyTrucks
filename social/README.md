@@ -183,3 +183,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-07 midday: Fix it #05 G500 sunroof drains (Hank's photos; IFCAR parked slide swapped out) on YouTube ip-bzzRBkGI, comment pinned. TikTok blocked (Studio stalls), IG blocked (signed in as @webhank). Defender swivel TikTok still pending.
 - 2026-12-07 follows: 7 (#nissanpatrol, #fj40); comment check on 5 newest posts found no new comments to answer.
 - 2026-12-07 afternoon: Instagram back on @boxytrucks; G500 Fix it #05 Reel posted (DgqOTlruUWJ), no duplicates.
+- 2026-12-07 pins prep: held Mega Cruiser sheet (lawn display hero); stack #10 Grenadier vs 70 blocked (both Grenadier photos parked on lawns, Goodwood blocklisted); v2 tire pins for Samurai and Scout II rendered.
