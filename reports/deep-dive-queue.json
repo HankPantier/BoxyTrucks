@@ -893,8 +893,360 @@
   }
  ],
  "second_pass": {
-  "note": "Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22–Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
   "queue": [
+   {
+    "path": "lexus/gx550/12v-battery-test-jump-start-or-replace",
+    "impr_pre_drop": 71,
+    "words_main": 476,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/gx460/coolant-valley-leak",
+    "impr_pre_drop": 42,
+    "words_main": 325,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "jeep/jk-unlimited/chase-down-death-wobble",
+    "impr_pre_drop": 35,
+    "words_main": 346,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/gx550/tire-rotation-wheel-swaps-and-tpms-registration",
+    "impr_pre_drop": 29,
+    "words_main": 388,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
+    "impr_pre_drop": 27,
+    "words_main": 370,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator",
+    "impr_pre_drop": 24,
+    "words_main": 285,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "jeep/jk/replace-the-clockspring",
+    "impr_pre_drop": 24,
+    "words_main": 472,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/gx460/water-pump",
+    "impr_pre_drop": 23,
+    "words_main": 396,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/gx470/exhaust-manifold-replacement",
+    "impr_pre_drop": 23,
+    "words_main": 279,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/100-series/flush-the-ahc-fluid",
+    "impr_pre_drop": 22,
+    "words_main": 267,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/lx470/ahc-height-sensor-lift",
+    "impr_pre_drop": 22,
+    "words_main": 294,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "g-class/w460/diff-locks-won-t-engage",
+    "impr_pre_drop": 22,
+    "words_main": 331,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "4runner/6th-gen/front-brake-squeal-fix",
+    "impr_pre_drop": 19,
+    "words_main": 311,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "jeep/tj/replace-the-4-0-s-rear-main-seal",
+    "impr_pre_drop": 19,
+    "words_main": 324,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "4runner/5th-gen/automatic-transmission-drain-and-fill",
+    "impr_pre_drop": 18,
+    "words_main": 367,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/fj-cruiser/silence-a-squeaking-clutch-release-bearing",
+    "impr_pre_drop": 17,
+    "words_main": 283,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "4runner/5th-gen/brake-pads-and-rotors",
+    "impr_pre_drop": 17,
+    "words_main": 274,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "nissan-patrol/y62/automatic-transmission-fluid-and-filter-service",
+    "impr_pre_drop": 17,
+    "words_main": 422,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/lx600/engine-recall-check",
+    "impr_pre_drop": 16,
+    "words_main": 333,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/300-series/rear-hatch-won-t-close",
+    "impr_pre_drop": 16,
+    "words_main": 210,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "pajero/pajero-gen2/cure-a-flashing-4wd-light",
+    "impr_pre_drop": 16,
+    "words_main": 302,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "pajero/pajero-gen2/reset-or-upgrade-the-front-torsion-bars",
+    "impr_pre_drop": 15,
+    "words_main": 306,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "chevrolet/suburban-square/convert-automatic-locking-hubs-to-manual-hubs",
+    "impr_pre_drop": 15,
+    "words_main": 298,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "range-rover/l322/5-0-v8-timing-chains",
+    "impr_pre_drop": 14,
+    "words_main": 343,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "pajero/pajero-gen3/cure-a-flashing-4wd-light",
+    "impr_pre_drop": 14,
+    "words_main": 423,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/80-series/front-knuckle-birfield-rebuild",
+    "impr_pre_drop": 14,
+    "words_main": 413,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox",
+    "impr_pre_drop": 13,
+    "words_main": 245,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/70-series/adjust-or-replace-the-front-wheel-bearings",
+    "impr_pre_drop": 12,
+    "words_main": 299,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "g-class/w460/front-axle-rebuild",
+    "impr_pre_drop": 12,
+    "words_main": 359,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "lexus/gx550/oil-and-filter-change-on-the-v35a-fts",
+    "impr_pre_drop": 12,
+    "words_main": 418,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "jeep/cj-5/rear-main-seal",
+    "impr_pre_drop": 11,
+    "words_main": 436,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/prado-150/timing-belt",
+    "impr_pre_drop": 11,
+    "words_main": 417,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "bronco/sixth-gen/hardtop-crazing-delamination-and-leaks",
+    "impr_pre_drop": 11,
+    "words_main": 470,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "suzuki/jimny-jb23/change-the-g13bb-timing-belt",
+    "impr_pre_drop": 10,
+    "words_main": 557,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-rover/series/gearbox-jumping-out-of-gear-find-the-cause",
+    "impr_pre_drop": 9,
+    "words_main": 361,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "nissan-patrol/y62/front-wheel-hub-and-bearing",
+    "impr_pre_drop": 9,
+    "words_main": 360,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "nissan-patrol/y62/front-inner-cv-boot",
+    "impr_pre_drop": 9,
+    "words_main": 222,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "range-rover/l405/front-lower-control-arms",
+    "impr_pre_drop": 9,
+    "words_main": 294,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "jeep/jk/replace-the-pentastar-oil-filter-housing",
+    "impr_pre_drop": 9,
+    "words_main": 404,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "land-cruiser/fj60/replace-the-front-heater-core",
+    "impr_pre_drop": 9,
+    "words_main": 231,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "suzuki/jimny-jb74/upgrade-the-gvm-for-touring",
+    "impr_pre_drop": 9,
+    "words_main": 253,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "suzuki/jimny-jb23/replace-the-kingpin-bearings-and-halfshaft-seal",
+    "impr_pre_drop": 8,
+    "words_main": 298,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "nissan-patrol/y61/caster-correction-after-a-lift",
+    "impr_pre_drop": 8,
+    "words_main": 286,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
+   {
+    "path": "ramcharger/ramcharger-2nd/diagnose-and-fix-cad-4wd-engagement",
+    "impr_pre_drop": 8,
+    "words_main": 570,
+    "status": "todo",
+    "kind": "indexed",
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+   },
    {
     "path": "4runner/5th-gen/aftermarket-upper-control-arms",
     "impr_90d": 19,

@@ -5,6 +5,7 @@
 > - **A new guide stays noindexed** (add it to `data/repair_noindex.json` and don't put it in the indexing queue) until it has 600+ words, 2+ named sources and at least one detail a parts-counter guide wouldn't have: a torque value, a part number, an owner's symptom or a mistake to avoid.
 > - **Deepen before you add.** Spend most of the run deepening guides that already get impressions (Search Console → Pages, repair URLs with impressions), not adding new ones.
 > - No new maintenance-schedule pages (88 exist; 5 had any impressions in 90 days).
+> - **December core update freeze (Hank, Dec 7, 2026).** From now until 2 weeks after Google says the December 2026 core update has finished rolling out: no mass redirects, no sitewide template rewrites, no publishing bursts, and no bulk noindex changes. Deepening existing guides (3–5 a day), single-page fixes and new social posts are fine. Log anything that touches more than a handful of pages in reports/changelog.md first, so the update's effect can be read cleanly.
 
 
 Hank asked for a deep dive on every model: find common problems online (oil leaks, mechanical, electrical, interior, body/rust), fill the gaps in our repair and maintenance guides, add maintenance intervals, and give repairs more detail.
