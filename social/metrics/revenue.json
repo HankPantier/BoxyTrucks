@@ -42,7 +42,57 @@
  {
   "month": "2026-11",
   "program": "Sponsors",
-  "detail": "DVA Mechanics (free month, Nov 2\u2013Dec 2)",
+  "detail": "DVA Mechanics (free month, Nov 2–Dec 2)",
+  "earnings": 0,
+  "clicks": null,
+  "orders": null,
+  "status": "Confirmed",
+  "source": "data/sponsors.json"
+ },
+ {
+  "month": "2026-12",
+  "program": "Amazon Associates",
+  "detail": "Tracking ID boxytrucks-20 only. Read Dec 7 for the last 30 days (Nov 7–Dec 6): 12 clicks, no orders. The month-to-date filter did not apply, so this is the 30-day view. The account total ($0.81, 1 item) is pullabook-20, not BoxyTrucks",
+  "earnings": 0,
+  "clicks": 12,
+  "orders": 0,
+  "status": "Confirmed",
+  "source": "affiliate-program.amazon.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "CJ",
+  "detail": "Parts Geek, TOPOAK, Eastwood. Dec 7: CJ asks for a log-in",
+  "earnings": null,
+  "clicks": null,
+  "orders": null,
+  "status": "Needs Hank sign-in",
+  "source": "members.cj.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "Sovrn Commerce",
+  "detail": "Dec 7: Sovrn session expired, asks for a log-in",
+  "earnings": null,
+  "clicks": null,
+  "orders": null,
+  "status": "Needs Hank sign-in",
+  "source": "platform.sovrn.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "eBay Partner Network",
+  "detail": "Campaign \"default\" (5339233573). Dec 7: asks for a log-in",
+  "earnings": null,
+  "clicks": null,
+  "orders": null,
+  "status": "Needs Hank sign-in",
+  "source": "partner.ebay.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "Sponsors",
+  "detail": "DVA Mechanics: free run through Apr 1, 2027 (brand-sponsor offer out)",
   "earnings": 0,
   "clicks": null,
   "orders": null,

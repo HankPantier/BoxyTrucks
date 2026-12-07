@@ -68,3 +68,36 @@ Weekly, per social/METRICS_PROCEDURE.md "YouTube Research". Newest at the bottom
 ## Dec 3, 2026: Creator Insider update (Hank shared it)
 "New! Custom Shorts thumbnails, Ask Studio multitasking, multi-track editing in YouTube Create" (Creator Insider, Nov 27, 2026, about 1 minute). The only Shorts-relevant item: custom thumbnails for Shorts, uploaded at upload time or later; or pick a suggested frame. Keep important parts inside the centre 2:3 of the 9:16 image because grids and shelves crop it. No A/B testing for Shorts thumbnails yet. The rest (Ask Studio multitasking, YouTube Create multi-track editing) doesn't change our workflow. Turned into **Experiment D** in social/STRATEGY.md.
 
+
+## Dec 7, 2026 (Shorts / Outliers in my niche)
+**Relevant outliers** (multiple · views · channel size):
+- "Toyota's LandCruiser Is an Absolute Beast Off-Road" · 92x · 380K · Drive.com.au (358K). New this week: an on-camera off-road clip of the new Land Cruiser.
+- "This is how much it cost me to restore a 1983 Toyota Land Cruiser" · 33x · 293K · Morty's Garage (**5.06K subs**), still climbing. A cost reveal from a tiny channel.
+- "No 4Runner owner does this." (3rd Gen) · 24x · 31K · RustBucketProductions (**1.88K subs**). A curiosity hook over owner footage.
+- "Short Prado Takes the Hill" · 37x · 84K · Auto PROstir UA (8.38K)
+- "Jeep WJ or XJ? Which would you take?" · 15x · 51K · Rocky TV (10K). A question that asks the viewer to choose.
+- "Which one makes the most sense for the way you drive?" (Land Cruiser spec comparison) · >100x · 815K · MotorVerge (67.4K)
+- "Stop ruining your Toyota! Off-road build mistakes" · 91x · 239K · Forged 4x4 (128K)
+- "The British military is getting rid of Land Rover and you can now buy them" · 59x · 237K · The Doctor's Garage (34.1K); "Land Rover, Ineos And A 6x6 Ford Ranger Are Fighting For The British Army" · >100x · 1M · Money Shift (35.9K)
+- "2026 Defender OCTA – the most capable Defender you can buy" · 23x · 59K · Connie Peters (17K)
+- Tires: "Ranking Tire Brands" · >100x · 786K · MTH Auto Group (28.2K); "Jeep tire confused them" · 16x · 122K · Tommy Boshers (100K); "Why I Still Run Bias Ply Tires on My Old Ford Truck" · 17x · 735K.
+- Broader patterns only: "This spare tire comes already flat" (70x, 1.9M), "Who has the worst music in the shop?" (>100x, 2.4M), "The Slowest Vehicle On Earth" (Unimog, >100x, 498K), "Worst Ford Truck Engines" (64x, 159K), "Toyota is FINALLY Bringing Kei Trucks to the US!" (40x, 447K, 1.81K subs).
+- Recent uploads in my niche: "The Old 4Runner Is Still Going Strong" (84K in 21 hours, 42.7K channel), "Evolution of Land Rover Defender 1948–2026" (56K, **2.75K subs**), "Land Rover turned its tailgate into a seat" (33K). History and hidden-feature angles on trucks we cover.
+
+**YouTube's title-pattern summary (100 outlier Shorts, 90 days, 42M+ views):**
+1. **Direct questions and curiosity gaps.** A plain question, or "this" withholding the key detail ("Which one makes the most sense for the way you drive?").
+2. **Hidden details and surprising quirks.** An unexpected feature or part ("This spare tire comes already flat", "Nobody believes this GMT400 feature exists!").
+3. **Superlatives and strong opinions.** Best, worst, slowest, rankings ("Ranking Tire Brands", "The Slowest Vehicle On Earth").
+
+**How our Shorts did this week (Nov 30–Dec 6, 20 new Shorts, average 310 views, was 222):**
+- **Years to avoid won again, by more:** 5 Shorts averaged **613** (100 Series 933, 4th Gen 4Runner 738, Prado 120 582, FJ Cruiser 464, 200 Series 348). All-time years average is now 450 (14 Shorts) vs 292 for tires (35) and 191 for checks (9). The Prado 120 years Reel also got 3,467 views and 20 follows on Instagram.
+- **Experiment A ("why"/warning titles on tire Shorts) beat the average, modestly:** XJ 337, Jimny 506, Y61 257, Suburban 125 = **306 average vs the 279 tire average**, and vs 185 for this week's plain "#NN tire size" titles (LR3 218, FJ 248, Bronco 89 at 1 day). The "Don't put 33s on a stock Prado 120" warning got 151 in 2 days. It's pattern 1/2, and the Jimny "why" title was the week's best tire Short on YouTube (506) and Instagram (583).
+- **Experiment A5 (warning title on a years Short) lost:** "Don't buy a 2015–16 Land Cruiser 200" got 348, against 679 for the 4 years Shorts with the standard "#NN … years to avoid" title.
+- **Hank on camera ("What I'd buy"):** the question title "Which Land Cruiser would I actually buy?" got 288 on YouTube, 466 on IG; the G-Wagon got 99 on YouTube but held viewers best (54% stayed to watch, vs 21–29% for our top Shorts).
+- **Fix it (repair Shorts), new:** 3 Shorts, average 169 on YouTube in 1–2 days.
+- **Retention:** the top 3 (100 Series, 4Runner, Prado 120) had average percentage viewed of 103–162%, so people rewatch them; the bottom 3 had 39–70%. The share who stayed rather than swiped was similar (21–29% vs 10–54%). Winners win on rewatch and reach, not on the first-second swipe decision.
+- **Experiment D (custom thumbnails):** Jimny 506, FJ 248, Bronco 89 (1 day). Too early to call.
+
+**Last week's experiment result:** Experiment A beat our tire average (306 vs 279, +10%) and this week's plain tire titles (+65%). Keep it as the default for tire Shorts. A5 shows years Shorts should keep their standard title.
+
+**YouTube change for next week:** (1) Make "why"/warning titles the default for every tire Short and stop the plain "#NN … tire size" title (measure: 7-day views vs 306). (2) **Experiment E, hidden detail:** 3 Shorts built on one surprising fact from our own data, titled as pattern 2 (e.g. "The hidden drain that floods a G 500's footwell", "Why a Unimog already rolls on 43s"), tagged EXP-E1…E3. The closest one so far, the FJ Cruiser $50 windshield fix, got 258 on YouTube and 419 on TikTok (our #2 TikTok of the week). Measure 7-day views vs 310 (this week's new-Short average). (3) Title every "What I'd buy" as a direct question ("Which G-Wagon would I actually buy?"), as in pattern 1.
