@@ -1,9 +1,10 @@
 [
  {
   "url": "https://boxytrucks.com/models/land-cruiser/fj60/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-07",
-  "note": "page changed, re-request: Hank's 1985 FJ60 garage note added Dec 7"
+  "note": "page changed, re-request: Hank's 1985 FJ60 garage note added Dec 7",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/models/g-class/best-years/",
@@ -120,9 +121,10 @@
  },
  {
   "url": "https://boxytrucks.com/media-kit/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-04",
-  "note": "GSC Discovered - not indexed (Dec 4), new to queue | Dec 6: Quota Exceeded, retry first"
+  "note": "GSC Discovered - not indexed (Dec 4), new to queue | Dec 6: Quota Exceeded, retry first",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/trooper/trooper-1/replace-a-blown-head-gasket-or-cracked-head/",
@@ -156,10 +158,10 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx550/12v-battery-test-jump-start-or-replace/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-03",
   "note": "deep dive Dec 8: page changed, re-request",
-  "requested": "2026-12-03",
+  "requested": "2026-12-08",
   "result": "was on Google (indexed); page changed, re-crawl requested"
  },
  {
@@ -2689,44 +2691,51 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-07",
-  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/lx470/ahc-fluid-flush-and-bleed/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-07",
-  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/range-rover/l405/auxiliary-stop-start-battery/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-07",
-  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/g-class/g500/rust-on-the-frame-and-body/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-07",
-  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed"
+  "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx460/coolant-valley-leak/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-08",
-  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/jk-unlimited/chase-down-death-wobble/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-08",
-  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request",
+  "requested": "2026-12-08"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-08",
-  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request",
+  "requested": "2026-12-08"
  }
 ]

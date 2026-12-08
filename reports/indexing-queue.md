@@ -67,3 +67,7 @@
 Requested (11): 100 Series heater tees, YJ clutch, G550 diff locks, Prado 120 front hub, Y61 rear axle seal, Prado 150 EGR, GX460 crawl control, 4Runner 5th-gen UCAs (deep dives, already on Google, re-requested), Jimny JB23 timing belt, LJ chassis rust (re-requests), /market-report/2026-11/ (not on Google). Quota Exceeded on /media-kit/ (retry first tomorrow).
 
 - 2026-12-07: no requests sent. Search Console tab loaded but Chrome stopped responding (screenshot/script injection timed out). Today's 4 deep-dive guides plus /media-kit/ lead tomorrow.
+
+## 2026-12-08
+Requested 10 (then Quota Exceeded on the 11th, /models/g-class/best-years/): /media-kit/ (not on Google), the 8 deep-dive guides from Dec 7–8 (all already on Google; re-requested as changed: GX550 battery, Prado 90 1KZ head, LX470 AHC, L405 aux battery, G500 rust, GX460 coolant valley, JK Unlimited death wobble, Y60 swivel), and /models/land-cruiser/fj60/ (Hank's garage note). Next: g-class/best-years, g-class/g500, jeep/tj-unlimited, best/boxy-suvs.
+Method note: screenshots time out on Search Console, but JavaScript and coordinate clicks work. Click the inspect box at its JS-measured centre (766,32 on a 1873-wide viewport), type the URL, press Return, wait 15 s, read the visible "URL is …" line and the header URL with JS, then click "Request indexing" at its measured centre (1478,363) and poll the dialog text for the result; Dismiss was at (1155,712).
