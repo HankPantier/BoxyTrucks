@@ -182,3 +182,12 @@ Numbers behind it (scoreboard Dec 7): years Shorts averaged **613** on YouTube t
 - **Fix it every other day:** proposed to Hank rather than applied, because his Dec 4 instruction is 3 Shorts a day and there's nothing yet to fill the gap.
 - **New media:** none. photos/red-g-wagon is Ferdinand Zumel's Red5 submission (featured Dec 1); video/from-instagram is Riverhouse's (featured Nov 20). No new reader rigs or Featured Build replies in Gmail.
 - **Thursday Dec 10 "From Hank's garage":** waiting on Hank's clip.
+
+## Dec 8, 2026: outlier formats on every platform, format health and fit (Hank: "take what we can benefit from and incorporate that into our workflow")
+Source: The Startup Ideas Podcast, "How to go viral (without getting lucky)" (Victor Guo, Composio, Dec 7, 2026). Read from the show notes and the first chapters only.
+- **Outlier finder beyond YouTube.** The Monday scoreboard now reads Instagram Reels and TikTok grids for a rotating watchlist and logs what is beating its own account's normal (5x the median of the last 12, 5,000+ views). `OUTLIERS_PROCEDURE.md`, log in `outlier-research.md`.
+- **One format experiment a week** (`fmt_experiment: F<n>`), from the "Format to try next week" line, built from one of our own pages. It takes the Wednesday or Friday slot when no reader rig or field note is ready. Take the pattern, never the post.
+- **Demand without supply.** Up to 3 questions a week that people are asking (outlier comment sections, forum threads, search and AI grounding queries) that no good short video answers and one of our pages does. These go ahead of the next items in the tire and Fix it queues when the page data supports them.
+- **Format health.** A series that fades on two Mondays running and sits below the platform average is proposed to Hank for resting (one post a week). Minimum 6 posts; garage and reader-rig posts are exempt.
+- **Fit over reach.** Formats are ranked on follows and site sessions per 1,000 views as well as views. YouTube and TikTok added 11,201 views and 1 site session in the week to Dec 6; a format that only adds to that isn't working.
+- **Not adopted:** a paid creator programme. Collab posts with reader rigs and shops stay our version of it.

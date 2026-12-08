@@ -66,3 +66,10 @@ Hank approved these scoreboard additions on Nov 30, 2026 ("yes apply the scorebo
 2. **Retention.** For the week's top 3 and bottom 3 new YouTube Shorts by views, open `studio.youtube.com/video/<id>/analytics/hub_engagement` and read "Average percentage viewed" and "Stayed to watch" (viewed vs swiped away). Put them on those posts.json rows as `avg_pct_viewed` and `viewed_pct`, and leave the fields off rows you didn't read. Say in the scoreboard whether winners differ from losers on retention or only on reach.
 3. **Revenue.** Refresh `revenue.json` every Monday as above, including when programs need a sign-in. If a program can't be read, set its status and say so in the first lines of the summary to Hank, not only in the notes.
 4. **Change log.** `reports/changelog.md` has one line per change that could move a number (title or description rewrites, template changes, pages published or noindexed in bulk, redirects, tracking or filter changes, posting-mix changes): date | what changed | where | expected effect | check date. Each Monday add the last 7 days from `git log --since="8 days ago"` and from the scoreboard's own "Mix change" lines. When a number moves sharply, check this file before guessing at a cause.
+
+## Outliers on Instagram and TikTok, format health and fit (Hank, Dec 8, 2026)
+Every Monday, after the YouTube Research step, follow `social/OUTLIERS_PROCEDURE.md`:
+1. Read 8 watchlist accounts' Reels and TikTok grids, log the outliers and the "Demand without supply" questions in `social/outlier-research.md`, and write one **"Format to try next week"** line there and in the scoreboard.
+2. Add a **"Format health"** line per series and platform to the scoreboard (last 4 vs its own average and vs the platform average; fading or rest it).
+3. Add a **"Fit"** line: follows and site sessions per 1,000 views, per series and platform.
+The weekly planning run reads all three. It applies the format experiment, and proposes any "rest it" to Hank before changing the cadence.
