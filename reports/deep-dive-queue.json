@@ -893,31 +893,34 @@
   }
  ],
  "second_pass": {
-  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22–Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22\u2013Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
   "queue": [
    {
     "path": "lexus/gx550/12v-battery-test-jump-start-or-replace",
     "impr_pre_drop": 71,
     "words_main": 476,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-08"
    },
    {
     "path": "lexus/gx460/coolant-valley-leak",
     "impr_pre_drop": 42,
     "words_main": 325,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-08"
    },
    {
     "path": "jeep/jk-unlimited/chase-down-death-wobble",
     "impr_pre_drop": 35,
     "words_main": 346,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-08"
    },
    {
     "path": "lexus/gx550/tire-rotation-wheel-swaps-and-tpms-registration",
@@ -931,9 +934,10 @@
     "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
     "impr_pre_drop": 27,
     "words_main": 370,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-08"
    },
    {
     "path": "suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator",

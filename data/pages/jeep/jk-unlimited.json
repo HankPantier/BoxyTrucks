@@ -196,6 +196,30 @@
      "supplier": "ExtremeTerrain",
      "url": "https://www.extremeterrain.com/wrangler-jeep-jk-track-bars-07.html"
     }
+   ],
+   "know": [
+    "ExtremeTerrain lists the usual causes from most to least likely: track bar, ball joints, drag link and tie-rod ends, upper then lower control arms, suspension bushings, steering stabilizer and steering knuckles. It says unbalanced tires and poor alignment usually don't cause the wobble but can trigger or amplify it.",
+    "A lift makes it more likely because it reduces caster. ExtremeTerrain gives the factory caster as 4.2 degrees positive, so a lifted JK that has never had its caster corrected is a prime suspect.",
+    "On JK-Forum's long death wobble write-up, the thread starter says stock track bar bolts are often under-torqued from the factory, and the bolt is smaller than its bracket hole. Left alone, that wears the hole and can take out the stock stabilizer and other parts.",
+    "Tie-rod ends should only rotate. The same write-up says \"You shouldn't have up-and-down movement in the tie rod ends.\"",
+    "Check ball joints and wheel bearings with that side on jack stands. Owners in the thread found play in ball joints, tie rods and drag-link ends even when a dealer had blamed the tires.",
+    "One owner upgraded to larger grade 8 track bar bolts after finding grooves worn into the bushing sleeve by the factory bolts."
+   ],
+   "mistakes": [
+    "Fitting a new steering stabilizer and calling it fixed. ExtremeTerrain calls that a \"band-aid\" that can hide a more serious problem; disconnecting the stabilizer during diagnosis helps show the real cause.",
+    "Checking with the Jeep in the air only. The dry-steer track bar test needs the weight on the wheels.",
+    "Skipping the alignment after replacing steering or suspension parts.",
+    "Toeing the front out to cure it. ExtremeTerrain notes some owners say it helped, but it doesn't fix worn parts."
+   ],
+   "refs": [
+    {
+     "name": "ExtremeTerrain: Wrangler death wobble causes and fixes",
+     "url": "https://www.extremeterrain.com/Customer-Service-Pages/wrangler-jeep-death-wobble.html"
+    },
+    {
+     "name": "JK-Forum: Diagnosing death wobble and fixing non-DW shimmies (write-up)",
+     "url": "https://www.jk-forum.com/forums/jk-write-ups-39/write-up-diagnosing-death-wobble-fixing-non-dw-shimmies-wobbles-260145/page5/"
+    }
    ]
   },
   {

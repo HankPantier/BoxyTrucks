@@ -101,7 +101,7 @@
   "url": "https://boxytrucks.com/repairs/suzuki/jimny-jb23/change-the-g13bb-timing-belt/",
   "status": "requested",
   "added": "2026-12-04",
-  "note": "deep dive Dec 4: deepened to 600+ words with sources, noindex removed · Dec 4: already on Google; re-request (page changed) hit Quota Exceeded — deep-dive run used today's quota; retry tomorrow",
+  "note": "deep dive Dec 4: deepened to 600+ words with sources, noindex removed \u00b7 Dec 4: already on Google; re-request (page changed) hit Quota Exceeded \u2014 deep-dive run used today's quota; retry tomorrow",
   "requested": "2026-12-06"
  },
  {
@@ -156,9 +156,9 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx550/12v-battery-test-jump-start-or-replace/",
-  "status": "requested",
+  "status": "queued",
   "added": "2026-12-03",
-  "note": "Dec 3: updated to match its Search Console queries; re-request",
+  "note": "deep dive Dec 8: page changed, re-request",
   "requested": "2026-12-03",
   "result": "was on Google (indexed); page changed, re-crawl requested"
  },
@@ -456,7 +456,7 @@
   "url": "https://boxytrucks.com/models/land-cruiser/prado-120/maintenance/",
   "status": "todo",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27) · Dec 3: Quota Exceeded on request #12; retry tomorrow"
+  "note": "GSC Discovered - not indexed (Nov 27) \u00b7 Dec 3: Quota Exceeded on request #12; retry tomorrow"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/prado-150/maintenance/",
@@ -2710,5 +2710,23 @@
   "status": "queued",
   "added": "2026-12-07",
   "note": "deep dive Dec 7 (second pass): deepened to 600+ words with sources, noindex removed"
+ },
+ {
+  "url": "https://boxytrucks.com/repairs/lexus/gx460/coolant-valley-leak/",
+  "status": "queued",
+  "added": "2026-12-08",
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
+ },
+ {
+  "url": "https://boxytrucks.com/repairs/jeep/jk-unlimited/chase-down-death-wobble/",
+  "status": "queued",
+  "added": "2026-12-08",
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
+ },
+ {
+  "url": "https://boxytrucks.com/repairs/nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild/",
+  "status": "queued",
+  "added": "2026-12-08",
+  "note": "deep dive Dec 8: indexed guide deepened to 600+ words with sources; page changed, re-request"
  }
 ]

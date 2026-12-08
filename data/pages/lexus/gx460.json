@@ -183,6 +183,29 @@
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/lexus,2015,gx460,4.6l+v8,3310217,cooling+system,coolant+/+antifreeze,11393"
     }
+   ],
+   "know": [
+    "On ClubLexus, owners report finding it anywhere from 71,000 miles (TheMick's 2010) to 116,000 (mdemar4757). TheMick's showed up in a pressure test for a different leak and was covered by his extended warranty; hrod79's 2012 at 106,000 miles was covered by Lexus USA even though his extended warranty had lapsed three days earlier.",
+    "Dealer prices vary. mdemar4757 paid just under $2,000; on IH8MUD, mrshow was quoted $2,800 and told the front timing cover had to come off. jmanscotch, who wrote the IH8MUD DIY, says there's \"zero reason it'd need to come off.\"",
+    "jmanscotch's torques: valley plate bolts and intake manifold at 15 ft-lb, EGR cooler connections at 7 ft-lb. His FIPG had a 15-minute working time, and he recommends waiting overnight before refilling with coolant.",
+    "If a shop already has the back of the engine apart (whalley's was in for a rear main seal), it's much cheaper to do the valley plate at the same time.",
+    "The knock sensors live in the valley and are brittle; jmanscotch says they cost over $200 each, so handle them gently."
+   ],
+   "mistakes": [
+    "Leaving coolant in the valley while you clean. jmanscotch thinks that caused his first repair to fail, and says to drain the block and blow the coolant out of the plate's bolt holes.",
+    "A kinked O-ring on the coolant transfer pipe. It's what made his first reassembly leak badly.",
+    "Sliding the PCV housing out without lifting its front edge first.",
+    "Trusting any sealant blindly. DiscoCam (5.7 Sequoia) says his gray FIPG leaked again after about six months; he redid it with Permatex Ultra Black and had no problems a year later."
+   ],
+   "refs": [
+    {
+     "name": "IH8MUD: DIY coolant valley leak repair (jmanscotch, DiscoCam, mrshow)",
+     "url": "https://forum.ih8mud.com/threads/diy-coolant-valley-leak-repair.1240395"
+    },
+    {
+     "name": "ClubLexus: GX460 coolant valley plate leak (owner reports and costs)",
+     "url": "https://www.clublexus.com/forums/gx-2nd-gen-2010-2023/850720-coolant-valley-plate-leak.html"
+    }
    ]
   },
   {
