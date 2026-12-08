@@ -192,3 +192,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-08 midday: Fix it #07 Patrol 60 front swivel on YouTube 4BCXQYMijlE (comment pinned) and IG Reel DgskhDIuv2Z. TikTok still hangs. Held Scout 80/800 transfer case (lawn-parked photo, number stripped).
 - 2026-12-08 weekly planning: tire titles to 'why' default (7 retitled), Experiment E titles on next 3 Fix its, first 'Which would you buy?' Short (Grenadier vs 70) for Wed midday; years-daily blocked by data (see STRATEGY.md).
 - 2026-12-08 follows: 8 (#4runner, #internationalscout); comment check: no new comments on the 5 newest Reels. Rig ask drafts: 5 (4Runner owners) sent to Hank.
+- 2026-12-08 pins: pin-creation-tool hung find again (fresh tab); nothing posted. Asked Hank to restart Chrome/extension. 6 d7p- images still staged.
