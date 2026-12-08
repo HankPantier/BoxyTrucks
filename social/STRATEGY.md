@@ -172,3 +172,13 @@ Fun but useful. Hank is collecting his own shots of trucks for holidays and seas
 
 ## Update, Nov 9, 2026: YouTube advanced features approved
 Pinned comments with clickable site links are now on all 16 videos and will go on every new one. Links in long-form descriptions are also clickable. The G500 long-form still goes up Thursday, and the G-Class Shorts' Related video will point to it.
+
+## Week of Dec 9–15, 2026 (weekly planning, Dec 8)
+Numbers behind it (scoreboard Dec 7): years Shorts averaged **613** on YouTube this week (450 all-time over 14) vs **241** for tires and **169** for Fix it; Experiment A "why"/warning tire titles averaged **306** vs 279 for tires overall and 185 for plain titles; A5 (warning title on a years Short) lost, 348 vs 679.
+- **Tire Shorts:** "why"/warning titles are now the default (`yt_experiment: A-default`, series number in the description). The next 7 are retitled: Prado 150, Comanche MJ, YJ, ZJ, TJ, LJ, JK. make_tire_shorts.py render no longer prefixes "#NN" to experiment titles.
+- **Experiment E (hidden detail):** the next 3 Fix it Shorts get pattern-2 titles from facts on their own pages: E1 K5 Blazer ("The hidden sealer blob that keeps rain out of a K5 Blazer"), E2 Suzuki LJ ("Where rust hides on a Suzuki LJ: inside the frame rails"), E3 Hummer H1 ("The hidden air leak that fills a Hummer H1 hub with bubbles"). Measure 7-day views vs 310. make_repair_shorts.py keeps experiment titles through `queue` and moves the number to the description.
+- **Experiment B ("Which would you buy?"):** first one built, Grenadier vs 70 Series (social/shorts-compare.json, EXP-B1), posting Wed Dec 9 in the midday slot.
+- **Years every day: not possible yet.** All 21 years Shorts the data supports are posted (15) or held for photos (6). 85 generations have a timeline but no sourced avoid *and* buy entry; the closest (one flag already) are Jimny JB23, Prado 90, LR4, LX570, Trooper II, Pinzgauer (avoid only) and 70 Series, H1, K5, H2, Series, Ramcharger II, Suburban (buy only). Adding the missing, sourced flag is research work, proposed to Hank.
+- **Fix it every other day:** proposed to Hank rather than applied, because his Dec 4 instruction is 3 Shorts a day and there's nothing yet to fill the gap.
+- **New media:** none. photos/red-g-wagon is Ferdinand Zumel's Red5 submission (featured Dec 1); video/from-instagram is Riverhouse's (featured Nov 20). No new reader rigs or Featured Build replies in Gmail.
+- **Thursday Dec 10 "From Hank's garage":** waiting on Hank's clip.

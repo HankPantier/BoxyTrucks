@@ -149,7 +149,7 @@ def queue():
         gid, spec, row = spec_for(*byfam[f].pop(0))
         (ROOT / row['spec']).write_text(json.dumps(spec, indent=1, ensure_ascii=False))
         prev = old.get(gid)
-        rows.append({**row, **{k: v for k, v in (prev or {}).items() if k.startswith(('yt_', 'tt_status', 'tt_url', 'ig_status', 'ig_url', 'pin_status', 'pin_url', 'posted', 'status', 'series', 'hold_reason')) and k not in ('yt_title', 'yt_description') and v}})
+        rows.append({**row, **{k: v for k, v in (prev or {}).items() if k.startswith(('yt_', 'tt_status', 'tt_url', 'ig_status', 'ig_url', 'pin_status', 'pin_url', 'posted', 'status', 'series', 'hold_reason', 'yt_experiment')) and (k not in ('yt_title', 'yt_description') or (prev or {}).get('yt_experiment')) and v}})
     QUEUE.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(f'{len(rows)} repair shorts queued ({sum(r["status"] == "posted" for r in rows)} posted)')
 
@@ -163,7 +163,11 @@ def render(n):
         if not r.get('series_no'):
             k += 1
             r['series'], r['series_no'] = SERIES, k
-            if len(r['yt_title']) < 90:
+            if str(r.get('yt_experiment', '')).startswith('EXP-E'):
+                # Experiment E (scoreboard Dec 7): hidden-detail title; the series number goes in the description.
+                if not r['yt_description'].startswith('Fix it #'):
+                    r['yt_description'] = f'Fix it #{k:02d}.\n\n' + r['yt_description']
+            elif len(r['yt_title']) < 90:
                 r['yt_title'] = f'Fix it #{k:02d}: ' + r['yt_title'] if len(r['yt_title']) + 12 <= 100 else r['yt_title']
             r['ig_caption'] = f'Fix it #{k:02d}. ' + r['ig_caption']
             r['pin_title'] = (f'Fix it #{k:02d}: ' + r['pin_title'])[:100]

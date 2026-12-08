@@ -150,7 +150,11 @@ def render(n):
             for k in ('ig_caption', 'pin_title', 'tt_description'):
                 if not r.get(k): continue
                 r[k] = (f'{SERIES} #{n:02d}' + r[k][len(SERIES):]) if r[k].lower().startswith(SERIES.lower()) else f'{SERIES} #{n:02d}: ' + r[k]
-            if r.get('yt_title') and len(r['yt_title']) < 92: r['yt_title'] = f'#{n:02d} ' + r['yt_title']
+            if r.get('yt_title') and str(r.get('yt_experiment', '')).startswith(('EXP-A', 'A-default', 'EXP-E')):
+                # Title experiments (scoreboard Dec 7): the series number goes in the description, not the title.
+                if not r.get('yt_description', '').startswith('Biggest tire #'):
+                    r['yt_description'] = f"Biggest tire #{n:02d}.\n\n" + r.get('yt_description', '')
+            elif r.get('yt_title') and len(r['yt_title']) < 92: r['yt_title'] = f'#{n:02d} ' + r['yt_title']
         spec = json.loads((ROOT / r['spec']).read_text()); spec['badge'] = f"#{r['series_no']:02d}"
         (ROOT / r['spec']).write_text(json.dumps(spec, indent=1, ensure_ascii=False))
         QUEUE.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
