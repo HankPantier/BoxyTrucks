@@ -51,3 +51,17 @@ Hank, Dec 4, 2026: "keep scouring the internet for more photos - you should do t
 - **Scout II:** Pexels "international scout" shows a parked rust-red Scout (15646742) and unrelated scouting photos.
 
 **Next run:** Patrol 160/MQ (need 1 more off-road photo; try Commons "Nissan Patrol 160" and Openverse "patrol mq"), Scout II (need 1 more; Commons "International Scout II off-road"), Comanche MJ and Gladiator JT (1 more each), Niva (event mini), Bronco full-size, G63 6x6, CJ-8, ZJ, TJ Unlimited.
+
+## 2026-12-07 (night, run by Hank's request)
+**Unblocked: stack #10 Grenadier vs 70 Series now uses an off-road Grenadier photo.**
+- `grenadier/station-wagon-erbil-desert.jpg`: Dextar Studio ™ / Pexels (https://www.pexels.com/photo/4x4-off-road-vehicle-in-erbil-desert-landscape-30666610/). A silver Grenadier Station Wagon (GRENADIER on the hood, bull bar, roof tent closed) on rocky desert ground, front plate blurred. Now the first photo on the Station Wagon page and in the stack (replacing the lawn-parked Trailmaster shot Hank had OK'd).
+
+**Checked, nothing usable:**
+- **Patrol 160/MQ:** Commons "Nissan Patrol offroad 3" (Quique251) wouldn't load (shell 429, Commons page hung Chrome); "Nissan Patrol (MQ) (8068266123)" is a parked, knackered 3-door. Pexels "nissan patrol old" turns up a GQ in mud (5913424), a parked Y61 and a dune Y61.
+- **Scout II:** Commons Munich (CC BY 3.0 de) and Montauk (CC BY-SA 2.0) Scouts are both parked on streets; Pexels has nothing new.
+- **Mega Cruiser:** Commons has JASDF base displays (parked) and a BXD20V on a national road (street); Pexels has none.
+- **Gladiator JT:** Pexels "jeep gladiator mud" is Wranglers, CJs and a mud-event crowd.
+- **Other Grenadier finds (rejected):** Pexels 38446767 and 38446780 are Ineos Grenadiers cycling-team support trucks on a race road (event); 34901311 (Oman wadi) is a 250-series Land Cruiser, not a Grenadier.
+- Openverse API returned 504 tonight.
+
+**Next run:** Patrol 160/MQ (retry Commons "Nissan Patrol offroad 3" from a Commons tab), Scout II (Unsplash "scout ii"), Mega Cruiser (Unsplash, Flickr CC via Openverse), Gladiator JT ("jeep gladiator rubicon trail" on Unsplash), Comanche MJ, Niva, Bronco full-size, G63 6x6, CJ-8.

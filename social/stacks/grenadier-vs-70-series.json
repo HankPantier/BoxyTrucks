@@ -3,21 +3,41 @@
  "eyebrow": "Spec stack · Beam-axle workhorses",
  "title": "Grenadier or 70 Series?",
  "url": "boxytrucks.com/compare",
- "sources": ["data/compare/grenadier-vs-70-series.json"],
+ "sources": [
+  "data/compare/grenadier-vs-70-series.json"
+ ],
  "trucks": [
   {
    "name": "Grenadier",
    "years": "MY2024– (US)",
-   "photo": "site/img/grenadier/station-wagon-trailmaster-overland.jpg",
-   "pos": "50% 50%",
-   "credit": "Calreyn88 · CC BY-SA 4.0",
+   "photo": "site/img/grenadier/station-wagon-erbil-desert.jpg",
+   "pos": "45% 55%",
+   "credit": "Dextar Studio ™ / Pexels",
    "specs": [
-    ["engine", "BMW 3.0 turbo I6 petrol, 282 hp (US)"],
-    ["gears", "ZF 8-spd auto"],
-    ["axle", "Carraro beam axles, five-link coils"],
-    ["lock", "Centre std; front and rear with Rough Pack"],
-    ["tire", "285/75R17 (≈34 in), no lift"],
-    ["price", "$56.5k–72k used 2024"]
+    [
+     "engine",
+     "BMW 3.0 turbo I6 petrol, 282 hp (US)"
+    ],
+    [
+     "gears",
+     "ZF 8-spd auto"
+    ],
+    [
+     "axle",
+     "Carraro beam axles, five-link coils"
+    ],
+    [
+     "lock",
+     "Centre std; front and rear with Rough Pack"
+    ],
+    [
+     "tire",
+     "285/75R17 (≈34 in), no lift"
+    ],
+    [
+     "price",
+     "$56.5k–72k used 2024"
+    ]
    ]
   },
   {
@@ -27,12 +47,30 @@
    "pos": "50% 50%",
    "credit": "Nina R · CC BY 2.0",
    "specs": [
-    ["engine", "Typical import: 1HZ 4.2 diesel I6, ≈129 hp"],
-    ["gears", "Mostly 5-spd manual"],
-    ["axle", "Live axles; part-time 4WD, manual hubs"],
-    ["lock", "Front and rear in some markets only"],
-    ["tire", "235/85R16 (≈31.7 in), long wheelbase"],
-    ["price", "$20k–37k driver (US imports)"]
+    [
+     "engine",
+     "Typical import: 1HZ 4.2 diesel I6, ≈129 hp"
+    ],
+    [
+     "gears",
+     "Mostly 5-spd manual"
+    ],
+    [
+     "axle",
+     "Live axles; part-time 4WD, manual hubs"
+    ],
+    [
+     "lock",
+     "Front and rear in some markets only"
+    ],
+    [
+     "tire",
+     "235/85R16 (≈31.7 in), long wheelbase"
+    ],
+    [
+     "price",
+     "$20k–37k driver (US imports)"
+    ]
    ]
   }
  ]
