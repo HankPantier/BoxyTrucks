@@ -1326,3 +1326,7 @@ html.lb-open { overflow: hidden; }
 .lb-close { top: max(12px, env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); font-size: 28px; }
 .lb-count { position: absolute; bottom: max(18px, env(safe-area-inset-bottom, 0px)); left: 0; right: 0; margin: 0; text-align: center; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; color: var(--brass); }
 @media (max-width: 600px) { .lb-prev, .lb-next { top: auto; bottom: max(8px, env(safe-area-inset-bottom, 0px)); transform: none; } .lb-img { max-height: calc(100dvh - 170px); } }
+
+/* Shop link inside the "Biggest tire" table rows (gen_tires.html) */
+.tr-row-shop { display: block; margin-top: 4px; font-family: var(--sans, inherit); font-size: 12px; letter-spacing: 0; }
+.tr-row-shop a { color: var(--brass); text-decoration: underline; text-underline-offset: 2px; }

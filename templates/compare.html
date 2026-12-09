@@ -36,6 +36,8 @@
     <div class="faq">{% for f in c.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><div class="a"><p>{{ f.a|lk }}</p></div></details>{% endfor %}</div>
   </section>{% endif %}
 
+  {% set nl_id = 'cmp' %}{% include "_nl_inline.html" %}
+
   <section>
     <h2 class="h-section">The full guides</h2>
     <ul>{% for m in ms %}<li><a class="inline-link" href="{{ m.href }}">{{ m.name }}: history, buying checks, repairs and mods</a></li>{% endfor %}</ul>

@@ -1415,5 +1415,115 @@
     "status": "todo"
    }
   ]
+ },
+ "tire_pass": {
+  "note": "Hank, Dec 9, 2026 (weekly audit move 1): for the week Dec 10–16 the daily deep dive deepens tire pages instead of repair guides, 2–3 a day, highest Search Console impressions first (90 days, as of Dec 9). Tire pages were 5 of the 6 Google clicks in the week to Dec 7. Edit data/extra/<fam>/<gen>.json 'fitment': fuller max_tire tiers (stock, level, 2-3 in, 4+ in where owners document them) with what each takes (trimming, offset, body mount chop), wheel specs (bolt pattern, center bore, offset, lug thread, lug torque) and a fitment 'sources' list [{name,url}] with 2+ named sources. Add or improve the generation page's FAQ answer to 'What's the biggest tire I can fit without a lift?' (it renders as the tire page's short answer and FAQ schema). Never invent sizes, offsets or torques: source and attribute each. Then add the tire URL to reports/indexing-queue.json (note 'deepened tire page, re-request') and mark the row done. After Dec 16, or when this queue is done, go back to second_pass.",
+  "queue": [
+   {
+    "path": "models/lexus/gx550/tires/",
+    "gen": "lexus/gx550",
+    "impr_90d": 91,
+    "clicks_90d": 3,
+    "status": "todo"
+   },
+   {
+    "path": "models/jeep/yj/tires/",
+    "gen": "jeep/yj",
+    "impr_90d": 66,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/lexus/gx470/tires/",
+    "gen": "lexus/gx470",
+    "impr_90d": 63,
+    "clicks_90d": 2,
+    "status": "todo"
+   },
+   {
+    "path": "models/suzuki/jimny-jb74/tires/",
+    "gen": "suzuki/jimny-jb74",
+    "impr_90d": 53,
+    "clicks_90d": 3,
+    "status": "todo"
+   },
+   {
+    "path": "models/hummer/h2/tires/",
+    "gen": "hummer/h2",
+    "impr_90d": 52,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-cruiser/prado-90/tires/",
+    "gen": "land-cruiser/prado-90",
+    "impr_90d": 52,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/lexus/lx570/tires/",
+    "gen": "lexus/lx570",
+    "impr_90d": 46,
+    "clicks_90d": 3,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-cruiser/prado-120/tires/",
+    "gen": "land-cruiser/prado-120",
+    "impr_90d": 41,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/nissan-patrol/y60/tires/",
+    "gen": "nissan-patrol/y60",
+    "impr_90d": 36,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/pinzgauer/pinzgauer-710-712/tires/",
+    "gen": "pinzgauer/pinzgauer-710-712",
+    "impr_90d": 34,
+    "clicks_90d": 2,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-cruiser/80-series/tires/",
+    "gen": "land-cruiser/80-series",
+    "impr_90d": 34,
+    "clicks_90d": 2,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-rover/series/tires/",
+    "gen": "land-rover/series",
+    "impr_90d": 30,
+    "clicks_90d": 2,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-cruiser/200-series/tires/",
+    "gen": "land-cruiser/200-series",
+    "impr_90d": 28,
+    "clicks_90d": 2,
+    "status": "todo"
+   },
+   {
+    "path": "models/land-cruiser/70-series/tires/",
+    "gen": "land-cruiser/70-series",
+    "impr_90d": 27,
+    "clicks_90d": 1,
+    "status": "todo"
+   },
+   {
+    "path": "models/g-class/g500/tires/",
+    "gen": "g-class/g500",
+    "impr_90d": 22,
+    "clicks_90d": 1,
+    "status": "todo"
+   }
+  ]
  }
 }

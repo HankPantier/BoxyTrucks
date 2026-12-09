@@ -8,6 +8,7 @@ Each Short: hook -> stock-height size -> one or two lifted sizes -> CTA to the t
 fitment.max_tire; photos only from that generation's licensed page photos.
 """
 import json, re, subprocess, sys
+import shortlink  # noqa: E402
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -107,7 +108,7 @@ def spec_for(fam, g, page, mt, photos):
                        'tt_description': tt_desc, 'tt_hashtags': [TAGS.get(fam['slug'], '#4x4'), '#offroad', '#tires'],
                        # Hank, Nov 6, 2026: the second daily post goes to every platform, not just YouTube and TikTok.
                        'ig_caption': (f'Biggest tire on a stock {lab}: {mt[0]["size"]}.\n\n' + '\n'.join(f'{t["lift"]}: {t["size"]}' for t in mt[1:3]) +
-                                      f'\n\nEvery size with fitment notes and wheel specs: link in bio.\n\nWhat are you running on yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
+                                      f'\n\nEvery size with fitment notes and wheel specs: {shortlink.caption_line('tire', fam['slug'], g['slug'], link)}.\n\nWhat are you running on yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
                                       + ' '.join([TAGS.get(fam['slug'], '#4x4'), '#offroad', '#tires', '#overland'])),
                        'x_text': (f'Biggest tire on a stock {lab}? {mt[0]["size"]}. With a lift: {mt[1]["size"]}.\n\nEvery size: {link}?utm_source=x&utm_medium=social')[:270],
                        'pin_title': f'Biggest tire on a stock {lab}'[:100],

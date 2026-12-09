@@ -40,5 +40,693 @@
  },
  "landcruiser": {
   "to": "/models/land-cruiser/best-years/"
+ },
+ "tire-k5-blazer": {
+  "to": "/models/chevrolet/k5-blazer/tires/",
+  "src": "instagram"
+ },
+ "tire-h2": {
+  "to": "/models/hummer/h2/tires/",
+  "src": "instagram"
+ },
+ "tire-delica-space-gear": {
+  "to": "/models/delica/delica-space-gear/tires/",
+  "src": "instagram"
+ },
+ "tire-unimog-u1300l": {
+  "to": "/models/unimog/unimog-u1300l/tires/",
+  "src": "instagram"
+ },
+ "tire-cj-8": {
+  "to": "/models/jeep/cj-8/tires/",
+  "src": "instagram"
+ },
+ "tire-bronco-ii": {
+  "to": "/models/bronco/bronco-ii/tires/",
+  "src": "instagram"
+ },
+ "tire-g63-6x6": {
+  "to": "/models/g-class/g63-6x6/tires/",
+  "src": "instagram"
+ },
+ "tire-lr4": {
+  "to": "/models/land-rover/lr4/tires/",
+  "src": "instagram"
+ },
+ "tire-comanche-mj": {
+  "to": "/models/jeep/comanche-mj/tires/",
+  "src": "instagram"
+ },
+ "tire-yj": {
+  "to": "/models/jeep/yj/tires/",
+  "src": "instagram"
+ },
+ "tire-grand-cherokee-zj": {
+  "to": "/models/jeep/grand-cherokee-zj/tires/",
+  "src": "instagram"
+ },
+ "tire-tj": {
+  "to": "/models/jeep/tj/tires/",
+  "src": "instagram"
+ },
+ "tire-tj-unlimited": {
+  "to": "/models/jeep/tj-unlimited/tires/",
+  "src": "instagram"
+ },
+ "tire-jk": {
+  "to": "/models/jeep/jk/tires/",
+  "src": "instagram"
+ },
+ "tire-jk-unlimited": {
+  "to": "/models/jeep/jk-unlimited/tires/",
+  "src": "instagram"
+ },
+ "tire-jl": {
+  "to": "/models/jeep/jl/tires/",
+  "src": "instagram"
+ },
+ "tire-jl-unlimited": {
+  "to": "/models/jeep/jl-unlimited/tires/",
+  "src": "instagram"
+ },
+ "tire-gladiator-jt": {
+  "to": "/models/jeep/gladiator-jt/tires/",
+  "src": "instagram"
+ },
+ "fix-early-bronco": {
+  "to": "/repairs/bronco/early-bronco/find-and-stop-water-leaks-doors-windshield-frame-and/",
+  "src": "instagram"
+ },
+ "fix-scout-80-800": {
+  "to": "/repairs/scout/scout-80-800/transfer-case-pops-out-of-gear-dana-20-rebuild/",
+  "src": "instagram"
+ },
+ "fix-lj-series": {
+  "to": "/repairs/suzuki/lj-series/chassis-rust-inspect-treat-and-wax-the-frame/",
+  "src": "instagram"
+ },
+ "fix-h1": {
+  "to": "/repairs/hummer/h1/replace-geared-hub-output-and-spindle-seals/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen1": {
+  "to": "/repairs/pajero/pajero-gen1/timing-and-balance-shaft-chains/",
+  "src": "instagram"
+ },
+ "fix-delica-l300": {
+  "to": "/repairs/delica/delica-l300/timing-and-balance-shaft-belts/",
+  "src": "instagram"
+ },
+ "fix-trooper-1": {
+  "to": "/repairs/trooper/trooper-1/timing-belt-on-the-2-3-and-2-6/",
+  "src": "instagram"
+ },
+ "fix-pinzgauer-710-712": {
+  "to": "/repairs/pinzgauer/pinzgauer-710-712/replace-torn-axle-boots-with-split-boots/",
+  "src": "instagram"
+ },
+ "fix-unimog-404": {
+  "to": "/repairs/unimog/unimog-404/portal-hub-and-axle-tube-seals/",
+  "src": "instagram"
+ },
+ "fix-prado-90": {
+  "to": "/repairs/land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head/",
+  "src": "instagram"
+ },
+ "fix-3rd-gen": {
+  "to": "/repairs/4runner/3rd-gen/4wd-won-t-engage-add-vacuum-system-and-actuators/",
+  "src": "instagram"
+ },
+ "fix-cj-5": {
+  "to": "/repairs/jeep/cj-5/rear-main-seal/",
+  "src": "instagram"
+ },
+ "fix-bronco-ii": {
+  "to": "/repairs/bronco/bronco-ii/replace-cracked-2-9-cylinder-heads/",
+  "src": "instagram"
+ },
+ "fix-g500": {
+  "to": "/repairs/g-class/g500/rust-on-the-frame-and-body/",
+  "src": "instagram"
+ },
+ "fix-defender-90-110": {
+  "to": "/repairs/land-rover/defender-90-110/chassis-outrigger-and-rear-crossmember-repair/",
+  "src": "instagram"
+ },
+ "fix-classic": {
+  "to": "/repairs/range-rover/classic/viscous-coupling-replacement/",
+  "src": "instagram"
+ },
+ "fix-patrol-60": {
+  "to": "/repairs/nissan-patrol/patrol-60/p40-six-floods-on-steep-climbs-the-carburettor-fix/",
+  "src": "instagram"
+ },
+ "fix-scout-ii": {
+  "to": "/repairs/scout/scout-ii/rear-main-seal-on-an-ih-v8/",
+  "src": "instagram"
+ },
+ "fix-k5-blazer": {
+  "to": "/repairs/chevrolet/k5-blazer/6-2-diesel-glow-plugs-and-controller/",
+  "src": "instagram"
+ },
+ "fix-samurai": {
+  "to": "/repairs/suzuki/samurai/replace-the-transfer-case-shift-sheet-and-seals/",
+  "src": "instagram"
+ },
+ "fix-hummer-h1": {
+  "to": "/repairs/hummer/h1/rebuild-or-replace-a-halfshaft/",
+  "src": "instagram"
+ },
+ "fix-pajero-pajero-gen1": {
+  "to": "/repairs/pajero/pajero-gen1/timing-and-balance-shaft-belts/",
+  "src": "instagram"
+ },
+ "fix-delica-delica-l300": {
+  "to": "/repairs/delica/delica-l300/front-end-clunk-subframe-nuts-anti-roll-bar-bushes/",
+  "src": "instagram"
+ },
+ "fix-trooper-trooper-1": {
+  "to": "/repairs/trooper/trooper-1/replace-a-blown-head-gasket-or-cracked-head/",
+  "src": "instagram"
+ },
+ "fix-pinzgauer-pinzgauer-710-712": {
+  "to": "/repairs/pinzgauer/pinzgauer-710-712/set-the-valve-lash/",
+  "src": "instagram"
+ },
+ "fix-unimog-unimog-404": {
+  "to": "/repairs/unimog/unimog-404/zenith-32-ndix-carburetor-and-fuel-system/",
+  "src": "instagram"
+ },
+ "fix-land-cruiser-prado-90": {
+  "to": "/repairs/land-cruiser/prado-90/rebuild-the-rear-axle-seals-and-bearings/",
+  "src": "instagram"
+ },
+ "fix-4runner-3rd-gen": {
+  "to": "/repairs/4runner/3rd-gen/knock-sensor-codes-p0325-p0330/",
+  "src": "instagram"
+ },
+ "fix-jeep-cj-5": {
+  "to": "/repairs/jeep/cj-5/front-wheel-bearings-and-locking-hubs/",
+  "src": "instagram"
+ },
+ "fix-bronco-bronco-ii": {
+  "to": "/repairs/bronco/bronco-ii/rebush-sagging-door-hinges/",
+  "src": "instagram"
+ },
+ "fix-g-class-g500": {
+  "to": "/repairs/g-class/g500/transmission-fluid-leak-at-the-electrical-connector/",
+  "src": "instagram"
+ },
+ "fix-discovery-2": {
+  "to": "/repairs/land-rover/discovery-2/three-amigos-abs-sensors-and-hubs/",
+  "src": "instagram"
+ },
+ "fix-range-rover-classic": {
+  "to": "/repairs/range-rover/classic/air-suspension-to-coil-conversion/",
+  "src": "instagram"
+ },
+ "fix-160-mq": {
+  "to": "/repairs/nissan-patrol/160-mq/find-the-rust-before-you-buy-the-mq-s/",
+  "src": "instagram"
+ },
+ "fix-scout-scout-ii": {
+  "to": "/repairs/scout/scout-ii/points-or-tired-electronic-ignition-pertronix/",
+  "src": "instagram"
+ },
+ "fix-chevrolet-k5-blazer": {
+  "to": "/repairs/chevrolet/k5-blazer/tailgate-window-won-t-go-up-or-down/",
+  "src": "instagram"
+ },
+ "fix-suzuki-samurai": {
+  "to": "/repairs/suzuki/samurai/rear-wheel-bearing-and-axle-seal/",
+  "src": "instagram"
+ },
+ "fix-h1-2": {
+  "to": "/repairs/hummer/h1/test-and-replace-glow-plugs/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen1-2": {
+  "to": "/repairs/pajero/pajero-gen1/front-end-groan-and-wander-idler-arm-sway-bar/",
+  "src": "instagram"
+ },
+ "fix-delica-l300-2": {
+  "to": "/repairs/delica/delica-l300/rust-where-l300s-rot-and-when-to-walk-away/",
+  "src": "instagram"
+ },
+ "fix-trooper-2": {
+  "to": "/repairs/trooper/trooper-2/fix-a-flashing-tod-light/",
+  "src": "instagram"
+ },
+ "fix-pinzgauer-716-718": {
+  "to": "/repairs/pinzgauer/pinzgauer-716-718/timing-belt-and-water-pump/",
+  "src": "instagram"
+ },
+ "fix-unimog-404-2": {
+  "to": "/repairs/unimog/unimog-404/throw-out-bearing-and-clutch/",
+  "src": "instagram"
+ },
+ "fix-prado-90-2": {
+  "to": "/repairs/land-cruiser/prado-90/diagnose-a-sub-tank-that-won-t-switch/",
+  "src": "instagram"
+ },
+ "fix-cj-5-2": {
+  "to": "/repairs/jeep/cj-5/fuel-gauge-reads-wrong-or-dead-sender-ground-and/",
+  "src": "instagram"
+ },
+ "fix-sixth-gen": {
+  "to": "/repairs/bronco/sixth-gen/rear-shock-reservoir-corrosion/",
+  "src": "instagram"
+ },
+ "fix-g63-amg": {
+  "to": "/repairs/g-class/g63-amg/front-axle-seal-leak/",
+  "src": "instagram"
+ },
+ "fix-lr3": {
+  "to": "/repairs/land-rover/lr3/zf-6hp26-fluid-pan-and-filter/",
+  "src": "instagram"
+ },
+ "fix-classic-2": {
+  "to": "/repairs/range-rover/classic/rear-crossmember-replacement/",
+  "src": "instagram"
+ },
+ "fix-nissan-patrol-160-mq": {
+  "to": "/repairs/nissan-patrol/160-mq/replace-rusted-rear-sliding-window-frames/",
+  "src": "instagram"
+ },
+ "fix-suburban-square": {
+  "to": "/repairs/chevrolet/suburban-square/brace-or-repair-the-frame-at-the-steering-box/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23": {
+  "to": "/repairs/suzuki/jimny-jb23/replace-the-kingpin-bearings-and-halfshaft-seal/",
+  "src": "instagram"
+ },
+ "fix-h1-3": {
+  "to": "/repairs/hummer/h1/transfer-case-vampire-transmission-fluid-in-the-transfer-case/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen2": {
+  "to": "/repairs/pajero/pajero-gen2/timing-belt-tensioner-and-water-pump/",
+  "src": "instagram"
+ },
+ "fix-delica-space-gear": {
+  "to": "/repairs/delica/delica-space-gear/replace-cv-boots/",
+  "src": "instagram"
+ },
+ "fix-pinzgauer-pinzgauer-716-718": {
+  "to": "/repairs/pinzgauer/pinzgauer-716-718/portal-seals-and-outer-bearings/",
+  "src": "instagram"
+ },
+ "fix-unimog-u1300l": {
+  "to": "/repairs/unimog/unimog-u1300l/replace-disc-brake-pads/",
+  "src": "instagram"
+ },
+ "fix-prado-120": {
+  "to": "/repairs/land-cruiser/prado-120/1kd-ftv-timing-belt-and-water-pump/",
+  "src": "instagram"
+ },
+ "fix-cj-7": {
+  "to": "/repairs/jeep/cj-7/service-the-front-wheel-bearings-and-locking-hubs/",
+  "src": "instagram"
+ },
+ "fix-bronco-sixth-gen": {
+  "to": "/repairs/bronco/sixth-gen/hardtop-crazing-delamination-and-leaks/",
+  "src": "instagram"
+ },
+ "fix-y60": {
+  "to": "/repairs/nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild/",
+  "src": "instagram"
+ },
+ "fix-chevrolet-suburban-square": {
+  "to": "/repairs/chevrolet/suburban-square/convert-automatic-locking-hubs-to-manual-hubs/",
+  "src": "instagram"
+ },
+ "fix-suzuki-jimny-jb23": {
+  "to": "/repairs/suzuki/jimny-jb23/chase-down-a-death-wobble-that-isn-t-the/",
+  "src": "instagram"
+ },
+ "fix-pajero-pajero-gen2": {
+  "to": "/repairs/pajero/pajero-gen2/cure-a-flashing-4wd-light/",
+  "src": "instagram"
+ },
+ "fix-pinzgauer-716-718-2": {
+  "to": "/repairs/pinzgauer/pinzgauer-716-718/zf-4hp22-service-stuck-in-first-when-cold/",
+  "src": "instagram"
+ },
+ "fix-unimog-unimog-u1300l": {
+  "to": "/repairs/unimog/unimog-u1300l/reseal-the-air-operated-diff-lock-pistons/",
+  "src": "instagram"
+ },
+ "fix-land-cruiser-prado-120": {
+  "to": "/repairs/land-cruiser/prado-120/front-lower-ball-joints/",
+  "src": "instagram"
+ },
+ "fix-jeep-cj-7": {
+  "to": "/repairs/jeep/cj-7/reseal-a-leaking-dana-300/",
+  "src": "instagram"
+ },
+ "fix-nissan-patrol-y60": {
+  "to": "/repairs/nissan-patrol/y60/front-wheel-bearing-service/",
+  "src": "instagram"
+ },
+ "fix-suburban-square-2": {
+  "to": "/repairs/chevrolet/suburban-square/repack-front-wheel-bearings-and-replace-spindle-seals/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23-2": {
+  "to": "/repairs/suzuki/jimny-jb23/fix-vacuum-front-hubs-that-won-t-engage/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen2-2": {
+  "to": "/repairs/pajero/pajero-gen2/reset-or-upgrade-the-front-torsion-bars/",
+  "src": "instagram"
+ },
+ "fix-unimog-u1300l-2": {
+  "to": "/repairs/unimog/unimog-u1300l/refill-the-gearbox-axles-and-portals-with-the-right/",
+  "src": "instagram"
+ },
+ "fix-prado-120-2": {
+  "to": "/repairs/land-cruiser/prado-120/replace-a-front-wheel-bearing-hub/",
+  "src": "instagram"
+ },
+ "fix-cj-7-2": {
+  "to": "/repairs/jeep/cj-7/clutch-bellcrank-rebuild/",
+  "src": "instagram"
+ },
+ "fix-y60-2": {
+  "to": "/repairs/nissan-patrol/y60/cure-the-front-end-shimmy/",
+  "src": "instagram"
+ },
+ "fix-suburban-square-3": {
+  "to": "/repairs/chevrolet/suburban-square/rebush-the-leaf-springs-and-cure-the-sag/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23-3": {
+  "to": "/repairs/suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen2-3": {
+  "to": "/repairs/pajero/pajero-gen2/v6-idles-badly-or-stalls-check-the-idle-control/",
+  "src": "instagram"
+ },
+ "fix-prado-120-3": {
+  "to": "/repairs/land-cruiser/prado-120/front-cv-axle-or-boots/",
+  "src": "instagram"
+ },
+ "fix-cj-7-3": {
+  "to": "/repairs/jeep/cj-7/fuel-gauge-reads-wrong-or-dead-sender-ground-and/",
+  "src": "instagram"
+ },
+ "fix-y60-3": {
+  "to": "/repairs/nissan-patrol/y60/td42-tappet-adjustment-and-rocker-cover-reseal/",
+  "src": "instagram"
+ },
+ "fix-suburban-square-4": {
+  "to": "/repairs/chevrolet/suburban-square/replace-a-cracked-dash-pad/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23-4": {
+  "to": "/repairs/suzuki/jimny-jb23/renew-radius-arm-bushes-and-check-the-axle-mounts/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen3": {
+  "to": "/repairs/pajero/pajero-gen3/timing-belt-tensioner-and-water-pump/",
+  "src": "instagram"
+ },
+ "fix-prado-120-4": {
+  "to": "/repairs/land-cruiser/prado-120/cracked-rear-door-at-the-hinge/",
+  "src": "instagram"
+ },
+ "fix-sj-wagoneer": {
+  "to": "/repairs/jeep/sj-wagoneer/patch-floors-rockers-and-lower-quarters/",
+  "src": "instagram"
+ },
+ "fix-y60-4": {
+  "to": "/repairs/nissan-patrol/y60/replace-leaking-rear-axle-seals-and-wheel-bearings/",
+  "src": "instagram"
+ },
+ "fix-suburban-square-5": {
+  "to": "/repairs/chevrolet/suburban-square/6-2-diesel-hard-starting-test-the-glow-plug/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23-5": {
+  "to": "/repairs/suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox/",
+  "src": "instagram"
+ },
+ "fix-pajero-pajero-gen3": {
+  "to": "/repairs/pajero/pajero-gen3/diagnose-the-hydraulic-brake-booster-and-accumulator/",
+  "src": "instagram"
+ },
+ "fix-fj-cruiser": {
+  "to": "/repairs/land-cruiser/fj-cruiser/replace-a-front-wheel-bearing-hub/",
+  "src": "instagram"
+ },
+ "fix-jeep-sj-wagoneer": {
+  "to": "/repairs/jeep/sj-wagoneer/tighten-up-sloppy-steering/",
+  "src": "instagram"
+ },
+ "fix-y61": {
+  "to": "/repairs/nissan-patrol/y61/front-wheel-bearing-service-and-hub-seals/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb23-6": {
+  "to": "/repairs/suzuki/jimny-jb23/change-the-g13bb-timing-belt/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen3-2": {
+  "to": "/repairs/pajero/pajero-gen3/cure-a-flashing-4wd-light/",
+  "src": "instagram"
+ },
+ "fix-land-cruiser-fj-cruiser": {
+  "to": "/repairs/land-cruiser/fj-cruiser/silence-a-squeaking-clutch-release-bearing/",
+  "src": "instagram"
+ },
+ "fix-sj-wagoneer-2": {
+  "to": "/repairs/jeep/sj-wagoneer/running-hot-work-through-the-cooling-system/",
+  "src": "instagram"
+ },
+ "fix-nissan-patrol-y61": {
+  "to": "/repairs/nissan-patrol/y61/caster-correction-after-a-lift/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb74": {
+  "to": "/repairs/suzuki/jimny-jb74/diagnose-steering-wobble/",
+  "src": "instagram"
+ },
+ "fix-pajero-gen3-3": {
+  "to": "/repairs/pajero/pajero-gen3/replace-the-starter-motor/",
+  "src": "instagram"
+ },
+ "fix-prado-150": {
+  "to": "/repairs/land-cruiser/prado-150/timing-belt/",
+  "src": "instagram"
+ },
+ "fix-sj-wagoneer-3": {
+  "to": "/repairs/jeep/sj-wagoneer/power-window-drops-into-the-door-replace-the-flex/",
+  "src": "instagram"
+ },
+ "fix-y61-2": {
+  "to": "/repairs/nissan-patrol/y61/rear-axle-seal-and-bearing-leak/",
+  "src": "instagram"
+ },
+ "fix-suzuki-jimny-jb74": {
+  "to": "/repairs/suzuki/jimny-jb74/fit-a-40-50-mm-lift-properly/",
+  "src": "instagram"
+ },
+ "fix-land-cruiser-prado-150": {
+  "to": "/repairs/land-cruiser/prado-150/1kd-injector-service-and-seat-washers/",
+  "src": "instagram"
+ },
+ "fix-grand-wagoneer": {
+  "to": "/repairs/jeep/grand-wagoneer/patch-floors-rockers-and-lower-quarters/",
+  "src": "instagram"
+ },
+ "fix-y61-3": {
+  "to": "/repairs/nissan-patrol/y61/swap-auto-locking-hubs-for-manual-hubs/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb74-2": {
+  "to": "/repairs/suzuki/jimny-jb74/upgrade-the-gvm-for-touring/",
+  "src": "instagram"
+ },
+ "fix-prado-150-2": {
+  "to": "/repairs/land-cruiser/prado-150/dpf-regeneration-problems/",
+  "src": "instagram"
+ },
+ "fix-jeep-grand-wagoneer": {
+  "to": "/repairs/jeep/grand-wagoneer/fuel-gauge-stuck-on-full-test-the-sender-circuit/",
+  "src": "instagram"
+ },
+ "fix-y61-4": {
+  "to": "/repairs/nissan-patrol/y61/zd30-injection-pump-and-injectors/",
+  "src": "instagram"
+ },
+ "fix-jimny-jb74-3": {
+  "to": "/repairs/suzuki/jimny-jb74/rust-proof-the-chassis-and-body-cavities/",
+  "src": "instagram"
+ },
+ "fix-prado-150-3": {
+  "to": "/repairs/land-cruiser/prado-150/egr-and-intake-clean/",
+  "src": "instagram"
+ },
+ "fix-grand-wagoneer-2": {
+  "to": "/repairs/jeep/grand-wagoneer/fix-the-power-door-locks/",
+  "src": "instagram"
+ },
+ "fix-y61-5": {
+  "to": "/repairs/nissan-patrol/y61/manual-gearbox-fifth-gear-stops-driving/",
+  "src": "instagram"
+ },
+ "fix-prado-150-4": {
+  "to": "/repairs/land-cruiser/prado-150/1kd-cracked-piston-diagnosis/",
+  "src": "instagram"
+ },
+ "fix-cherokee-xj": {
+  "to": "/repairs/jeep/cherokee-xj/replace-the-rear-main-seal/",
+  "src": "instagram"
+ },
+ "fix-y61-6": {
+  "to": "/repairs/nissan-patrol/y61/replace-the-front-radius-arm-bushes/",
+  "src": "instagram"
+ },
+ "fix-comanche-mj": {
+  "to": "/repairs/jeep/comanche-mj/sort-out-the-cooling-system/",
+  "src": "instagram"
+ },
+ "fix-y62": {
+  "to": "/repairs/nissan-patrol/y62/automatic-transmission-fluid-and-filter-service/",
+  "src": "instagram"
+ },
+ "fix-jeep-comanche-mj": {
+  "to": "/repairs/jeep/comanche-mj/fix-or-bypass-the-front-axle-disconnect/",
+  "src": "instagram"
+ },
+ "fix-nissan-patrol-y62": {
+  "to": "/repairs/nissan-patrol/y62/front-wheel-hub-and-bearing/",
+  "src": "instagram"
+ },
+ "fix-comanche-mj-2": {
+  "to": "/repairs/jeep/comanche-mj/heat-and-a-c-stuck-on-defrost-find-the/",
+  "src": "instagram"
+ },
+ "fix-y62-2": {
+  "to": "/repairs/nissan-patrol/y62/front-inner-cv-boot/",
+  "src": "instagram"
+ },
+ "fix-comanche-mj-3": {
+  "to": "/repairs/jeep/comanche-mj/aw4-shifts-erratically-or-floats-between-gears-check-the/",
+  "src": "instagram"
+ },
+ "fix-yj": {
+  "to": "/repairs/jeep/yj/replace-the-clutch-and-internal-slave-cylinder/",
+  "src": "instagram"
+ },
+ "fix-grand-cherokee-zj": {
+  "to": "/repairs/jeep/grand-cherokee-zj/fix-the-magnum-v8-s-oil-leaks/",
+  "src": "instagram"
+ },
+ "fix-jeep-grand-cherokee-zj": {
+  "to": "/repairs/jeep/grand-cherokee-zj/power-window-won-t-move-switch-wiring-motor-or/",
+  "src": "instagram"
+ },
+ "fix-grand-cherokee-zj-2": {
+  "to": "/repairs/jeep/grand-cherokee-zj/leaking-heater-core-plan-for-the-dash-to-come/",
+  "src": "instagram"
+ },
+ "fix-tj": {
+  "to": "/repairs/jeep/tj/cure-death-wobble-track-bar-ball-joints-and-tie/",
+  "src": "instagram"
+ },
+ "fix-jeep-tj": {
+  "to": "/repairs/jeep/tj/replace-the-4-0-s-rear-main-seal/",
+  "src": "instagram"
+ },
+ "fix-tj-2": {
+  "to": "/repairs/jeep/tj/replace-a-cracked-exhaust-manifold/",
+  "src": "instagram"
+ },
+ "fix-jk": {
+  "to": "/repairs/jeep/jk/replace-the-pentastar-oil-filter-housing/",
+  "src": "instagram"
+ },
+ "fix-jeep-jk": {
+  "to": "/repairs/jeep/jk/replace-the-clockspring/",
+  "src": "instagram"
+ },
+ "fix-jk-2": {
+  "to": "/repairs/jeep/jk/gusset-or-truss-a-bent-front-axle/",
+  "src": "instagram"
+ },
+ "fix-jk-unlimited": {
+  "to": "/repairs/jeep/jk-unlimited/chase-down-death-wobble/",
+  "src": "instagram"
+ },
+ "fix-jl": {
+  "to": "/repairs/jeep/jl/replace-a-leaking-pentastar-oil-cooler-filter-housing/",
+  "src": "instagram"
+ },
+ "fix-jeep-jl": {
+  "to": "/repairs/jeep/jl/fix-2-0t-coolant-hose-leaks/",
+  "src": "instagram"
+ },
+ "fix-jl-2": {
+  "to": "/repairs/jeep/jl/replace-a-front-hub-and-bearing/",
+  "src": "instagram"
+ },
+ "fix-jl-3": {
+  "to": "/repairs/jeep/jl/press-in-new-front-ball-joints/",
+  "src": "instagram"
+ },
+ "fix-jl-unlimited": {
+  "to": "/repairs/jeep/jl-unlimited/replace-a-loose-aluminum-steering-box/",
+  "src": "instagram"
+ },
+ "fix-jeep-jl-unlimited": {
+  "to": "/repairs/jeep/jl-unlimited/replace-a-leaking-pentastar-oil-cooler-filter-housing/",
+  "src": "instagram"
+ },
+ "fix-jl-unlimited-2": {
+  "to": "/repairs/jeep/jl-unlimited/ecodiesel-fuel-pump-recall-and-fuel-filter-service/",
+  "src": "instagram"
+ },
+ "fix-jl-unlimited-3": {
+  "to": "/repairs/jeep/jl-unlimited/fix-2-0t-4xe-coolant-hose-leaks/",
+  "src": "instagram"
+ },
+ "fix-gladiator-jt": {
+  "to": "/repairs/jeep/gladiator-jt/replace-a-leaking-pentastar-oil-filter-housing-cooler/",
+  "src": "instagram"
+ },
+ "fix-jeep-gladiator-jt": {
+  "to": "/repairs/jeep/gladiator-jt/ecodiesel-fuel-pump-recalls-and-fuel-filter-service/",
+  "src": "instagram"
+ },
+ "fix-gladiator-jt-2": {
+  "to": "/repairs/jeep/gladiator-jt/re-spring-the-rear-for-a-real-load/",
+  "src": "instagram"
+ },
+ "years-1st-gen": {
+  "to": "/models/4runner/1st-gen/years/",
+  "src": "instagram"
+ },
+ "years-w463": {
+  "to": "/models/g-class/w463/years/",
+  "src": "instagram"
+ },
+ "years-gx460": {
+  "to": "/models/lexus/gx460/years/",
+  "src": "instagram"
+ },
+ "years-l322": {
+  "to": "/models/range-rover/l322/years/",
+  "src": "instagram"
+ },
+ "years-europa": {
+  "to": "/models/g-class/europa/years/",
+  "src": "instagram"
+ },
+ "years-l405": {
+  "to": "/models/range-rover/l405/years/",
+  "src": "instagram"
  }
 }

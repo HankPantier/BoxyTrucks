@@ -25,6 +25,7 @@
   <div class="jump toc-mobile" role="navigation" aria-label="On this page"><label for="toc-sel">On this page</label><select id="toc-sel" onchange="if(this.value)location.hash=this.value">
     <option value="">Jump to a section…</option>{% for grp, items in toc %}<optgroup label="{{ grp|title }}">{% for t in items %}<option value="{{ t[0] }}">{{ t[1] }}</option>{% endfor %}</optgroup>{% endfor %}{% if fam.generations|length > 1 or further %}<option value="more">Keep reading</option>{% endif %}
   </select></div>
+  {% if p.short_answer %}<section class="yr-verdict" aria-label="In short"><span class="eyebrow">In short</span><div class="prose"><p>{{ p.short_answer|lk }}</p></div></section>{% endif %}
   {% if quick %}<section class="quick-card" aria-label="The short version"><span class="eyebrow">The short version</span><dl>{% for q in quick %}<div><dt>{{ q[0] }}</dt><dd>{{ q[1] }}{% if q[2] %} <a href="{{ q[2] if q[2].startswith('#') else root ~ q[2] }}">{{ q[3] }} →</a>{% endif %}</dd></div>{% endfor %}</dl></section>{% endif %}
   {% include "_verdict.html" %}
   {% if tools %}<p class="sub-intro quick-mobile">For this truck: {% for t in tools %}<a class="inline-link" href="{{ root }}{{ t[1] }}">{{ t[0] }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}

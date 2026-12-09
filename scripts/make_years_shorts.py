@@ -8,6 +8,7 @@ Facts come only from data/extra/<family>/<gen>.json timeline entries flagged 'av
 site's years pages, each sourced there); photos only from that generation's licensed page photos.
 """
 import json, re, subprocess, sys
+import shortlink  # noqa: E402
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -96,7 +97,7 @@ def spec_for(fam, g, page, avoid, buy, photos):
         'tt_description': f'{lab} years to avoid: {av}. The sweet spot: {by}. Every year with the reasons at boxytrucks.com. Follow for a new truck every day ',
         'tt_hashtags': [tag, '#offroad', '#carbuying'],
         'ig_caption': (f'{lab}: the years to avoid, and the one to buy.\n\nAvoid {av}: {why_av}\n\nBuy {by}: {why_by}\n\n'
-                       f'Every year with the reasons and a free inspection checklist: link in bio.\n\nWhich year is yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
+                       f'Every year with the reasons and a free inspection checklist: {shortlink.caption_line('years', fam['slug'], g['slug'], link)}.\n\nWhich year is yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
                        + ' '.join([tag, '#offroad', '#carbuying', '#overland'])),
         'x_text': (f'{lab} years to avoid: {av}. The sweet spot: {by}.\n\nEvery year, with the reasons: {link}?utm_source=x&utm_medium=social')[:270],
         'pin_title': f'{lab} years to avoid, and the best year to buy'[:100],

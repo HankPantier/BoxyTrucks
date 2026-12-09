@@ -9,6 +9,7 @@ sentences, never reworded into new claims. Only indexed repair pages (not in dat
 Photos only from that generation's licensed page photos; the posting run still checks every frame (parked/show/plates).
 """
 import json, re, subprocess, sys
+import shortlink  # noqa: E402
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -128,7 +129,7 @@ def spec_for(fam, g, page, r, slug, photos):
                        'tt_description': f'{lab}: {title}. {short(r["symptoms"], 110)} The fix, tools and parts: boxytrucks.com. Follow for a new truck every day ',
                        'tt_hashtags': [tag, '#offroad', '#diy'],
                        'ig_caption': (f'{lab}: {title}.\n\nWhat you notice: {short(r["symptoms"], 200)}\n\nThe fix: {beats[0]}\n\n'
-                                      f'Every step, tool and part: link in bio.\n\nHave you done this one on yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
+                                      f'Every step, tool and part: {shortlink.caption_line('fix', fam['slug'], g['slug'], link)}.\n\nHave you done this one on yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
                                       + ' '.join([tag, '#offroad', '#diy', '#overland'])),
                        'pin_title': f'{lab}: {title}'[:100],
                        'pin_description': (f'{title} on the {lab}: the symptoms, the fix, difficulty {diff or "rated"} and the tools and parts. {short(r["symptoms"], 200)}')[:480],
