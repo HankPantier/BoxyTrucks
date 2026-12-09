@@ -196,3 +196,5 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-09 morning: Fix it #08 K5 Blazer steering-box frame rail on YouTube PP2XnhMCRP4 (Point Alpha museum photo swapped for a second canyon crop; symptoms slide fixed); held K5 1st-gen reseal (parked photos). Tire #38 Prado 150 (missed Dec 8 evening) on YouTube lA7SG0267ys and IG DguwAjxORUF (lakeside photo swapped).
 
 - 2026-12-09 midday: "Which would you buy?" #01 Grenadier vs 70 Series (EXP-B1). YT QN2hvLFVmRM (Public, pinned comment), IG DgvKAOJuESy. TikTok pending (Studio upload page still blocks the extension after a Chrome restart). Also Dec 9: Roxy reader-rig Reel YT OBbRiiKJqTI, IG DguyZeHON9k (collab invite to @islandrangerover); TikTok/Pinterest pending.
+
+- 2026-12-09 follows: 8 (tags #earlybronco, #w463, #landroverseries): krawlersedge, highlineclassics, helderburg, _steelgrey, jeth_rover, justos_rrclassics, project88_international, fix_it_or_stuff_it. Skipped: badbrewsy (mixed feed), coop_pierce (inactive since Jul 2025), landycoffee_co (coffee brand). Comment check: 5 newest posts had 0 comments.
