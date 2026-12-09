@@ -194,3 +194,5 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-08 follows: 8 (#4runner, #internationalscout); comment check: no new comments on the 5 newest Reels. Rig ask drafts: 5 (4Runner owners) sent to Hank.
 - 2026-12-08 pins: pin-creation-tool hung find again (fresh tab); nothing posted. Asked Hank to restart Chrome/extension. 6 d7p- images still staged.
 - 2026-12-09 morning: Fix it #08 K5 Blazer steering-box frame rail on YouTube PP2XnhMCRP4 (Point Alpha museum photo swapped for a second canyon crop; symptoms slide fixed); held K5 1st-gen reseal (parked photos). Tire #38 Prado 150 (missed Dec 8 evening) on YouTube lA7SG0267ys and IG DguwAjxORUF (lakeside photo swapped).
+
+- 2026-12-09 midday: "Which would you buy?" #01 Grenadier vs 70 Series (EXP-B1). YT QN2hvLFVmRM (Public, pinned comment), IG DgvKAOJuESy. TikTok pending (Studio upload page still blocks the extension after a Chrome restart). Also Dec 9: Roxy reader-rig Reel YT OBbRiiKJqTI, IG DguyZeHON9k (collab invite to @islandrangerover); TikTok/Pinterest pending.
