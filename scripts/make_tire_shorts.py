@@ -150,7 +150,7 @@ def render(n):
             for k in ('ig_caption', 'pin_title', 'tt_description'):
                 if not r.get(k): continue
                 r[k] = (f'{SERIES} #{n:02d}' + r[k][len(SERIES):]) if r[k].lower().startswith(SERIES.lower()) else f'{SERIES} #{n:02d}: ' + r[k]
-            if r.get('yt_title') and str(r.get('yt_experiment', '')).startswith(('EXP-A', 'A-default', 'EXP-E')):
+            if r.get('yt_title') and any(k in str(r.get('yt_experiment', '')) for k in ('EXP-A', 'A-default', 'EXP-E')):
                 # Title experiments (scoreboard Dec 7): the series number goes in the description, not the title.
                 if not r.get('yt_description', '').startswith('Biggest tire #'):
                     r['yt_description'] = f"Biggest tire #{n:02d}.\n\n" + r.get('yt_description', '')
