@@ -305,10 +305,10 @@
    "title": "Flush the AHC fluid",
    "diff": "2 / 5",
    "time": "≈ 1–2 hours",
-   "cost": "Toyota AHC fluid; one member priced it at about $30–35 a gallon",
-   "symptoms": "Old, dark fluid, a truck that's slow to level, or a lift via the height-sensor links that has left the reservoir low.",
-   "fix": "Park on level ground with the suspension in N, engine off. Suck the reservoir empty and refill with fresh AHC fluid. Bleed one corner at a time (front driver, front passenger, rear driver, rear passenger): open the bleeder until that corner bottoms out, close it, start the engine and let the truck re-level, then switch off. Repeat until clean fluid comes out of each bleeder, and never let the reservoir run low.",
-   "tools": "10 mm wrench · clear tube and catch bottle · fluid extractor or turkey baster · Toyota AHC fluid.",
+   "cost": "Toyota AHC fluid; one owner was quoted $16 a liter at a Lexus dealer",
+   "symptoms": "Old fluid that's dark or has sediment in it, a truck that's slow to rise or level, or a lift via the height-sensor links that has left the reservoir low. Fluid that comes out milky has water in it. IH8MUD's PADDO notes that the reservoir can look cleaner than the rest of the system, because the shock actuators are dead legs where the dirt collects. So a clean-looking tank doesn't mean the fluid is good.",
+   "fix": "This follows the procedure in IH8MUD's \"ABCs of AHC\" thread (LndXrsr), which credits several members. 1) Park on level ground. Set AHC to Low and switch the engine off. The truck drops a lot during bleeding, so never get under it while it's only on the AHC. 2) Pump the old fluid out of the reservoir. Expect about 1 L if it was between Max and Min at Normal height. 3) Refill to the top of the tank with Toyota AHC fluid (about 2.5 L). 4) Bleed the height-control accumulator on the driver's-side outer frame rail with a 10 mm wrench and a clear tube into a bottle, about 300 mL, until fresh fluid runs. Tighten the bleeder to 62 in-lbf. 5) Bleed one front and one rear damper until each corner sits on its bump stops and the fluid stops, about 300–400 mL each. Tighten those bleeders to 73 in-lbf. 6) Start the engine, select Neutral height and let the pump run until it stops, then switch off. 7) Briefly bleed the other front and rear dampers until fresh fluid with no air comes out, about 50 mL each. 8) Start the engine, cycle the AHC from Low to Neutral, and top up the reservoir between Max and Min at Normal height. Never let the reservoir run low while you work, or the pump draws air. 9) Recheck the level at High and Low. If the fluid was very dark or milky, PADDO recommends a follow-up change once the old fluid has mixed with the new.",
+   "tools": "10 mm wrench · torque wrench in in-lbf · clear tube and catch bottle · fluid extractor or turkey baster · 3–6 L Toyota AHC fluid (08886-81221, 1 L bottles) · spare bleeders and rubber caps",
    "parts": [
     {
      "name": "Toyota/Lexus AHC fluid, 2.5 L (08886-01805)",
@@ -319,6 +319,32 @@
      "name": "Toyota AHC fluid, 2.5 L (08886-01805)",
      "supplier": "ToyotaPartsDeal (OEM)",
      "url": "https://www.toyotapartsdeal.com/oem/toyota~ahc~fluid~2~5l~08886-01805.html"
+    }
+   ],
+   "know": [
+    "Toyota AHC fluid comes in 1 L bottles, part 08886-81221 (LndXrsr). The procedure above uses about three. To fully clear old fluid, ramangain says to buy at least 6 L, and suprarx7nut estimates the whole system holds 5–6 L.",
+    "Bleed volumes owners reported: about 0.3 L from the accumulator and 0.4 L from a front damper (pbreisch). SlowBuild drained a little over 2 L and added 2.5 L. One member pulled nearly 0.7 L from a single rear globe, which PADDO put down to extra height or high rear neutral pressure.",
+    "Bleeders seize. One member's rear bleeder was rusted and stripped and needed vice grips. PADDO says to order new bleeders (49189) with their rubber caps and swap each one as you finish that corner. Don't over-tighten them.",
+    "LndXrsr gives the Normal-height pressure targets as about 6.9 MPa ± 0.5 at the front, 5.6–6.7 MPa at the rear and 10–10.6 MPa at the accumulator. Measure them if the truck still won't level after the flush.",
+    "Dealers vary. One owner was quoted $491 for a dealer flush, another first just over $200 and then over $400. Some service advisors told owners the fluid never needs changing.",
+    "After a flush, SlowBuild found the truck \"raises and lowers more smoothly and quickly.\""
+   ],
+   "mistakes": [
+    "Working under the truck while it's held up only by the AHC. It drops onto its bump stops as you bleed.",
+    "Letting the reservoir run low, so the pump sucks air into the system.",
+    "Over-tightening the bleeders, or forcing a seized one without a replacement on hand.",
+    "Changing only the reservoir fluid. The dirty fluid sits in the dampers and globes.",
+    "Using anything other than Toyota AHC fluid. One owner found green fluid he suspected was a Citroën fluid."
+   ],
+   "cost_note": "One owner was quoted $16 a liter for Toyota AHC fluid at a Lexus dealer, so a 3–6 L flush is roughly $50–100 in fluid. Dealer flush quotes in the same thread ran from about $200 to $491.",
+   "refs": [
+    {
+     "name": "IH8MUD: The ABCs of AHC: measure, flush and adjust (LndXrsr)",
+     "url": "https://forum.ih8mud.com/threads/the-abcs-of-ahc-how-to-measure-flush-and-adjust-all-in-one-place.1211999/page-8"
+    },
+    {
+     "name": "IH8MUD: Props to PADDO's AHC fluid replacement method",
+     "url": "https://forum.ih8mud.com/threads/props-to-paddos-ahc-fluid-replacement-method.925459/page-2"
     }
    ]
   },

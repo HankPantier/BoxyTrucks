@@ -287,10 +287,10 @@
   {
    "title": "Revive the push-button transfer-case actuator",
    "diff": "3 / 5",
-   "time": "≈ 2–3 hours",
+   "time": "≈ 2–3 hours, plus drying time",
    "cost": "Free if cleaning fixes it",
-   "symptoms": "On 2005-on trucks, the green 4WD light flashes (one owner counted 12 flashes) with a click, the 4L light may flash too, and 4WD won't engage even though the hubs lock when tested.",
-   "fix": "First rule out the hubs and check the clutch is fully down (or the auto is in neutral). Then check the plugs and wiring on the transfer case. If they're fine, remove the round tin actuator cover at the back of the transfer case. One BigJimny owner found condensation and rust inside, cleaned and dried it, and it worked perfectly afterward. Watch for two springs that fly out when the armature comes out, and set the actuator's position relative to the selector shaft per Suzuki's procedure on reassembly. Change the transfer-case oil while you're there.",
+   "symptoms": "On 2005-on Jimnys with the push-button 4WD switch, the green 4WD light flashes and 4WD won't engage. One BigJimny owner counted 12 flashes with an audible click. Another, on a 2015 manual, saw the green 4x4 light and the orange 4L light both flashing, a warning beep, and the traction-control light on, and the dash buttons did nothing. Disconnecting the battery doesn't clear it. The hubs are often fine: the first owner bridged the hub wiring and the hubs clicked in, which pointed the fault back to the transfer case.",
+   "fix": "Work from the easy checks to the actuator. 1) Make sure you're doing what the system expects: on a manual, the clutch has to be pressed fully down, and an automatic has to be in neutral, when you press the button. A BigJimny moderator asks this first. 2) Rule out the front hubs. The first owner bridged the hub-side wiring and heard the hubs lock, so the hubs and vacuum side were fine. Another owner free-wheeled the hubs and bridged the vacuum sensor, and the lights still flashed, which also points away from the hubs. 3) Under the truck, check the plugs and wires on the transfer case for corrosion, grime or a broken wire. Forum members suggest this before taking anything apart. 4) If the wiring is good, remove the round tin actuator motor cover at the back of the transfer case. The owner who fixed his found condensation and some rust inside. He left it to dry for a few days, cleaned it, put it back together, and it engaged 4WD and \"has been working perfectly\" since. He suspected the armature had seized. 5) When you pull the armature out, two small springs fly out. Catch them, and expect reassembly to be fiddly. 6) On reassembly, what matters is the actuator's position relative to the transfer-case selector shaft. One experienced member says the mark on the small cog under the triangular cover is a red herring, because the gears mesh either way. Set it with Suzuki's procedure from the service manual rather than by eye. 7) Change the transfer-case oil while you're under there, as the owner did, and refit the cover so it seals, because water inside the cover caused the fault in the first place.",
    "tools": "Basic hand tools · contact cleaner · service manual for the actuator alignment procedure.",
    "parts": [
     {
@@ -302,6 +302,30 @@
      "name": "Transfer Box Oil Seal Kit, Jimny",
      "supplier": "BigJimny",
      "url": "https://bigjimny.com/store/jimny-gen3/jimny-gen3/parts-service/jimny-gen3/parts-service/bearings-and-seals/transfer-box-oil-seal-kit-jimny"
+    }
+   ],
+   "know": [
+    "The flashing pattern is the system telling you 4WD hasn't engaged. It doesn't say why, so work through clutch, hubs, wiring and actuator in that order.",
+    "Water gets into the actuator housing. The fixed truck had condensation and rust inside the tin cover, so trucks that wade or are pressure-washed underneath are the likely candidates.",
+    "Bypassing or free-wheeling the vacuum hubs doesn't fix an actuator fault. In the 2025 thread, Busta pointed out that when the lights flash it's a transfer-case problem, not a hub one.",
+    "The BigJimny threads record one confirmed fix by cleaning. In the other, the owner never reported back, so cleaning isn't guaranteed: a failed motor or controller is still possible."
+   ],
+   "mistakes": [
+    "Pressing the 4WD button without the clutch fully down (or with an automatic in gear) and deciding the system is broken.",
+    "Chasing the vacuum hubs when the hubs click in on test.",
+    "Losing the two armature springs when the motor comes apart.",
+    "Lining up the cog mark and assuming that sets the actuator. Set it to the selector shaft with Suzuki's procedure.",
+    "Putting the cover back without sealing it, so water gets in again."
+   ],
+   "cost_note": "Free if cleaning and drying the actuator fixes it, plus transfer-case oil. Neither thread gives a price for a replacement actuator, so get a quote before buying one.",
+   "refs": [
+    {
+     "name": "BigJimny forum: Gen 3 4WD switch actuator fix (julzonthetoolz, Twin Cam)",
+     "url": "https://bigjimny.com/forum/7-jimny-technical/70747-gen-3-4wd-switch-actuator-fix"
+    },
+    {
+     "name": "BigJimny forum: 4WD lights flashing, green 4x4 and 4L (2015 manual)",
+     "url": "https://bigjimny.com/forum/7-jimny-technical/70988-4wd-lights-flashing-green-4x4-and-4l"
     }
    ]
   },

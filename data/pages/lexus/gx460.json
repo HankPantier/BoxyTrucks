@@ -213,9 +213,9 @@
    "diff": "3 / 5",
    "time": "Half a day DIY",
    "cost": "One owner paid $688 labor at a dealer, plus about $125 for the pump",
-   "symptoms": "Pink crust (owners call it 'cotton candy') at the front of the engine or on the skid plates below, and a coolant reservoir that slowly drops. ClubLexus owners report failures at about 38,000, 42,000, 65,000 and 79,000 miles, and a leak at 145,000 on a 2011.",
-   "fix": "Drain the coolant from the radiator petcock (driver's side, underneath). Remove the fan and shroud, then the drive belt. Unbolt the pump, clean the mating surface and fit the new pump with its gasket. Replace the belt while it's off. Refill with pink Toyota Super Long Life coolant, not red, and bleed the system.",
-   "tools": "Basic metric sockets · slim 10 mm wrench for the fan nuts · water pump 16100-09525 · drive belt 90916-A2033 · about 2 gal Toyota SLLC (pink)",
+   "symptoms": "Pink crust (owners call it \"cotton candy\") at the front of the engine or on the skid plates below, and a coolant reservoir that slowly drops. It usually starts as a slow seep from the weep hole rather than a sudden failure. ClubLexus owners report failures at about 38,000, 42,000, 65,000 and 79,000 miles, and a leak at 145,000 on a 2011. On IH8MUD, owners found seepage at 28,000 (caught at a 2017's 30k service), 38,000, 59,000 and 65,000 miles, and one 2017 needed a second pump at its 100k coolant service.",
+   "fix": "1) Confirm it's the pump. Look for dried pink coolant around the weep hole and down the front of the block. The weep hole sits behind the pulley, so a torch and a mirror help. A dealer will usually confirm a seep before replacing anything. 2) Drain the coolant from the radiator petcock (driver's side, underneath) into a clean pan. 3) Remove the fan and shroud for access, then release the tensioner and take off the drive belt. 4) Unbolt the pump, clean the mating surface on the block without scratching it, and fit the new pump with its new gasket. Use the factory repair manual's bolt torque; the ClubLexus DIY thread asked for it and nobody posted a figure. 5) Since the belt is off, fit a new drive belt. Owners in the DIY thread also do the thermostat, tensioner and idler pulley at the same time, and the factory manual lists special service tools for the 1UR-FE job. 6) Refill with pink Toyota Super Long Life coolant, not red, mixed 50/50 with distilled water if you buy the concentrate. Then bleed the air out per the manual and recheck the level after the first drives.",
+   "tools": "Basic metric sockets · ratcheting wrenches · slim 10 mm wrench for the fan nuts · drain pan · water pump 16100-09525 · drive belt 90916-A2033 · about 2 gal Toyota SLLC (pink)",
    "parts": [
     {
      "name": "Water pump, 2015 GX 460",
@@ -241,18 +241,32 @@
    "know": [
     "The weep hole is behind the pulley at about the 4 o'clock position, so it's hard to see without removing the pulley (ClubLexus member Ramacher).",
     "Not every pink crust is the pump: one owner's leak turned out to be the coolant valley under the intake.",
-    "Aisin makes the OEM pump; one owner's genuine Toyota replacement still failed at 42,000 miles. Cheaper brands such as BERCK come with their own warranties."
+    "Aisin makes the OEM pump. One owner's genuine Toyota replacement still failed at 42,000 miles. Cheaper brands such as BERCK come with their own warranties.",
+    "Leaks under warranty were covered. IH8MUD owners report a 2012 done under the powertrain warranty at about 38k, and a 2017 done under factory warranty at 28k.",
+    "Part numbers posted by owners for the full job: pump 16100-09525, thermostat 16031-38010, tensioner 16620-0S012, idler pulley 16603-38011, cooling-fan bracket 16380-0S020. Confirm them by VIN before ordering.",
+    "Owners blame aging coolant and seals and say Toyota V8 pumps generally leak like this. One former dealer tech called failed Toyota and Lexus pumps \"very common.\""
    ],
    "mistakes": [
     "Using red coolant; the 1UR takes pink Super Long Life.",
-    "Not bleeding the system after the refill."
+    "Not bleeding the system after the refill.",
+    "Ignoring a slow seep. It rarely fails suddenly, but coolant on the belt and a low reservoir aren't something to drive around with.",
+    "Replacing the pump without checking the coolant valley, which also leaves pink crust."
    ],
    "refs": [
     {
      "name": "ClubLexus: Water pump leaks or failure",
      "url": "https://www.clublexus.com/forums/gx-2nd-gen-2010-2023/816908-water-pump-leaks-or-failure-4.html"
+    },
+    {
+     "name": "IH8MUD: '11 GX460 water pump seepage at 59k",
+     "url": "https://forum.ih8mud.com/threads/11-gx460-water-pump-seepage-at-59k.827782/"
+    },
+    {
+     "name": "ClubLexus: GX460 water pump DIY (part numbers, Aisin kit)",
+     "url": "https://www.clublexus.com/forums/gx-2nd-gen-2010-present/938792-water-pump-diy.html"
     }
-   ]
+   ],
+   "cost_note": "One IH8MUD owner's dealer bill at Longo Lexus was about $125 for the pump, $55 for the belt, two gallons of pink coolant at about $25 each, and $688 labor. A ClubLexus owner was quoted about $1,750 for the pump and thermostat at a dealer and did it himself with an Aisin kit for far less."
   },
   {
    "title": "Secondary air pump and valves (2010–2013)",

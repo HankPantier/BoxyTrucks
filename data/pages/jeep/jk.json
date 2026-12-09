@@ -307,8 +307,8 @@
    "diff": "2 / 5",
    "time": "An hour or two",
    "cost": "One clockspring",
-   "symptoms": "Airbag warning light, horn or steering-wheel buttons that don't work, and cruise or audio controls dropping out. Quadratec lists it with the TIPM as the usual JK electrical culprits. On 2007–10 trucks, check recall 16V-290 first: Chrysler recalled the clockspring because dust contamination could stop the driver's airbag from deploying.",
-   "fix": "Point the wheels straight ahead. Disconnect the battery and wait for the airbag system to discharge, as the factory manual specifies. Remove the airbag module and steering wheel, then the column shrouds. Unplug and remove the old clockspring and fit the new one centered, following its instructions (don't spin it). Reassemble, reconnect the battery and clear any codes. Quadratec Academy has a step-by-step JK video.",
+   "symptoms": "The airbag warning light comes on, often on and off at first, sometimes with a chime. JK-Forum's how-to lists that as the usual sign. As it gets worse, the horn, cruise control and steering-wheel audio buttons can stop working, because they share the clockspring's flat cable. Quadratec lists the clockspring with the TIPM as the usual JK electrical culprits. On a 2007 left-hand-drive JK, Chrysler bulletin 08-067-11 says the airbag lamp may light with driver-airbag squib codes B1B00–B1B07 set. On 2007–10 trucks, check recall 16V-290 before you buy anything.",
+   "fix": "1) Check for an open recall on your VIN first (see below). If it applies, the dealer does the job for free. 2) Point the wheels straight ahead and take the key out, so the clockspring stays centered while the wheel is off. 3) Disconnect the negative battery cable and wait. JK-Forum's how-to says to wait 15 minutes so the airbag system's backup capacitor discharges. Follow the factory manual's wait time if it's longer. 4) Remove the airbag module. Turn the wheel so the opening in the back lines up with each of the three retaining clips, release each clip with a small flat screwdriver or a pick, then unplug the two connectors on the back of the module. Set it face up somewhere safe. 5) Remove the 13 mm steering-wheel bolt and pull the wheel. Mark the wheel and shaft so it goes back straight, and use a puller if it's stuck. 6) Remove the column shrouds, unplug the clockspring and take it off. 7) Fit the new clockspring centered. Follow the instructions that come with it. If it has a locking tab, leave it in until the clockspring is installed, and don't spin it. 8) Refit the wheel on your marks and torque the bolt. JK-Forum gives 40 ft-lb; check that against your factory manual. 9) Refit the airbag module and its connectors until the clips click, reconnect the battery, then check the airbag light goes out and test the horn, cruise and audio buttons. Clear any stored codes. Quadratec Academy's JK video shows each step.",
    "tools": "Torx and metric sockets · steering-wheel puller if it's stuck · trim tools · factory manual for the airbag procedure.",
    "parts": [
     {
@@ -324,20 +324,34 @@
    ],
    "know": [
     "Recall 16V-290 covers some 2007–2010 Wranglers built from March 2, 2006 to August 13, 2010: 388,532 vehicles. Dust can get into the clockspring on Jeeps driven in very dusty conditions or with the top and doors off, which can turn on the airbag light and could stop the driver's airbag from deploying.",
-    "The recall remedy replaces the clockspring, the steering-wheel back cover and the column shroud with parts designed to keep dirt out of the clockspring tape. FCA said it would reimburse owners who had already paid for the repair.",
-    "On a 2011–2018 JK, the same symptoms just mean a worn clockspring; there's no recall to fall back on."
+    "The recall remedy replaces the clockspring, the steering-wheel back cover and the column shroud with parts designed to keep dirt out of the clockspring tape. Cars.com reported that about 7,400 2011–2016 right-hand-drive special-duty Wranglers were included too. FCA said it would reimburse owners who had already paid for the repair.",
+    "Before the recall, Chrysler bulletin 08-067-11 (December 2011) covered 2007 left-hand-drive JKs with an airbag lamp and B1B00–B1B07 codes. It called for clockspring 05156106AB and extended coverage for this repair to 10 years or 150,000 miles.",
+    "On a 2011–2018 JK outside the recall, the same symptoms just mean a worn clockspring, and you pay for it. JK-Forum's how-to says dealers may charge upwards of $550, against as little as $80 for the part online."
    ],
    "mistakes": [
     "Paying for the repair on a 2007–2010 truck before checking the recall.",
     "Working near the airbag without disconnecting the battery and waiting.",
-    "Spinning the new clockspring off center; it will tear when the wheel turns lock to lock.",
-    "Ignoring the airbag light; it means the airbag may not work."
+    "Turning the steering wheel or the new clockspring while it's off. Spun off center, it tears when the wheel goes lock to lock.",
+    "Putting the wheel back one spline off, so it sits crooked.",
+    "Ignoring the airbag light. It means the airbag may not work."
    ],
-   "cost_note": "Free if the recall applies. Otherwise one clockspring and an hour or two of careful work.",
+   "cost_note": "Free if the recall applies. Otherwise JK-Forum puts the part at about $80 online and dealer quotes upwards of $550. It's an hour or two of careful work.",
    "refs": [
     {
      "name": "NHTSA: recall 16V-290 defect report (2007–2010 Wrangler clockspring)",
      "url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V290-1316.PDF"
+    },
+    {
+     "name": "JK-Forum: How to replace the clockspring",
+     "url": "https://www.jk-forum.com/how-tos/a/jeep-wrangler-jk-how-to-replace-clockspring-408606"
+    },
+    {
+     "name": "Chrysler TSB 08-067-11: airbag lamp, 2007 JK clockspring (via NHTSA)",
+     "url": "https://static.nhtsa.gov/odi/inv/2011/INSL-PE11019-62902.pdf"
+    },
+    {
+     "name": "Cars.com: recall alert, 2007–2010 and 2011–2016 Jeep Wrangler",
+     "url": "https://www.cars.com/articles/recall-alert-2007-2010-2011-2016-jeep-wrangler-1420684623717"
     }
    ]
   },
