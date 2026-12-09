@@ -65,3 +65,11 @@ Hank, Dec 4, 2026: "keep scouring the internet for more photos - you should do t
 - Openverse API returned 504 tonight.
 
 **Next run:** Patrol 160/MQ (retry Commons "Nissan Patrol offroad 3" from a Commons tab), Scout II (Unsplash "scout ii"), Mega Cruiser (Unsplash, Flickr CC via Openverse), Gladiator JT ("jeep gladiator rubicon trail" on Unsplash), Comanche MJ, Niva, Bronco full-size, G63 6x6, CJ-8.
+
+## 2026-12-09 (morning, Hank's request; also covers the Dec 8 night run that stalled)
+Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all GX470 photos parked), first-gen K5 reseal (Bahrain lot, show field ×2) and the Scout 80/800 transfer case (riverbank lawn photo). Swaps made instead: K5 square-body Point Alpha (museum) → second crop of the San Gabriel canyon shot; Prado 150 lakeside (parked by cottages) → Lancelin dunes front.
+- **GX470:** Pexels "lexus gx470"/"lexus gx offroad" turn up an LX470 sand shoot (10697768/70/72/74/75, already the LX470 page's source) and city Lexuses; Unsplash (free) only has parked white GXs.
+- **K5 Blazer, 1st gen:** Pexels has a raised K5 with its hood open (12385673, parked) and a K5 beside a Dodge Dart (parked); nothing driving.
+- **Scout 80/800 and Scout II:** Pexels "international scout 800" has a parked Scout II indoors (15646742) and unrelated results.
+- **Patrol 160:** Pexels has GQ/Y60s only (12197855 is a GQ on a street).
+**Next run:** GX470 (Commons API "Lexus GX 470 offroad", Openverse), K5 1st gen (Commons "1972 Blazer trail"), Scout 80/800 (Commons "Scout 800 off road"), Patrol 160 (Commons "Nissan Patrol offroad 3" retry), Mega Cruiser, Gladiator JT.
