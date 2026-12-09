@@ -26,7 +26,7 @@
         <a class="btn solid" href="https://www.tirerack.com/" target="_blank" rel="noopener sponsored" data-track="affiliate_click">Shop tires at Tire Rack</a>
         <a class="btn" href="https://www.prioritytire.com/" target="_blank" rel="noopener sponsored" data-track="affiliate_click">Compare at PriorityTire</a>
       </div>
-      <p class="tf-small">From owners and specialists, sourced on the <a id="tf-guide" href="{{ root }}models/{{ first.fs }}/{{ first.gs }}.html#fitment">{{ first.name }} guide</a>. Wheel width, offset and condition change what fits, so check before you buy. Some links earn us a commission (<a href="{{ root }}about/affiliate-disclosure.html">disclosure</a>).</p>
+      <p class="tf-small">From owners and specialists, sourced on the <a id="tf-guide" href="{{ root }}models/{{ first.fs }}/{{ first.gs }}.html#fitment">{{ first.name }} guide</a>. Wheel width, offset and condition change what fits, so check before you buy. Some links earn us a commission (<a href="{{ root }}about/affiliate-disclosure.html">disclosure</a>). <a id="tf-link" href="?t={{ first.fs }}/{{ first.gs }}">Link to this result</a></p>
     </div>
     <div class="tf-viz">
       <span class="eyebrow brass">Stock vs this size</span>
@@ -80,7 +80,8 @@
     $('tf-stock-c').textContent='STOCK'+(sd?' '+sd.toFixed(1)+' in':''); $('tf-max-c').textContent='MAX'+(md?' '+md.toFixed(1)+' in':'');
     $('tf-all-h').textContent='Every lift, for the '+cur.name;
     $('tf-rows').innerHTML=cur.tires.map(function(x,j){ return '<tr'+(j===idx?' class="on"':'')+'><td data-l="LIFT"><strong>'+esc(x.lift)+'</strong></td><td class="mono" data-l="BIGGEST TIRE">'+esc(x.size)+'</td><td class="note" data-l="WHAT IT TAKES">'+esc(x.note)+'</td></tr>'; }).join('');
-    try{ history.replaceState(null,'','?t='+cur.fs+'/'+cur.gs+(idx?'&l='+idx:'')); }catch(e){}
+    /* No history.replaceState here: GA4 counted every selection as a page view (81 of 346 views, Dec 2 audit). The shareable link lives on #tf-link instead. */
+    $('tf-link').href='?t='+cur.fs+'/'+cur.gs+(idx?'&l='+idx:'');
   }
   famSel.onchange=function(){ pick(famSel.value, null, 0); };
   genSel.onchange=function(){ pick(cur.fs, genSel.value, 0); };
