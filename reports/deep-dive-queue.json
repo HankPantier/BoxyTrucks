@@ -58,7 +58,7 @@
    "added": 1,
    "deepened": 1,
    "maintenance": true,
-   "note": "No Toyota 1996\u20132002 schedule found online; owner/specialist intervals stated as such"
+   "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
   },
   {
    "gen": "lexus/gx460",
@@ -721,7 +721,7 @@
    "added": 0,
    "deepened": 1,
    "maintenance": true,
-   "note": "ZF pan guide sourced; maintenance from Land Rover 2006\u201309 schedule"
+   "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
   },
   {
    "gen": "land-rover/lr4",
@@ -831,7 +831,7 @@
    "gen": "range-rover/classic",
    "status": "done",
    "deepened": 5,
-   "note": "Viscous coupling sourced (AULRO) \u00b7 Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
+   "note": "Viscous coupling sourced (AULRO) · Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
    "done": "2026-12-03"
   },
   {
@@ -846,7 +846,7 @@
    "gen": "range-rover/p38",
    "status": "done",
    "deepened": 6,
-   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left \u00b7 Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
+   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left · Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
    "done": "2026-12-03"
   },
   {
@@ -873,7 +873,7 @@
    "gen": "suzuki/jimny-jb23",
    "status": "done",
    "maintenance": true,
-   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) \u00b7 Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
+   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) · Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
    "deepened": 3,
    "done": "2026-12-04"
   },
@@ -893,7 +893,7 @@
   }
  ],
  "second_pass": {
-  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22\u2013Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22–Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
   "queue": [
    {
     "path": "lexus/gx550/12v-battery-test-jump-start-or-replace",
@@ -928,7 +928,10 @@
     "words_main": 388,
     "status": "todo",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "log": [
+     "2026-12-09: skipped; the US GX 550 owner's manual (the source for its figures) is not online, only the Quick Guide and the JP manual. Needs the manual or another source first."
+    ]
    },
    {
     "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
@@ -943,25 +946,34 @@
     "path": "suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator",
     "impr_pre_drop": 24,
     "words_main": 285,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-09",
+    "words_after": 789,
+    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
    },
    {
     "path": "jeep/jk/replace-the-clockspring",
     "impr_pre_drop": 24,
     "words_main": 472,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-09",
+    "words_after": 828,
+    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
    },
    {
     "path": "lexus/gx460/water-pump",
     "impr_pre_drop": 23,
     "words_main": 396,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-09",
+    "words_after": 784,
+    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
    },
    {
     "path": "lexus/gx470/exhaust-manifold-replacement",
@@ -975,9 +987,12 @@
     "path": "land-cruiser/100-series/flush-the-ahc-fluid",
     "impr_pre_drop": 22,
     "words_main": 267,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-09",
+    "words_after": 877,
+    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
    },
    {
     "path": "lexus/lx470/ahc-height-sensor-lift",
