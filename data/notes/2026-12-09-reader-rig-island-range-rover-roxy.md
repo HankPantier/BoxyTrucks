@@ -4,10 +4,10 @@ seo_title: "Reader rig: Roxy, a 1971 two-door Range Rover Classic with the Rover
 kicker: SHOW US YOUR RIG
 category: rig
 date: 2026-12-09
-status: draft
+status: published
 dek: "Paul J Bentley spent 20 years naming a two-door Range Rover as his dream car while everyone else picked Ferraris. In 2026 the right one came along: Roxy, a 1971 Range Rover with the Rover 3.5 V8, on Rostyle 16s."
-image: img/rigs/island-range-rover/PHOTO.jpg
-image_alt: "TBD from photo"
+image: img/rigs/island-range-rover/island-range-rover-sunset-field.jpg
+image_alt: "A green 1971 two-door Range Rover on silver Rostyle wheels, parked on tarmac beside a grass field at sunset"
 image_caption: "Roxy, Paul's 1971 Range Rover"
 image_credit: "Photos: Paul J Bentley (@islandrangerover)"
 about: [Range Rover Classic, two-door Range Rover, 1971 Range Rover, Rover V8, reader rig]
@@ -25,7 +25,23 @@ rig:
     - ["Wheels", "Rostyle 16 in"]
     - ["Armor", "Standard"]
     - ["Shop", "Kingsley Cars, UK"]
-gallery: []
+gallery:
+  - src: img/rigs/island-range-rover/island-range-rover-dune-wall.jpg
+    alt: "Roxy, a green two-door Range Rover, on top of a granite sea wall below grassy sand dunes under a blue sky"
+    w: 1189
+    h: 1600
+  - src: img/rigs/island-range-rover/island-range-rover-beach-tailgate.jpg
+    alt: "Paul sitting on the open lower tailgate of his green Range Rover on a sandy beach, with a dog beside him"
+    w: 1600
+    h: 1113
+  - src: img/rigs/island-range-rover/island-range-rover-autumn-lane-front.jpg
+    alt: "The green Range Rover with its headlights on, parked on autumn leaves under tall trees beside a lane"
+    w: 1200
+    h: 1600
+  - src: img/rigs/island-range-rover/island-range-rover-autumn-lane-rear.jpg
+    alt: "Rear view of the two-door Range Rover with RANGE ROVER lettering on the tailgate, parked on fallen leaves"
+    w: 1200
+    h: 1600
 related:
   - label: "Range Rover Classic guide"
     href: /models/range-rover/classic/
