@@ -1307,3 +1307,22 @@ html[data-hv=a] .ht-section{display:none}
 a.fn-card { padding: 0; }
 a.fn-card .fn-card-img { margin: 0; border: 0; }
 a.fn-card .fn-card-img img { border: 0; margin: 0; }
+
+/* Gallery lightbox carousel (base.html) */
+.lb-thumb { cursor: zoom-in; transition: opacity .15s; }
+.lb-thumb:hover { opacity: .9; }
+.lb-thumb:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+.lb { padding: 0; border: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: rgba(14, 15, 14, .96); color: var(--bone); }
+.lb[open] { display: flex; align-items: center; justify-content: center; }
+.lb::backdrop { background: rgba(14, 15, 14, .96); }
+html.lb-open { overflow: hidden; }
+.lb-fig { margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; width: 100%; height: 100%; padding: 56px max(16px, env(safe-area-inset-right, 0px)) 72px max(16px, env(safe-area-inset-left, 0px)); box-sizing: border-box; }
+.lb-img { max-width: min(100%, 1400px); max-height: calc(100dvh - 150px); width: auto; height: auto; object-fit: contain; border: 1px solid #3a3b37; background: #000; }
+.lb-cap { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: #A8A397; text-align: center; max-width: 70ch; }
+.lb-btn { position: absolute; background: rgba(14, 15, 14, .7); color: var(--bone); border: 1px solid #5C5A52; width: 48px; height: 48px; font-size: 22px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.lb-btn:hover, .lb-btn:focus-visible { border-color: var(--brass); color: var(--brass); outline: none; }
+.lb-prev { left: max(12px, env(safe-area-inset-left, 0px)); top: 50%; transform: translateY(-50%); }
+.lb-next { right: max(12px, env(safe-area-inset-right, 0px)); top: 50%; transform: translateY(-50%); }
+.lb-close { top: max(12px, env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); font-size: 28px; }
+.lb-count { position: absolute; bottom: max(18px, env(safe-area-inset-bottom, 0px)); left: 0; right: 0; margin: 0; text-align: center; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; color: var(--brass); }
+@media (max-width: 600px) { .lb-prev, .lb-next { top: auto; bottom: max(8px, env(safe-area-inset-bottom, 0px)); transform: none; } .lb-img { max-height: calc(100dvh - 170px); } }

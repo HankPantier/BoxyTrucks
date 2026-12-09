@@ -735,6 +735,26 @@ gtag('event','affiliate_click',{link_domain:h,link_url:a.href,link_text:(a.textC
 document.querySelectorAll('form[data-nl]').forEach(function(f){var pg=f.querySelector('[data-nl-page]');if(pg)pg.value=location.pathname;f.addEventListener('submit',function(){try{if(f.dataset.nlCl){localStorage.setItem('nl_cl',f.dataset.nlCl);localStorage.setItem('nl_name',f.dataset.nlName||'');}}catch(e){}gtag('event','newsletter_signup');});});
 })();
 </script>
+<script>
+/* Photo galleries: click or tap any photo in a gallery of 2+ to open a full-size carousel (Hank, Dec 9, 2026). */
+(function(){var gs=[].filter.call(document.querySelectorAll('.rig-gallery,.gallery'),function(g){return g.querySelectorAll('img').length>1;});if(!gs.length)return;
+var d=document.createElement('dialog');d.className='lb';d.setAttribute('aria-label','Photo viewer');
+d.innerHTML='<figure class="lb-fig"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure><button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&#8592;</button><button type="button" class="lb-btn lb-next" aria-label="Next photo">&#8594;</button><button type="button" class="lb-btn lb-close" aria-label="Close">&#215;</button><p class="lb-count" aria-live="polite"></p>';
+document.body.appendChild(d);var im=d.querySelector('.lb-img'),cap=d.querySelector('.lb-cap'),cnt=d.querySelector('.lb-count'),set=[],i=0;
+function big(x){var b=x.getAttribute('src'),w=0;(x.getAttribute('srcset')||'').split(',').forEach(function(c){var m=c.trim().split(/\s+/);var n=parseInt(m[1]||'0',10);if(n>w&&!/\.jpe?g$/i.test(b)){w=n;b=m[0];}});return b;}
+function show(k){i=(k+set.length)%set.length;var x=set[i];im.src=big(x);im.alt=x.alt||'';var fc=x.closest('figure')&&x.closest('figure').querySelector('figcaption');cap.textContent=fc?fc.textContent:(x.alt||'');cnt.textContent=(i+1)+' / '+set.length;
+  var n=set[(i+1)%set.length];if(n){var p=new Image();p.src=big(n);}}
+function open(g,x){set=[].slice.call(g.querySelectorAll('img'));show(set.indexOf(x));if(d.showModal)d.showModal();else d.setAttribute('open','');document.documentElement.classList.add('lb-open');if(window.gtag)gtag('event','gallery_open',{page:location.pathname});}
+function close(){if(d.close)d.close();else d.removeAttribute('open');}
+d.addEventListener('close',function(){document.documentElement.classList.remove('lb-open');if(set[i])set[i].focus();});
+gs.forEach(function(g){g.querySelectorAll('img').forEach(function(x){x.tabIndex=0;x.setAttribute('role','button');x.setAttribute('aria-label','Enlarge photo: '+(x.alt||''));x.classList.add('lb-thumb');
+  x.addEventListener('click',function(){open(g,x);});x.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(g,x);}});});});
+d.querySelector('.lb-prev').addEventListener('click',function(){show(i-1);});d.querySelector('.lb-next').addEventListener('click',function(){show(i+1);});d.querySelector('.lb-close').addEventListener('click',close);
+d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('lb-fig'))close();});
+d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();show(i-1);}else if(e.key==='ArrowRight'){e.preventDefault();show(i+1);}});
+var sx=null;d.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});d.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40)show(dx<0?i+1:i-1);});
+})();
+</script>
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-labelledby="cb-title" hidden>
   <div class="cb-text"><strong id="cb-title">Cookies?</strong> Google Analytics only, to see which guides get read. No ads. <a href="/about/cookies/">Policy</a></div>
   <div class="cb-btns"><button type="button" class="btn ghost-brass" data-consent="denied">No thanks</button><button type="button" class="btn light" data-consent="granted">Accept</button></div>
