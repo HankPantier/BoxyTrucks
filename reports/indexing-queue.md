@@ -74,3 +74,9 @@ Method note: screenshots time out on Search Console, but JavaScript and coordina
 
 ## 2026-12-09 (13:40 ET)
 Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-rig-island-range-rover-roxy/, "URL is unknown to Google"), returned Quota Exceeded straight away. Yesterday's 10 requests went in at about this time, so the rolling window hadn't freed any yet. Queue reordered: Roxy first, then the 6 garage-note re-requests, then the 4 guides deepened today (Jimny JB23 actuator, JK clockspring, GX460 water pump, 100 Series AHC flush). Pages report scan skipped (no quota to act on it). Click coordinates: scale JS-measured CSS px by 1316/1949 (frame width / innerWidth).
+
+## 2026-12-10 (13:37 run)
+- Requested 9: Roxy reader rig (was not on Google), GX550/YJ/Jimny JB74 tire pages (deepened), G-Class best years, G500, TJ Unlimited, /best/boxy-suvs/, 80 Series (all on Google, page changed).
+- The 80 Series request fired 3 times: two clicks into the inspect box missed focus after Dismiss, so the same page was re-requested. Fix: wait 1.5 s after Dismiss and 1 s after focusing the box before typing.
+- Quota Exceeded on /models/jeep/best-years/ (on Google). Retry it first tomorrow, then the Dec 9 deep dives.
+- Indexing > Pages not re-checked this run.
