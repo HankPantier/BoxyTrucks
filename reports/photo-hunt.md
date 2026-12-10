@@ -73,3 +73,18 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Scout 80/800 and Scout II:** Pexels "international scout 800" has a parked Scout II indoors (15646742) and unrelated results.
 - **Patrol 160:** Pexels has GQ/Y60s only (12197855 is a GQ on a street).
 **Next run:** GX470 (Commons API "Lexus GX 470 offroad", Openverse), K5 1st gen (Commons "1972 Blazer trail"), Scout 80/800 (Commons "Scout 800 off road"), Patrol 160 (Commons "Nissan Patrol offroad 3" retry), Mega Cruiser, Gladiator JT.
+
+## 2026-12-09 (evening run)
+**Unblocked: Nissan Patrol 160/MQ spec sheet** (re-queued as #49 and re-rendered).
+- `nissan-patrol/patrol160-scrub-track.jpg`: Quique251 · CC BY-SA 3.0 / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Nissan_Patrol_offroad_3.jpg). A silver SWB Patrol on loose rock on a scrub track. The plate is blown out and unreadable. Added to the 160/MQ page after the rocky-track shot. It replaces the parked clifftop shot as the sheet's suspension tile; Daniel J Schwarz is dropped from the sheet's credit line.
+- Access note: upload.wikimedia.org originals return 429 from the shell, but the standard thumbnail sizes (`/thumb/…/1280px-<name>`) download fine.
+- Commons "Nissan Patrol offroad" (no number) and "offroad 4" are the same Spanish Patrols. Not used: the first has a grille I can't pin to 160 vs 260, and the second is a club day with cars queued behind.
+
+**Searched, nothing usable:**
+- **GX470:** Commons, all 28 `intitle` hits are street, driveway or interior shots. Openverse found 0.
+- **K5 Blazer, 1st gen:** Commons, all 50 `intitle:"K5 Blazer"` hits are street, show or driveway shots. Openverse found 0. Pexels shows the same parked results as this morning.
+- **Scout 80/800:** Commons has 5 Scout 800 and about 20 Scout 80 files. They're all parked, show-field or posed (the "66 Scout 800" CC0 shot is on a gravel yard by a crane, and the 1963–64 camper is posed at a roadside). Openverse has only BLM road-trip shots, already in use.
+- **Mega Cruiser:** Commons (19) and Openverse (24) are all JASDF/JGSDF displays, a Manila Auto Salon show car and a Philippine street shot.
+- **Gladiator JT:** Unsplash's best off-road Gladiator (Chris Cordes, GCyVNNwWi-o) is already on the page. Openverse's Gladiators are DiamondBack bed-cover product shots (skipped as accessory-brand marketing).
+
+**Next run:** Scout 80/800 (Unsplash "international scout", Flickr via Openverse "IH Scout trail"), K5 1st gen (Unsplash "1970 blazer offroad"), LR4 (Unsplash "discovery 4 offroad"), Bronco II (Unsplash), G63 6x6, CJ-8. GX470 and Mega Cruiser stay on photo-outreach.
