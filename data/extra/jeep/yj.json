@@ -15,17 +15,45 @@
    {
     "lift": "Stock",
     "size": "30x9.50R15",
-    "note": "Jeep's own Renegade size, so it fits an unmodified YJ; bigger tires on stock springs depend on wheel backspacing and flares."
+    "note": "Jeep's own Renegade size; Jeep Tech's What Fits table says 30s need no lift or trimming."
    },
    {
-    "lift": "2.5 in",
+    "lift": "Stock (street)",
     "size": "31x10.50R15",
-    "note": "Rough Country's 2.5 in YJ kit lists clearance for 31s on 15x8 wheels; test-fit the wheel and tire before you commit."
+    "note": "Jeep Tech: no lift needed for street use, but expect some slight plastic fender rubbing; for the trail it recommends 2–3 in of lift for articulation."
    },
    {
-    "lift": "4 in",
-    "size": "33x12.50R17",
-    "note": "Rough Country's 4 in YJ kit lists 33x12.50 on 17-, 18- and 20-inch wheels; the 20-inch combos need minor trimming. Plan a re-gear from the factory ratio."
+    "lift": "2–3 in",
+    "size": "31x10.50R15 to 32 in",
+    "note": "Rough Country's 2.5 in YJ kit lists clearance for 31s on 15x8 wheels. Jeep Tech recommends 2–3 in for 32s, and calls a 2 in body lift with 1 in extended shackles the budget route. Test-fit the wheel and tire before you commit."
+   },
+   {
+    "lift": "4 in or spring-over",
+    "size": "33x12.50 (R15 or R17)",
+    "note": "Jeep Tech recommends a 4 in suspension lift or spring-over for 33s; a 1–2 in body lift and some fender trimming may help. Rough Country's 4 in YJ kit lists 33x12.50 on 17-, 18- and 20-in wheels, with minor trimming on the 20s. Plan a re-gear from the factory ratio."
+   },
+   {
+    "lift": "4 in or spring-over, plus",
+    "size": "35 in",
+    "note": "Jeep Tech calls a 4 in lift or spring-over necessary for 35s, suggests a 2 in body lift and some fender trimming, and highly recommends axle and brake upgrades."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Terry Howe's Jeep Tech: What Fits and What Hits",
+    "url": "https://terryhowe.github.io/JeepTech/tire"
+   },
+   {
+    "name": "Rough Country: 2.5 in YJ suspension lift kit",
+    "url": "https://www.roughcountry.com/product/configurable/jeep-suspension-lift-kit-615c"
+   },
+   {
+    "name": "Rough Country: 4 in YJ suspension lift kit",
+    "url": "https://www.roughcountry.com/product/configurable/jeep-suspension-lift-kit-620-c"
+   },
+   {
+    "name": "Quadratec: wheel bolt patterns and typical lug-nut torque",
+    "url": "https://quadratec.com/c/reference/wheel-bolt-patterns-typical-lug-nut-torque-specifications"
    }
   ]
  },

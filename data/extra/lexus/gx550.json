@@ -4,18 +4,45 @@
    "33-in all-terrains on 18-in wheels (Overtrail)"
   ],
   "wheel": {
-   "bolt_pattern": "6x139.7 (6x5.5\")"
+   "bolt_pattern": "6x139.7 (6x5.5\")",
+   "center_bore": "95.1 mm",
+   "offset": "+60 on the factory 18x7.5, 20x7.5 and 22x7.5 wheels (Autosport Tyre World); one GX forum owner puts the stock wheels nearer +50",
+   "lug_torque": "131 N·m (about 97 lb-ft) per Autosport Tyre World, which also gives 131–140 N·m depending on model; check your owner's manual",
+   "note": "Lug thread isn't given by these sources; confirm it before buying nuts."
   },
   "max_tire": [
    {
     "lift": "Stock",
     "size": "275/70R18 (≈33.2 in)",
-    "note": "Many LC250/GX 550 owners run it without mods, and 265/70R18 fits with no problems. 285/70R18 is where rubbing starts."
+    "note": "On IH8MUD's LC250/GX550 tire thread, 265/70R18 fits with no problems and many owners run 275/70R18 without mods. 285/70R18 is where rubbing starts. A GX forum owner (lexyjoe) agrees 275/70R18 is the no-lift, no-mod upsize on the Overtrail's 18s."
    },
    {
-    "lift": "Level / small lift",
-    "size": "35 in",
-    "note": "35s generally need a leveling kit or a small lift."
+    "lift": "Stock, brackets removed",
+    "size": "285/75R18 (35 in)",
+    "note": "The thread starter on Lexus GX Forum's \"35s Fit\" thread reports no rubbing stop to stop with no lift after removing two brackets (the aft and aft-inboard ones). Others say a full 35 rubs without modification: lexyjoe names the front bumper edge and front bracket (about 0 offset) or the inner bracket (+35 to +45) as rub points, and in the Westcott thread an owner fixed rubbing by removing the rear safety bracket and moving the front fender forward or trimming it lightly."
+   },
+   {
+    "lift": "Westcott-type small lift",
+    "size": "285/70R18, or 275/60R20 (just over 33 in)",
+    "note": "An owner reports Westcott suggested 285/70R18 with 1-in spacers on the Overtrail wheels to avoid rubbing and called 285/75R18 too large. Another ran 275/60R20 on stock wheels after the Westcott lift with zero rubbing. The lift alone doesn't cure tire contact at the front and rear of the wheel well."
+   }
+  ],
+  "sources": [
+   {
+    "name": "IH8MUD: LC250/GX550 tire thread",
+    "url": "https://forum.ih8mud.com/threads/lc250-gx550-tire-thread.1355538/"
+   },
+   {
+    "name": "Lexus GX Forum: 35s Fit! KO3 285/75R18",
+    "url": "https://www.lexusgxforum.com/threads/35s-fit-ko3-285-75-r18.658/page-2"
+   },
+   {
+    "name": "Lexus GX Forum: Westcott and 35's, no rub?",
+    "url": "https://lexusgxforum.com/threads/westcott-and-35s-no-rub.1219"
+   },
+   {
+    "name": "Autosport Tyre World: Lexus GX tyre, wheel, centre bore and torque guide",
+    "url": "https://autostw.com.au/blogs/news/lexus-gx-tyre-sizes-wheel-specs-guide"
    }
   ]
  },

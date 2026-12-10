@@ -1424,14 +1424,16 @@
     "gen": "lexus/gx550",
     "impr_90d": 91,
     "clicks_90d": 3,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-10"
    },
    {
     "path": "models/jeep/yj/tires/",
     "gen": "jeep/yj",
     "impr_90d": 66,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-10"
    },
    {
     "path": "models/lexus/gx470/tires/",
@@ -1445,7 +1447,8 @@
     "gen": "suzuki/jimny-jb74",
     "impr_90d": 53,
     "clicks_90d": 3,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-10"
    },
    {
     "path": "models/hummer/h2/tires/",
@@ -1524,6 +1527,9 @@
     "clicks_90d": 1,
     "status": "todo"
    }
+  ],
+  "progress": [
+   "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different."
   ]
  }
 }
