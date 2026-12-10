@@ -202,3 +202,5 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-09 evening tire run: skipped, because tire #38 Prado 150 already posted today (morning catch-up). Rescheduled for Dec 10, 18:23.
 - 2026-12-09 evening photo hunt: Patrol 160 scrub-track photo (Quique251, CC BY-SA 3.0) added; 160/MQ spec sheet unheld as #49. GX470, K5 1st gen, Scout 80/800, Mega Cruiser and Gladiator searched, nothing new.
 - 2026-12-10 morning Fix it #09 (Pajero gen 3 timing belt): YouTube I-GMb5TH8Eo, Public, comment pinned; TikTok pending (upload blocked). Held for photos: LJ chassis rust, H1 hub seals, Pajero gen1 and gen2 timing, Delica L300 belts. Blurred plates on lj80-tuscany-gravel and gen3-sand-track-wa.
+- 2026-12-10 midday: no Years or compare Short queued, so Fix it #10 (Trooper 2.3/2.6 timing belt) went out: YouTube 1TUJY1Mz2MY (Public, comment pinned), Instagram Reel Dgxuwv7ud54; TikTok pending (upload blocked).
+  - Next up (#11 Pinzgauer split axle boots) is rendered. Check 710-712m-quarry.jpg before posting: soldiers manning a gun in the back, which may be a military demo or event shot.
