@@ -88,3 +88,22 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Gladiator JT:** Unsplash's best off-road Gladiator (Chris Cordes, GCyVNNwWi-o) is already on the page. Openverse's Gladiators are DiamondBack bed-cover product shots (skipped as accessory-brand marketing).
 
 **Next run:** Scout 80/800 (Unsplash "international scout", Flickr via Openverse "IH Scout trail"), K5 1st gen (Unsplash "1970 blazer offroad"), LR4 (Unsplash "discovery 4 offroad"), Bronco II (Unsplash), G63 6x6, CJ-8. GX470 and Mega Cruiser stay on photo-outreach.
+
+## 2026-12-10 (evening run, fired 20:17 ET)
+**Unblocked: LR4 / Discovery 4.** 3 photos from Rich Hemingway on Unsplash (Unsplash licence, free): a white 2014-on Discovery 4 in a river crossing, on a woodland track, and wading a rock gorge (UbTktGx_vdQ, 4ioghKFkyNs, D8oZGEDHLJ0). I blurred the "OE14 …" plate on two of them.
+- The LR4 page now uses only these 3 photos. The 4 Land Rover MENA brand press photos were removed from the page (the files stay in site/img). The hero is now lr4-river-crossing.
+- Tire Short tires-land-rover-lr4 is unheld (queued). Its spec now uses the new photos, its credit is updated, and the old MP4 is deleted.
+- The spec sheet specsheet-land-rover-lr4 was queued with the MENA photos. Its hero and tiles are swapped and its image deleted, so the next pin run re-renders it.
+- Pins pin-tires-land-rover-lr4 and pin-problems-land-rover-lr4 are unheld, re-rendered and checked.
+
+**No luck:**
+- Unsplash "jeep comanche": 1 street photo.
+- Unsplash "mitsubishi pajero offroad": gen 2 and gen 4 shots, all posed or parked on grass. Nothing usable for gen 1 or gen 2.
+
+**Next run:**
+- Pajero gen 1 and gen 2 (Commons "Pajero Paris-Dakar", Openverse "pajero trail").
+- Delica L300 (Openverse "delica 4wd").
+- Hummer H1 (Unsplash "hummer h1", Openverse).
+- Jimny JB74 (Unsplash "jimny jb74 trail").
+- Comanche MJ (Openverse "comanche 4x4").
+- Then Scout 80/800, K5 1st gen, Bronco II, G63 6x6, CJ-8.
