@@ -80,3 +80,8 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 - The 80 Series request fired 3 times: two clicks into the inspect box missed focus after Dismiss, so the same page was re-requested. Fix: wait 1.5 s after Dismiss and 1 s after focusing the box before typing.
 - Quota Exceeded on /models/jeep/best-years/ (on Google). Retry it first tomorrow, then the Dec 9 deep dives.
 - Indexing > Pages not re-checked this run.
+
+## 2026-12-11 (13:40 ET)
+- Requested 0. The first URL (GX470 tires, on Google) returned Quota Exceeded straight away, the same pattern as Dec 9: yesterday's requests went in at about this time and the rolling window hadn't freed any yet.
+- Added the G-Class family, W463 and W460 pages (documentary added today) after Jeep best-years.
+- Indexing > Pages not re-checked (no quota to act on it). Click coordinates this run: scale by 1319/2026.
