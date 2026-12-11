@@ -6,7 +6,7 @@
   ],
   "wheel": {
    "bolt_pattern": "6x139.7 (6x5.5\")",
-   "offset": "+15 mm (7Jx16) / +30 mm (6Jx16)",
+   "offset": "+15 mm (7Jx16) / +30 mm (6Jx16); Autosport Tyre World gives +15 to +30 mm factory",
    "center_bore": "106.1 mm",
    "lug_thread": "M12x1.5",
    "lug_torque": "110 N·m (81 lb-ft) per Roughtrax; confirm with Toyota"
@@ -15,17 +15,35 @@
    {
     "lift": "Stock",
     "size": "265/75R16",
-    "note": "Doesn't rub unless the springs have sagged (IH8MUD). Needs the 7-inch rims: ExplorOz owners say it's too wide for the 6-inch base rims."
+    "note": "Doesn't rub unless the springs have sagged (IH8MUD). Needs the 7-inch rims: ExplorOz owners say it's too wide for the 6-inch base rims. On ExplorOz, a Prado owner on 265/75R16 says most fit fine, though some brands rub the front mud flaps at full lock; he bent the mud-flap brackets back."
    },
    {
     "lift": "Any",
     "size": "285/75R16",
-    "note": "Rubs with or without a lift, on the upper control arm and a rear pinch weld that can be ground down (IH8MUD)."
+    "note": "Rubs with or without a lift, on the upper control arm and a rear pinch weld that can be ground down (IH8MUD). An IH8MUD thread on 285s on 90-series trucks names the pinch weld and upper control arm as the rub points, and owners there also discuss inner rack-end wear with tires over 265."
    },
    {
     "lift": "2–3 in",
     "size": "255/85R16 (33 in)",
     "note": "Taller and lighter than a 285/75 and easier on the front end, but it needs a lift. Above 2–3 in, plan on a diff drop to protect the CVs."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Autosport Tyre World: Prado 90 series tyre and wheel specs",
+    "url": "https://autostw.com.au/blogs/news/toyota-land-cruiser-prado-90-series-tyre-size-wheel-specs-guide-1996-2002"
+   },
+   {
+    "name": "Roughtrax 4x4: KZJ90/KZJ95 vehicle specifications",
+    "url": "https://roughtrax4x4.com/blog/land-cruiser-kzj90-kzj95-1996-2002-vehicle-specifications"
+   },
+   {
+    "name": "ExplorOz: 75 series tyres on 02 Prado",
+    "url": "https://www.exploroz.com/forum/35221/75-series-tyres-on-02-prado"
+   },
+   {
+    "name": "IH8MUD: potential problems with 285s on 90 series",
+    "url": "https://forum.ih8mud.com/threads/potential-problems-with-285s-on-90-series.115616/"
    }
   ]
  },

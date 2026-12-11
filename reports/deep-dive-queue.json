@@ -1440,7 +1440,8 @@
     "gen": "lexus/gx470",
     "impr_90d": 63,
     "clicks_90d": 2,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-11"
    },
    {
     "path": "models/suzuki/jimny-jb74/tires/",
@@ -1455,14 +1456,16 @@
     "gen": "hummer/h2",
     "impr_90d": 52,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-11"
    },
    {
     "path": "models/land-cruiser/prado-90/tires/",
     "gen": "land-cruiser/prado-90",
     "impr_90d": 52,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-11"
    },
    {
     "path": "models/lexus/lx570/tires/",
@@ -1529,7 +1532,8 @@
    }
   ],
   "progress": [
-   "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different."
+   "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different.",
+   "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers)."
   ]
  }
 }
