@@ -57,6 +57,8 @@
       </section>
       {% endif %}
 
+      {% set watch_gen = None %}{% include "_watch.html" %}
+
       <section id="resources" style="display:flex;flex-direction:column;gap:22px">
         <h2 class="h-section">Resources</h2>
         {{ res_block(res) }}

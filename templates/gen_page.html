@@ -283,10 +283,12 @@
       </section>
       {% endif %}
 
-      {% if p.watch %}
+      {% set famw = (fam.watch or [])|selectattr('gens')|list %}{% set has_fw = [] %}{% for v in famw %}{% if gen_slug in v.gens %}{% set _ = has_fw.append(v) %}{% endif %}{% endfor %}
+      {% if p.watch or has_fw %}
       <section id="watch" style="display:flex;flex-direction:column;gap:18px">
         <h2 class="h-section">Worth watching</h2>
-        <div class="rows">{% for v in p.watch %}<a class="row" href="{{ v.url }}" target="_blank" rel="noopener"><span class="t"><span class="chip kind">VIDEO</span> {{ v.name }} ↗</span><span class="n">{{ v.channel }} · {{ v.note }}</span></a>{% endfor %}</div>
+        {% set watch_gen = gen_slug %}{% set watch_inline = True %}{% include "_watch.html" %}
+        {% if p.watch %}<div class="rows">{% for v in p.watch %}<a class="row" href="{{ v.url }}" target="_blank" rel="noopener"><span class="t"><span class="chip kind">VIDEO</span> {{ v.name }} ↗</span><span class="n">{{ v.channel }} · {{ v.note }}</span></a>{% endfor %}</div>{% endif %}
       </section>
       {% endif %}
 
