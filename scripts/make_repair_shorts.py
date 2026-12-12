@@ -104,7 +104,14 @@ def spec_for(fam, g, page, r, slug, photos):
     for i, b in enumerate(beats, start=1):
         sc.append({'photo': ph(i), 'pos': '50% 55%', 'dur': 3.4, 'eyebrow': 'The fix' + (f' · {i} of {len(beats)}' if len(beats) > 1 else ''), 'title': 'The fix' if i == 1 else 'Then', 'body': b, 'zoom': [1.05, 1.15]})
     if diff or tm:
-        sc.append({'photo': ph(len(sc)), 'pos': '50% 55%', 'dur': 2.6, 'eyebrow': 'Can you do it at home?', 'title': f'Difficulty {diff}' if diff else 'How long', 'body': tm, 'zoom': [1.04, 1.12]})
+        if diff and len(diff) > 8:
+            # Long ratings like "2 / 5 (diagnosis, hoses, VSV) · 3 / 5 (actuator rebuild)" overflow the title line (Dec 12);
+            # keep the title to the range and put the full rating, with its spaces, in the body.
+            nums = re.findall(r'(\d)/5', diff)
+            ttl = f'Difficulty {min(nums)}/5 to {max(nums)}/5' if len(set(nums)) > 1 else f'Difficulty {nums[0]}/5' if nums else 'Difficulty'
+            sc.append({'photo': ph(len(sc)), 'pos': '50% 55%', 'dur': 2.6, 'eyebrow': 'Can you do it at home?', 'title': ttl, 'body': str(r.get('diff', '')), 'zoom': [1.04, 1.12]})
+        else:
+            sc.append({'photo': ph(len(sc)), 'pos': '50% 55%', 'dur': 2.6, 'eyebrow': 'Can you do it at home?', 'title': f'Difficulty {diff}' if diff else 'How long', 'body': tm, 'zoom': [1.04, 1.12]})
     sc.append({'photo': ph(len(sc) + 1), 'pos': '50% 50%', 'dur': 3.0, 'eyebrow': url, 'title': 'Tools, parts and every step.', 'body': 'Follow for a new truck every day.', 'cta': True, 'zoom': [1.04, 1.12]})
     used = []
     for s in sc:
