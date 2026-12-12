@@ -1472,21 +1472,24 @@
     "gen": "lexus/lx570",
     "impr_90d": 46,
     "clicks_90d": 3,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-12"
    },
    {
     "path": "models/land-cruiser/prado-120/tires/",
     "gen": "land-cruiser/prado-120",
     "impr_90d": 41,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-12"
    },
    {
     "path": "models/nissan-patrol/y60/tires/",
     "gen": "nissan-patrol/y60",
     "impr_90d": 36,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-12"
    },
    {
     "path": "models/pinzgauer/pinzgauer-710-712/tires/",
@@ -1533,7 +1536,8 @@
   ],
   "progress": [
    "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different.",
-   "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers)."
+   "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers).",
+   "2026-12-12: LX570 (6 tiers from 4 IH8MUD threads: 275/60R20 fits on AHC, 285/60R20 rubs, LT285/75R17, 295/70R18, 35s on spacers, 37s with body lift; FAQ rewritten), Prado 120 (2 sources: ExplorOz thread, Koleso specs; 285/70R17 note gains the body-mount plasma cut), Y60 (4 tiers incl. stock, 2+2 lift and 5 in; 2 NissanPatrol.com.au sources)."
   ]
  }
 }

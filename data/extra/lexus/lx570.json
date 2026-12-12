@@ -10,14 +10,52 @@
   },
   "max_tire": [
    {
-    "lift": "Stock (AHC)",
-    "size": "≈33 in",
-    "note": "The practical limit. Even 33s meant moving the front fender liner forward about 1 in."
+    "lift": "Stock (AHC), 20-in wheels",
+    "size": "275/60R20 (≈33 in)",
+    "note": "The size IH8MUD owners say fits. One LX owner reports no rubbing even in AHC low mode, and a Land Cruiser owner on the same body puts it plainly: '275/60 will work. 285/60 will rub.'"
+   },
+   {
+    "lift": "Stock (AHC), 20-in wheels",
+    "size": "285/60R20 (≈33.5 in)",
+    "note": "Expect rubbing on the front mud flaps and the back of the front bumper and fender liner. Owners suggest pulling the front flaps, trimming and reshaping the liner with a heat gun."
+   },
+   {
+    "lift": "Stock (AHC), 17-in wheels",
+    "size": "LT285/75R17",
+    "note": "One 2010 LX570 owner runs LT285/75R17 Toyo AT IIIs on TRD forged wheels with no spacer: it fits, but some plastic has to be moved and it scrapes at full lock."
+   },
+   {
+    "lift": "Stock (AHC), 18-in wheels",
+    "size": "295/70R18",
+    "note": "One 2015 LX570 owner runs E-rated 295/70R18s on AHC and calls them very comfortable, with worse fuel economy and more effort to brake."
    },
    {
     "lift": "Stock AHC + 1 in wheel spacers",
     "size": "35x12.50R20",
-    "note": "One IH8MUD build: liner moved about 1.75 in, sidestep return trimmed, body mount reshaped. The builder recommends an effective offset of +30 to +35 mm. It's easier than on a Land Cruiser because the LX has no KDSS bar."
+    "note": "One IH8MUD build: liner moved about 1.75 in, sidestep return trimmed, body mount reshaped. The builder recommends an effective offset of +30 to +35 mm. It's easier than on a Land Cruiser because the LX has no KDSS bar. Owners on bigger tires add thicker spacers to clear the upper control arm."
+   },
+   {
+    "lift": "Body lift, fender trimmed",
+    "size": "37x12.50R18",
+    "note": "One IH8MUD 'v37' build runs 37x12.5R18 Yokohama X-ATs on Tundra 18x8 wheels with a body lift. The fender's folded lip was cut back about 1/2 in with a thin cutoff wheel."
+   }
+  ],
+  "sources": [
+   {
+    "name": "IH8MUD: Can I run 285/60R20 without lift?",
+    "url": "https://forum.ih8mud.com/threads/can-i-run-285-60-r20-without-lift.1164450/"
+   },
+   {
+    "name": "IH8MUD: LX 570 / AHC wheel and tire info and pics",
+    "url": "https://forum.ih8mud.com/threads/lx-570-ahc-wheel-and-tire-info-and-pics.1215791/page-8"
+   },
+   {
+    "name": "IH8MUD: Largest tire for stock wheel (275/65R20)",
+    "url": "https://forum.ih8mud.com/threads/largest-tire-for-stock-wheel-terra-grappler-g3-vs-bfg-ko3-275-65r20.1377379/"
+   },
+   {
+    "name": "IH8MUD: LX570 build v37 for 37s",
+    "url": "https://forum.ih8mud.com/threads/lx570-build-v37-for-37s.1347235/page-3"
    }
   ]
  },

@@ -13,9 +13,34 @@
   },
   "max_tire": [
    {
+    "lift": "Stock",
+    "size": "31x10.50R15 or 265/70R16",
+    "note": "The factory wide-wheel sizes, per a long-time NissanPatrol.com.au member. A 33 'fits into the GQ wheel arch, but only just' (Patrol 4x4 Club SA), and 33x12.5s on zero-offset rims scrub the inner guards at full flex."
+   },
+   {
     "lift": "2 in",
     "size": "33x12.50R15 or 285/75R16",
     "note": "NissanPatrol.com.au consensus: 'just about everyone with a 2\" lifted GQ runs 33x12.5'. The front mud flaps (or their brackets) usually have to go, and 33x12.50s on -22 mm offset rims stick out past the factory flares. Narrower 33x10.50s avoid that. Expect some rubbing at full flex; some owners add radius-arm spacers."
+   },
+   {
+    "lift": "2 in suspension + 2 in body",
+    "size": "285 section on GQ alloys",
+    "note": "Three NissanPatrol.com.au owners run 285s with 2 in of lift. One with 2 in suspension plus a 2 in body lift reports no front scrub (he credits straight steering stop bolts) and only light polishing of the rear inner arches at full articulation. Another's radius-arm scrub turned out to be a bent swivel-hub bolt."
+   },
+   {
+    "lift": "5 in suspension",
+    "size": "285/75R16",
+    "note": "One NissanPatrol.com.au member runs 285/75R16s on a 5 in suspension lift. Check your state's rules: lifts and tyre-size changes past set limits need an engineer's sign-off in Australia."
+   }
+  ],
+  "sources": [
+   {
+    "name": "NissanPatrol.com.au: Stock tyre size and max legal tyre size (RD28 Patrol)",
+    "url": "https://nissanpatrol.com.au/forums/archive/index.php/t-1242.html"
+   },
+   {
+    "name": "NissanPatrol.com.au: 285s on GQ alloys",
+    "url": "https://www.nissanpatrol.com.au/forums/archive/index.php/t-1705.html"
    }
   ]
  },
