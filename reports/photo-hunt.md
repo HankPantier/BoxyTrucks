@@ -107,3 +107,20 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - Jimny JB74 (Unsplash "jimny jb74 trail").
 - Comanche MJ (Openverse "comanche 4x4").
 - Then Scout 80/800, K5 1st gen, Bronco II, G63 6x6, CJ-8.
+
+## 2026-12-11 (evening run, fired 20:17 ET)
+**Nothing unblocked.** Wikimedia started returning 429 ("robot policy") for the shell's thumbnail downloads partway through this run, including the /thumb/…/1280px- form that worked before. A download through Hank's Mac was refused by the safety check, so the run stopped there.
+
+**Candidates found, to download next run:**
+- **Unimog 404 (fixes the held Fix-it #12 portal-seals Short):** Commons "Een Mercedes-Benz Unimog S type 404 van Korps Mariniers.jpg" (Fotoafdrukken Koninklijke Marine, CC BY-SA 4.0, 2500×1945). A black-and-white 404 S with a field-kitchen trailer on sand. Also "Casualidad C 8.jpg" (Gerhard Haubold, CC BY-SA 3.0, 1970): a 404 at a high-altitude mine. Check it at full size first.
+- **Unimog 404, skipped:** "S404-300TDI-erg-chebbi.jpg" (Fvanweerdenburg, CC BY-SA 2.5) is a custom 404 S on the Erg Chebbi dunes, but its description says the cab is from a 406, so it isn't the exact generation.
+- **Hummer H1:** Commons "Hummer H1 01.jpg" (Nick Scott-Smith, CC BY 2.0) is only 680×1024 and the truck is stopped with a door open, so it's skipped. Openverse "Hummer in the Mud" (TravOC, Flickr) is the same shot as our h1-river-crossing; Flickr's static host is blocked from the shell anyway.
+
+**No luck:**
+- Delica L300: all 20 Openverse results are street or lot shots.
+- Openverse returned nothing usable for: Pajero gen1/gen2 trail shots (only rally cars and Pajero Sports), Jimny JB74, Comanche MJ.
+- Commons has no "Mitsubishi Pajero (first/second generation)" category members.
+
+**Next run:**
+- Download the two Unimog 404 Commons files (try in the morning, when the 429s may have cleared).
+- Then Pajero gen1/gen2 (Unsplash "pajero 4x4"), Delica L300 (Unsplash "delica"), H1 (Unsplash "hummer h1"), Jimny JB74, Comanche MJ, Scout 80/800, K5 1st gen.
