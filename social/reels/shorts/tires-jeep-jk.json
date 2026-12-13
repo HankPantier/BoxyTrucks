@@ -1,11 +1,11 @@
 {
  "out": "social/posts/shorts/tires-jeep-jk.mp4",
  "url": "boxytrucks.com/models/jeep/jk/tires",
- "credit": "Photos: Brady Cook · CC0 · Andrew Cattoir, NPS · Public domain · K4urram · CC BY-SA 4.0",
+ "credit": "Photos: GEORGE DESIPRIS / Pexels · Brady Cook · CC0 · K4urram · CC BY-SA 4.0",
  "scenes": [
   {
-   "photo": "site/img/jeep/jk-snow-forest-arizona.jpg",
-   "pos": "55% 62%",
+   "photo": "site/img/jeep/jk-dusty-forest-trail.jpg",
+   "pos": "50% 55%",
    "dur": 2.0,
    "align": "top",
    "hook": true,
@@ -17,8 +17,8 @@
    ]
   },
   {
-   "photo": "site/img/jeep/jk-snow-forest-arizona.jpg",
-   "pos": "55% 62%",
+   "photo": "site/img/jeep/jk-dusty-forest-trail.jpg",
+   "pos": "50% 55%",
    "dur": 3.2,
    "eyebrow": "Stock height",
    "title": "33 in (e.g. 285/70R17)",
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "photo": "site/img/jeep/jk-willys-wheeler-lake-mead-camp.jpg",
+   "photo": "site/img/jeep/jk-snow-forest-arizona.jpg",
    "pos": "50% 55%",
    "dur": 3.0,
    "eyebrow": "With a 2.5 in lift",
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "photo": "site/img/jeep/jk-willys-wheeler-lake-mead-camp.jpg",
+   "photo": "site/img/jeep/jk-dusty-forest-trail.jpg",
    "pos": "50% 50%",
    "dur": 3.0,
    "eyebrow": "boxytrucks.com/models/jeep/jk/tires",
@@ -65,5 +65,6 @@
     1.12
    ]
   }
- ]
+ ],
+ "badge": "#43"
 }
