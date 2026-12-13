@@ -132,3 +132,6 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - "Casualidad C 8.jpg" (404 at a mine) still returns 429; retry next run.
 
 **Next run:** Casualidad C 8, then Pajero gen1/gen2 (Unsplash "pajero 4x4"), Delica L300 and Space Gear (the Space Gear sheet is held for a parked hero), H1 (Unsplash "hummer h1"), Jimny JB74, Comanche MJ.
+
+## 2026-12-13 (morning Fix-it)
+- Need: Ford Bronco II photos that are not parked or for-sale-lot shots (trail, driving, or under repair). The Fix-it Short "Replace cracked 2.9 cylinder heads" is held until one is found.
