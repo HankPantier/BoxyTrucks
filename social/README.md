@@ -225,3 +225,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-12 evening: Biggest tire #41 LR4 / Discovery 4 (new Hemingway photos): YouTube W9P-_BsUOzw (Public, pinned comment), Instagram Dg3e1TrOiv4, TikTok 7718562802071244063, Pinterest 1128292512948442438.
 - 2026-12-13 morning: Fix it #15 Unimog 404 portal hub and axle-tube seals: YouTube 1GiWH6cqUkQ (Public, pinned comment), TikTok 7718810418105355551.
 - 2026-12-13 midday: Fix it #16 Patrol 60 P40 carburettor: YouTube izxjmA08Jaw (Public, pinned comment), TikTok 7718854070613708045, Instagram Dg5gVZauAiX. Held: G500 rust (Hank's photos, awaiting OK), Defender outriggers (parked beach), RR Classic viscous coupling (posed/parked).
+- 2026-12-13 IG follows: 11 followed (#pajero, #defender110, #isuzutrooper; #troopertough is a police-recruiting tag, not trucks). Skipped 3 off-topic. Comment check on 5 newest posts: no comments.
