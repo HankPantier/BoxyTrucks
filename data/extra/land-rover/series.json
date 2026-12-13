@@ -6,13 +6,49 @@
   "wheel": {
    "bolt_pattern": "5x165.1 (5x6.5\"), shared with Defender steel wheels",
    "offset": "Defender/NAS 110 steels fit but sit about 3 in wider overall",
-   "center_bore": "Defender alloys won't clear Series hubs"
+   "center_bore": "Defender alloys won't clear Series hubs",
+   "lug_torque": "75–85 lb-ft (Series repair manual figure, as quoted by Rovers North forum members, who warn shops often use the much higher Land Cruiser spec)",
+   "rim": "Stock rims are 16 x 5.5 in; current 16 x 5.5 replacement steels are listed at ET35 (35 mm offset) with a 114.3 mm centre bore",
+   "rim_width": "A Rovers North forum member says 7.50R16 is 'the right fit for the 5.5 in rims' and 235s want a 6 in minimum width, though many fit them anyway; 255/85s are reckoned to want 6.5 in or wider"
   },
   "max_tire": [
    {
     "lift": "Stock",
     "size": "235/85R16",
-    "note": "Fits a stock 88 or 109 once the steering stops are adjusted so the tyre clears the chassis at full lock. 215/85R16 is also close to the 7.50x16 size; 265/75R16 on 5.5 in rims rubbed the frame for one owner. Original rims are tube-type; fit tubeless tyres only on rims with safety humps."
+    "note": "Fits a stock 88 or 109 once the steering stops are adjusted so the tyre clears the chassis at full lock. Roverlanders members call 235/85R16 essentially the same as the stock 7.50x16 and say it fits a 5 in rim without much overhang. The 235 is usually load range E (10 ply), which one owner finds needlessly stiff next to a load range D 7.50R16. 265/75R16 on 5.5 in rims rubbed the frame for one owner. Original rims are tube-type; fit tubeless tyres only on rims with safety humps."
+   },
+   {
+    "lift": "Stock",
+    "size": "215/85R16",
+    "note": "Recommended on the Roverlanders forum as close to a 7.00x16, lighter than a 235, with good clearance."
+   },
+   {
+    "lift": "Parabolic springs (≈2 in over worn leaves)",
+    "size": "235/85R16 or 7.50R16",
+    "note": "One owner got 'an easy 2 in lift' from parabolics over worn stock springs; Rovers North members still recommend staying at 7.50R16 or 235/85R16 and not going over 33s without an engine upgrade, since Rover axles offer few gearing options."
+   },
+   {
+    "lift": "Military 109 chassis",
+    "size": "LT255/85R16 (≈33 in)",
+    "note": "One Roverlanders member runs 255/85s on stock wheels with little modification, but his 109 has a military chassis with extra spring mounts; he says the 255s cost speed and acceleration and advises against going bigger. Steering stops may need adjusting."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Roverlanders forum: Tire size, axle articulation, and steering lock",
+    "url": "https://www.roverlanders.bc.ca/roverforum/viewtopic.php?p=18295"
+   },
+   {
+    "name": "Rovers North forums: Parabolics and tires",
+    "url": "https://forums.roversnorth.com/forum/land-rover-technical-forums/land-rover-series-i-ii-iia-iii/917-parabolics-and-tires"
+   },
+   {
+    "name": "Rovers North forums: 1964 threaded stud lug nut torque",
+    "url": "https://forums.roversnorth.com/forum/land-rover-technical-forums/land-rover-series-i-ii-iia-iii/14437-1964-threaded-stud-lug-nut-torque"
+   },
+   {
+    "name": "4x4 Tyres: 16 x 5.5 ET35 wheel for Series 1, 2, 2A, 3",
+    "url": "https://4x4tyres.co.uk/product/16-x-5-5-tuff-torque-oem-tubed-style-black-et35/chassis/10274/vehicle/Land%20Rover%20Series%201,%202,%202A,%203%20%201958-1985/"
    }
   ]
  },

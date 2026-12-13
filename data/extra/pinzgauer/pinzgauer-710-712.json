@@ -5,7 +5,8 @@
   ],
   "wheel": {
    "rim": "16 x 6.5 in steel, lug-centric (not hub-centric)",
-   "lug_nuts": "Ball-seat only (never conical)"
+   "lug_nuts": "Ball-seat only (never conical)",
+   "rim_width": "Owners on the Pinzgauer BBS quote 7.5–9.0 in as the recommended rim width for 285-wide tires; the stock rims 'pull in the sidewalls more', and one 712W runs custom 8 in rims on stock Pinz centers"
   },
   "max_tire": [
    {
@@ -17,6 +18,31 @@
     "lift": "Stock, aftermarket wheels",
     "size": "235/85R16–255/85R16 on 16 x 6.5 Ford Transit steel wheels",
     "note": "Tubeless with safety beads. Owners estimate the offset puts the tire about 15 mm further out than the stock rim, and Fat Fabrications' disc-brake kits use these wheels."
+   },
+   {
+    "lift": "Stock, factory rims",
+    "size": "265/75R16",
+    "note": "The more common size on the Pinzgauer BBS: one owner runs it on stock rims on both a 710M and a 712W. David Dunn says 235/85R16 and 265/75R16 give roughly the original tires' road speeds."
+   },
+   {
+    "lift": "Stock, factory rims",
+    "size": "285/75R16",
+    "note": "Fits, but one owner says 285s 'rub at all six locations, although not very hard' and make steering much harder to turn. Another ran 285/75R16 on widened rims from 2005 with no ill effects."
+   },
+   {
+    "lift": "Stock, factory rims",
+    "size": "295-wide",
+    "note": "Two Pinzgauer BBS owners have run 295s on stock rims. One says steering is fine 'as long as you don't try to move the wheel when stationary.' Expect heavier steering than with 255/85s."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Pinzgauer BBS (real4x4forums): biggest tire size?",
+    "url": "https://real4x4forums.com/PinzgauerBBS/viewtopic.php?p=45382"
+   },
+   {
+    "name": "Pinzgauer BBS (real4x4forums): Tire size for a 710M",
+    "url": "https://real4x4forums.com/PinzgauerBBS/viewtopic.php?p=74688"
    }
   ]
  },

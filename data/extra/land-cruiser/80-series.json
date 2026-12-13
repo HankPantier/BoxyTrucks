@@ -15,12 +15,37 @@
    {
     "lift": "Stock",
     "size": "285/75R16 (≈33 in)",
-    "note": "IH8MUD's safe answer. Owners also report 305/70R16 and 295/75R16 fitting, depending on wheel width and offset; 35s rub badly on a stock truck."
+    "note": "IH8MUD's safe answer: owners report LT285/75R16 'fits without issues' and 'on stock springs, no rubbing on anything.' One owner says 295s go on with no lift; another ran 305s unlifted and wheeled them moderately hard. Wheel width and offset matter as much as tire size."
+   },
+   {
+    "lift": "Stock (tired springs)",
+    "size": "315/75R16 (≈35 in)",
+    "note": "Owners say many have run 315/75R16 on stock suspension, but it 'will rub as soon as you start flexing the axles.' One ran 315s on saggy stock springs before lifting: 'it did rub this way. But was still drive-able.'"
    },
    {
     "lift": "2 in (OME)",
     "size": "35 in, e.g. 315/75R16",
     "note": "Christo Slee: 35s work on a 2-inch Old Man Emu lift but will probably rub at full flex unless you lower the bump stops. Re-gear (4.56/4.88/5.29) is advised over the stock 4.11s."
+   },
+   {
+    "lift": "3 in",
+    "size": "315/75R16 on factory 16 in wheels",
+    "note": "IH8MUD owners say a 3-inch lift 'takes 315s easily'; a flexing 80 still rubs with any lift, and 'bump stops/trimming is how you fit tires.' One owner ran 315s with minimal trimming and no bump-stop spacers. True 35s usually need 17-inch or larger wheels, so on factory 16s the 315/75 is the 35-ish choice."
+   },
+   {
+    "lift": "3 in+ (Slinky/Icon)",
+    "size": "35 in",
+    "note": "One IH8MUD build on 35s at just over 3 inches added extended brake lines, extended and adjustable rear links, extended sway-bar links, a Panhard bracket, a transfer-case re-gear and a double-cardan driveshaft. Owners suggest dropping the rear bump stops an inch or two. 37x12.50s have been fitted on lifted 80s with 2.5-inch bump stops to limit up-travel."
+   }
+  ],
+  "sources": [
+   {
+    "name": "IH8MUD: Maximum tire size on stock 1997 FZJ80?",
+    "url": "https://forum.ih8mud.com/threads/maximum-tire-size-on-stock-1997-fzj80.924999/"
+   },
+   {
+    "name": "IH8MUD: 315s on a 3-inch lifted 80 series",
+    "url": "https://forum.ih8mud.com/threads/315s-on-a-3-lifted-80-series.1302881/"
    }
   ]
  },
