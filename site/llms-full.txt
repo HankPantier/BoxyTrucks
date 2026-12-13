@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-12
+Source: https://boxytrucks.com/ · generated 2026-12-13
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -14692,8 +14692,11 @@ Under the 1990s wagon body is a proper truck: a ladder frame, live axles on coil
 - Lug Thread: M12x1.5
 - Lug Torque: ≈76 lb-ft (103 N·m) alloy · ≈109–116 lb-ft (148–157 N·m) steel (check your manual)
 - Note: Lug nuts changed from conical to washer type in 1995, so match nuts to the wheel. IH8MUD's birf-repack guide gives 76 ft-lb for alloys and 109 ft-lb for steel wheels; Rough Trax's Australian data gives 103 N·m and 157 N·m and says to confirm with Toyota. US owners quote about 75 lb-ft for alloys from the 1995-on owner's manual.
-- Biggest tire, Stock lift: 285/75R16 (≈33 in) (IH8MUD's safe answer. Owners also report 305/70R16 and 295/75R16 fitting, depending on wheel width and offset; 35s rub badly on a stock truck.)
+- Biggest tire, Stock lift: 285/75R16 (≈33 in) (IH8MUD's safe answer: owners report LT285/75R16 'fits without issues' and 'on stock springs, no rubbing on anything.' One owner says 295s go on with no lift; another ran 305s unlifted and wheeled them moderately hard. Wheel width and offset matter as much as tire size.)
+- Biggest tire, Stock (tired springs) lift: 315/75R16 (≈35 in) (Owners say many have run 315/75R16 on stock suspension, but it 'will rub as soon as you start flexing the axles.' One ran 315s on saggy stock springs before lifting: 'it did rub this way. But was still drive-able.')
 - Biggest tire, 2 in (OME) lift: 35 in, e.g. 315/75R16 (Christo Slee: 35s work on a 2-inch Old Man Emu lift but will probably rub at full flex unless you lower the bump stops. Re-gear (4.56/4.88/5.29) is advised over the stock 4.11s.)
+- Biggest tire, 3 in lift: 315/75R16 on factory 16 in wheels (IH8MUD owners say a 3-inch lift 'takes 315s easily'; a flexing 80 still rubs with any lift, and 'bump stops/trimming is how you fit tires.' One owner ran 315s with minimal trimming and no bump-stop spacers. True 35s usually need 17-inch or larger wheels, so on factory 16s the 315/75 is the 35-ish choice.)
+- Biggest tire, 3 in+ (Slinky/Icon) lift: 35 in (One IH8MUD build on 35s at just over 3 inches added extended brake lines, extended and adjustable rear links, extended sway-bar links, a Panhard bracket, a transfer-case re-gear and a double-cardan driveshaft. Owners suggest dropping the rear bump stops an inch or two. 37x12.50s have been fitted on lifted 80s with 2.5-inch bump stops to limit up-travel.)
 
 ### Buying checks
 - Pull the knuckle fill plug: Slee's inspection list says to look for oil and caked grease on the outside of the front knuckles, a sign the inner axle seals failed a long time ago. Remove the square fill plug and sample the grease: if it's runny, diff oil is getting into the knuckle.
@@ -14785,7 +14788,7 @@ Assume nothing was done: an 80 is now 30-plus years old, and IH8MUD's factory-so
 
 ### FAQ
 Q: What's the biggest tire I can fit without a lift?
-A: The safe answer from IH8MUD is 285/75R16, about 33 inches, which fits a stock 80 without drama. Owners also report 305/70R16 and 295/75R16 fitting, though wheel width and offset matter as much as the tire size. 35s 'fit, but rub like mad' on a stock truck. Christo Slee's advice is that 35s work with a 2-inch Old Man Emu lift, but you'll probably rub at full flex unless you lower the bump stops. Stock size is 275/70R16.
+A: 285/75R16, about 33 inches, is IH8MUD's safe answer: owners report it fits a stock 80 'with no rubbing on anything.' Owners also run 295s and 305s unlifted, though wheel width and offset matter as much as tire size. 315/75R16 (about 35 inches) has been run on stock suspension but 'will rub as soon as you start flexing the axles.' With a 3-inch lift, owners say the 80 'takes 315s easily' on factory 16-inch wheels; Christo Slee says 35s work on a 2-inch Old Man Emu lift but will probably rub at full flex unless you lower the bump stops. Stock size is 275/70R16.
 
 Q: Which years are the best to buy?
 A: For most people, a 1993–97 FZJ80. On IH8MUD the advice is consistent: the 4.5 L 1FZ-FE makes 212 hp against the 3F-E's 155 (one member calls the 3F-E 'a relic'), it could be ordered with front and rear lockers, and ABS trucks got a full-float rear with disc brakes. Owners there say the 1995–97 changes (airbags, new dash, OBD-II, the A343F) are small next to the 1993 engine switch, so condition and lockers matter more than which FZJ80 year it is. The trade-off is the 1FZ-FE's head gasket, which owners treat as part of owning one. The 1991–92 FJ80 is simpler and cheaper but slower, with a semi-float rear and drum brakes.
@@ -17154,7 +17157,13 @@ Every Series truck uses the same basic recipe: a fully boxed, welded steel ladde
 - Bolt Pattern: 5x165.1 (5x6.5"), shared with Defender steel wheels
 - Offset: Defender/NAS 110 steels fit but sit about 3 in wider overall
 - Center Bore: Defender alloys won't clear Series hubs
-- Biggest tire, Stock lift: 235/85R16 (Fits a stock 88 or 109 once the steering stops are adjusted so the tyre clears the chassis at full lock. 215/85R16 is also close to the 7.50x16 size; 265/75R16 on 5.5 in rims rubbed the frame for one owner. Original rims are tube-type; fit tubeless tyres only on rims with safety humps.)
+- Lug Torque: 75–85 lb-ft (Series repair manual figure, as quoted by Rovers North forum members, who warn shops often use the much higher Land Cruiser spec)
+- Rim: Stock rims are 16 x 5.5 in; current 16 x 5.5 replacement steels are listed at ET35 (35 mm offset) with a 114.3 mm centre bore
+- Rim Width: A Rovers North forum member says 7.50R16 is 'the right fit for the 5.5 in rims' and 235s want a 6 in minimum width, though many fit them anyway; 255/85s are reckoned to want 6.5 in or wider
+- Biggest tire, Stock lift: 235/85R16 (Fits a stock 88 or 109 once the steering stops are adjusted so the tyre clears the chassis at full lock. Roverlanders members call 235/85R16 essentially the same as the stock 7.50x16 and say it fits a 5 in rim without much overhang. The 235 is usually load range E (10 ply), which one owner finds needlessly stiff next to a load range D 7.50R16. 265/75R16 on 5.5 in rims rubbed the frame for one owner. Original rims are tube-type; fit tubeless tyres only on rims with safety humps.)
+- Biggest tire, Stock lift: 215/85R16 (Recommended on the Roverlanders forum as close to a 7.00x16, lighter than a 235, with good clearance.)
+- Biggest tire, Parabolic springs (≈2 in over worn leaves) lift: 235/85R16 or 7.50R16 (One owner got 'an easy 2 in lift' from parabolics over worn stock springs; Rovers North members still recommend staying at 7.50R16 or 235/85R16 and not going over 33s without an engine upgrade, since Rover axles offer few gearing options.)
+- Biggest tire, Military 109 chassis lift: LT255/85R16 (≈33 in) (One Roverlanders member runs 255/85s on stock wheels with little modification, but his 109 has a military chassis with extra spring mounts; he says the 255s cost speed and acceleration and advises against going bigger. Steering stops may need adjusting.)
 
 ### Buying checks
 - Chassis rear crossmember and outriggers: These are repaired or replaced more than anything else on a Series frame. Feel along the top of the box sections and above the bump stops, where off-road loads concentrate. Heavy rot can mean a replacement chassis, which series123's guide puts at £1,000-plus in the UK, so make sure the price reflects it.
@@ -17239,7 +17248,7 @@ A Series truck has no service computer and no idea when it was last looked after
 
 ### FAQ
 Q: What's the biggest tire I can fit without a lift?
-A: 235/85R16 is the size most owners recommend: a Rovers North forum member calls it close to, but a little wider than, the factory-optional 7.50x16, and it should fit a stock 88 or 109 once the steering stops are adjusted so the tyre clears the frame at full lock (expect a slightly bigger turning circle). 215/85R16 is also close to 7.50x16. 265/75R16 on stock 5.5-inch rims rubbed the frame by about half to three-quarters of an inch for one owner, and another found 265s too wide on a 109. Original rims are tube-type, so check the wheels before fitting tubeless radials.
+A: 235/85R16 is the size most owners recommend. Forum members call it essentially the same height as the factory-optional 7.50x16, and it fits a stock 88 or 109 once the steering stops are adjusted so the tyre clears the frame at full lock (expect a slightly bigger turning circle). 215/85R16 is a lighter alternative, close to a 7.00x16. 265/75R16 on stock 5.5-inch rims rubbed the frame for one owner. LT255/85R16 (about 33 inches) has gone on a military-chassis 109 with little modification, but its owner says it cost speed and acceleration and advises against going bigger. Original rims are tube-type, so check the wheels before fitting tubeless radials, and torque the nuts to 75–85 lb-ft.
 
 Q: What's the difference between a Series I, II, IIA and III?
 A: Series I (1948–58) has flat sides and 80, 86/88 or 107/109-inch wheelbases. Series II (1958–61) brought the wider 'barrel side' body and the 2.25 petrol. Series IIA (1961–71) looks almost identical but added the 2.25 diesel and the 2.6 six, and late home-market IIAs have headlamps in the wings. Series III (1971–85) has a plastic grille, a plastic dash with instruments in front of the driver and an all-synchro gearbox.
@@ -23969,8 +23978,12 @@ There's no ladder frame. A torsion-resistant central tube carries the transfer c
 - Stock tires: 245C-16 6-ply (SDP technical data); Swiss trucks commonly on Maloya tires
 - Rim: 16 x 6.5 in steel, lug-centric (not hub-centric)
 - Lug Nuts: Ball-seat only (never conical)
+- Rim Width: Owners on the Pinzgauer BBS quote 7.5–9.0 in as the recommended rim width for 285-wide tires; the stock rims 'pull in the sidewalls more', and one 712W runs custom 8 in rims on stock Pinz centers
 - Biggest tire, Stock lift: 255/85R16 (about 33 in) (The Portal Hub sweet spot. 265/75R16 is about stock height; 285/75R16 fits but rubs at full lock, and owners call 33s the practical maximum before the right front rubs.)
 - Biggest tire, Stock, aftermarket wheels lift: 235/85R16–255/85R16 on 16 x 6.5 Ford Transit steel wheels (Tubeless with safety beads. Owners estimate the offset puts the tire about 15 mm further out than the stock rim, and Fat Fabrications' disc-brake kits use these wheels.)
+- Biggest tire, Stock, factory rims lift: 265/75R16 (The more common size on the Pinzgauer BBS: one owner runs it on stock rims on both a 710M and a 712W. David Dunn says 235/85R16 and 265/75R16 give roughly the original tires' road speeds.)
+- Biggest tire, Stock, factory rims lift: 285/75R16 (Fits, but one owner says 285s 'rub at all six locations, although not very hard' and make steering much harder to turn. Another ran 285/75R16 on widened rims from 2005 with no ill effects.)
+- Biggest tire, Stock, factory rims lift: 295-wide (Two Pinzgauer BBS owners have run 295s on stock rims. One says steering is fine 'as long as you don't try to move the wheel when stationary.' Expect heavier steering than with 255/85s.)
 
 ### Buying checks
 - Hunt rust where the Alps hide: The SDP pre-purchase checklist lists the spots: both bottom corners of the air tunnel (sound-deadening foam holds water), the fuel filler neck, the doors (seams, bottoms and inside the window channels), the footwells under the diamond plates, behind the wooden rub rails, the bedside-to-tub seams and the rear door. Owners add the battery and tool boxes and the heat exchanger. Shiny paint over these areas proves nothing.
@@ -24050,7 +24063,7 @@ Assume nothing was done after the truck left the army. On a 710 or 712 that mean
 
 ### FAQ
 Q: What's the biggest tire I can fit without a lift?
-A: About 33 inches. Portal Hub owners settle on 255/85R16 as the sweet spot, roughly the height of the original Maloyas (which they measure at about 245 mm wide), and 265/75R16 is close to stock size. 285/75R16 goes on but rubs at full lock, and one owner says Discount Tire stopped mounting that size on the narrow factory rims. Another owner's rule: 33s are the maximum 'unless you like wheel well rubbing on the right front side,' and 32s are the smallest worth running.
+A: About 33 inches. Portal Hub owners settle on 255/85R16 as the sweet spot, roughly the height of the original Maloyas, and 265/75R16 is the more common size on the Pinzgauer BBS, close to stock height. 285/75R16 goes on, but one owner says 285s 'rub at all six locations, although not very hard' and make steering much heavier, and another says Discount Tire stopped mounting that size on the narrow factory rims. A couple of owners run 295s on stock rims and live with heavy steering when parked. Owners quote 7.5 to 9 inch rims for the wider sizes. Another owner's rule: 33s are the maximum 'unless you like wheel well rubbing on the right front side.'
 
 Q: Can I legally drive one in the US?
 A: The 710 and 712 were never sold new in the US, but every one is now well over 25 years old, which is why ex-Swiss and ex-Austrian trucks have been imported for years. Dealers such as Swiss Army Vehicles sell them titled. The ex-Lutz 710M that sold on BaT in 2026 came with a Swiss registration document and a clean Texas title. Ask for the import and title paperwork, and check with your state before you buy.
