@@ -85,3 +85,8 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 - Requested 0. The first URL (GX470 tires, on Google) returned Quota Exceeded straight away, the same pattern as Dec 9: yesterday's requests went in at about this time and the rolling window hadn't freed any yet.
 - Added the G-Class family, W463 and W460 pages (documentary added today) after Jeep best-years.
 - Indexing > Pages not re-checked (no quota to act on it). Click coordinates this run: scale by 1319/2026.
+
+## 2026-12-13 (13:40 ET)
+- Requested 11: Y60, Prado 120, LX570, GX470, H2 and Prado 90 tire pages (deepened, on Google, re-requested); Boggie the Patrol Field Note (was unknown to Google); G-Class family, W463, W460 (documentary added); Jeep best-years.
+- Quota Exceeded on the 12th (Jimny JB23 transfer-case actuator guide); it stays at the top for tomorrow.
+- Indexing > Pages not re-checked (no quota left to act on it). Click coordinates: scale by 1372/2026.
