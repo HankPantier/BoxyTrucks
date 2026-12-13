@@ -124,3 +124,11 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 **Next run:**
 - Download the two Unimog 404 Commons files (try in the morning, when the 429s may have cleared).
 - Then Pajero gen1/gen2 (Unsplash "pajero 4x4"), Delica L300 (Unsplash "delica"), H1 (Unsplash "hummer h1"), Jimny JB74, Comanche MJ, Scout 80/800, K5 1st gen.
+
+## 2026-12-12 (evening run, fired 20:17 ET)
+**Unblocked: Fix-it Short #15, Unimog 404 portal hub and axle-tube seals.**
+- Added Commons "Een Mercedes-Benz Unimog S type 404 van Korps Mariniers.jpg" (Fotoafdrukken Koninklijke Marine, CC BY-SA 4.0): a 404 S driving through beach sand. It's now the first photo on the 404 page, saved as unimog/404-marines-beach-sand.jpg.
+- Blocklisted the cathedral-park and Belgium-mud photos. The Short now uses the Marines and Erg Chebbi photos, with credit lines updated.
+- "Casualidad C 8.jpg" (404 at a mine) still returns 429; retry next run.
+
+**Next run:** Casualidad C 8, then Pajero gen1/gen2 (Unsplash "pajero 4x4"), Delica L300 and Space Gear (the Space Gear sheet is held for a parked hero), H1 (Unsplash "hummer h1"), Jimny JB74, Comanche MJ.
