@@ -35,3 +35,13 @@ No drafts this week: nothing fresh, open and unanswered could be confirmed (thir
 - MBWorld/ClubGWagen: search returned only 2025-or-older threads; W463 listing could not be fetched
 - Expedition Portal: Expedition Vehicles: Other listing returned a site error; search returned only older vehicle-choice threads
 - Reddit: site-restricted searches returned no Reddit results
+
+## Checked and skipped (2026-12-14)
+No drafts this week: nothing fresh, open, unanswered and on a topic our pages cover could be confirmed (fourth empty week in a row).
+- 4Runner6G Tires/Wheels/Brakes listing loaded and showed ~25 threads active since Nov 1, including several unanswered fitment questions (will-these-wheels-fit-2026-sr5.13585, 17-wheels-any-brake-caliper-fit-issues-trd-pro.13594, what-are-the-tallest-tires...stock-26-4runner-trd-pro...13811, mickey-thompson-baja-boss-at-285-65r18-on-stock-orp-wheels.13788, lug-nut-recommendations-for-18-trd-wheels.13427). None could be opened: the fetch tool only reads thread URLs that turn up in a web search, and search didn't index them yet. Worth a manual look.
+- 4Runner6G: are-wider-tires-necessarily-better.13609 (Nov 29, a video share, no question); tire-advice-2025-4runner-trd-off-road-non-premium.12693 (Oct, answered, OP staying stock size); former-5g-owner...12398 (already suggested Nov 16)
+- Toyota-4Runner.org: anyone-succeeding-in-finding-lower-mileage-4th-gen...317210 (Dec 2025, too old); question-about-buying-a-used-5th-gen.296906 (2021); 5th-gen listing could not be fetched
+- IH8MUD: would-you-buy-a-high-mileage-lc200.1372459 (Nov 2025, too old); looking-to-purchase-a-high-milage-08-lx570...1383512 (Jul 2026, answered, OP bought); fresh-bait-03-lc-owners-first-post.1386765 and 100-series-buying-selling-advice-rust-check-post-here.1385364 blocked again, not read
+- MBWorld/ClubGWagen, Expedition Portal: search returned only 2025-or-older threads
+- Reddit: no Reddit results; one Reddit-restricted search was refused by the search proxy
+- Off-list: 4x4community.co.za "80 Series in 2026 - still worth it?" (South African forum, not in FORUMS.md) failed to load
