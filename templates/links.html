@@ -6,6 +6,11 @@
      so a visitor taps the same picture they just watched and lands on that truck's guide. #}
   <h1 class="lk-h">Just watched one of our videos?</h1>
   <p class="lk-lede">Tap the same picture to get that truck’s full guide.</p>
+  {% if live_kits %}<div class="lk-kits" style="display:flex;flex-direction:column;gap:10px;margin:6px 0 18px">
+    <span class="lk-kind">Buyer's Kits · $12 printable PDF</span>
+    <div style="display:flex;gap:10px;overflow-x:auto;padding-bottom:6px">{% for k in live_kits %}<a href="{{ k.url }}?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=buyers-kit&amp;utm_content=links" target="_blank" rel="noopener" style="flex:0 0 132px;min-width:0" onclick="if(window.gtag)gtag('event','buyers_kit_click',{kit:'{{ k.fam }}/{{ k.gen }}',placement:'links'});"><img src="{{ root }}img/kits/{{ k.stem }}.jpg" alt="{{ k.name }} Buyer's Kit" width="132" height="132" loading="eager" style="width:132px;height:132px;border-radius:8px;display:block"></a>{% endfor %}</div>
+    <a class="inline-link" href="{{ root }}buyers-kits/index.html?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=links" style="color:#C9A24A">All Buyer's Kits →</a>
+  </div>{% endif %}
   {# Site audit Nov 18, 2026: /links/ visits averaged 3 s. Dec 2 audit: still 6 s, and with 2-3 posts a day one "newest" card
      often wasn't the post they'd just watched. Show the three newest as big cards. #}
   {% for top in feed[:3] %}<a class="lk-top" href="{{ root }}{{ top.href }}index.html?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=links&amp;utm_content={{ top.id }}-top" data-track="links-top">

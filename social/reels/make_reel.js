@@ -8,6 +8,19 @@ const fps = spec.fps || 30, W = 1080, H = 1920, FADE = 0.45;
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const img = p => 'data:image/jpeg;base64,' + fs.readFileSync(path.join(ROOT, p)).toString('base64');
 const mark = `<svg viewBox="0 0 64 64" width="64"><path d="M1 1 H63 V63 H53 A13 13 0 0 0 27 63 H1 Z" fill="none" stroke="#B0915A" stroke-width="2.6"/><rect x="1" y="33" width="62" height="2.4" fill="#B0915A"/><circle cx="40" cy="63" r="9.5" fill="#B0915A"/><circle cx="40" cy="63" r="3.5" fill="#0E0F0E"/></svg>`;
+// Hank, Dec 14, 2026: every video ends on the Buyer's Kit for that truck when one is on sale (data/kits.json).
+// The truck comes from spec.kit ("fam/gen") or the site path in spec.url / spec.link (models/<fam>/<gen>).
+(() => {
+  let kits = {}; try { kits = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/kits.json'), 'utf8')).kits || {}; } catch (e) {}
+  let g = spec.kit;
+  if (!g) { const m = String(spec.link || spec.url || '').match(/(?:models|repairs)\/([a-z0-9-]+)\/([a-z0-9-]+)/); if (m) g = m[1] + '/' + m[2]; }
+  const k = g && kits[g];
+  if (!k || !k.url || spec.no_kit_card || spec.scenes.some(s => s.kit)) return;
+  const last = spec.scenes[spec.scenes.length - 1];
+  spec.scenes.push({ photo: last.photo, pos: last.pos, zoom: [1.0, 1.05], dur: 3.4, cta: true, kit: true,
+    eyebrow: "Buyer's Kit · $" + (k.price || 12), title: (k.name || '') + " Buyer's Kit",
+    body: 'Years, values, checklist, problems, tires. ' + k.url.replace(/^https?:\/\//, '') });
+})();
 let t0 = 0;
 const scenes = spec.scenes.map(s => { const o = { ...s, start: t0 }; t0 += s.dur; return o; });
 const total = t0;
@@ -46,7 +59,7 @@ document.getElementById('bar').style.width=(100*t/T)+'%';};</script></body></htm
   const n = Math.round(total * fps);
   for (let f = 0; f < n; f++) { await pg.evaluate(t => window.render(t), f / fps); await pg.screenshot({ path: path.join(tmp, 'f' + String(f).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 88 }); }
   await b.close();
-  const out = path.join(ROOT, spec.out);
+  const out = path.isAbsolute(spec.out) ? spec.out : path.join(ROOT, spec.out);
   // Capped bitrate keeps a ~26s Reel under 10 MB, the browser-upload limit for Instagram, X, TikTok, YouTube and Pinterest.
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(tmp, 'f%05d.jpg'), '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-crf', '22', '-maxrate', '3200k', '-bufsize', '6400k', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', out]);
   const cover = out.replace(/\.mp4$/, '-cover.jpg'); fs.copyFileSync(path.join(tmp, 'f' + String(Math.round(1.6 * fps)).padStart(5, '0') + '.jpg'), cover);

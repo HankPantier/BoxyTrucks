@@ -1,5 +1,13 @@
 # X (@boxytrucks): paused
 
+> **Buyer's Kit rule (Hank, Dec 14, 2026): every post ends with that truck's Buyer's Kit on Gumroad, when one is on sale.**
+> Get the line with `python3 scripts/kit_links.py <fam>/<gen> <source>` (sources: youtube, instagram, tiktok, pinterest, x); it prints nothing when that truck has no live kit in data/kits.json.
+> - **Captions, descriptions, pinned comments:** make that line the last paragraph (`with_kit()` in scripts/kit_links.py does it).
+> - **Videos and slideshows:** social/reels/make_reel.js adds a closing kit card automatically when the spec has `kit: "fam/gen"` or a `models/<fam>/<gen>` path in `url`/`link`. Check the last frame before posting.
+> - **Pinterest:** the pin's link is the truck's Gumroad URL (`?utm_source=pinterest&utm_medium=social&utm_campaign=buyers-kit`) instead of the site.
+> - A post covering several trucks (comparisons, stacks) ends with the kit of the first truck named, plus boxytrucks.com/buyers-kits.
+
+
 **Nov 24, 2026 (Hank approved the plan change): X is off, Friday round-up included.** 75 posts sent 0 site sessions and 0 followers. Don't post to X. The only exception is the Nov 26 Thanksgiving post Hank asked for. Keep the account and don't delete anything. The round-up steps below are kept in case Hank turns X back on.
 
 **Nov 14, 2026 (Hank): scale X back to one weekly round-up instead of 4–5 posts a day.** X had 1 follower, most posts got 1–4 views, and it sent 6 site visits in a week. No other routine posts to X any more (daily posts, Shorts, Spec Sheets, stacks and Field Notes all skip it). The only X post is the Friday round-up below.

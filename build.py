@@ -886,6 +886,7 @@ def main():
             k = KITS.get(f'{fam_slug}/{gen_slug}') if gen_slug else None
             return k if k and k.get('url') else None
         env.globals['kit_for'] = kit_for
+        env.globals['live_kits'] = sorted(({**k, 'fam': g.split('/')[0], 'gen': g.split('/')[1], 'stem': g.replace('/', '-')} for g, k in KITS.items() if k.get('url')), key=lambda k: k.get('live', ''), reverse=True)
         # Brand sponsor band (Dec 4, 2026: DVA Mechanics on every Grenadier page). Only sponsors with brand: true and a live date range.
         _m = re.match(r'(?:models|repairs)/([a-z0-9-]+)[/.]', out)
         ctx.setdefault('brand_sp', (lambda s: s if s and s.get('brand') else None)(sponsor_for(_m.group(1))) if _m else None)

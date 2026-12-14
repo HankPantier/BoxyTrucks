@@ -1,5 +1,13 @@
 # Pinterest (@boxytrucks), on every posting day
 
+> **Buyer's Kit rule (Hank, Dec 14, 2026): every post ends with that truck's Buyer's Kit on Gumroad, when one is on sale.**
+> Get the line with `python3 scripts/kit_links.py <fam>/<gen> <source>` (sources: youtube, instagram, tiktok, pinterest, x); it prints nothing when that truck has no live kit in data/kits.json.
+> - **Captions, descriptions, pinned comments:** make that line the last paragraph (`with_kit()` in scripts/kit_links.py does it).
+> - **Videos and slideshows:** social/reels/make_reel.js adds a closing kit card automatically when the spec has `kit: "fam/gen"` or a `models/<fam>/<gen>` path in `url`/`link`. Check the last frame before posting.
+> - **Pinterest:** the pin's link is the truck's Gumroad URL (`?utm_source=pinterest&utm_medium=social&utm_campaign=buyers-kit`) instead of the site.
+> - A post covering several trucks (comparisons, stacks) ends with the kit of the first truck named, plus boxytrucks.com/buyers-kits.
+
+
 Hank's rule (Nov 2, 2026): **every day we post anywhere else, we also post to Pinterest and YouTube.** Run this right after the Instagram and X posts.
 
 1. In Claude in Chrome, open https://www.pinterest.com/settings/ and confirm username **boxytrucks**. If it's anything else, stop and tell Hank. Never switch accounts.

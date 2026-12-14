@@ -1,5 +1,13 @@
 # BoxyTrucks social kit
 
+> **Buyer's Kit rule (Hank, Dec 14, 2026): every post ends with that truck's Buyer's Kit on Gumroad, when one is on sale.**
+> Get the line with `python3 scripts/kit_links.py <fam>/<gen> <source>` (sources: youtube, instagram, tiktok, pinterest, x); it prints nothing when that truck has no live kit in data/kits.json.
+> - **Captions, descriptions, pinned comments:** make that line the last paragraph (`with_kit()` in scripts/kit_links.py does it).
+> - **Videos and slideshows:** social/reels/make_reel.js adds a closing kit card automatically when the spec has `kit: "fam/gen"` or a `models/<fam>/<gen>` path in `url`/`link`. Check the last frame before posting.
+> - **Pinterest:** the pin's link is the truck's Gumroad URL (`?utm_source=pinterest&utm_medium=social&utm_campaign=buyers-kit`) instead of the site.
+> - A post covering several trucks (comparisons, stacks) ends with the kit of the first truck named, plus boxytrucks.com/buyers-kits.
+
+
 **Start here:** `STRATEGY.md` (formats, weekly rhythm, rules) · `IG_POST_PROCEDURE.md` · `X_POST_PROCEDURE.md` · `FOLLOW_PROCEDURE.md` · queue in `queue.json` · Reel maker `reels/make_reel.js` · carousel maker `carousels/make_carousel.js`
 
 ## Accounts to create (you, signed in as boxytrucks@gmail.com)
@@ -233,3 +241,12 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-14 morning: Fix it #17 Scout II rear main seal: YouTube gyMZgBW1mK0 (Public, pinned comment), TikTok 7719155872420597022. Re-held Range Rover Classic viscous coupling (the clean photos crop to a headlight close-up in 9:16).
 - 2026-12-14 morning prep: held K5 6.2 glow plugs (riverbed group stop + night parked; both photos blocklisted) and Samurai transfer-case shift sheet (parked overlook photos, symptoms text cut off). Note: make_repair_shorts.py queue dropped a posted item and rewrote specs, so it was reverted; don't run it.
 - 2026-12-14 midday: Fix it #18 Hummer H1 halfshaft: YouTube QgUtDXA6loQ (Public, pinned comment), TikTok 7719230771965283614 (caption shortened; the queued one was cut off with an ellipsis), Instagram Dg8Hih-OJNv. Posted about 1:15 pm after a Chrome approval stall.
+
+## 2026-12-14 (Buyer's Kits launch)
+- Gumroad shop boxytruckster.gumroad.com branded (BoxyTrucks name, logo, bio, dark/Inter/gold). 10 kits live at $12; Gumroad caps new products at 10/day, so the other 57 go up daily at 15:05 ET (scheduled).
+- Site: data/kits.json (10 live), "Get the kit" card on each gen page + /years + /problems, new /buyers-kits/ page, kits strip at top of /links/ (the IG bio link).
+- IG kit Reels (scripts/make_kit_reels.py): 80 Series Dg8TR3vOJuj, FJ Cruiser Dg8TbwhObi0. Remaining 8 queued, 2 a day.
+- Pinterest kit pins (scripts/make_kit_pins.py, link = Gumroad): 80 Series 1128292512948584923, FJ 1128292512948585073, G500 …585096, Jimny JB74 …585125, Patrol Y61 …585159, 4Runner 3rd …585188, LR3 …585225, CJ-5 …585244, Prado 90 …585279, Defender …585302. Pin …584942 (first FJ) published without a link; edits to add it did not save. Delete it (awaiting Hank's OK).
+- New standing rule from Hank: every post ends with that truck's Gumroad kit link (see the rule block at the top of each procedure). make_reel.js now adds the kit end card automatically.
+- X: signed in as @webhank, not a BoxyTrucks account. Not posted. Hank to sign X into the BoxyTrucks account.
+- CJ: apply clicks on the tires search did not register (buttons grey out, status unchanged after reload). Hank to apply himself.
