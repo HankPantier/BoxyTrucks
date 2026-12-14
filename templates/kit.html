@@ -70,7 +70,6 @@ tr { break-inside: avoid; }
 
 {% if d.checks %}<section class="sec"><h2>Inspection checklist</h2>
 <ul class="chk">{% for c in d.checks %}<li><div><h3>{{ c.head|p }}</h3><span>{{ c.body|p }}</span></div></li>{% endfor %}</ul>
-<div class="meta" style="margin-top:14px">Your notes</div><div class="notes"></div>
 </section>{% endif %}
 
 {% if d.problems %}<section class="sec"><h2>Known problems</h2>

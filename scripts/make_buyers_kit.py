@@ -5,7 +5,7 @@
 
 Writes kits/<family>-<gen>.pdf, -cover.png and .listing.json. kits/ is git-ignored: paid files are never published.
 """
-import glob, json, os, sys
+import glob, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,8 +50,9 @@ def _hero(fam, page):
     photos = page.get('photos') or []
     files = [page.get('hero_photo')] + [p.get('file') for p in photos]
     for f in files:
-        if f and f'{fam}/{f}' not in blocked and (ROOT / 'site' / 'img' / fam / f).exists():
-            meta = next((p for p in photos if p.get('file') == f), {})
+        meta = next((p for p in photos if p.get('file') == f), {})
+        own = 'boxytrucks' in f"{meta.get('source', '')} {meta.get('credit', '')}".lower()  # Hank's own photos need his OK first
+        if f and not own and f'{fam}/{f}' not in blocked and (ROOT / 'site' / 'img' / fam / f).exists():
             credit = ' · '.join(x for x in (meta.get('credit'), meta.get('source')) if x)
             return str(ROOT / 'site' / 'img' / fam / f), credit
     return None, ''
@@ -64,7 +65,11 @@ def kit_data(g):
         extra, _ = load_extra(g)
     except FileNotFoundError:
         extra = {}
-    meta = next((x for x in _family(fam).get('generations', []) if x.get('slug') == gen), {})
+    family = _family(fam)
+    meta = next((x for x in family.get('generations', []) if x.get('slug') == gen), {})
+    gname = meta.get('name') or page.get('title')
+    fwords = [w for w in re.split(r'[\s/-]+', family.get('name', '')) if len(w) > 2]
+    name = gname if any(w.lower() in gname.lower() for w in fwords) else f"{family.get('name', '')} {gname}".strip()
     hero, hero_credit = _hero(fam, page)
     sheet = ROOT / 'social' / 'specsheets' / 'img' / f'specsheet-{fam}-{gen}.jpg'
     first = []
@@ -76,7 +81,7 @@ def kit_data(g):
             seen.add(s['url']); sources.append({'name': s.get('name'), 'url': s['url']})
     return {
         'fam': fam, 'gen': gen,
-        'name': meta.get('name') or page.get('title'), 'years': meta.get('years', ''),
+        'name': name, 'years': meta.get('years', ''),
         'hero': hero, 'hero_credit': hero_credit,
         'specsheet': str(sheet) if sheet.exists() else None,
         'timeline': extra.get('timeline') or [],
@@ -131,11 +136,11 @@ def make_kit(g):
                display_header_footer=True, header_template='<span></span>',
                footer_template=f'<div style="font-size:7pt;color:#777;width:100%;text-align:center;font-family:Helvetica,Arial">boxytrucks.com · Buyer\'s Kit · {d["name"]} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>')
         cp = b.new_page(viewport={'width': 1280, 'height': 720}, device_scale_factor=1)
-        cp.set_content(_cover_html(d))
+        cov = KITS / f'{stem}-cover.html'; cov.write_text(_cover_html(d)); cp.goto(cov.as_uri())
         cp.wait_for_load_state('networkidle')
         cp.screenshot(path=str(KITS / f'{stem}-cover.png'))
         b.close()
-    html_path.unlink()
+    html_path.unlink(); cov.unlink()
     (KITS / f'{stem}.listing.json').write_text(json.dumps(kit_listing(d), indent=1, ensure_ascii=False))
     return pdf
 
