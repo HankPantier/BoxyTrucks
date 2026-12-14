@@ -14,15 +14,15 @@
   </div>
 </section>
 {% if not bk_sticky_done %}{% set bk_sticky_done = true %}
-<div id="bk-sticky" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141513;color:#F4F1EA;border-top:3px solid #C9A24A;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;box-shadow:0 -6px 24px rgba(0,0,0,.35)">
+<div id="bk-sticky" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141513;color:#F4F1EA;border-top:3px solid #C9A24A;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));align-items:center;gap:12px;box-shadow:0 -6px 24px rgba(0,0,0,.35)">
   <span style="flex:1;min-width:0;font-size:15px;line-height:1.3"><strong>{{ bk.name }} Buyer's Kit</strong><span style="color:#D9D4C8"> · years, value, checklist, problems</span></span>
   <a href="{{ bk.url }}?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=sticky&amp;utm_term={{ fam.slug }}-{{ kit_gen }}" target="_blank" rel="noopener" data-bk="sticky" style="background:#C9A24A;color:#141513;font-weight:700;padding:10px 16px;border-radius:6px;text-decoration:none;white-space:nowrap">${{ bk.price }} →</a>
   <button type="button" aria-label="Close" data-bk-close style="background:none;border:0;color:#B9B3A6;font-size:22px;line-height:1;padding:4px 6px;cursor:pointer">×</button>
 </div>
 <script>(function(){var k='{{ fam.slug }}/{{ kit_gen }}',s=document.getElementById('bk-sticky'),closed=false;
 try{closed=sessionStorage.getItem('bk-x')==='1'}catch(e){}
-function on(){if(!closed&&window.scrollY>900)s.hidden=false;}window.addEventListener('scroll',on,{passive:true});
-s.querySelector('[data-bk-close]').addEventListener('click',function(){s.hidden=true;closed=true;try{sessionStorage.setItem('bk-x','1')}catch(e){}if(window.gtag)gtag('event','buyers_kit_dismiss',{kit:k});});
+function on(){if(!closed&&window.scrollY>900)s.style.display='flex';}window.addEventListener('scroll',on,{passive:true});
+s.querySelector('[data-bk-close]').addEventListener('click',function(){s.style.display='none';closed=true;try{sessionStorage.setItem('bk-x','1')}catch(e){}if(window.gtag)gtag('event','buyers_kit_dismiss',{kit:k});});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-bk]');if(!a)return;if(window.gtag)gtag('event','buyers_kit_click',{kit:k,placement:a.getAttribute('data-bk'),link_url:a.href});});
 if(window.gtag)gtag('event','buyers_kit_view',{kit:k,placement:'{{ kit_place }}',non_interaction:true});})();</script>
 {% endif %}{% endif %}
