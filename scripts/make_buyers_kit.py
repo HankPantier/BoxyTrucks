@@ -95,3 +95,19 @@ def kit_data(g):
 def kit_ready(d):
     missing = [k for k in REQUIRED if not d.get(k)]
     return (not missing, missing)
+
+
+def _plain(t):
+    import re
+    sys.path.insert(0, str(ROOT))
+    import build
+    s = build.confirm_plain(build.LINK_PLAIN(t if t is not None else ''))
+    s = re.sub(r'\*\*(.+?)\*\*', r'\1', s)
+    return s.replace('…', '...')
+
+
+def kit_html(d):
+    from jinja2 import Environment, FileSystemLoader, select_autoescape
+    env = Environment(loader=FileSystemLoader(str(ROOT / 'templates')), autoescape=select_autoescape(['html']))
+    env.filters['p'] = _plain
+    return env.get_template('kit.html').render(d=d)

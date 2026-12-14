@@ -24,3 +24,18 @@ def test_kit_ready_reports_missing():
 def test_all_gens_only_pages():
     gs = all_gens()
     assert 'land-cruiser/80-series' in gs and len(gs) == len(set(gs))
+
+from make_buyers_kit import kit_html
+SECTIONS = ['Spec sheet', 'Which years to buy', "What it's worth", 'Inspection checklist',
+            'Known problems', 'Recalls', 'Tires that fit', 'First services after you buy', 'Sources']
+
+def test_kit_html_sections_and_plain_text():
+    h = kit_html(kit_data('land-cruiser/80-series'))
+    for s in SECTIONS: assert s in h, s
+    assert '[[' not in h and '**' not in h and '…' not in h
+    assert 'Checked October 2026' in h
+
+def test_kit_html_skips_empty_sections():
+    d = kit_data('land-cruiser/80-series'); d['recalls'] = []; d['specsheet'] = None
+    h = kit_html(d)
+    assert 'Recalls' not in h and 'Spec sheet' not in h
