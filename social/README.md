@@ -250,3 +250,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - New standing rule from Hank: every post ends with that truck's Gumroad kit link (see the rule block at the top of each procedure). make_reel.js now adds the kit end card automatically.
 - X: signed in as @webhank, not a BoxyTrucks account. Not posted. Hank to sign X into the BoxyTrucks account.
 - CJ: apply clicks on the tires search did not register (buttons grey out, status unchanged after reload). Hank to apply himself.
+- X un-paused for Buyer's Kits (Hank switched Chrome to @boxytrucks, Dec 14). Kit posts with pin image + Gumroad link: 80 Series 2132576900820164688, FJ Cruiser 2132577088427418067, G500 2132577190881702377. 3 a day from Dec 15 (scheduled 11:43 ET), kit-order.json order.

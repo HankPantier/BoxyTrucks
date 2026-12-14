@@ -1,5 +1,7 @@
 # X (Twitter): @boxytrucks
 
+> **Dec 14, 2026: X is active again for Buyer's Kit posts only (3 a day, pin image + Gumroad link). Confirm the nav profile link is /boxytrucks before posting.**
+
 - Handle: @boxytrucks
 - Profile: https://x.com/boxytrucks
 - Set up: Oct 29, 2026
