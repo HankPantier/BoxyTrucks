@@ -1,15 +1,17 @@
 [
  {
   "url": "https://boxytrucks.com/models/g-class/g500/tires/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-14",
-  "note": "deepened, re-request"
+  "note": "deepened, re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/200-series/tires/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-14",
-  "note": "deepened, re-request"
+  "note": "deepened, re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/models/nissan-patrol/y60/tires/",
@@ -237,15 +239,17 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-09",
-  "note": "deepened Dec 9 (600+ words, 2+ sources); re-request"
+  "note": "deepened Dec 9 (600+ words, 2+ sources); re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/jk/replace-the-clockspring/",
-  "status": "todo",
+  "status": "requested",
   "added": "2026-12-09",
-  "note": "deepened Dec 9 (600+ words, 2+ sources); re-request"
+  "note": "deepened Dec 9 (600+ words, 2+ sources); re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx460/water-pump/",
@@ -1083,9 +1087,10 @@
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/series/tires/",
-  "status": "todo",
+  "status": "requested",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/defender-l663/problems/",
@@ -2873,20 +2878,23 @@
  },
  {
   "url": "https://boxytrucks.com/models/pinzgauer/pinzgauer-710-712/tires/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-13",
-  "note": "deepened tire page, re-request"
+  "note": "deepened tire page, re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/80-series/tires/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-13",
-  "note": "deepened tire page, re-request"
+  "note": "deepened tire page, re-request",
+  "requested": "2026-12-14"
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/series/tires/",
-  "status": "queued",
+  "status": "requested",
   "added": "2026-12-13",
-  "note": "deepened tire page, re-request"
+  "note": "deepened tire page, re-request",
+  "requested": "2026-12-14"
  }
 ]
