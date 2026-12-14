@@ -135,3 +135,20 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 
 ## 2026-12-13 (morning Fix-it)
 - Need: Ford Bronco II photos that are not parked or for-sale-lot shots (trail, driving, or under repair). The Fix-it Short "Replace cracked 2.9 cylinder heads" is held until one is found.
+
+## 2026-12-13 (evening run, fired 20:17 ET)
+**Unblocked: Range Rover Classic.**
+- **Added:** Commons "TimScotland.jpg" (Tim Coles, CC BY-SA 3.0, via the 960px thumb because the original returns 429). It's a 1993 Classic Vogue 3.9 tilted on a snowy slope. Saved as range-rover/range-rover-classic-snow-slope.jpg with the plate blurred; it's now the page hero.
+- **Added:** Commons "RangeRoverClassicRallye.jpg" (Johannes Overmann, CC BY-SA 3.0, 500px thumb; the original returns 429). It's a Classic driving across a Sahara dune and is small, so it's used only as a spec-sheet tile. Saved as range-rover-classic-sahara-rally-dune.jpg.
+- **Plate blurred:** range-rover-classic-rally-mud.jpg had a readable plate (ZH ...). I blurred it in the source and deleted its two _r variants. Two Shorts that already went out (tires-range-rover-classic, air-suspension Fix-it) used the unblurred version.
+- **Blocklisted:** carasa-marsh (parked by a ruin), muddy-lane (parked, door open) and in-guezzam-dunes (person posing on the bonnet).
+- **Requeued:** spec sheet #27 Range Rover Classic, re-rendered with the snow-slope hero and the rally-mud and Sahara tiles. The viscous-coupling Fix-it is back in the queue with the snow-slope and rally-mud photos; its old MP4 was deleted so the series renderer re-numbers it.
+
+**Searched, no luck:**
+- **Bronco II:** the Commons category is all street, driveway and roadside shots (the TCS snow-patrol photo is a roadside jump-start). Openverse commercial results are all Flickr, whose static host is blocked from the shell; everything else is NC. Unsplash has nothing; Pexels only has the sixth-gen Bronco and Bronco Sport. Added to photo-outreach.
+- **Delica Space Gear:** Unsplash has street and parked shots only, and Commons has no off-road Space Gear photos.
+- **Jeep TJ Unlimited (LJ):** the Commons category is all street, parade and restaurant shots.
+
+**Rule slip:** stack #11 (80 vs 100 v2, posted to Pinterest Dec 13) used land-cruiser/lc80-toperi-mud.jpg, which is on the photo blocklist (competition event with spectators). Told Hank. The next stack check must read the blocklist first.
+
+**Next run:** Delica Space Gear (Pexels "delica 4x4", Openverse "delica"), LJ (Pexels "wrangler unlimited trail"), Comanche MJ, Scout 80/800, K5 1st gen, H1, early Bronco (water-leak Fix-it), LJ80 (chassis-rust Fix-it), Defender 90/110 (outrigger Fix-it).
