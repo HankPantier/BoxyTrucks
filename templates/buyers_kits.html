@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="band-night"><div class="wrap" style="padding-top:72px;padding-bottom:48px;display:flex;flex-direction:column;gap:16px">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}garage/index.html">Garage</a><span>/</span><span>Buyer's Kits</span></nav>
+  <span class="eyebrow brass">{{ kits|length }} trucks · $12 each · printable PDF</span>
+  <h1 style="font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-0.02em;text-wrap:balance;max-width:900px">Buyer's Kits</h1>
+  <p class="serif" style="margin:0;max-width:740px;font-size:19px;line-height:29px;color:#D9D4C8">Everything you need before you buy one truck, in one PDF you can print and take to the seller: which years to buy, what it's worth, an inspection checklist, the known problems and what they cost, recalls, tires that fit and the first services to do. Every fact is sourced. The full guides stay free on this site.</p>
+</div></section>
+<div class="wrap section">
+  <ul class="bk-grid" style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px">
+  {% for k in kits %}<li style="border:1px solid var(--line,#d8d2c4);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0">
+    <img src="{{ root }}img/kits/{{ k.stem }}.jpg" alt="{{ k.name }} Buyer's Kit cover" width="600" height="600" loading="lazy" style="width:100%;height:auto;aspect-ratio:1;object-fit:cover">
+    <div style="padding:14px 16px;display:flex;flex-direction:column;gap:8px;flex:1">
+      <strong style="font-size:17px">{{ k.name }}</strong>
+      <span class="note">{{ k.pages }} pages · <a class="inline-link" href="{{ root }}models/{{ k.fam }}/{{ k.gen }}.html">free guide</a></span>
+      <a class="btn solid" style="margin-top:auto" href="{{ k.url }}?utm_source=boxytrucks&amp;utm_medium=kits_page" target="_blank" rel="noopener" onclick="if(window.gtag)gtag('event','buyers_kit_click',{kit:'{{ k.fam }}/{{ k.gen }}',placement:'kits_page'});">Get the kit · ${{ k.price }} ↗</a>
+    </div></li>{% endfor %}
+  </ul>
+  <p class="note" style="margin-top:28px">Kits are sold through Gumroad, which handles payment and the download. Prices in value sections are checked dates; markets move, so check current listings before you make an offer.</p>
+</div>
+{% endblock %}

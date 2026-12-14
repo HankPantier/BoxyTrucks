@@ -1841,6 +1841,18 @@ def main():
            crumbs=[('Garage', 'garage/'), ('Inspection checklists', 'inspection-checklists/')],
            jsonld=[{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Pre-purchase inspection checklists for boxy 4x4s', 'url': SITE_URL + 'inspection-checklists/', 'description': 'Printable, model-specific pre-purchase inspection checklists.', 'isAccessibleForFree': True, 'publisher': PUBLISHER}],
            title='Free 4x4 pre-purchase inspection checklists — BoxyTrucks', description=f'{len(cl_items)} printable pre-purchase inspection checklists: Land Cruiser, G-Wagen, Defender, Jeep, Bronco and more. Model-specific checks, years, recalls.', credits='')
+    _kits = json.loads((ROOT / 'data/kits.json').read_text()).get('kits', {}) if (ROOT / 'data/kits.json').exists() else {}
+    bk_items = []
+    for _g, _k in _kits.items():
+        if not _k.get('url'):
+            continue
+        _f, _s = _g.split('/')
+        bk_items.append({**_k, 'fam': _f, 'gen': _s, 'stem': f'{_f}-{_s}'})
+    bk_items.sort(key=lambda k: k['name'])
+    if bk_items:
+        render('buyers_kits.html', 'buyers-kits/index.html', '../', active='', kits=bk_items, hide_newsletter=True,
+               crumbs=[('Garage', 'garage/'), ("Buyer's Kits", 'buyers-kits/')],
+               title="Buyer's Kits: printable used 4x4 buying guides — BoxyTrucks", description=f"{len(bk_items)} printable Buyer's Kits for boxy 4x4s: years to buy, values, inspection checklist, known problems, recalls and tires in one PDF. $12 each.", credits='')
     _insp_path = DATA / 'inspectors.json'
     _insp = json.loads(_insp_path.read_text()) if _insp_path.exists() else {}
     inspectors = []

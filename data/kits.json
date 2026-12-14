@@ -1,4 +1,75 @@
 {
  "_note": "Buyer's Kit products on Gumroad (shop boxytruckster). A card shows on a generation's pages only once it has a url here. See social/KIT_PROCEDURE.md.",
- "kits": {}
+ "kits": {
+  "land-cruiser/80-series": {
+   "url": "https://boxytruckster.gumroad.com/l/80-series-buyers-kit",
+   "price": 12,
+   "name": "80 Series Land Cruiser",
+   "pages": 10,
+   "live": "2026-12-14"
+  },
+  "land-cruiser/fj-cruiser": {
+   "url": "https://boxytruckster.gumroad.com/l/toyota-fj-cruiser-buyers-kit",
+   "price": 12,
+   "name": "Toyota FJ Cruiser",
+   "pages": 8,
+   "live": "2026-12-14"
+  },
+  "g-class/g500": {
+   "url": "https://boxytruckster.gumroad.com/l/g500-g-wagon-buyers-kit",
+   "price": 12,
+   "name": "G500 G-Wagon",
+   "pages": 10,
+   "live": "2026-12-14"
+  },
+  "suzuki/jimny-jb74": {
+   "url": "https://boxytruckster.gumroad.com/l/suzuki-jimny-jb74-buyers-kit",
+   "price": 12,
+   "name": "Suzuki Jimny JB74",
+   "pages": 9,
+   "live": "2026-12-14"
+  },
+  "nissan-patrol/y61": {
+   "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-gu-y61-buyers-kit",
+   "price": 12,
+   "name": "Nissan Patrol GU (Y61)",
+   "pages": 11,
+   "live": "2026-12-14"
+  },
+  "4runner/3rd-gen": {
+   "url": "https://boxytruckster.gumroad.com/l/3rd-gen-4runner-buyers-kit",
+   "price": 12,
+   "name": "3rd Gen 4Runner",
+   "pages": 10,
+   "live": "2026-12-14"
+  },
+  "land-rover/lr3": {
+   "url": "https://boxytruckster.gumroad.com/l/land-rover-lr3-buyers-kit",
+   "price": 12,
+   "name": "Land Rover LR3",
+   "pages": 8,
+   "live": "2026-12-14"
+  },
+  "jeep/cj-5": {
+   "url": "https://boxytruckster.gumroad.com/l/jeep-cj-5-buyers-kit",
+   "price": 12,
+   "name": "Jeep CJ-5",
+   "pages": 10,
+   "live": "2026-12-14"
+  },
+  "land-cruiser/prado-90": {
+   "url": "https://boxytruckster.gumroad.com/l/land-cruiser-prado-90-buyers-kit",
+   "price": 12,
+   "name": "Land Cruiser Prado 90",
+   "pages": 9,
+   "live": "2026-12-14"
+  },
+  "land-rover/defender-90-110": {
+   "url": "https://boxytruckster.gumroad.com/l/classic-defender-90-110-buyers-kit",
+   "price": 12,
+   "name": "Classic Defender 90/110",
+   "pages": 11,
+   "live": "2026-12-14"
+  }
+ }
 }
