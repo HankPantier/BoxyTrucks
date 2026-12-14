@@ -68,7 +68,7 @@ tr { break-inside: avoid; }
 <p class="meta">Checked {{ d['values'].checked }}. Prices move: check current listings before you make an offer.</p>
 </section>{% endif %}
 
-{% if d.checks %}<section class="sec"><h2>Inspection checklist</h2>
+{% if d.checks %}<section class="sec flow"><h2>Inspection checklist</h2>
 <ul class="chk">{% for c in d.checks %}<li><div><h3>{{ c.head|p }}</h3><span>{{ c.body|p }}</span></div></li>{% endfor %}</ul>
 </section>{% endif %}
 
