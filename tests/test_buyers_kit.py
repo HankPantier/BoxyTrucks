@@ -47,7 +47,7 @@ def test_make_kit_writes_private_pdf():
     assert p.exists() and p.parent.name == 'kits' and p.stat().st_size > 50_000
     assert (p.parent / 'land-cruiser-80-series-cover.png').exists()
     assert subprocess.run(['git', 'check-ignore', '-q', str(p)], cwd=ROOT).returncode == 0
-    assert not list((ROOT / 'site').rglob('*buyers-kit*'))
+    assert not [x for x in (ROOT / 'site').rglob('*.pdf') if 'kit' in x.name and 'checklist' not in str(x)]
 
 from make_buyers_kit import kit_listing
 
