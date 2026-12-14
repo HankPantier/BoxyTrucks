@@ -39,3 +39,20 @@ def test_kit_html_skips_empty_sections():
     d = kit_data('land-cruiser/80-series'); d['recalls'] = []; d['specsheet'] = None
     h = kit_html(d)
     assert 'Recalls' not in h and 'Spec sheet' not in h
+
+from make_buyers_kit import make_kit
+
+def test_make_kit_writes_private_pdf():
+    p = make_kit('land-cruiser/80-series')
+    assert p.exists() and p.parent.name == 'kits' and p.stat().st_size > 50_000
+    assert (p.parent / 'land-cruiser-80-series-cover.png').exists()
+    assert subprocess.run(['git', 'check-ignore', '-q', str(p)], cwd=ROOT).returncode == 0
+    assert not list((ROOT / 'site').rglob('*buyers-kit*'))
+
+from make_buyers_kit import kit_listing
+
+def test_listing_only_states_kit_facts():
+    d = kit_data('land-cruiser/80-series'); L = kit_listing(d)
+    assert L['price'] == 12 and d['name'] in L['title'] and "Buyer's Kit" in L['title']
+    assert all(s in L['description'].lower() for s in ['inspection checklist', 'which years to buy'])
+    assert not re.search(r'\$\d', L['description'])

@@ -111,3 +111,80 @@ def kit_html(d):
     env = Environment(loader=FileSystemLoader(str(ROOT / 'templates')), autoescape=select_autoescape(['html']))
     env.filters['p'] = _plain
     return env.get_template('kit.html').render(d=d)
+
+
+def make_kit(g):
+    from playwright.sync_api import sync_playwright
+    d = kit_data(g)
+    KITS.mkdir(exist_ok=True)
+    stem = f"{d['fam']}-{d['gen']}"
+    html_path = KITS / f'{stem}.html'
+    html_path.write_text(kit_html(d))
+    pdf = KITS / f'{stem}.pdf'
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        pg = b.new_page()
+        pg.goto(html_path.as_uri())
+        pg.wait_for_load_state('networkidle')
+        pg.pdf(path=str(pdf), format='Letter', print_background=True,
+               margin={'top': '0.6in', 'bottom': '0.7in', 'left': '0.6in', 'right': '0.6in'},
+               display_header_footer=True, header_template='<span></span>',
+               footer_template=f'<div style="font-size:7pt;color:#777;width:100%;text-align:center;font-family:Helvetica,Arial">boxytrucks.com · Buyer\'s Kit · {d["name"]} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>')
+        cp = b.new_page(viewport={'width': 1280, 'height': 720}, device_scale_factor=1)
+        cp.set_content(_cover_html(d))
+        cp.wait_for_load_state('networkidle')
+        cp.screenshot(path=str(KITS / f'{stem}-cover.png'))
+        b.close()
+    html_path.unlink()
+    (KITS / f'{stem}.listing.json').write_text(json.dumps(kit_listing(d), indent=1, ensure_ascii=False))
+    return pdf
+
+
+def _cover_html(d):
+    bg = f"background:url('file://{d['hero']}') center/cover;" if d['hero'] else 'background:#141513;'
+    return f"""<html><body style="margin:0;width:1280px;height:720px;{bg}font-family:Helvetica,Arial;">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,19,.92) 0,rgba(20,21,19,.75) 52%,rgba(20,21,19,.1) 100%)"></div>
+<div style="position:absolute;left:64px;top:64px;bottom:64px;width:640px;color:#F4F1EA;display:flex;flex-direction:column;justify-content:space-between">
+<div style="font-weight:700;letter-spacing:.18em;font-size:20px">BOXY<span style="color:#C9A24A">TRUCKS</span></div>
+<div><div style="font-family:Courier New,monospace;letter-spacing:.14em;color:#C9A24A;font-size:20px;text-transform:uppercase">Buyer's Kit · {d['years']}</div>
+<div style="font-size:84px;font-weight:700;line-height:1;letter-spacing:-.02em;margin-top:12px">{d['name']}</div>
+<div style="font-size:24px;margin-top:18px;opacity:.9">Years to buy · What it's worth · Inspection checklist · Known problems · Tires</div></div>
+<div style="font-size:16px;opacity:.75">Printable PDF{(' · Photo: ' + d['hero_credit']) if d['hero_credit'] else ''}</div></div></body></html>"""
+
+
+def kit_listing(d):
+    parts = [n for n, k in (('which years to buy', 'timeline'), ("what it's worth", 'values'), ('an inspection checklist', 'checks'),
+                            ('known problems', 'problems'), ('recalls', 'recalls'), ('tires that fit', 'fitment'),
+                            ('first services after you buy', 'first_service'), ('a one-page spec sheet', 'specsheet')) if d.get(k)]
+    lst = ', '.join(parts[:-1]) + ' and ' + parts[-1] if len(parts) > 1 else parts[0]
+    return {
+        'title': f"{d['name']} ({d['years']}) Buyer's Kit",
+        'price': 12,
+        'summary': f"Everything to check before you buy a {d['name']}, in one printable PDF.",
+        'description': (f"Looking at a {d['name']}? This kit puts {lst} in one printable PDF you can take to the viewing. "
+                        f"Printable PDF, Letter size. Every fact is sourced; the full guide stays free at {d['page_url']}"),
+    }
+
+
+def _order():
+    p = ROOT / 'reports' / 'kit-order.json'
+    gens = all_gens()
+    if p.exists():
+        o = [g for g in json.load(open(p)) if g in gens]
+        return o + [g for g in gens if g not in o]
+    return gens
+
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    if args[:1] == ['--batch']:
+        n = int(args[1]); todo = []
+        for g in _order():
+            if len(todo) >= n: break
+            if (KITS / f"{g.replace('/', '-')}.pdf").exists(): continue
+            ok, missing = kit_ready(kit_data(g))
+            if ok: todo.append(g)
+            else: print('SKIP', g, 'missing:', ', '.join(missing))
+        args = todo
+    for g in args:
+        print('made', make_kit(g))
