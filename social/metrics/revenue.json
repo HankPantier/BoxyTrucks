@@ -98,5 +98,25 @@
   "orders": null,
   "status": "Confirmed",
   "source": "data/sponsors.json"
+ },
+ {
+  "month": "2026-12",
+  "program": "CJ",
+  "detail": "Checked Dec 14 with Hank signed in. Joined: Eastwood 5%, KSP Performance 7.5%, Mavis Tires 5%, PartsGeek 5%, TOPOAK 4.2%. Pending since Oct 27: CanvasCamp, CJ Pony Parts, FinditParts, Valvoline. Pending offer: GearUP (electronic games, not relevant). Tire Rack not among joined or pending.",
+  "earnings": 0,
+  "clicks": null,
+  "orders": 0,
+  "status": "Confirmed",
+  "source": "members.cj.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "Sovrn Commerce",
+  "detail": "Denied (screenshot from Hank, Dec 14): 'does not currently meet our merchant requirements for quality, security, or transparency'; can request re-evaluation later.",
+  "earnings": 0,
+  "clicks": null,
+  "orders": null,
+  "status": "Denied",
+  "source": "platform.sovrn.com"
  }
 ]
