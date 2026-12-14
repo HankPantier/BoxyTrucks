@@ -1,6 +1,6 @@
 # BoxyTrucks Buyer's Kit: design
 
-Date: 2026-12-14. Status: draft for Hank's approval.
+Date: 2026-12-14. Status: approved by Hank Dec 14, 2026 ("plan looks right make them for all trucks").
 
 ## Intent
 
@@ -11,7 +11,7 @@ The Buyer's Kit is the first test of whether readers will pay for what BoxyTruck
 ## Goals
 
 - **Product:** a kit for one generation. It's a PDF the buyer can print and take to a viewing, and it's worth paying for because it gathers in one place what is scattered across the site.
-- **Launch:** five kits at launch, picked from the trucks whose Shorts and pages get the most attention, then add more as sales show which trucks work.
+- **Scope:** a kit for every generation that has a page (70 today; Hank, Dec 14: "make them for all trucks"), released in batches of about 10, the most-viewed trucks first.
 - **Selling:** every existing channel points to it: Short descriptions and pinned comments, Pinterest pins, and the generation's "best years", "problems" and buying pages.
 - **Tracking:** sales are counted in the weekly scoreboard (social/metrics/revenue.json).
 
@@ -54,9 +54,9 @@ All of this is pulled from the generation's page data and its extra JSON, with s
 8. **First-service list after purchase:** baseline_service and maintenance items.
 9. **Sources:** where every claim comes from, plus a link to the full free page.
 
-## Launch kits (Claude's proposal)
+## Release order (Claude's call)
 
-These five have the most-viewed Shorts or the strongest pages: 80 Series, 3rd Gen 4Runner, G 500 (W463), 100 Series and Jeep TJ. Hank can swap any.
+Batch 1 (most-viewed Shorts and strongest pages): 80 Series, 3rd Gen 4Runner, G 500 (W463), 100 Series, Jeep TJ, then the rest of the top 10 by views. Every remaining generation with a page follows in batches of about 10. A generation whose page lacks buying checks or value data gets those filled from sources first, or waits.
 
 ## How it gets built (Claude's calls)
 
@@ -69,7 +69,7 @@ These five have the most-viewed Shorts or the strongest pages: 80 Series, 3rd Ge
 ## Hank's steps
 
 1. Create a Gumroad account and connect a payout account. (Claude can't do this.)
-2. Upload each kit PDF when Claude hands it over. Claude drafts the product title, description and cover image.
+2. Upload the kits: with Hank's OK, Claude creates the products in Hank's signed-in Gumroad tab (title, description, price, cover, file), so Hank doesn't upload 70 by hand. Otherwise Hank uploads them from the drafts Claude supplies.
 3. Send Claude each product's URL. Claude wires it into the site and the social posts.
 
 ## Left to the builder
