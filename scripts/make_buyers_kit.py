@@ -9,7 +9,7 @@ import glob, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / 'scripts'))
+sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(1, str(ROOT))
 from deepdive_lib import load_page, load_extra  # noqa: E402
 
 SITE_URL = 'https://boxytrucks.com'
@@ -67,9 +67,8 @@ def kit_data(g):
         extra = {}
     family = _family(fam)
     meta = next((x for x in family.get('generations', []) if x.get('slug') == gen), {})
-    gname = meta.get('name') or page.get('title')
-    fwords = [w for w in re.split(r'[\s/-]+', family.get('name', '')) if len(w) > 2]
-    name = gname if any(w.lower() in gname.lower() for w in fwords) else f"{family.get('name', '')} {gname}".strip()
+    import build
+    name = build.sname(fam, meta) if meta else page.get("title")  # the site's own short name, e.g. "G500 G-Wagon"
     hero, hero_credit = _hero(fam, page)
     sheet = ROOT / 'social' / 'specsheets' / 'img' / f'specsheet-{fam}-{gen}.jpg'
     first = []

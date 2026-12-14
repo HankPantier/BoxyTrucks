@@ -56,3 +56,36 @@ def test_listing_only_states_kit_facts():
     assert L['price'] == 12 and d['name'] in L['title'] and "Buyer's Kit" in L['title']
     assert all(s in L['description'].lower() for s in ['inspection checklist', 'which years to buy'])
     assert not re.search(r'\$\d', L['description'])
+
+
+def test_kit_card_only_with_url():
+    import jinja2
+    env = jinja2.Environment(loader=jinja2.FileSystemLoader(str(ROOT / 'templates')))
+    kits = {'land-cruiser/80-series': {'url': 'https://boxytruckster.gumroad.com/l/x', 'price': 12, 'name': 'Land Cruiser 80 Series', 'pages': 11},
+            'jeep/cj-5': {'price': 12, 'name': 'CJ-5'}}
+    env.globals['kit_for'] = lambda f, g: (lambda k: k if k and k.get('url') else None)(kits.get(f'{f}/{g}'))
+    t = env.get_template('_kit_card.html')
+    out = t.render(fam={'slug': 'land-cruiser'}, kit_gen='80-series')
+    assert 'gumroad.com/l/x' in out and 'buyers_kit_click' in out and '$12' in out and '11-page' in out
+    assert t.render(fam={'slug': 'jeep'}, kit_gen='cj-5').strip() == ''
+    assert t.render(fam={'slug': 'jeep'}, kit_gen='tj').strip() == ''
+
+
+def test_kit_line(tmp_path):
+    sys.path.insert(0, str(ROOT / 'scripts'))
+    from kit_links import kit_line
+    p = tmp_path / 'kits.json'
+    p.write_text(json.dumps({'kits': {'jeep/cj-5': {'url': 'https://boxytruckster.gumroad.com/l/cj5', 'price': 12}, 'jeep/tj': {}}}))
+    assert kit_line('jeep/cj-5', 'youtube', p) == "Buying one? The Buyer's Kit ($12): https://boxytruckster.gumroad.com/l/cj5?utm_source=youtube&utm_medium=social&utm_campaign=buyers-kit"
+    assert kit_line('jeep/tj', 'youtube', p) is None
+    assert kit_line('jeep/xj', 'youtube', p) is None
+
+
+def test_with_kit(tmp_path):
+    from kit_links import with_kit
+    p = tmp_path / 'kits.json'
+    p.write_text(json.dumps({'kits': {'jeep/cj-5': {'url': 'https://x.gumroad.com/l/cj5', 'price': 12}}}))
+    t = with_kit('Caption.', 'jeep/cj-5', 'instagram', p)
+    assert t.endswith('utm_campaign=buyers-kit') and t.startswith('Caption.\n\nBuying one?')
+    assert with_kit(t, 'jeep/cj-5', 'instagram', p) == t
+    assert with_kit('Caption.', 'jeep/tj', 'instagram', p) == 'Caption.'

@@ -55,7 +55,7 @@ tr { break-inside: avoid; }
 
 {% if d.specsheet %}<section class="sec"><h2>Spec sheet</h2><img class="sheet" src="file://{{ d.specsheet }}" alt=""></section>{% endif %}
 
-{% if d.timeline %}<section class="sec"><h2>Which years to buy</h2>
+{% if d.timeline %}<section class="sec flow"><h2>Which years to buy</h2>
 <p class="note">Buyer consensus from owners, specialists and forums, year by year.</p>
 <table><tr><th>Year</th><th>Verdict</th><th>What changed</th></tr>
 {% for t in d.timeline %}<tr><td class="y">{{ t.year|p }}</td><td class="f f-{{ t.flag }}">{{ {'avoid':'Beware','recall':'Recall','buy':'Sweet spot'}.get(t.flag, '') }}</td><td>{{ t.change|p }}</td></tr>{% endfor %}
@@ -72,7 +72,7 @@ tr { break-inside: avoid; }
 <ul class="chk">{% for c in d.checks %}<li><div><h3>{{ c.head|p }}</h3><span>{{ c.body|p }}</span></div></li>{% endfor %}</ul>
 </section>{% endif %}
 
-{% if d.problems %}<section class="sec"><h2>Known problems</h2>
+{% if d.problems %}<section class="sec flow"><h2>Known problems</h2>
 <p class="note">What goes wrong, what you'd notice, and how big the job is. The full step-by-step fixes are free on the site.</p>
 {% for r in d.problems %}<div class="item"><h3>{{ r.title|p }}</h3>{% if r.symptoms %}<p>{{ r.symptoms|p }}</p>{% endif %}<div class="meta">{% if r.diff %}Difficulty {{ r.diff|p }}{% endif %}{% if r.cost %} · {{ r.cost|p }}{% endif %}</div></div>{% endfor %}
 </section>{% endif %}
@@ -82,14 +82,14 @@ tr { break-inside: avoid; }
 {% for r in d.recalls %}<div class="item"><h3>{{ r.title|p }}</h3><div class="meta">{{ r.years|p }}{% if r.ref %} · {{ r.ref|p }}{% endif %}</div>{% if r.summary %}<p>{{ r.summary|p }}</p>{% endif %}</div>{% endfor %}
 </section>{% endif %}
 
-{% if d.fitment %}<section class="sec"><h2>Tires that fit</h2>
+{% if d.fitment %}<section class="sec flow"><h2>Tires that fit</h2>
 {% if d.fitment.stock %}<p><b>Stock:</b> {{ d.fitment.stock|join(' · ')|p }}</p>{% endif %}
 {% if d.fitment.max_tire %}<table><tr><th>Lift</th><th>Size</th><th>What it takes</th></tr>
 {% for t in d.fitment.max_tire %}<tr><td class="y">{{ t.lift|p }}</td><td>{{ t.size|p }}</td><td>{{ t.note|p }}</td></tr>{% endfor %}</table>{% endif %}
 {% if d.fitment.wheel %}<p class="note" style="margin-top:8px">Wheels: {% for k, v in d.fitment.wheel.items() %}{{ k|replace('_',' ') }} {{ v|p }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 </section>{% endif %}
 
-{% if d.first_service %}<section class="sec"><h2>First services after you buy</h2>
+{% if d.first_service %}<section class="sec flow"><h2>First services after you buy</h2>
 {% if d.first_service_intro %}<p>{{ d.first_service_intro|p }}</p>{% endif %}
 <ul class="chk">{% for s in d.first_service %}<li><div><h3>{{ s.item|p }}</h3>{% if s.spec %}<span>{{ s.spec|p }}</span>{% endif %}{% if s.note %}<div class="note">{{ s.note|p }}</div>{% endif %}</div></li>{% endfor %}</ul>
 </section>{% endif %}

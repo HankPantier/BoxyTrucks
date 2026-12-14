@@ -159,6 +159,7 @@
         {% else %}
         <ol class="checks">{% for n in p.buying_checks %}<li><span class="no">{{ '%02d' % loop.index }}</span><div><span class="h">{{ n.head }}</span><span class="b">{{ n.body|lk }}</span></div></li>{% endfor %}</ol>
         {% endif %}
+        {% set kit_gen = g.slug if g is defined else gen_slug %}{% include "_kit_card.html" %}
         <p class="sub-intro" style="margin:0"><a class="inline-link" href="{{ root }}inspection-checklists/index.html">Take these to the test drive: get the free printable {{ p.title }} inspection checklist →</a></p>
       </section>
       {% endif %}

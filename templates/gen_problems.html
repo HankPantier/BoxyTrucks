@@ -35,6 +35,7 @@
     <div class="faq">{% for f in qs %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><div class="a"><p>{{ f.a|lk }}</p>{% if f.src %}<span class="src">SOURCE · {{ f.src }}</span>{% endif %}</div></details>{% endfor %}</div>
   </section>{% endif %}
 
+  {% set kit_gen = g.slug %}{% include "_kit_card.html" %}
   {% include "_inspect_kit.html" %}
 
   {% if checklist %}<section class="pb-cta"><span class="eyebrow">Going to look at one?</span><p>Take the printable {{ sn }} inspection checklist: every check on this page plus the model-specific ones, on one sheet. <a class="inline-link" href="{{ root }}inspection-checklists/index.html">Get the checklist →</a></p></section>{% endif %}

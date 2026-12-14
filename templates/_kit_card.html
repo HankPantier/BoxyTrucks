@@ -1,0 +1,6 @@
+{% set bk = kit_for(fam.slug, kit_gen) %}{% if bk %}
+<aside class="bk" id="buyers-kit" style="border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+  <div style="min-width:0;flex:1 1 260px"><strong>The {{ bk.name }} Buyer's Kit</strong>
+    <span class="note" style="display:block">Everything on this page plus year-by-year picks, what it's worth, recalls, tire sizes and first services, in one {{ bk.pages ~ '-page ' if bk.pages }}PDF to take to the seller. ${{ bk.price }}.</span></div>
+  <a class="btn solid" href="{{ bk.url }}" target="_blank" rel="noopener" onclick="if(window.gtag)gtag('event','buyers_kit_click',{kit:'{{ fam.slug }}/{{ kit_gen }}'});">Get the kit ↗</a>
+</aside>{% endif %}

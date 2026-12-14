@@ -881,6 +881,11 @@ def main():
                     return sp
             return None
         env.globals['sponsor_for'] = sponsor_for
+        KITS = json.loads((ROOT / 'data/kits.json').read_text()).get('kits', {}) if (ROOT / 'data/kits.json').exists() else {}
+        def kit_for(fam_slug, gen_slug):
+            k = KITS.get(f'{fam_slug}/{gen_slug}') if gen_slug else None
+            return k if k and k.get('url') else None
+        env.globals['kit_for'] = kit_for
         # Brand sponsor band (Dec 4, 2026: DVA Mechanics on every Grenadier page). Only sponsors with brand: true and a live date range.
         _m = re.match(r'(?:models|repairs)/([a-z0-9-]+)[/.]', out)
         ctx.setdefault('brand_sp', (lambda s: s if s and s.get('brand') else None)(sponsor_for(_m.group(1))) if _m else None)
