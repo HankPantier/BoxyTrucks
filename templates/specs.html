@@ -7,6 +7,7 @@
   <p class="serif" style="margin:0;max-width:760px;font-size:19px;line-height:29px;color:#D9D4C8">The numbers you need in the garage, on one page: spec sheet, capacities and service intervals, wheels and tires, and the parts to order. Sourced from owners, specialists and the factory; tags marked <span class="chk">confirm in manual</span> haven't been checked against a factory source yet.</p>
   <div class="sp-actions"><button class="btn light" type="button" onclick="window.print()">Print this page</button><a class="btn ghost-brass" href="{{ gen_href }}">Read the full guide</a></div>
 </div></section>
+{% set kit_gen = g.slug %}{% set kit_place = "sub-specs" %}{% include "_kit_hero.html" %}
 
 <div class="wrap section" style="padding-top:40px"><div class="sp-wrap">
   {% if quick_ans %}<section class="yr-verdict" id="quick-answers"><span class="eyebrow">Quick answers</span>

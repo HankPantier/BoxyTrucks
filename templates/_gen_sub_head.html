@@ -9,3 +9,4 @@
 </div>
 {% if _hp %}<figure class="sub-hero"><img src="{{ img(fam.slug, p.hero_photo) }}" alt="{{ _hp.alt }}" width="720" height="480"{% if p.hero_focus %} style="object-position:{{ p.hero_focus }}"{% endif %}><figcaption>{{ _hp.caption or '' }}{% if _hp.credit %}{% if _hp.caption %} · {% endif %}Photo: {% if _hp.source_url %}<a href="{{ _hp.source_url }}" rel="nofollow noopener" target="_blank">{{ _hp.credit }}</a>{% else %}{{ _hp.credit }}{% endif %}{% endif %}</figcaption></figure>{% endif %}
 </div></section>
+{% set kit_gen = g.slug %}{% set kit_place = "sub-" ~ (crumb|lower|replace(" ","-")|replace("&","and")) %}{% include "_kit_hero.html" %}

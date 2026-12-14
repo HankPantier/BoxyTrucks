@@ -66,7 +66,7 @@ def test_kit_card_only_with_url():
     env.globals['kit_for'] = lambda f, g: (lambda k: k if k and k.get('url') else None)(kits.get(f'{f}/{g}'))
     t = env.get_template('_kit_card.html')
     out = t.render(fam={'slug': 'land-cruiser'}, kit_gen='80-series')
-    assert 'gumroad.com/l/x' in out and 'buyers_kit_click' in out and '$12' in out and '11-page' in out
+    assert 'gumroad.com/l/x' in out and 'data-bk="buying-section"' in out and 'utm_campaign=buyers-kit' in out and '$12' in out and '11-page' in out
     assert t.render(fam={'slug': 'jeep'}, kit_gen='cj-5').strip() == ''
     assert t.render(fam={'slug': 'jeep'}, kit_gen='tj').strip() == ''
 
@@ -89,3 +89,14 @@ def test_with_kit(tmp_path):
     assert t.endswith('utm_campaign=buyers-kit') and t.startswith('Caption.\n\nBuying one?')
     assert with_kit(t, 'jeep/cj-5', 'instagram', p) == t
     assert with_kit('Caption.', 'jeep/tj', 'instagram', p) == 'Caption.'
+
+
+def test_kit_hero_cta_tracked():
+    import jinja2
+    env = jinja2.Environment(loader=jinja2.FileSystemLoader(str(ROOT / 'templates')))
+    kits = {'land-cruiser/80-series': {'url': 'https://boxytruckster.gumroad.com/l/80-series-buyers-kit', 'price': 12, 'name': '80 Series Land Cruiser', 'pages': 10}}
+    env.globals['kit_for'] = lambda f, g: (lambda k: k if k and k.get('url') else None)(kits.get(f'{f}/{g}'))
+    out = env.get_template('_kit_hero.html').render(fam={'slug': 'land-cruiser'}, kit_gen='80-series', kit_place='gen-top', root='../../')
+    assert 'utm_campaign=buyers-kit' in out and 'utm_content=gen-top' in out and 'utm_term=land-cruiser-80-series' in out
+    assert 'buyers_kit_click' in out and 'Get the kit · $12' in out and 'id="bk-sticky"' in out
+    assert env.get_template('_kit_hero.html').render(fam={'slug': 'jeep'}, kit_gen='tj', kit_place='gen-top', root='').strip() == ''

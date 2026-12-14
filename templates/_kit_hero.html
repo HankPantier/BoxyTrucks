@@ -1,0 +1,28 @@
+{# Buyer's Kit call to action (Hank, Dec 14, 2026: "very noticeable", tracked; it is our only revenue source).
+   Set kit_gen and kit_place before including. UTM: utm_content = <placement>, GA4 event buyers_kit_click {kit, placement}. #}
+{% set bk = kit_for(fam.slug, kit_gen) %}{% if bk %}
+{% set bk_href = bk.url ~ '?utm_source=boxytrucks&utm_medium=site&utm_campaign=buyers-kit&utm_content=' ~ kit_place ~ '&utm_term=' ~ fam.slug ~ '-' ~ kit_gen %}
+<section class="bk-hero" aria-label="{{ bk.name }} Buyer's Kit" style="background:#141513;color:#F4F1EA;border-top:4px solid #C9A24A;border-bottom:1px solid #2a2b28">
+  <div class="wrap" style="padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px">
+    <a href="{{ bk_href }}" target="_blank" rel="noopener" data-bk="{{ kit_place }}" style="flex:0 0 auto"><img src="{{ root }}img/kits/{{ fam.slug }}-{{ kit_gen }}.jpg" alt="{{ bk.name }} Buyer's Kit cover" width="112" height="112" style="width:112px;height:112px;border-radius:8px;display:block;box-shadow:0 6px 24px rgba(0,0,0,.45)"></a>
+    <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:6px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#C9A24A">Buying one? · Printable PDF · ${{ bk.price }}</span>
+      <strong style="font-size:clamp(20px,2.4vw,26px);line-height:1.15;letter-spacing:-.01em">The {{ bk.name }} Buyer's Kit</strong>
+      <span style="font-size:15px;line-height:1.5;color:#D9D4C8">Which years to buy, what it's worth, a tick-box inspection checklist, the known problems and what they cost, recalls, tires and first services, in {{ bk.pages ~ ' pages' if bk.pages else 'one PDF' }} you can take to the seller.</span>
+    </div>
+    <a class="bk-btn" href="{{ bk_href }}" target="_blank" rel="noopener" data-bk="{{ kit_place }}" style="flex:0 0 auto;background:#C9A24A;color:#141513;font-weight:700;font-size:18px;padding:16px 26px;border-radius:8px;text-decoration:none;white-space:nowrap">Get the kit · ${{ bk.price }} →</a>
+  </div>
+</section>
+{% if not bk_sticky_done %}{% set bk_sticky_done = true %}
+<div id="bk-sticky" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141513;color:#F4F1EA;border-top:3px solid #C9A24A;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;box-shadow:0 -6px 24px rgba(0,0,0,.35)">
+  <span style="flex:1;min-width:0;font-size:15px;line-height:1.3"><strong>{{ bk.name }} Buyer's Kit</strong><span style="color:#D9D4C8"> · years, value, checklist, problems</span></span>
+  <a href="{{ bk.url }}?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=sticky&amp;utm_term={{ fam.slug }}-{{ kit_gen }}" target="_blank" rel="noopener" data-bk="sticky" style="background:#C9A24A;color:#141513;font-weight:700;padding:10px 16px;border-radius:6px;text-decoration:none;white-space:nowrap">${{ bk.price }} →</a>
+  <button type="button" aria-label="Close" data-bk-close style="background:none;border:0;color:#B9B3A6;font-size:22px;line-height:1;padding:4px 6px;cursor:pointer">×</button>
+</div>
+<script>(function(){var k='{{ fam.slug }}/{{ kit_gen }}',s=document.getElementById('bk-sticky'),closed=false;
+try{closed=sessionStorage.getItem('bk-x')==='1'}catch(e){}
+function on(){if(!closed&&window.scrollY>900)s.hidden=false;}window.addEventListener('scroll',on,{passive:true});
+s.querySelector('[data-bk-close]').addEventListener('click',function(){s.hidden=true;closed=true;try{sessionStorage.setItem('bk-x','1')}catch(e){}if(window.gtag)gtag('event','buyers_kit_dismiss',{kit:k});});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-bk]');if(!a)return;if(window.gtag)gtag('event','buyers_kit_click',{kit:k,placement:a.getAttribute('data-bk'),link_url:a.href});});
+if(window.gtag)gtag('event','buyers_kit_view',{kit:k,placement:'{{ kit_place }}',non_interaction:true});})();</script>
+{% endif %}{% endif %}
