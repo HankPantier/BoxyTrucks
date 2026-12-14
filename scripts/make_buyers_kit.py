@@ -52,7 +52,9 @@ def _hero(fam, page):
     for f in files:
         meta = next((p for p in photos if p.get('file') == f), {})
         own = 'boxytrucks' in f"{meta.get('source', '')} {meta.get('credit', '')}".lower()  # Hank's own photos need his OK first
-        if f and not own and f'{fam}/{f}' not in blocked and (ROOT / 'site' / 'img' / fam / f).exists():
+        alt = f"{meta.get('alt', '')} {meta.get('caption', '')}".lower()
+        held = re.search(r'\b(parked|street|show|lot|lawn|museum|display|crowd|event|campsite)\b', alt)  # same holds as social posts
+        if f and not own and not held and f'{fam}/{f}' not in blocked and (ROOT / 'site' / 'img' / fam / f).exists():
             credit = ' · '.join(x for x in (meta.get('credit'), meta.get('source')) if x)
             return str(ROOT / 'site' / 'img' / fam / f), credit
     return None, ''
