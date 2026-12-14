@@ -13,8 +13,18 @@
   "max_tire": [
    {
     "lift": "Stock",
+    "size": "265/65R18 (≈31.6 in)",
+    "note": "Expedition Portal owner HeliNomad runs 265/65R18 on a stock-suspension G 550: about 1 in over stock, no rubbing at full articulation, and no ESP or speedometer change he could notice."
+   },
+   {
+    "lift": "Stock",
     "size": "275/70R18 (≈33 in)",
     "note": "Fits an unlifted G 500 on factory 18s per Expedition Portal owners; a 285/65R18 rubs slightly at full left lock, and an ET63 aftermarket wheel rubbed where ET43 G 550 wheels didn't. Re-code the tire size so the speedo and ESP agree."
+   },
+   {
+    "lift": "Stock + 30 mm spacers",
+    "size": "295/70R18",
+    "note": "An MBWorld owner (ThreeSix, G 550) runs 295/70R18 with 30 mm spacers and reports very minimal rubbing on the front liner. A 2002 G 500 owner was told 295 is about the limit with the 500's flares."
    },
    {
     "lift": "2–2.5 in",
@@ -30,6 +40,24 @@
     "lift": "4 in",
     "size": "35x11.00–35x12.50",
     "note": "JWO 4-in springs: offset no higher than +20 (typically a 50 mm spacer on stock wheels), caster-correction bushings required; adjustable panhard bars and a steering stabilizer recommended. Distronic likely won't work at this height."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Expedition Portal: 2017 G550 tire options",
+    "url": "https://forum.expeditionportal.com/goto/post?id=2207603"
+   },
+   {
+    "name": "MBWorld: Biggest tire size on stock wheels",
+    "url": "https://mbworld.org/forums/g-class-w460-w461-w463/828470-biggest-tire-size-stock-wheels-2.html"
+   },
+   {
+    "name": "Eurowise: JWO 2-inch (50 mm) coil lift springs",
+    "url": "https://shop.eurowise.com/products/jwo-2-inch-50mm-coil-lift-springs"
+   },
+   {
+    "name": "Eurowise: JWO 4-inch coil lift springs",
+    "url": "https://shop.eurowise.com/products/jwo-4-inch-4-inch-coil-lift-springs"
    }
   ]
  },

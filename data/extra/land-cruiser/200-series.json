@@ -6,13 +6,24 @@
   "wheel": {
    "bolt_pattern": "5x150",
    "center_bore": "110 mm",
-   "lug_thread": "M14x1.5"
+   "lug_thread": "M14x1.5",
+   "offset_note": "About +25 mm is the offset IH8MUD owners suggest to clear the KDSS with 34–35-inch tires."
   },
   "max_tire": [
    {
     "lift": "Stock",
     "size": "285/65R18",
     "note": "IH8MUD: fits with zero rubbing. 285/70R18 rubs a bit but is manageable; 275/70s are the 'tried and true' size."
+   },
+   {
+    "lift": "Stock (with trimming)",
+    "size": "285/70R18 (≈34 in)",
+    "note": "IH8MUD owner mcgaskins ran 285/70R18 on stock 18s after removing the front mud flaps and trimming the front bumper and liner; slight KDSS contact went away with 0.75-in spacers. He tried 285/75R18 (≈35 in) and it rubbed the driver-side KDSS, so he went back."
+   },
+   {
+    "lift": "Any (offset is what matters)",
+    "size": "285/75R17 on +25 offset wheels",
+    "note": "Owners in the same IH8MUD thread say about +25 offset is what clears the KDSS; one at +25 still rubbed the KDSS arm and sway bar at full lock and trimmed the liner and mud flaps. One reply notes lift doesn't change maximum tire size on Toyota's IFS."
    },
    {
     "lift": "2.5–3 in",
@@ -22,7 +33,21 @@
    {
     "lift": "3 in",
     "size": "35x12.50R17",
-    "note": "Owners report front mud flaps removed, a Slee KDSS relocation, light fender-liner trimming and aftermarket wheels. Without those, 35s rub on the stock upper control arms and KDSS arms. One set measured just over 34 inches mounted."
+    "note": "Owners report front mud flaps removed, a Slee KDSS relocation, light fender-liner trimming and aftermarket wheels. Without those, 35s rub on the stock upper control arms and KDSS arms. One set measured just over 34 inches mounted. Owners in the roll call say a '35' usually measures about 34 in mounted."
+   }
+  ],
+  "sources": [
+   {
+    "name": "IH8MUD: 34s vs 35s on the 200",
+    "url": "https://forum.ih8mud.com/threads/34s-vs-35s-on-the-200.1145845/"
+   },
+   {
+    "name": "IH8MUD: 35\"+ Tire Roll-call (200s only)",
+    "url": "https://forum.ih8mud.com/threads/35-tire-roll-call-200s-only.977818/"
+   },
+   {
+    "name": "IH8MUD: 275/70/18 DuraTrac on a stock '16 LC, rub or no rub?",
+    "url": "https://forum.ih8mud.com/threads/275-70-18-duratrac-on-a-stock-16-lc-rub-or-no-rub.1197926/"
    }
   ]
  },

@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-13
+Source: https://boxytrucks.com/ · generated 2026-12-14
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -4990,7 +4990,9 @@ Strip the G 500 down and you find a 1970s off-roader that was never diluted. The
 - Center Bore: 84.1 mm
 - Lug Thread: M14x1.5 (lug bolts)
 - Lug Torque: 96 lb-ft (130 N·m) — figure from the 2013–2015 US G-Class operator's manuals
+- Biggest tire, Stock lift: 265/65R18 (≈31.6 in) (Expedition Portal owner HeliNomad runs 265/65R18 on a stock-suspension G 550: about 1 in over stock, no rubbing at full articulation, and no ESP or speedometer change he could notice.)
 - Biggest tire, Stock lift: 275/70R18 (≈33 in) (Fits an unlifted G 500 on factory 18s per Expedition Portal owners; a 285/65R18 rubs slightly at full left lock, and an ET63 aftermarket wheel rubbed where ET43 G 550 wheels didn't. Re-code the tire size so the speedo and ESP agree.)
+- Biggest tire, Stock + 30 mm spacers lift: 295/70R18 (An MBWorld owner (ThreeSix, G 550) runs 295/70R18 with 30 mm spacers and reports very minimal rubbing on the front liner. A 2002 G 500 owner was told 295 is about the limit with the 500's flares.)
 - Biggest tire, 2–2.5 in lift: 33x11.00–33x12.50 (or metric equivalent) (JWO 2-in and Eurowise 60 mm springs are sold as 33-in setups; JWO says keep wheel offset at +30 or lower (about a 30 mm spacer on most stock wheels) and fit longer shocks.)
 - Biggest tire, 3 in lift: 35 in (GwagenParts' ~75 mm front kit claims room for 35s; spacers may be needed to stop rubbing, and the kit includes caster-correction bushings.)
 - Biggest tire, 4 in lift: 35x11.00–35x12.50 (JWO 4-in springs: offset no higher than +20 (typically a 50 mm spacer on stock wheels), caster-correction bushings required; adjustable panhard bars and a steering stabilizer recommended. Distronic likely won't work at this height.)
@@ -5092,7 +5094,7 @@ Assume nothing was done and reset every fluid and filter in the first month: on 
 
 ### FAQ
 Q: What’s the biggest tire I can fit without a lift?
-A: A 275/70R18 — roughly a 33-inch tire — on the factory 18-inch wheels. Owners on Expedition Portal report it fits an unlifted G 500; one saw rubbing only on aftermarket ET63-offset wheels. A 285/65R18 can rub slightly at full left lock. Re-code the tire size with a Mercedes diagnostic tool so the speedometer and ESP stay accurate.
+A: About 33 inches on factory 18s. Expedition Portal owners report 275/70R18 fits an unlifted G 500, and one G 550 owner runs 265/65R18 (about an inch over stock) with no rubbing at full articulation. 285/65R18 rubs slightly at full left lock, and wheel offset matters: an ET63 aftermarket wheel rubbed where ET43 G 550 wheels didn't. On MBWorld, one owner runs 295/70R18 with 30 mm spacers and only minimal liner rub, and 295 is described as about the limit for the G 500's flares. For 33s on a lift, JWO's 2-inch springs call for an offset of +30 or lower; 35s need the 4-inch springs, offset +20 or lower and caster-correction bushings. Re-code the tire size afterwards so the speedometer and ESP agree.
 
 Q: What size are the factory tires?
 A: P265/60R18 on 18-inch wheels for 2002–2008 US G 500s — about 30.5 inches tall, which is why there’s room to go up.
@@ -15929,9 +15931,12 @@ The 200 is built on a new, stronger frame with independent front suspension and 
 - Bolt Pattern: 5x150
 - Center Bore: 110 mm
 - Lug Thread: M14x1.5
+- Offset Note: About +25 mm is the offset IH8MUD owners suggest to clear the KDSS with 34–35-inch tires.
 - Biggest tire, Stock lift: 285/65R18 (IH8MUD: fits with zero rubbing. 285/70R18 rubs a bit but is manageable; 275/70s are the 'tried and true' size.)
+- Biggest tire, Stock (with trimming) lift: 285/70R18 (≈34 in) (IH8MUD owner mcgaskins ran 285/70R18 on stock 18s after removing the front mud flaps and trimming the front bumper and liner; slight KDSS contact went away with 0.75-in spacers. He tried 285/75R18 (≈35 in) and it rubbed the driver-side KDSS, so he went back.)
+- Biggest tire, Any (offset is what matters) lift: 285/75R17 on +25 offset wheels (Owners in the same IH8MUD thread say about +25 offset is what clears the KDSS; one at +25 still rubbed the KDSS arm and sway bar at full lock and trimmed the liner and mud flaps. One reply notes lift doesn't change maximum tire size on Toyota's IFS.)
 - Biggest tire, 2.5–3 in lift: 285/75R17 or LT285/70R18 (about 34 in) (A common size on lifted trucks in the forum's 35-inch roll call, usually with aftermarket upper control arms and wheels.)
-- Biggest tire, 3 in lift: 35x12.50R17 (Owners report front mud flaps removed, a Slee KDSS relocation, light fender-liner trimming and aftermarket wheels. Without those, 35s rub on the stock upper control arms and KDSS arms. One set measured just over 34 inches mounted.)
+- Biggest tire, 3 in lift: 35x12.50R17 (Owners report front mud flaps removed, a Slee KDSS relocation, light fender-liner trimming and aftermarket wheels. Without those, 35s rub on the stock upper control arms and KDSS arms. One set measured just over 34 inches mounted. Owners in the roll call say a '35' usually measures about 34 in mounted.)
 
 ### Buying checks
 - Look for pink crust at the water pump: Dried pink coolant running down the front of the engine from the water-pump weep hole is the classic 3UR sign. One owner's build thread notes the engine is known for water-pump weeps around 100,000 miles, and that the pump usually gives plenty of warning.
@@ -16023,7 +16028,7 @@ Assume nothing was done. The 200 is easy to keep alive, but 'lifetime' fluids, d
 
 ### FAQ
 Q: What's the biggest tire I can fit without a lift?
-A: On IH8MUD, one owner says 285/65R18 'will fit fine with zero rubbing' on a stock truck and 285/70R18 'will rub a bit but should be manageable'; others in the same thread report the 285/70 needs heat-gunning and trimming of the plastic, so treat 285/65R18 as the no-work size. One owner running 285/70R17s on aftermarket wheels reported light rubbing on the plastic liner, fixed with a heat gun. The tire-database thread calls 275/70s 'tried and true'. For anything bigger, check the forum's 200 Series Tire and Wheel Size Database.
+A: About 33 inches without changes: IH8MUD owners report 285/65R18 fits a stock 200 with no rubbing, and 275/70R18 is the tried-and-true size. 285/70R18 (about 34 in) fits the factory 18s if you remove the front mud flaps and trim the bumper and liner; one owner's slight KDSS contact went away with 0.75-inch spacers, but 285/75R18 (about 35 in) rubbed his driver-side KDSS. Wheel offset matters more than lift on the 200's IFS: owners suggest about +25 mm to clear the KDSS. True 35s need a KDSS relocation, fender-liner trimming and aftermarket wheels. Stock size is 285/60R18.
 
 Q: How much can it tow?
 A: KBB lists 8,500 lb for 2008, 8,200 lb for 2015 and 8,100 lb for 2016–2021. An IH8MUD owner with a 2013 quotes 8,500 lb with an 850 lb maximum tongue weight. Weight distribution helps the short 112-inch wheelbase, and rear air helpers fix sag.
