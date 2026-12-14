@@ -45,7 +45,13 @@ def blocklist_files():
     return set((b.get('files') or {}).keys())
 
 
-def _hero(fam, page):
+# Kits whose remaining photos break the social photo rules (lot/museum, campsite, parked, close-up, yard): plain cover.
+TYPE_ONLY = {'land-cruiser/fj25', 'trooper/trooper-2', 'jeep/wagoneer-ws', 'g-class/g63-6x6', 'bronco/bronco-ii'}
+
+
+def _hero(fam, page, gen=None):
+    if f'{fam}/{gen}' in TYPE_ONLY:
+        return None, ''
     blocked = blocklist_files()
     photos = page.get('photos') or []
     files = [page.get('hero_photo')] + [p.get('file') for p in photos]
@@ -71,7 +77,7 @@ def kit_data(g):
     meta = next((x for x in family.get('generations', []) if x.get('slug') == gen), {})
     import build
     name = build.sname(fam, meta) if meta else page.get("title")  # the site's own short name, e.g. "G500 G-Wagon"
-    hero, hero_credit = _hero(fam, page)
+    hero, hero_credit = _hero(fam, page, gen)
     sheet = ROOT / 'social' / 'specsheets' / 'img' / f'specsheet-{fam}-{gen}.jpg'
     first = []
     for it in (page.get('baseline_service') or {}).get('items', []):
@@ -138,12 +144,31 @@ def make_kit(g):
                footer_template=f'<div style="font-size:7pt;color:#777;width:100%;text-align:center;font-family:Helvetica,Arial">boxytrucks.com · Buyer\'s Kit · {d["name"]} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>')
         cp = b.new_page(viewport={'width': 1280, 'height': 720}, device_scale_factor=1)
         cov = KITS / f'{stem}-cover.html'; cov.write_text(_cover_html(d)); cp.goto(cov.as_uri())
+        tp = b.new_page(viewport={'width': 600, 'height': 600}, device_scale_factor=1)
+        th = KITS / f'{stem}-thumb.html'; th.write_text(_thumb_html(d)); tp.goto(th.as_uri()); tp.wait_for_timeout(300)
+        tp.screenshot(path=str(KITS / f'{stem}-thumb.png')); th.unlink()
         cp.wait_for_load_state('networkidle')
         cp.screenshot(path=str(KITS / f'{stem}-cover.png'))
         b.close()
     html_path.unlink(); cov.unlink()
     (KITS / f'{stem}.listing.json').write_text(json.dumps(kit_listing(d), indent=1, ensure_ascii=False))
     return pdf
+
+
+def _short_years(y):
+    m = re.match(r'\d{4}\s*[–-]\s*(\d{4}|present)', y or '')
+    return m.group(0) if m else (y or '')
+
+
+def _thumb_html(d):
+    """600×600 square for the Gumroad thumbnail: photo with the name over a dark band."""
+    bg = f"background:url('file://{d['hero']}') center/cover;" if d['hero'] else 'background:#141513;'
+    return f"""<html><body style="margin:0;width:600px;height:600px;{bg}font-family:Helvetica,Arial;position:relative">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,19,.55) 0,rgba(20,21,19,.05) 30%,rgba(20,21,19,.5) 55%,rgba(20,21,19,.95) 100%)"></div>
+<div style="position:absolute;left:40px;top:36px;font-weight:700;letter-spacing:.18em;font-size:18px;color:#F4F1EA">BOXY<span style="color:#C9A24A">TRUCKS</span></div>
+<div style="position:absolute;left:40px;right:40px;bottom:40px;color:#F4F1EA">
+<div style="font-family:Courier New,monospace;letter-spacing:.14em;color:#C9A24A;font-size:18px;text-transform:uppercase">Buyer's Kit · {_short_years(d['years'])}</div>
+<div style="font-size:52px;font-weight:700;line-height:1.02;letter-spacing:-.02em;margin-top:10px">{d['name']}</div></div></body></html>"""
 
 
 def _cover_html(d):
@@ -158,16 +183,20 @@ def _cover_html(d):
 <div style="font-size:16px;opacity:.75">Printable PDF{(' · Photo: ' + d['hero_credit']) if d['hero_credit'] else ''}</div></div></body></html>"""
 
 
+def _a(name):
+    return 'an' if re.match(r'(8|11|18|[AEIOU])', name or '') else 'a'
+
+
 def kit_listing(d):
     parts = [n for n, k in (('which years to buy', 'timeline'), ("what it's worth", 'values'), ('an inspection checklist', 'checks'),
                             ('known problems', 'problems'), ('recalls', 'recalls'), ('tires that fit', 'fitment'),
                             ('first services after you buy', 'first_service'), ('a one-page spec sheet', 'specsheet')) if d.get(k)]
     lst = ', '.join(parts[:-1]) + ' and ' + parts[-1] if len(parts) > 1 else parts[0]
     return {
-        'title': f"{d['name']} ({d['years']}) Buyer's Kit",
+        'title': f"{d['name']} ({(re.match(r'\d{4}\s*[–-]\s*(\d{4}|present)', d['years'] or '') or re.match(r'.*', d['years'] or '')).group(0).strip()}) Buyer's Kit",
         'price': 12,
-        'summary': f"Everything to check before you buy a {d['name']}, in one printable PDF.",
-        'description': (f"Looking at a {d['name']}? This kit puts {lst} in one printable PDF you can take to the viewing. "
+        'summary': f"Everything to check before you buy {_a(d['name'])} {d['name']}, in one printable PDF.",
+        'description': (f"Looking at {_a(d['name'])} {d['name']}? This kit puts {lst} in one printable PDF you can take to the viewing. "
                         f"Printable PDF, Letter size. Every fact is sourced; the full guide stays free at {d['page_url']}"),
     }
 
