@@ -6,7 +6,7 @@ Date: 2026-12-14. Status: draft for Hank's approval.
 
 Hank, Dec 14: "over the next 3 months i would just like to see it start generating SOME income. Anything as a proof of concept we could build on. If it generated $250 i would be stoked."
 
-The Buyer's Kit is the first test of whether readers will pay for what BoxyTrucks knows. It is a paid, downloadable PDF for one truck generation, sold to someone about to buy that truck. Success means **about $250 in sales by mid-March 2026**, which at $12 is roughly 20–25 sales. It also means we learn which trucks and which channels sell, so we can build on it.
+The Buyer's Kit is the first test of whether readers will pay for what BoxyTrucks knows. It is a paid, downloadable PDF for one truck generation, sold to someone about to buy that truck. Success means **about $250 in sales by mid-March 2027**, which at $12 is roughly 20–25 sales. It also means we learn which trucks and which channels sell, so we can build on it.
 
 ## Goals
 
