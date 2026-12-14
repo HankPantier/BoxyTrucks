@@ -16,6 +16,9 @@ const I = { // simple line icons, drawn here
   tow: '<path d="M3 16h11l3-5h3v5h1M6 19a2 2 0 1 0 0-.1M17 19a2 2 0 1 0 0-.1M14 16v-6"/>',
   tire: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',
   price: '<path d="M12 3v18M16 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H8"/>',
+  buy: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  avoid: '<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.1"/>',
+  note: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/>',
 };
 const svg = k => `<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#C9A86A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${I[k] || I.engine}</svg>`;
 const mark = `<svg viewBox="0 0 64 64" width="40"><path d="M1 1 H63 V63 H53 A13 13 0 0 0 27 63 H1 Z" fill="none" stroke="#B0915A" stroke-width="2.6"/><rect x="1" y="33" width="62" height="2.4" fill="#B0915A"/><circle cx="40" cy="63" r="9.5" fill="#B0915A"/><circle cx="40" cy="63" r="3.5" fill="#0E0F0E"/></svg>`;
