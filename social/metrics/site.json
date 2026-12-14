@@ -1110,5 +1110,293 @@
   "value": null,
   "period": "Not read: the Bing Webmaster account signed in on Chrome has no sites",
   "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "search_clicks",
+  "label": "Search clicks",
+  "value": 7,
+  "period": "Dec 6–12",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "search_impressions",
+  "label": "Search impressions",
+  "value": 658,
+  "period": "Dec 6–12 (daily 62–119; 28-day low 37 on Dec 3; ~950–1,190 a day before Nov 21)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "search_position",
+  "label": "Average search position",
+  "value": 57.8,
+  "period": "Dec 6–12",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "pages_indexed",
+  "label": "Pages indexed",
+  "value": 1450,
+  "period": "as of Dec 14 (shown as 1.45K; 128 not indexed: 85 Discovered, 26 canonical alternates, 10 Crawled, 4 noindex, 3 redirects)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "page_views",
+  "label": "Page views",
+  "value": 435,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "users",
+  "label": "Users",
+  "value": 129,
+  "period": "Dec 7–13 (active users)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_instagram",
+  "label": "Sessions from Instagram",
+  "value": 18,
+  "period": "Dec 7–13 (ig 9 + instagram 9)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_x",
+  "label": "Sessions from X",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_pinterest",
+  "label": "Sessions from Pinterest",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_youtube",
+  "label": "Sessions from YouTube",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_tiktok",
+  "label": "Sessions from TikTok",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_reddit",
+  "label": "Sessions from Reddit",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_google",
+  "label": "Sessions from Google",
+  "value": 8,
+  "period": "Dec 7–13 (plus 1 from search.google.com)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_chatgpt",
+  "label": "Sessions from ChatGPT",
+  "value": 44,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_bing",
+  "label": "Sessions from Bing",
+  "value": 6,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_duckduckgo",
+  "label": "Sessions from DuckDuckGo",
+  "value": 4,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_perplexity",
+  "label": "Sessions from Perplexity",
+  "value": 5,
+  "period": "Dec 7–13 (perplexity.ai 3 + perplexity 2)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "sessions_ai_other",
+  "label": "Sessions from other AI assistants (Gemini, Copilot, Claude, Meta AI)",
+  "value": 0,
+  "period": "Dec 7–13 (none of the four appeared)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "affiliate_clicks",
+  "label": "Affiliate clicks",
+  "value": 0,
+  "period": "Dec 7–13 (event not fired, second week running)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "newsletter_signups",
+  "label": "Newsletter signups",
+  "value": 2,
+  "period": "Dec 7–13 (1 user)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "deal_clicks",
+  "label": "Deal clicks",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "deal_code_copies",
+  "label": "Deal code copies",
+  "value": 0,
+  "period": "Dec 7–13",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "form_submits",
+  "label": "Form submits",
+  "value": 3,
+  "period": "Dec 7–13 (9 form_start; 1 rig_submit)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-cj-5",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-patrol-60",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-prado-90",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-trooper-1",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-grand-cherokee-zj",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-lr4",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-tj",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-yj",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign; Instagram link)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "shortlink_sessions",
+  "label": "Campaign sessions: links (not a /r/ code)",
+  "value": 1,
+  "period": "Dec 7–13 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "genai_impressions",
+  "label": "Google AI Overviews / AI Mode impressions",
+  "value": 20,
+  "period": "Dec 6–12 (1 click; top: TJ Unlimited 3, Bronco 6th gen 2, 4Runner 6th gen liftgate water 2, G55 AMG 1 with the click)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "bing_clicks",
+  "label": "Bing search clicks",
+  "value": null,
+  "period": "Not read: the Bing Webmaster account signed in on Chrome still has no sites (shows \"add your site\")",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "bing_impressions",
+  "label": "Bing search impressions",
+  "value": null,
+  "period": "Not read: the Bing Webmaster account signed in on Chrome still has no sites (shows \"add your site\")",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-14",
+  "metric": "bing_ai_citations",
+  "label": "Bing AI citations",
+  "value": null,
+  "period": "Not read: the Bing Webmaster account signed in on Chrome still has no sites (shows \"add your site\")",
+  "source": "Bing Webmaster Tools"
  }
 ]
