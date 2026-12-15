@@ -7,6 +7,33 @@ ROOT = Path(__file__).resolve().parent.parent
 KITS_JSON = ROOT / 'data' / 'kits.json'
 
 
+# Short codes for boxytrucks.com/r/<code>, which redirects straight to the kit's Gumroad page (Dec 15, 2026).
+# Instagram and TikTok captions can't hold clickable links, so their kit line uses a short URL people can type.
+SHORT_OVERRIDES = {'sixth-gen': 'bronco', '3rd-gen': '4runner-3rd-gen', 'defender-90-110': 'defender',
+                   'pinzgauer-710-712': 'pinzgauer', 'suburban-square': 'suburban', 'jimny-jb74': 'jimny',
+                   'pajero-gen3': 'pajero', 'patrol-60': 'patrol-60'}
+SHORT_SOURCES = {'instagram': '', 'tiktok': '-tt'}
+
+
+def kit_code(g, utm_source='instagram'):
+    gen = g.split('/')[-1]
+    return 'kit-' + SHORT_OVERRIDES.get(gen, gen) + SHORT_SOURCES.get(utm_source, '')
+
+
+def kit_shortlinks(path=None):
+    """{code: {'to': gumroad url, 'src': source}} for every live kit, for build.py to write as /r/ redirects."""
+    try:
+        kits = json.loads(Path(path or KITS_JSON).read_text()).get('kits', {})
+    except (FileNotFoundError, ValueError):
+        return {}
+    out = {}
+    for g, k in kits.items():
+        if k.get('url'):
+            for src in SHORT_SOURCES:
+                out[kit_code(g, src)] = {'to': k['url'], 'src': src}
+    return out
+
+
 def kit_line(g, utm_source, path=None):
     try:
         kits = json.loads(Path(path or KITS_JSON).read_text()).get('kits', {})
@@ -16,6 +43,9 @@ def kit_line(g, utm_source, path=None):
     url = k.get('url')
     if not url:
         return None
+    if utm_source in SHORT_SOURCES:
+        name = f"{k['name']} " if k.get('name') else ''
+        return f"Buying one? The {name}Buyer's Kit, a ${k.get('price', 12)} PDF to take to the seller: boxytrucks.com/r/{kit_code(g, utm_source)}"
     sep = '&' if '?' in url else '?'
     return f"Buying one? The Buyer's Kit (${k.get('price', 12)}): {url}{sep}utm_source={utm_source}&utm_medium=social&utm_campaign=buyers-kit"
 

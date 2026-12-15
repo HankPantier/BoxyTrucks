@@ -85,10 +85,21 @@ def test_with_kit(tmp_path):
     from kit_links import with_kit
     p = tmp_path / 'kits.json'
     p.write_text(json.dumps({'kits': {'jeep/cj-5': {'url': 'https://x.gumroad.com/l/cj5', 'price': 12}}}))
-    t = with_kit('Caption.', 'jeep/cj-5', 'instagram', p)
+    t = with_kit('Caption.', 'jeep/cj-5', 'youtube', p)
     assert t.endswith('utm_campaign=buyers-kit') and t.startswith('Caption.\n\nBuying one?')
-    assert with_kit(t, 'jeep/cj-5', 'instagram', p) == t
+    assert with_kit(t, 'jeep/cj-5', 'youtube', p) == t
     assert with_kit('Caption.', 'jeep/tj', 'instagram', p) == 'Caption.'
+    # Instagram and TikTok captions can't hold links: they get a typeable short link that redirects to Gumroad (Dec 15, 2026).
+    assert with_kit('Caption.', 'jeep/cj-5', 'instagram', p).endswith('boxytrucks.com/r/kit-cj-5')
+    assert with_kit('Caption.', 'jeep/cj-5', 'tiktok', p).endswith('boxytrucks.com/r/kit-cj-5-tt')
+
+
+def test_kit_shortlinks(tmp_path):
+    from kit_links import kit_shortlinks
+    p = tmp_path / 'kits.json'
+    p.write_text(json.dumps({'kits': {'bronco/sixth-gen': {'url': 'https://x.gumroad.com/l/b6'}, 'jeep/tj': {}}}))
+    assert kit_shortlinks(p) == {'kit-bronco': {'to': 'https://x.gumroad.com/l/b6', 'src': 'instagram'},
+                                 'kit-bronco-tt': {'to': 'https://x.gumroad.com/l/b6', 'src': 'tiktok'}}
 
 
 def test_kit_hero_cta_tracked():

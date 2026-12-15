@@ -4,6 +4,13 @@
 <div class="wrap section" style="padding-top:40px"><div class="sp-wrap">
   {% if answer %}<section class="yr-verdict"><span class="eyebrow">The short answer</span><div class="prose"><p>{{ answer|lk }}</p></div></section>{% endif %}
   {% include "_verdict.html" %}
+  {# Tire buy box near the top (Dec 15, 2026): the sizes on this page with shop links, the Buyer's Kit and the free checklist. #}
+  {% if shop_sizes %}<aside class="buybox" aria-label="Shop these tires">
+    <div class="bb-col"><span class="eyebrow brass">Shopping for tires?</span><p class="bb-h">The {{ sn }} sizes on this page</p>
+      <ul>{% for t in shop_sizes[:4] %}<li><a href="{{ t.mavis }}" target="_blank" rel="noopener sponsored" data-track="buybox_click" title="Buy online, installed at a Mavis, NTB or Tire Kingdom store">{{ t.size }} <span>Mavis ↗</span></a></li>{% endfor %}</ul>
+      <a class="inline-link bb-more" href="#shop">Tire Rack and Amazon links for {{ 'all ' ~ shop_sizes|length ~ ' sizes' if shop_sizes|length > 1 else 'this size' }} →</a></div>
+    <p class="bb-disc">We may earn a commission on tire purchases, at no cost to you.</p>
+  </aside>{% endif %}
 
   <section><h2 class="h-section">Biggest {{ sn }} tire at every lift</h2>
     <div class="table-box"><table class="sp-table sp-wide"><thead><tr><th>LIFT</th><th>BIGGEST TIRE</th><th>WHAT IT TAKES</th></tr></thead>
@@ -36,6 +43,7 @@
 
   {% if f.sources %}<section class="sources"><span class="eyebrow">Sources for this page</span><ul style="margin-top:10px">{% for s in f.sources %}<li>{% if s.url %}<a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</li>{% endfor %}</ul></section>{% endif %}
 
+  {% set nl_id = 'tr' %}{% include "_nl_inline.html" %}
   {% set yt_fam = fam.slug %}{% set yt_gen = g.slug %}{% set yt_label = model %}{% include "_yt_cta.html" %}
   {% if regear %}<section><h2 class="h-section">Do you need to re-gear?</h2><div class="prose"><p>{{ regear|lk }}</p></div></section>{% endif %}
 

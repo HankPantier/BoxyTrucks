@@ -7,6 +7,15 @@
 </div></section>
 <div class="wrap section" style="padding-top:40px"><div class="by-wrap">
   {% if s.short_answer %}<section class="yr-verdict" aria-label="In short"><span class="eyebrow">In short</span><div class="prose"><p>{{ s.short_answer|lk }}</p></div></section>{% endif %}
+  {# Buy box (Dec 15, 2026, scoreboard "most important"): the swap's trucks' Buyer's Kits, inspection tools and the free checklist. #}
+  {% set sk = namespace(kits=[], years='') %}{% for t in trucks %}{% set mp = (t.model or '').split('/') %}{% if mp|length == 2 %}{% set k = kit_for(mp[0], mp[1]) %}{% if k %}{% set sk.kits = sk.kits + [dict(k, fam=mp[0], gen=mp[1])] %}{% endif %}{% endif %}{% endfor %}
+  {% if sk.kits %}<aside class="bk" id="buyers-kit" style="border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px">
+    <span class="eyebrow brass">Buying a donor truck?</span>
+    {% for k in sk.kits %}<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"><div style="min-width:0;flex:1 1 260px"><strong>The {{ k.name }} Buyer's Kit</strong><span class="note" style="display:block">Years to buy, what it's worth, the inspection checklist, recalls and first services in one {{ k.pages ~ '-page ' if k.pages }}PDF. ${{ k.price }}.</span></div>
+      <a class="btn solid" href="{{ k.url }}?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=swap-{{ s.slug }}&amp;utm_term={{ k.fam }}-{{ k.gen }}" data-bk="swap" target="_blank" rel="noopener">Get the kit ↗</a></div>{% endfor %}
+  </aside>{% endif %}
+  {% set bb_page = none %}{% set bb_years = '' %}{% set bb_more %}<p class="bb-gens">{% for t in trucks if t.href %}<a class="inline-link" href="{{ t.href }}#service">{{ t.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endset %}{% include "_buy_box.html" %}
+  {% set nl_id = 'sw' %}{% include "_nl_inline.html" %}
   <div class="prose">{% for para in s.lead %}<p{% if loop.first %} class="lead"{% endif %}>{{ para|lk }}</p>{% endfor %}</div>
   {% if trucks %}<section><h2 class="h-section">Trucks it goes into</h2><div class="rows">{% for t in trucks %}<div class="row"><span class="t">{% if t.href %}<a href="{{ t.href }}">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}</span><span class="n">{{ t.note|lk }}</span></div>{% endfor %}</div></section>{% endif %}
   {% for sec in s.sections %}<section class="prose"><h2 class="h-section">{{ sec.h }}</h2>{% for para in sec.body %}<p>{{ para|lk }}</p>{% endfor %}</section>{% endfor %}

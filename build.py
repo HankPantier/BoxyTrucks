@@ -748,8 +748,9 @@ def responsive_imgs(html):
     return _IMG_RE.sub(fix, html)
 
 def redirect_stub(target_url):
+    _canon = target_url if target_url.startswith('http') else f'{SITE_URL}{target_url.lstrip("/")}'
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved — BoxyTrucks</title>'
-            f'<link rel="canonical" href="{SITE_URL}{target_url.lstrip("/")}"><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{_canon}"><meta name="robots" content="noindex">'
             f'<meta http-equiv="refresh" content="0; url={target_url}">'
             f'<script>location.replace("{target_url}"+location.hash)</script></head>'
             f'<body><a href="{target_url}">This page has moved.</a></body></html>')
@@ -1647,7 +1648,7 @@ def main():
         trucks = []
         for t in sw.get('trucks', []):
             gi = _gen_info(t.get('model', '')) or {}
-            trucks.append({'name': gi.get('name') or t.get('model', ''), 'href': gi.get('href'), 'note': t.get('note', '')})
+            trucks.append({'name': gi.get('name') or t.get('model', ''), 'href': gi.get('href'), 'note': t.get('note', ''), 'model': t.get('model', '')})
         render('swap.html', f'engine-swaps/{sw["slug"]}.html', '../', s=sw, trucks=trucks, active='swaps', og_type='article', more=[o for o in swaps if o is not sw],
                crumbs=[('Garage', 'garage/'), ('Engine swaps', 'engine-swaps/'), (sw['title'], f'engine-swaps/{sw["slug"]}/')],
                jsonld=[{'@context': 'https://schema.org', '@type': 'Article', 'headline': sw['title'], 'url': SITE_URL + f'engine-swaps/{sw["slug"]}/', 'publisher': {'@type': 'Organization', 'name': SITE_NAME, 'url': SITE_URL}}]
@@ -1990,7 +1991,11 @@ def main():
     urls = sorted(set(SITEMAP))
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     # ---- Short links for captions and Stories (Nov 24, 2026): boxytrucks.com/r/<code> -> page + UTM, one code per post ----
-    for _code, _sl in (jload(DATA / 'shortlinks.json') or {}).items():
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / 'scripts'))
+    from kit_links import kit_shortlinks as _kit_shortlinks
+    _all_short = {**_kit_shortlinks(), **(jload(DATA / 'shortlinks.json') or {})}
+    for _code, _sl in _all_short.items():
         _to = _sl['to'] if isinstance(_sl, dict) else _sl
         _src = (_sl.get('src') if isinstance(_sl, dict) else None) or 'instagram'
         _sep = '&' if '?' in _to else '?'

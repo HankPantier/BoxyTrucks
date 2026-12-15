@@ -6,6 +6,10 @@
 > - **Videos and slideshows:** social/reels/make_reel.js adds a closing kit card automatically when the spec has `kit: "fam/gen"` or a `models/<fam>/<gen>` path in `url`/`link`. Check the last frame before posting.
 > - **Pinterest:** the pin's link is the truck's Gumroad URL (`?utm_source=pinterest&utm_medium=social&utm_campaign=buyers-kit`) instead of the site.
 > - A post covering several trucks (comparisons, stacks) ends with the kit of the first truck named, plus boxytrucks.com/buyers-kits.
+> - **Dec 15, 2026 (Hank: "offer the PDF directly from our social media"):** Instagram and TikTok captions can't hold clickable links, so `kit_links.py` gives them a short link that redirects straight to the Gumroad page: `boxytrucks.com/r/kit-<gen>` (Instagram) and `boxytrucks.com/r/kit-<gen>-tt` (TikTok). build.py writes these for every live kit automatically (codes in `kit_code()`). YouTube and Pinterest keep the full Gumroad URL.
+> - **Pinned comments:** on YouTube, the pinned comment of every Short for a truck with a kit ends with the kit line (edit the existing pinned comment rather than adding a second one). On TikTok, pin a comment with the short link.
+> - **When a new kit goes live**, go back to that truck's years-to-avoid posts (social/shorts-years.json and posts.json) and add the kit line to the YouTube description and pinned comment, the Instagram caption and a TikTok pinned comment. Years posts are our best format and their viewers are shopping.
+> - Profiles: YouTube channel's first link is the Gumroad shop (it shows in the channel header); the Instagram bio says "$12 Buyer's Kits + free guides below" and /links shows every live kit. Add the Gumroad shop as a second Instagram bio link from the phone app (the web editor can't change links).
 
 
 One $12 PDF per generation, sold on Gumroad (shop: boxytruckster.gumroad.com, payouts at $100).
