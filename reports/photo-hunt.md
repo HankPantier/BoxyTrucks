@@ -152,3 +152,12 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 **Rule slip:** stack #11 (80 vs 100 v2, posted to Pinterest Dec 13) used land-cruiser/lc80-toperi-mud.jpg, which is on the photo blocklist (competition event with spectators). Told Hank. The next stack check must read the blocklist first.
 
 **Next run:** Delica Space Gear (Pexels "delica 4x4", Openverse "delica"), LJ (Pexels "wrangler unlimited trail"), Comanche MJ, Scout 80/800, K5 1st gen, H1, early Bronco (water-leak Fix-it), LJ80 (chassis-rust Fix-it), Defender 90/110 (outrigger Fix-it).
+
+## 2026-12-15 (run started 8:17 pm ET Dec 14, after the evening Short)
+**Searched, nothing usable:**
+- **Delica Space Gear:** Pexels "delica 4x4" (one green L300 on a wet street, the rest Pajero/L200), Openverse "delica space gear" (77 hits, first 20 all street spotting by Hugo-90, Spanish Coches and RL GNZLZ), Unsplash "mitsubishi delica" (free: no Delicas). Still held.
+- **K5 Blazer (3rd gen):** Pexels "k5 blazer": all parked (lawns, streets, a show) or S-10 Blazers. Still held.
+- **Hummer H1:** Openverse "hummer h1 offroad" (5): TravOC "Hummer in the Mud" is the same photo already on the site as h1-river-crossing (Commons File:Hummer_H1_mud_1.jpg); the other four are KlausNahr event/paddock shots. Flickr originals return 403 from the shell anyway.
+- Seen in passing: Pexels 6778333 (a 2nd-gen Pajero, headlights on, in a snowy creek bed) looks like a good off-road Pajero gen2 photo if that page ever needs one.
+
+**Next run:** Comanche MJ (Pexels "jeep comanche"), Scout 80/800 (Openverse "international scout 80"), LJ (Pexels "suzuki lj80"), Unimog U1300L (Openverse "unimog 1300 offroad"), CJ-8 (Pexels "jeep scrambler"), Bronco II (Unsplash "bronco ii").
