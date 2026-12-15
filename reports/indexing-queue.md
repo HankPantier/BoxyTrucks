@@ -93,3 +93,8 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 
 ## 2026-12-14 (13:40 ET)
 - Requested 7 so far: the G 500 and 200 Series tire pages (deepened today), the Pinzgauer 710/712, 80 Series and Series Land Rover tire pages (deepened Dec 13), the Jimny JB23 actuator guide and the JK clockspring guide. All were already on Google and re-requested. Paused to answer Hank; the rest of the quota goes to the next items (GX460 water pump, 100 Series AHC flush, Trooper head gasket...).
+
+## 2026-12-15 (15:50 ET, run late at Hank's request)
+- Requested 11: 80 Series and Discovery 2 years pages (new sourced best/avoid years today), GX550 TPMS and GX470 exhaust manifold guides and the 70 Series tire page (deepened today), GX460 water pump and 100 Series AHC flush (deepened Dec 9); Trooper 1 head gasket and Trooper 1 maintenance (not on Google), both Unimog U1300L guides (one unknown to Google, one not on Google).
+- Quota Exceeded on the 12th (Unimog U1300L maintenance, unknown to Google); it stays at the top for tomorrow.
+- Indexing > Pages not re-checked (no quota left). Click coordinates: scale by 1324/1951.
