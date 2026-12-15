@@ -14465,12 +14465,17 @@ Under the boxy body is a heavy-duty ladder frame, in more wheelbases than any ot
 - Turning circle: 14.4 m (79); 13.6 m (76) (kerb to kerb)
 
 ### Wheels and tires
-- Stock tires: 265/70R16 on 16x7 alloy (2024 79 GXL cab-chassis, Australia), 225/95R16 on 16x6 steel (2024 76 GXL wagon, Australia)
+- Stock tires: 235/85R16 on 16x6 wheels (1984–1999 70 and 75 Series), 265/70R16 on 16x7 alloy (2024 79 GXL cab-chassis, Australia), 225/95R16 on 16x6 steel (2024 76 GXL wagon, Australia)
 - Bolt Pattern: 5x150 (1999 facelift on); earlier trucks use 6-stud wheels
 - Offset: about +5 mm (factory 16x7 on the 79)
 - Center Bore: 110.3 mm
 - Lug Thread: M14x1.5
-- Biggest tire, Stock lift: 235/85R16 (IH8MUD consensus for a stock long-wheelbase 70. 285/75R16 goes on but rubs inside at full lock on factory steel wheels unless the wheel offset changes; sagging old springs make everything rub sooner.)
+- Lug Torque: 131 N·m (97 lb-ft) alloy · 209 N·m (154 lb-ft) steel, 5-stud 76/78/79 (check your manual)
+- Note: The 70 Series Store gives the factory figures above for the 5x150, M14x1.5 79 Series, threads clean and dry, tightened in two passes, re-checked after 100 km; aftermarket wheels may specify their own torque. It's a retailer's figure, so confirm it in the factory manual. Autos TW lists 6x139.7 with a 106.1 mm centre bore for the 6-stud pattern used before the 1999 facelift.
+- Biggest tire, Stock (older 70/75) lift: 255/85R16 (≈33x10.5 in) (On IH8MUD's FJ75 thread an FZJ71 owner says 33x10.5 tires fit 'with no rub. Anything taller or wider will rub.' Owners of LJ70/BJ74-size trucks steer away from 285/75s toward 235/85 or 255/85, and warn that sagging springs and rim offset decide what rubs off-road.)
+- Biggest tire, Stock (76/78/79) lift: 265/75R16 or 285/75R16 (≈33 in) (The 70 Series Store's 79 Series guide: the 285 is wider than the guard line, so most Australian states need flares, and it rubs the inner guard at full articulation without a 2-inch lift. IH8MUD owners report 285/75R16 rubbing on the inside at full lock on factory steel wheels unless the wheel offset changes.)
+- Biggest tire, 2 in lift: 33x12.50R16 (The same guide calls a 2-inch lift 'functionally required' for articulation clearance with 33x12.50s; flares are mandatory in most states and spacers may be needed depending on wheel offset.)
+- Biggest tire, 2–3 in lift: 35x12.50R17 (preferred) or 35x12.50R16 (The 70 Series Store gives a 2-inch lift as the minimum and 3 inches as recommended, with 40–60 mm flares; speedo recalibration is typically required and some states need engineering certification. On older 75s, IH8MUD owners disagree: one with a 2-inch body lift says 35s still caught the back of the front guards, while an FJ75 owner calls 35x10.50s 'a great fit for 75's.')
 
 ### Buying checks
 - Check the A-pillars for rust: Unsealed 4X4 says rust usually starts from the inside, so look for bubbling and flaking paint and run a magnet over suspect areas. Coastal trucks rot in the A-pillars and let water in. The magazine knows of one owner who paid nearly A$15,000 to replace both pillars, so its advice is to walk away.
@@ -14550,7 +14555,7 @@ Most 70s in the US are 25-year-old grey imports (1HZ, 1PZ, 1HD-FTE or petrol 3F/
 
 ### FAQ
 Q: What's the biggest tire I can fit without a lift?
-A: The IH8MUD consensus for a stock-height long-wheelbase 70 is 235/85R16, about 31.7 inches. 285/75R16 (33 inches) will go on, but on factory steel wheels owners report it rubs on the inside at full lock unless you change wheel offset. Short-wheelbase owners in the same thread treat 255/85R16 (about 33 inches) as the sensible upper limit, and the one running them has a lift. Sagging old springs make everything rub sooner.
+A: It depends on the generation. On older 70 and 75 Series trucks, IH8MUD owners treat 255/85R16 (about 33x10.5 inches) as the limit: one says it fits 'with no rub. Anything taller or wider will rub.' On the 76, 78 and 79, the 70 Series Store says a 285/75R16 (about 33 inches) goes on at stock height but is wider than the guards, so most Australian states need flares, and it rubs the inner guard at full articulation without a 2-inch lift. IH8MUD owners also report 285s rubbing at full lock on factory steel wheels. Sagging springs and wheel offset make everything rub sooner.
 
 Q: Can I buy one in the US?
 A: Not new. Toyota never sold the 70 in the United States. Canada got a few BJ70s for the 1985–87 model years and, as of 2022, Canadian mining companies could still buy them. Americans import older trucks under the rule NHTSA set in 1989 exempting vehicles more than 25 years old.
@@ -20041,9 +20046,9 @@ Tools: Crank pulley holder · long breaker bar · torque wrench · coolant · be
 
 #### Exhaust manifold replacement (often the driver's side)
 Difficulty 4 / 5 · time Same-day job at a specialist shop · cost Parts plus labor (high: engine mounts have to come out)
-Symptoms: A ticking noise from the engine bay that is loudest cold and often fades as the manifold heats and expands. The cause is a paper-thin crack where the flange meets the first pipe.
-Fix: Soak every fastener in penetrating oil for days beforehand. The engine mounts must be released, and the engine raised, to reach the lower manifold studs. Replace the manifold assembly with new gaskets, studs and nuts. Expect seized or broken studs on rusty trucks. Afterward, idle the engine for about half an hour to burn off manufacturing oil.
-Tools: Engine support or jack · penetrating oil · stud extractor set · new manifold, gaskets, studs and nuts
+Symptoms: A ticking noise from the engine bay that is loudest on a cold start and often fades as the manifold heats and expands. The usual cause, according to Minnesota Toyota and Lexus specialist CarSpec, is a small crack where the flange is welded to the first pipe of the manifold, most often on the driver's side. Some owners first notice it alongside catalyst codes: one IH8MUD member with a 2004 GX 470 had 'the infamous exhaust manifold tick' and then P0420 and P0430.
+Fix: Confirm it first. Listen at a cold start with the hood up; a crack or a blown gasket ticks in time with the engine and quietens as the metal swells. Look for soot streaks around the flange and the first pipe on each side. Then decide between replacing and repairing. CarSpec's fix is to replace the manifold assembly, and it notes the engine mounts must be removed to reach the lower securing studs, which is why many shops quote it as a big job. One ClubLexus owner instead had the cracked driver's side welded for about $30 and spent about $50 on an OEM gasket, the exhaust donut and a Dorman stud kit. Treat a weld as a repair that can crack again. Before you start, soak every nut and stud in penetrating oil for days (owners use PB Blaster), and buy new studs before the truck is apart: the IH8MUD GX moderator's advice is 'Get all 16 just in case. That is your biggest risk.' Work the nuts with a breaker bar and steady pressure. On reassembly, owners on IH8MUD's 2UZ-FE thread clean each stud hole with carb cleaner and compressed air, chase the threads with a tap, and start the studs by hand before seating them with a Torx socket. One owner quotes the factory manual for a 2001 2UZ-FE as 32 ft-lb for the manifold nuts, tightened in three passes; confirm the figure in the manual for your year. Fit new gaskets every time. If the heat shield bolts snap, replace them rather than leaving the shield off. Afterward, idle the engine for about half an hour to burn off manufacturing oil from a new manifold, then recheck for ticking once it's cold again.
+Tools: Engine support or jack · breaker bar and swivel sockets · penetrating oil · stud extractor set and Torx socket for studs · thread-chasing tap · torque wrench · new manifold or weld repair, gaskets, studs and nuts
 
 #### Steering rack replacement
 Difficulty 3 / 5 · time ≈ half a day plus an alignment · cost $1,900 at an independent shop including tie-rod ends and high-pressure hoses (owner report). Parts run from about $300 for an aftermarket rack to about $1,000 for new OEM.

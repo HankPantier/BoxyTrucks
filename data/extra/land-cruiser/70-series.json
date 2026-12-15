@@ -1,6 +1,7 @@
 {
  "fitment": {
   "stock": [
+   "235/85R16 on 16x6 wheels (1984–1999 70 and 75 Series)",
    "265/70R16 on 16x7 alloy (2024 79 GXL cab-chassis, Australia)",
    "225/95R16 on 16x6 steel (2024 76 GXL wagon, Australia)"
   ],
@@ -8,13 +9,52 @@
    "bolt_pattern": "5x150 (1999 facelift on); earlier trucks use 6-stud wheels",
    "offset": "about +5 mm (factory 16x7 on the 79)",
    "center_bore": "110.3 mm",
-   "lug_thread": "M14x1.5"
+   "lug_thread": "M14x1.5",
+   "lug_torque": "131 N·m (97 lb-ft) alloy · 209 N·m (154 lb-ft) steel, 5-stud 76/78/79 (check your manual)",
+   "note": "The 70 Series Store gives the factory figures above for the 5x150, M14x1.5 79 Series, threads clean and dry, tightened in two passes, re-checked after 100 km; aftermarket wheels may specify their own torque. It's a retailer's figure, so confirm it in the factory manual. Autos TW lists 6x139.7 with a 106.1 mm centre bore for the 6-stud pattern used before the 1999 facelift."
   },
   "max_tire": [
    {
-    "lift": "Stock",
-    "size": "235/85R16",
-    "note": "IH8MUD consensus for a stock long-wheelbase 70. 285/75R16 goes on but rubs inside at full lock on factory steel wheels unless the wheel offset changes; sagging old springs make everything rub sooner."
+    "lift": "Stock (older 70/75)",
+    "size": "255/85R16 (≈33x10.5 in)",
+    "note": "On IH8MUD's FJ75 thread an FZJ71 owner says 33x10.5 tires fit 'with no rub. Anything taller or wider will rub.' Owners of LJ70/BJ74-size trucks steer away from 285/75s toward 235/85 or 255/85, and warn that sagging springs and rim offset decide what rubs off-road."
+   },
+   {
+    "lift": "Stock (76/78/79)",
+    "size": "265/75R16 or 285/75R16 (≈33 in)",
+    "note": "The 70 Series Store's 79 Series guide: the 285 is wider than the guard line, so most Australian states need flares, and it rubs the inner guard at full articulation without a 2-inch lift. IH8MUD owners report 285/75R16 rubbing on the inside at full lock on factory steel wheels unless the wheel offset changes."
+   },
+   {
+    "lift": "2 in",
+    "size": "33x12.50R16",
+    "note": "The same guide calls a 2-inch lift 'functionally required' for articulation clearance with 33x12.50s; flares are mandatory in most states and spacers may be needed depending on wheel offset."
+   },
+   {
+    "lift": "2–3 in",
+    "size": "35x12.50R17 (preferred) or 35x12.50R16",
+    "note": "The 70 Series Store gives a 2-inch lift as the minimum and 3 inches as recommended, with 40–60 mm flares; speedo recalibration is typically required and some states need engineering certification. On older 75s, IH8MUD owners disagree: one with a 2-inch body lift says 35s still caught the back of the front guards, while an FJ75 owner calls 35x10.50s 'a great fit for 75's.'"
+   }
+  ],
+  "sources": [
+   {
+    "name": "70 Series Store: What tyre size fits a 79 Series LandCruiser? (stock, +1, +2, +3 inch)",
+    "url": "https://70seriesstore.com/blogs/information/what-tyre-size-fits-79-series-landcruiser-stock-plus-1-plus-2-guide"
+   },
+   {
+    "name": "70 Series Store: Recommended 79 Series wheel nut torque",
+    "url": "https://jp.70seriesstore.com/blogs/information/recommended-79-series-wheel-nut-torque"
+   },
+   {
+    "name": "IH8MUD: Maximum size tire for a stock FJ75 P/U?",
+    "url": "https://forum.ih8mud.com/threads/maximum-size-tire-for-a-stock-fj75-p-u.1363411/"
+   },
+   {
+    "name": "IH8MUD: Tires for a 70LX",
+    "url": "https://forum.ih8mud.com/threads/tires-for-a-70lx.1140017"
+   },
+   {
+    "name": "Autos TW: Toyota LandCruiser 70 Series tyre size guide",
+    "url": "https://autostw.com.au/blogs/news/toyota-landcruiser-70-series-tyre-size-guide-wheel-specs-pcd-centre-bore-torque-settings"
    }
   ]
  },

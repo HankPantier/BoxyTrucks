@@ -926,12 +926,13 @@
     "path": "lexus/gx550/tire-rotation-wheel-swaps-and-tpms-registration",
     "impr_pre_drop": 29,
     "words_main": 388,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
     "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
     "log": [
      "2026-12-09: skipped; the US GX 550 owner's manual (the source for its figures) is not online, only the Quick Guide and the JP manual. Needs the manual or another source first."
-    ]
+    ],
+    "done": "2026-12-15"
    },
    {
     "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
@@ -979,9 +980,10 @@
     "path": "lexus/gx470/exhaust-manifold-replacement",
     "impr_pre_drop": 23,
     "words_main": 279,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-15"
    },
    {
     "path": "land-cruiser/100-series/flush-the-ahc-fluid",
@@ -1414,6 +1416,9 @@
     "impr_90d": 9,
     "status": "todo"
    }
+  ],
+  "progress": [
+   "2026-12-15: GX 470 exhaust manifold (CarSpec, 2 IH8MUD threads, ClubLexus; ~660 words) and GX 550 TPMS/rotation (2 Lexus GX Forum threads; ~600 words). Tire pass finished the same day."
   ]
  },
  "tire_pass": {
@@ -1528,7 +1533,8 @@
     "gen": "land-cruiser/70-series",
     "impr_90d": 27,
     "clicks_90d": 1,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-15"
    },
    {
     "path": "models/g-class/g500/tires/",
@@ -1542,7 +1548,8 @@
   "progress": [
    "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different.",
    "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers).",
-   "2026-12-12: LX570 (6 tiers from 4 IH8MUD threads: 275/60R20 fits on AHC, 285/60R20 rubs, LT285/75R17, 295/70R18, 35s on spacers, 37s with body lift; FAQ rewritten), Prado 120 (2 sources: ExplorOz thread, Koleso specs; 285/70R17 note gains the body-mount plasma cut), Y60 (4 tiers incl. stock, 2+2 lift and 5 in; 2 NissanPatrol.com.au sources)."
+   "2026-12-12: LX570 (6 tiers from 4 IH8MUD threads: 275/60R20 fits on AHC, 285/60R20 rubs, LT285/75R17, 295/70R18, 35s on spacers, 37s with body lift; FAQ rewritten), Prado 120 (2 sources: ExplorOz thread, Koleso specs; 285/70R17 note gains the body-mount plasma cut), Y60 (4 tiers incl. stock, 2+2 lift and 5 in; 2 NissanPatrol.com.au sources).",
+   "2026-12-15: land-cruiser/70-series (fitment tiers for older 70/75 and 76/78/79, lug torque, 5 sources; FAQ rewritten). Tire pass complete: 15/15."
   ]
  }
 }

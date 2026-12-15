@@ -309,6 +309,31 @@
      "supplier": "Amazon",
      "url": "https://www.amazon.com/s?k=digital+tire+pressure+gauge"
     }
+   ],
+   "know": [
+    "On Lexus GX Forum, owner cmfhsu registered four new Genuine Toyota sensors and the factory spare through the center display, with the old wheels parked well away from the truck so their sensors didn't interfere. He points to the owner's manual (page 492 in his copy) for the second-set procedure.",
+    "Member jpto says relearns often fail because of nearby sensors: the other wheel set in the garage, or another Toyota or Lexus parked close by. He also thinks trouble comes from relearning with the original spare on.",
+    "The spare is part of the system. cmfhsu found that taking the spare out caused a TPMS error and stopped the display showing any pressures; an owner in Sydney running 35-inch tires hit the same error. Owner munkeeboi kept the OEM sensor in the spare when he changed the four road wheels and had no relearn problems.",
+    "An OBD tool is the shortcut. jpto uses an Autel MaxiTPMS TS501 Pro or a Creader Elite 2.0 and says OBD programming 'works immediately and the total procedure takes under a minute.' cmfhsu suggests a full four-wheel registration may need such a tool or the dealer's GTS+ software.",
+    "A dead sensor looks like a registration failure. Owner mcclintock247 tried repeatedly to reset his snow-tire set; the cause turned out to be a broken sensor. He fitted new Lexus sensors to the aftermarket wheels, registered them as 'Set 2' and kept the original sensor in the spare.",
+    "Check the pressure you set. The same owner was first told 60 psi for his winter tires by a Tire Rack rep, later corrected to 35 psi; set the right cold pressure before using 'Set current air pressure.'"
+   ],
+   "mistakes": [
+    "Running the relearn with the other wheel set (or another Toyota) parked next to the truck.",
+    "Removing the spare or its sensor and expecting the system to keep working.",
+    "Assuming the system is faulty before checking each sensor works.",
+    "Setting pressures from a guess instead of the door placard or the tire maker's figure for your load."
+   ],
+   "cost_note": "Free if you register it yourself on the center display. A second set of wheels needs its own sensors; an OBD TPMS tool (owners use Autel and Creader models) speeds up registration. Some dealers have reset the error during other work, but one owner's dealer was 'stumped.'",
+   "refs": [
+    {
+     "name": "Lexus GX Forum: TPMS sensors not recognizing after OEM OT wheel swap",
+     "url": "https://www.lexusgxforum.com/threads/tpms-sensors-not-recognizing-after-oem-ot-wheel-swap.2837/page-2"
+    },
+    {
+     "name": "Lexus GX Forum: Recognize multiple sets of wheels?",
+     "url": "https://www.lexusgxforum.com/threads/recognize-multiple-sets-of-wheels.1634"
+    }
    ]
   },
   {
