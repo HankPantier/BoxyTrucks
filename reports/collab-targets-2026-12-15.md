@@ -57,3 +57,29 @@ Likelihood is my judgement of whether they'd say yes. Reach is the new audience 
 - Overland Journal "Write for Us" page and Expedition Portal's pitch article.
 - Fourbie: fourbieexchange.com; Classic 4x4 market-update episodes with Brian Ellis.
 - Wes Siler: Reletter listing (wessiler.substack.com).
+
+## Fourbie Exchange deep dive (Dec 15)
+
+**What Fourbie is:** a fixed-price marketplace for 4x4s and trucks, with private sellers and dealers. There are no auctions.
+- About 1,655 listings, all at asking prices.
+- Seller fees: Standard is $9 a month; Featured is $119 one-time and includes email and social promotion.
+- Dealer program with inventory feeds.
+- A $99 Valuation Report built on "real transactional and sales data".
+- A newsletter offering "the freshest listings and market insights".
+- An unexplained "Community Partner Program" link in the footer.
+- Its model pages for sellers carry no history, price ranges or buying advice.
+
+**Data we could use (only with their OK, or through a feed; never by scraping):**
+1. Live listings in our weekly for-sale picks, which are BaT-only today.
+2. Asking-vs-sold by generation: their asking prices next to our BaT sold medians in the monthly market report.
+3. Aggregated numbers behind their valuations: median asking, days to sell and share sold, by generation, credited.
+4. Demand signals: most-viewed and most-inquired models, as a "most wanted" line in the report.
+5. Supply counts on our guides: "N for sale now on Fourbie".
+
+**What we can offer them:**
+1. Buyer content for their listings and model pages: problems, best years, what to check and free checklists. This directly fills the gap on their seller pages.
+2. Our monthly BaT sold data (431 auctions in November), for their valuations and their Classic 4x4 market segments.
+3. Traffic: their listings in our weekly picks, the Dispatch and Reels, with UTM tags. Our audience is buyers, and that is who their sellers need.
+4. Owner referrals: owners who read our guides will sell one day. We'd point them at Fourbie through a referral, ideally the Community Partner Program.
+
+**Proposed deal:** a data and content swap, plus referral links. Ask what the Community Partner Program includes.
