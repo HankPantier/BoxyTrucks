@@ -22,7 +22,7 @@
    "dur": 3.2,
    "eyebrow": "What you notice",
    "title": "The symptoms",
-   "body": "The US, Australian and Hong Kong recalls say a faulty accumulator can leak its nitrogen charge.",
+   "body": "A hard pedal or slow assist on the first stop after it's been parked, an ABS-pump noise, or a warning lamp.",
    "zoom": [
     1.02,
     1.1
@@ -33,8 +33,8 @@
    "pos": "50% 55%",
    "dur": 3.4,
    "eyebrow": "The fix · 1 of 2",
-   "title": "The fix",
-   "body": "Run the VIN first.",
+   "title": "Run the VIN first",
+   "body": "US recall 01V254001 (2001 Monteros) fits an improved accumulator free; Australia's REC-003136 covers NM and NP.",
    "zoom": [
     1.05,
     1.15
@@ -45,8 +45,8 @@
    "pos": "50% 55%",
    "dur": 3.4,
    "eyebrow": "The fix · 2 of 2",
-   "title": "Then",
-   "body": "In Australia, REC-003136 covers NM and NP Pajeros (13,488 trucks) for the same accumulator losing pressure.",
+   "title": "Then find the bad part",
+   "body": "A whining pump, or boost that lasts only a few stops, points to the accumulator. Order it by VIN: 2001–02 and 2003–06 differ.",
    "zoom": [
     1.05,
     1.15
@@ -77,5 +77,6 @@
     1.12
    ]
   }
- ]
+ ],
+ "badge": "#19"
 }
