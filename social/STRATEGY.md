@@ -14,6 +14,14 @@
 Adopted Nov 1, 2026 at Hank's request: keep the single-image posts, but stop making them the only format. The goal is followers who come to the site, so every post earns a save, a share or a click.
 
 
+## Week of Dec 15, 2026: weekly plan (from the Dec 14 scoreboard)
+Numbers behind it: years Shorts average 498 YouTube views vs 134 for Fix it; Fix it's last 4 YouTube posts are at 58% of its own average ("Fading", not yet "Rest it"); on Instagram, Fix it has the best fit (5.3 follows and 4.7 site sessions per 1,000 views, vs 1.9 and 3.3 for tires).
+- **Years refill:** 5 new years Shorts from new sourced timeline flags (CarGurus LX 570 2021; RAC Discovery 2 2002 Td5; SlashGear 4Runner 5th gen 2013–16; 4X4 Australia Prado 90 3.0 diesel; Carsguide 80 Series 1991–92). Prado 90 #16, Discovery 2 #17 and 4Runner 5th gen #18 are rendered and queued. 80 Series and LX 570 are held: every photo we have of them is parked, an event or a lot. The 6 older holds still need photos from the photo hunt.
+- **Midday slot (shorts-compare.json, by "planned" date):** Wed Dec 16, "Which would you buy? #02: FJ Cruiser or 5th-gen 4Runner?" (EXP-B2). Fri Dec 18, **F1 "Keep only one" Land Cruiser** (FJ40, 70, 100, 200; fmt_experiment F1; 70 Series swapped in for the 80 because no 80 photo passes the rule). Mon Dec 21 and Tue Dec 22, **"How often?" service-interval Shorts** for Gladiator and Bronco 6G (Demand without supply: 39 and 23 impressions with 0 clicks). Years Shorts fill the other midday days.
+- **YouTube titles:** queued years Shorts drop the "#NN" title prefix, and the number moves to the top of the description (A-default).
+- **Fix it:** stays daily on Instagram. On YouTube and TikTok it should drop to every other day, but the morning Fix-it task's instructions are tied to Hank's Mac and can't be changed from here. Applied in practice by keeping the years queue full, so the midday slot doesn't fall back to Fix it.
+- **Hank's garage clip** requested for Thursday's slot.
+
 ## Dec 3, 2026: YouTube Experiment D, custom Shorts thumbnails (Hank: "adjust our strategy if you feel something in the video is worth experimenting with")
 Source: Creator Insider, Nov 27, 2026 ("New! Custom Shorts thumbnails…", youtube.com/watch?v=D-FBTLrVsTM). Shorts can now have a custom thumbnail (Studio app, and the desktop Studio edit page has the same "Upload file" option). Thumbnails are 9:16, but grids and shelves crop them, so everything important stays inside the centre 2:3 area (y 150–1770 on 1080x1920). No A/B testing for Shorts thumbnails yet, so we alternate.
 - **Why it might matter for us:** the Shorts feed autoplays and ignores thumbnails, but our channel page, search results and the Shorts shelf show them. Our Shorts currently get YouTube's auto-picked frame, which is often a half-faded transition.
