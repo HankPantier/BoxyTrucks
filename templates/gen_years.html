@@ -28,6 +28,7 @@
 
   {% if search %}<section class="find" style="max-width:640px"><span class="eyebrow brass">Find a good one</span><span class="serif">Every {{ sn }} listed across the major marketplaces, plus Bring a Trailer and Cars &amp; Bids auctions and sold results.</span>
     {% if search.at_url %}<a class="btn light" style="text-align:center" href="{{ search.at_url }}" target="_blank" rel="noopener">AutoTempest ↗</a>{% endif %}
+    {% if search.fb_url %}<a class="btn ghost-brass" style="text-align:center" href="{{ search.fb_url }}" target="_blank" rel="noopener" data-listing="fourbie" data-track="years-sale">Fourbie Exchange ↗</a>{% endif %}
     {% if search.bat_url %}<a class="btn ghost-brass" style="text-align:center" href="{{ search.bat_url }}" target="_blank" rel="noopener">Bring a Trailer ↗</a>{% endif %}
     {% if search.cab_url %}<a class="btn ghost-brass" style="text-align:center" href="{{ search.cab_url }}" target="_blank" rel="noopener">Cars &amp; Bids ↗</a>{% endif %}</section>{% endif %}
 

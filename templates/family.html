@@ -78,6 +78,7 @@
         <span class="eyebrow brass">Find one</span>
         <span class="serif">Every {{ fam.name }} for sale, by generation.</span>
         {% for g in fam.generations %}{% if g.at_url %}<a href="{{ g.at_url }}" target="_blank" rel="noopener" style="color:var(--paper);font-size:14px">{{ g.name }} · AutoTempest ↗</a>{% endif %}{% endfor %}
+        {% set fbs = fam.generations|selectattr('fb_url')|map(attribute='fb_url')|unique|list %}{% if fbs %}<a href="{{ fbs[0] }}" target="_blank" rel="noopener" data-listing="fourbie" data-track="family-find" style="color:var(--paper);font-size:14px">{{ fam.name }} on Fourbie Exchange (private sellers and dealers) ↗</a>{% endif %}
       </div>
       {% if fam.related_families %}
       <div class="rows"><span class="eyebrow" style="padding:12px 0 4px">Related families</span>

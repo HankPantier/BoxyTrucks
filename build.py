@@ -440,12 +440,50 @@ def cab_url(at_url):
     return 'https://carsandbids.com/search?' + up.urlencode(params)
 
 
+# Fourbie Exchange (fixed-price 4x4 marketplace): model-level listing pages, /listings/<make>/<model>.
+# Linking only: we never copy their photos or ad text (reports/collab-targets-2026-12-15.md, Dec 15).
+_FB_MAKE = {'chevrolet': 'chevrolet', 'dodge': 'dodge', 'ford': 'ford', 'hummer': 'hummer', 'ineos': 'ineos',
+            'international': 'international-harvester', 'isuzu': 'isuzu', 'jeep': 'jeep', 'lada': 'lada',
+            'landrover': 'land-rover', 'lexus': 'lexus', 'mercedesbenz': 'mercedes-benz', 'mitsubishi': 'mitsubishi',
+            'nissan': 'nissan', 'suzuki': 'suzuki', 'toyota': 'toyota'}
+_FB_MODEL = {'k5blazer': 'blazer', 'suburban': 'suburban', 'ramcharger': 'ramcharger', 'bronco': 'bronco',
+             'h1': 'h1', 'h2': 'h2', 'h2sut': 'h2', 'grenadier': 'grenadier', 'scout': 'scout', 'scoutii': 'scout',
+             'trooper': 'trooper', 'trooperii': 'trooper', 'cherokee': 'cherokee', 'comanche': 'comanche',
+             'gladiator': 'gladiator', 'grandcherokee': 'grand-cherokee', 'grandwagoneer': 'wagoneer',
+             'grandwagoneerl': 'wagoneer', 'wagoneer': 'wagoneer', 'wrangler': 'wrangler', 'wranglerunlimited': 'wrangler',
+             'niva': 'niva', 'defender': 'defender', 'defender90': 'defender', 'defender110': 'defender',
+             'defender130': 'defender', 'discovery': 'discovery', 'lr3': 'lr3', 'lr4': 'lr4', 'rangerover': 'range-rover',
+             'seriesi': 'series', 'seriesii': 'series', 'seriesiii': 'series', 'gx460': 'gx', 'gx470': 'gx', 'gx550': 'gx',
+             'lx450': 'lx', 'lx470': 'lx', 'lx570': 'lx', 'lx600': 'lx', 'gclass': 'g-class', 'unimog': 'unimog',
+             'delica': 'delica', 'montero': 'montero', 'pajero': 'pajero', 'patrol': 'patrol', 'jimny': 'jimny',
+             'samurai': 'samurai', '4runner': '4runner', 'fjcruiser': 'fj-cruiser', 'landcruiser': 'land-cruiser'}
+FB_UTM = 'utm_source=boxytrucks&utm_medium=referral&utm_campaign=for-sale'
+
+
+def fb_url(at_url):
+    """Fourbie Exchange listings for the same make/model as a generation's AutoTempest link (model level; no year filter)."""
+    import urllib.parse as up
+    q = dict(up.parse_qsl(up.urlparse(at_url or '').query))
+    make, model, kw = q.get('make'), q.get('model'), (q.get('keywords') or '')
+    if 'pinzgauer' in kw:
+        return f'https://fourbieexchange.com/listings/steyr-puch/pinzgauer?{FB_UTM}'
+    fm = _FB_MAKE.get(make)
+    if not fm:
+        return None
+    path = fm + ('/' + _FB_MODEL[model] if model in _FB_MODEL else '')
+    return f'https://fourbieexchange.com/listings/{path}?{FB_UTM}'
+
+
 def _add_cab(o):
     if isinstance(o, dict):
         if o.get('at_url') and not o.get('cab_url'):
             u = cab_url(o['at_url'])
             if u:
                 o['cab_url'] = u
+        if o.get('at_url') and not o.get('fb_url'):
+            u = fb_url(o['at_url'])
+            if u:
+                o['fb_url'] = u
         for v in o.values():
             _add_cab(v)
     elif isinstance(o, list):
@@ -1294,7 +1332,7 @@ def main():
          'a': 'Nearly every repair, and every item in each guide\'s “After you buy it” service list, links to the parts you need at suppliers owners trust for that truck, usually with an Amazon search alongside. (Recall checks and a few dealer-only jobs have no parts links.) Use the part numbers, check fitment against your VIN, and when in doubt call the supplier.',
          'href': 'repairs/index.html', 'cta': 'BROWSE ALL REPAIRS'},
         {'model': 'BUYING', 'q': 'Can I buy a truck here?',
-         'a': 'No, we don\'t sell anything. Each guide to a truck you can buy links straight to live AutoTempest searches plus Bring a Trailer and Cars & Bids auctions for that generation, and the buying checks tell you what to look at before you hand over money.',
+         'a': 'No, we don\'t sell anything. Each guide to a truck you can buy links straight to live AutoTempest searches, Fourbie Exchange listings, and Bring a Trailer and Cars & Bids auctions for that generation, and the buying checks tell you what to look at before you hand over money.',
          'href': 'for-sale/index.html', 'cta': 'SEE WHAT\'S FOR SALE'},
         {'model': 'YOUR RIG', 'q': 'Can my truck be featured?',
          'a': 'Yes. Send your truck, the build list and your best off-pavement photos through Show Us Your Rig. The good ones become Featured Builds on the home page and their model page, always credited to you.',
@@ -1588,7 +1626,7 @@ def main():
         'checklists': ('Free printables', 'A model-specific checklist to take to the test drive, so nothing gets missed.'),
         'inspection': ('Before you pay', 'How a pre-purchase inspection works, what it should cover and the tools that help.'),
         'importing': ('25-year rule', 'Bringing a Defender, Land Cruiser or G-Wagen into the US: the rules, the paperwork and the traps.'),
-        'sale': ('Live listings', 'Boxy 4x4s for sale now, with links to AutoTempest, Bring a Trailer and Cars & Bids for every model.'),
+        'sale': ('Live listings', 'Boxy 4x4s for sale now, with links to AutoTempest, Fourbie Exchange, Bring a Trailer and Cars & Bids for every model.'),
         'repairs': ('804 guides', 'Step-by-step DIY repairs for the common failures on every truck: difficulty, time, tools and parts.'),
         'tires': ('Every truck', 'The biggest tire on a stock truck and at every lift height, with wheel specs and where to buy.'),
         'recalls': ('By VIN', 'Every safety recall for the trucks we cover, and how to check if yours was done.'),
@@ -1675,8 +1713,8 @@ def main():
         PICKS['bids_as_of_h'] = _dh(PICKS['bids_as_of'])
     env.globals['FS_PICKS'] = PICKS
     env.globals['LATEST_MARKET'] = MARKET[0] if MARKET else None
-    render('hub.html', 'for-sale/index.html', '../', crumbs=[('For sale', 'for-sale/')], jsonld=[{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'For sale', 'url': SITE_URL + 'for-sale/'}], active='sale', title='For sale — BoxyTrucks', description='Find a boxy 4x4 for sale: ready-made AutoTempest, Bring a Trailer and Cars & Bids searches for every generation, from FJ40s to Grenadiers.', credits='',
-           hub={'kind': 'sale', 'eyebrow': 'The one you’ll own someday', 'title': 'For sale now', 'lead': 'Live AutoTempest searches across the major marketplaces, plus Bring a Trailer and Cars & Bids auctions and results, for every generation we cover. (Cars & Bids lists 1981 and newer.)'})
+    render('hub.html', 'for-sale/index.html', '../', crumbs=[('For sale', 'for-sale/')], jsonld=[{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'For sale', 'url': SITE_URL + 'for-sale/'}], active='sale', title='For sale — BoxyTrucks', description='Find a boxy 4x4 for sale: ready-made AutoTempest, Fourbie Exchange, Bring a Trailer and Cars & Bids searches for every generation, from FJ40s to Grenadiers.', credits='',
+           hub={'kind': 'sale', 'eyebrow': 'The one you’ll own someday', 'title': 'For sale now', 'lead': 'Live AutoTempest searches across the major marketplaces, Fourbie Exchange listings from private sellers and 4x4 dealers, plus Bring a Trailer and Cars & Bids auctions and results, for every generation we cover. (Fourbie links show the whole model, not one generation; Cars & Bids lists 1981 and newer.)'})
     # keep old /watch/ URL working
     (SITE / 'watch').mkdir(exist_ok=True)
     (SITE / 'watch' / 'index.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/resources/"><meta name="robots" content="noindex"><link rel="canonical" href="https://boxytrucks.com/resources/"><title>Moved to Resources — BoxyTrucks</title><a href="/resources/">Resources</a>')
@@ -1899,7 +1937,7 @@ def main():
                        ('Importing a 4x4 into the US', 'importing/index.html', 'import, 25-year rule, EPA exemption, duty, registration, JDM, legal'),
                        ('Mods & builders', 'mods/index.html', 'modifications, suppliers, builders, lift kits, armor, racks, restomods'),
                        ('Resources', 'resources/index.html', 'YouTube channels, Instagram accounts, forums, references'),
-                       ('For sale', 'for-sale/index.html', 'for sale, buy, AutoTempest, Bring a Trailer, Cars & Bids, listings, auctions'),
+                       ('For sale', 'for-sale/index.html', 'for sale, buy, AutoTempest, Fourbie Exchange, Bring a Trailer, Cars & Bids, listings, auctions'),
                        ('Show Us Your Rig', 'submit/index.html', 'submit your truck, build, photos, feature, corrections')]:
         add('Tool', _t, _u, 'BoxyTrucks', _x)
     for c in compares:
@@ -2025,7 +2063,7 @@ def main():
           f'- [TikTok @boxytrucks]({TIKTOK_URL}): short buying-guide videos',
           f'- [Mods & builders]({SITE_URL}mods/): suppliers and builders, by model',
           f'- [Resources]({SITE_URL}resources/): YouTube, Instagram, forums and references, by model',
-          f'- [For sale]({SITE_URL}for-sale/): AutoTempest, Bring a Trailer and Cars & Bids searches for every generation',
+          f'- [For sale]({SITE_URL}for-sale/): AutoTempest, Fourbie Exchange, Bring a Trailer and Cars & Bids searches for every generation',
           f'- [Disclaimer]({SITE_URL}about/disclaimer/)', f'- [Privacy]({SITE_URL}about/privacy/)',
           f'- [Affiliate disclosure]({SITE_URL}about/affiliate-disclosure/)', '']
     (SITE / 'llms.txt').write_text('\n'.join(L))
