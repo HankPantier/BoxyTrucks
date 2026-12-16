@@ -98,3 +98,8 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 - Requested 11: 80 Series and Discovery 2 years pages (new sourced best/avoid years today), GX550 TPMS and GX470 exhaust manifold guides and the 70 Series tire page (deepened today), GX460 water pump and 100 Series AHC flush (deepened Dec 9); Trooper 1 head gasket and Trooper 1 maintenance (not on Google), both Unimog U1300L guides (one unknown to Google, one not on Google).
 - Quota Exceeded on the 12th (Unimog U1300L maintenance, unknown to Google); it stays at the top for tomorrow.
 - Indexing > Pages not re-checked (no quota left). Click coordinates: scale by 1324/1951.
+
+## 2026-12-16 (14:45 ET, run late: the 13:37 run stalled on a Chrome approval prompt)
+- Requested 11: the 6th-gen 4Runner brake squeal, TJ rear main seal and LX470 AHC sensor guides (deepened today, on Google, re-requested); Unimog U1300L, Prado 120, Prado 150, Defender 90/110, Defender L663 and Discovery 1 maintenance (not on Google); Prado 90 and Discovery 2 maintenance (unknown to Google).
+- Quota Exceeded on the 12th (LR3 maintenance, not on Google); it stays at the top for tomorrow.
+- Indexing > Pages not re-checked (no quota left). Click coordinates: frame 1324 wide, inspect box (520,22), Request indexing (1030,246), Dismiss (810,497).
