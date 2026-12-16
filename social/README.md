@@ -246,7 +246,7 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 ## 2026-12-14 (Buyer's Kits launch)
 - Gumroad shop boxytruckster.gumroad.com branded (BoxyTrucks name, logo, bio, dark/Inter/gold). 10 kits live at $12; Gumroad caps new products at 10/day, so the other 57 go up daily at 15:05 ET (scheduled).
 - Site: data/kits.json (10 live), "Get the kit" card on each gen page + /years + /problems, new /buyers-kits/ page, kits strip at top of /links/ (the IG bio link).
-- IG kit Reels (scripts/make_kit_reels.py): 80 Series Dg8TR3vOJuj, FJ Cruiser Dg8TbwhObi0, G500 DhA2vd8OMtQ, Jimny JB74 DhA26UauOG9 (Dec 16, posted late from the Dec 15 slot). Remaining 8 queued, 2 a day.
+- IG kit Reels (scripts/make_kit_reels.py): 80 Series Dg8TR3vOJuj, FJ Cruiser Dg8TbwhObi0, G500 DhA2vd8OMtQ, Jimny JB74 DhA26UauOG9 (Dec 16, posted late from the Dec 15 slot), Patrol GU Y61 DhBr72NuUes, 3rd Gen 4Runner DhBsFOrOOSU (Dec 16). Next: LR3, CJ-5; 2 a day.
 - Pinterest kit pins (scripts/make_kit_pins.py, link = Gumroad): 80 Series 1128292512948584923, FJ 1128292512948585073, G500 …585096, Jimny JB74 …585125, Patrol Y61 …585159, 4Runner 3rd …585188, LR3 …585225, CJ-5 …585244, Prado 90 …585279, Defender …585302. Pin …584942 (first FJ) published without a link; edits to add it did not save. Delete it (awaiting Hank's OK).
 - New standing rule from Hank: every post ends with that truck's Gumroad kit link (see the rule block at the top of each procedure). make_reel.js now adds the kit end card automatically.
 - X: signed in as @webhank, not a BoxyTrucks account. Not posted. Hank to sign X into the BoxyTrucks account.
