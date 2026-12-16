@@ -36,6 +36,7 @@
     <div class="faq">{% for f in c.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><div class="a"><p>{{ f.a|lk }}</p></div></details>{% endfor %}</div>
   </section>{% endif %}
 
+  {% set kit_keys = ms|map(attribute='key')|list %}{% set kit_place = "compare" %}{% set kit_intro = "Narrowed it down? Each kit has which years to buy, what it's worth, a tick-box inspection checklist, the known problems and what they cost, recalls and tires, in one PDF you can take to the seller." %}{% include "_kit_strip.html" %}
   {% set nl_id = 'cmp' %}{% include "_nl_inline.html" %}
 
   <section>
