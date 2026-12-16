@@ -1700,8 +1700,12 @@ def main():
     _pf = sorted((DATA / 'for-sale').glob('*.json'), reverse=True) if (DATA / 'for-sale').exists() else []
     if _pf:
         PICKS = jload(_pf[0])
+        _kits_all = json.loads((ROOT / 'data/kits.json').read_text()).get('kits', {}) if (ROOT / 'data/kits.json').exists() else {}
         for _p in PICKS['picks']:
             _p['href'] = _gen_link(_p['fam'], _p.get('gen'), 'problems')
+            _k = _kits_all.get(f"{_p['fam']}/{_p.get('gen')}") if _p.get('gen') else None
+            if _k and _k.get('url'):
+                _p['kit_url'] = _k['url'] + '?utm_source=boxytrucks&utm_medium=referral&utm_campaign=for-sale-picks'; _p['kit_price'] = _k.get('price', 12)
             _pg = pages.get(_p['fam'], {}).get(_p.get('gen') or '') or {}
             _hf = _pg.get('hero_photo')
             if _hf:

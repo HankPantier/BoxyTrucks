@@ -51,6 +51,12 @@ def crop(src_rel, out_rel, ratio=(3, 2), width=1200, focus=None):
     return SITE_URL + out_rel
 
 
+KITS = json.loads((ROOT / 'data/kits.json').read_text()).get('kits', {}) if (ROOT / 'data/kits.json').exists() else {}
+
+def kit_link(p):
+    k = KITS.get(f"{p['fam']}/{p.get('gen')}") if p.get('gen') else None
+    return (k['url'] + '?utm_source=newsletter&utm_medium=email&utm_campaign=dispatch-picks') if k and k.get('url') else None
+
 def esc(s):
     return html.escape(str(s), quote=False)
 
@@ -154,7 +160,8 @@ def build(issue_path):
                  f'<div style="font-family:{MONO};font-size:12px;color:{STONE};padding:0 0 10px;">Ends {ends_et(p["ends"])}</div>'
                  + para(esc(p['context']), size=16) +
                  f'<div style="font-family:{SANS};font-size:15px;"><a href="{p["url"]}" style="{link_style()}">See the auction</a>'
-                 f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{check}" style="{link_style()}">What to check before you bid</a></div>')
+                 f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{check}" style="{link_style()}">What to check before you bid</a>'
+                 + (f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{kit_link(p)}" style="{link_style()}">Buyer\'s Kit (${KITS[p["fam"] + "/" + p["gen"]].get("price", 12)})</a>' if kit_link(p) else '') + '</div>')
         rows.append(section(body, pad='18px 32px 26px'))
     more = I.get('picks_more', 'All the picks')
     rows.append(section(button(SITE_URL + 'for-sale/#picks', more) +

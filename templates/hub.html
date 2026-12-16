@@ -97,6 +97,7 @@
       <p class="fs-ends mono">Ends {{ pk.ends_h }}</p>
       <p>{{ pk.context }}</p>
       {% if pk.href %}<a class="inline-link" href="{{ root }}{{ pk.href }}">What to check before you bid →</a>{% endif %}
+      {% if pk.kit_url %}<a class="inline-link" href="{{ pk.kit_url }}" target="_blank" rel="noopener" onclick="if(window.gtag)gtag('event','buyers_kit_click',{kit:'{{ pk.fam }}/{{ pk.gen }}',placement:'for_sale_picks'});">Buyer's Kit, printable PDF (${{ pk.kit_price }}) ↗</a>{% endif %}
     </article>{% endfor %}</div>
     <p class="mr-note">Bids as of {{ FS_PICKS.bids_as_of_h }}. We don't sell these trucks and nobody paid to be listed. Links go to Bring a Trailer.{% if LATEST_MARKET %} Prices come from our <a class="inline-link" href="{{ root }}market-report/{{ LATEST_MARKET.month }}/">{{ LATEST_MARKET.title }} market report</a>.{% endif %} New picks every week in <a class="inline-link" href="{{ root }}index.html#nl-h">The Boxy Dispatch</a>.</p>
   </section>{% endif %}
