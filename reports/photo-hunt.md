@@ -161,3 +161,12 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - Seen in passing: Pexels 6778333 (a 2nd-gen Pajero, headlights on, in a snowy creek bed) looks like a good off-road Pajero gen2 photo if that page ever needs one.
 
 **Next run:** Comanche MJ (Pexels "jeep comanche"), Scout 80/800 (Openverse "international scout 80"), LJ (Pexels "suzuki lj80"), Unimog U1300L (Openverse "unimog 1300 offroad"), CJ-8 (Pexels "jeep scrambler"), Bronco II (Unsplash "bronco ii").
+
+## 2026-12-16 (8:17 pm ET Dec 15 run)
+**Not searched:** Chrome is waiting on Hank. Four Chrome approval prompts were closed unanswered on Dec 15, and Hank was asked whether to leave Chrome alone tonight. No browser searches were made.
+**New holds from the Dec 15 weekly plan (years Shorts):**
+- **80 Series:** all three page photos fail the photo rule. lc80-hillside is parked (its Unsplash title says so), lc80-algeria-dunes is parked with a door open and a person, and lc80-toperi-mud is an event.
+- **LX 570:** all three are parked (lx570-chile-dirt, lx570-mountain-pass with a readable plate, lx570-2018-snow in a lot).
+- **Grenadier station wagon:** only station-wagon-erbil-desert passes; goodwood-mud is an event and trailmaster-overland is a show/lawn shot.
+
+**Next run:** 80 Series (Pexels "land cruiser 80 offroad", Openverse "fzj80 trail"), LX 570 (Pexels "lexus lx570 desert", Openverse "lx570 offroad"), Comanche MJ, Scout 80/800, LJ80, Unimog U1300L.
