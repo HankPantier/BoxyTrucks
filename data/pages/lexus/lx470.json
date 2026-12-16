@@ -224,6 +224,41 @@
      "supplier": "CruiserTeq",
      "url": "https://cruiserteq.com/front-differential-mount-bushing-kit-fits-98-07-ifs-100-series-lx470-land-cruiser-applications-diff100bkitoem/"
     }
+   ],
+   "know": [
+    "Get the AHC pressures in spec before you touch the sensors. On IH8MUD's sensor-lift thread, BEG says to sort pressures first and then reassess, and suprarx7nut warns that leak patterns 'probably assume pressures are in spec'.",
+    "Cross-level with the engine off so you see the real preload without the AHC helping, and measure from the wheel center to the fender arch at all four corners. suprarx7nut aims for about ±6 mm side to side and wants the tape to agree with the sensors to within about 1/4 in.",
+    "Front and rear are set independently, so they don't need to match. BEG suggests keeping about 1 to 2 in of downward rake from back to front.",
+    "Go up in small steps. suprarx7nut suggests starting with 0.5 to 1 in at the rear and remeasuring, and keeping the front nearer 1/2 in to protect the CV joints; about 1 in at the front 'might be enough to start wearing out CV and/or boots a little early'.",
+    "Lifting with the sensors alone costs load capacity. On the older IH8MUD sensor-adjustment thread, hoser says to keep it you should 'crank the front T-bars a bit and adjust the sensors some', add a rear spring spacer, and use a brake-pressure tool to set the sensors accurately.",
+    "Expect the alignment to move. hoser saw small changes in toe, caster and probably camber after lifting the IFS; toe came back, but his caster stayed around 1 degree against a 2.3–3.8 degree spec.",
+    "The height sensors wear out. After a 2007 LX 470 owner fitted new front sensor links, the AHC blinked OFF with code C1712 (front left height sensor); suprarx7nut said the code means the sensor or its circuit is bad and recommended a genuine Toyota or Lexus sensor, 'absolutely not anything aftermarket'.",
+    "Techstream reads AHC codes and heights; owners on the thread note it's free to use with a cheap cable."
+   ],
+   "mistakes": [
+    "Raising the front a full inch or more and then wondering why the CV boots split.",
+    "Cranking the sensors before checking the AHC pressures and fluid, then chasing a 'leaking shock' that was really an out-of-spec system.",
+    "Over-extending a sensor arm: a rear height-sensor fault after a control-arm swap on the older thread was put down to the sensor being overextended or its wiring damaged.",
+    "Buying an aftermarket height sensor to save money.",
+    "Skipping the alignment after a front lift."
+   ],
+   "cost_note": "Owner reports: the sensor lift itself costs little beyond AHC fluid, scrap aluminium for a rear bracket and an alignment. A replacement height sensor (genuine only, per IH8MUD) is the expensive surprise if one fails.",
+   "refs": [
+    {
+     "title": "Sensor lift (100 Series / LX 470 thread)",
+     "source": "IH8MUD",
+     "url": "https://forum.ih8mud.com/threads/sensor-lift.1210101/page-2"
+    },
+    {
+     "title": "AHC sensor adjustment for lift",
+     "source": "IH8MUD",
+     "url": "https://forum.ih8mud.com/threads/ahc-sensor-adjustment-for-lift.60848/page-2"
+    },
+    {
+     "title": "AHC blinking OFF after sensor lift with code C1712 (LX470)",
+     "source": "IH8MUD",
+     "url": "https://forum.ih8mud.com/threads/ahc-blinking-off-after-sensor-lift-with-code-c1712-lx470.1340884/"
+    }
    ]
   },
   {

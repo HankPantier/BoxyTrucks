@@ -187,6 +187,34 @@
      "supplier": "ToyotaPartsDeal (Toyota OEM)",
      "url": "https://www.toyotapartsdeal.com/oem/toyota~disk~brake~caliper~g~08887-80609.html"
     }
+   ],
+   "know": [
+    "It's a Technical Service Bulletin, not a recall. LandCruiserForum's summary of T-SB-0046-25 describes the condition as front brakes that 'produce a squealing noise when driving in reverse', and lists 2025–2026 4Runner and 4Runner Hybrid alongside the 2024–2026 Land Cruiser.",
+    "The bulletin has been revised: LandCruiserForum lists four revisions between July 2025 and February 2026, and the repair procedure now sits in T-SB-0006-26. Ask the dealer to check the latest one against your VIN.",
+    "Parts have been the bottleneck. On 4Runner6G.com, one owner was quoted 'minimum of 4 to 6 weeks' and another said the back-order had 'no estimated date', while a third had everything done the same day.",
+    "Some owners were told their VIN wasn't listed; one got the work done after showing the dealer the bulletin.",
+    "Owners haven't reported the squeal coming back after the fix, though the thread is young.",
+    "A 4Runner6G.com member's theory is that some trucks got the wrong or over-long shims, possibly without enough grease; he guessed about $20 in shims and grease for a DIY fix. That's his opinion, not Toyota's."
+   ],
+   "mistakes": [
+    "Paying for pads and labour that the 36-month/36,000-mile warranty should cover.",
+    "Taking 'not listed for your VIN' as the final answer without asking the dealer to check the current bulletin.",
+    "Fitting the new pads without the supplied grease on the shims and contact points.",
+    "Driving off without pumping the pedal back up after spreading the pistons.",
+    "Confusing a turning noise with this: one owner's squeal that got louder on right turns, unrelated to braking, went undiagnosed in the thread."
+   ],
+   "cost_note": "Covered by Toyota's basic warranty (36 months/36,000 miles) per the bulletin. Out of warranty, a 4Runner6G.com owner estimates about $20 in shims and grease DIY; check current prices for the full pad kit.",
+   "refs": [
+    {
+     "title": "Front brake squeal noise fix: official TSB T-SB-0046-25",
+     "source": "4Runner6G.com",
+     "url": "https://www.4runner6g.com/forum/threads/front-brake-squeal-noise-fix-official-tsb-brakes-fix-tsb-0046-25.5534/"
+    },
+    {
+     "title": "2024–2027 Land Cruiser front brakes produce a squealing noise (T-SB-0046-25)",
+     "source": "LandCruiserForum",
+     "url": "https://www.landcruiserforum.com/threads/2024-2027-land-cruiser-front-brakes-produce-a-squealing-noise-t-sb-0046-25.10627/"
+    }
    ]
   },
   {

@@ -269,6 +269,37 @@
           "supplier": "Quadratec",
           "url": "https://www.quadratec.com/vehicle/1997-2006-wrangler-tj/engine-and-fuel-system/gaskets-and-hardware/rear-main-seals"
         }
+      ],
+      "know": [
+        "Bill's TJ write-up lists what comes off: the O2 sensor and down pipe (moved aside so the pan can drop), the oil pan, the 12-bolt main bearing cap brace, the rear main cap and both seal halves.",
+        "Photograph the oil-pan bolts before you take them out; they're mixed sizes.",
+        "The rear main cap 'will have to wiggle loose front to back, not side to side', and the seal lip faces the front of the engine.",
+        "Use the thin plastic installation strip that comes in the Fel-Pro kit when you push the upper half in; without it the seal can be cut. Bill notes some kits don't include it.",
+        "Sources differ on sealant. Bill's guide says to put no sealant on the seal itself and uses anaerobic sealant (Loctite 518 or Chrysler 4318083) on the cap, warning that RTV in its place is risky. Jeepin.com's XJ write-up puts gasket maker on the lower seal's end tabs and the cap's angled edges, keeping it off the lip.",
+        "Jeepin.com coats the block side of the upper seal with soap and the seal lip with engine oil, and warns to 'be very careful not to score the crankshaft'.",
+        "Torques from Bill's guide: main bearing cap bolts 80 ft-lb, cap brace bolts 35 ft-lb, oil-pan bolts and nuts 12 ft-lb. Check them against your service manual.",
+        "Clean every trace of old sealant: Bill says 'one little residue of old sealant will cause leak'. His Jeep took about 5.5 quarts, not the full 6, to reach Full on refill."
+      ],
+      "mistakes": [
+        "Nicking the new seal or the crank: 'One small nick or scratch can cause leak and is no longer repairable.'",
+        "Putting sealant on the seal lip.",
+        "Prying the cap side to side instead of rocking it front to back.",
+        "Installing the seal backwards; the lip faces the front.",
+        "Buying the wrong kit: 1987–99 and 2000–06 4.0s take different seals.",
+        "Overfilling with the full 6 quarts without checking the dipstick."
+      ],
+      "cost_note": "Bill's TJ guide puts parts at about $50 against a shop quote of $300–600. Jeepin.com quotes seals at $13–15, a one-piece pan gasket at about $32 and a dealer job at about $500.",
+      "refs": [
+        {
+          "title": "[Repair] Rear main seal and oil pan gasket (TJ 4.0)",
+          "source": "Bill's Web Space",
+          "url": "https://billswebspace.com/TJRMSandOPG.htm"
+        },
+        {
+          "title": "Replacing your rear main seal (4.0)",
+          "source": "Jeepin.com",
+          "url": "https://www.jeepin.com/?p=105"
+        }
       ]
     },
     {
