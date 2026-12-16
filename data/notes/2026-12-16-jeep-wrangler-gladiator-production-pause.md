@@ -3,7 +3,7 @@ title: "Jeep built too many Wranglers. That’s your leverage."
 seo_title: "Jeep pauses Wrangler and Gladiator production in January 2027: what it means for buyers"
 kicker: NEWS
 date: 2026-12-16
-status: draft
+status: published
 dek: "Stellantis is idling the Toledo plants that build the Wrangler and Gladiator in January to cut dealer inventory. With year-end incentives on the hood and the updated trucks not due until late 2027, this is a buyer’s market for a new JL or JT."
 byline_note: "two TJ Unlimiteds"
 image: img/jeep/jl-johnson-valley-trail.jpg
