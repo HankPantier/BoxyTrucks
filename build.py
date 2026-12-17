@@ -148,8 +148,9 @@ NAV_FAMS = []
 NAV = [
     {'key': 'models', 'label': 'MODELS', 'href': 'models/index.html'},
     {'key': 'buying', 'label': 'BUYING', 'href': 'buying/index.html', 'all': 'All buying help →',
-     'act': ['buying', 'quiz', 'best', 'bestyears', 'compare', 'checklists', 'inspection', 'importing', 'sale', 'garage'], 'children': [
+     'act': ['buying', 'kits', 'quiz', 'best', 'bestyears', 'compare', 'checklists', 'inspection', 'importing', 'sale', 'garage'], 'children': [
         {'key': 'quiz', 'label': 'Which 4x4 should I buy?', 'href': 'which-4x4/index.html'},
+        {'key': 'kits', 'label': 'Buyer’s Kits (printable PDFs)', 'href': 'buyers-kits/index.html'},
         {'key': 'best', 'label': 'Buyer’s guides', 'href': 'best/index.html'},
         {'key': 'bestyears', 'label': 'Best years to buy', 'href': 'garage/index.html#best-years'},
         {'key': 'compare', 'label': 'Compare', 'href': 'compare/index.html'},
@@ -907,6 +908,8 @@ def main():
         env.globals['yt_short'] = lambda fam, gen: _yt.get(f'{fam}/{gen}')
         env.globals['YT_CHANNEL'] = 'https://www.youtube.com/@BoxyTrucks'
         env.globals['newsletter'] = NEWSLETTER
+        _kj = json.loads((ROOT / 'data/kits.json').read_text()).get('kits', {}) if (ROOT / 'data/kits.json').exists() else {}
+        env.globals['KITS_LIVE'] = sum(1 for _v in _kj.values() if _v.get('url'))
         env.globals['nl_truck'] = lambda fs, g: (sname(fs, g) if fs and isinstance(g, dict) and g.get('slug') and (SITE / f'checklists/{fs}-{g["slug"]}.pdf').exists() else '')
         env.globals['nl_cl'] = lambda fs, g: (f'/checklists/{fs}-{g["slug"]}.pdf' if fs and isinstance(g, dict) and g.get('slug') and (SITE / f'checklists/{fs}-{g["slug"]}.pdf').exists() else '')
         env.globals['amz_q'] = amz_q
@@ -1621,6 +1624,7 @@ def main():
     # Buying / Owning hubs (Hank, Nov 6, 2026: nav split from Garage)
     _hubtext = {
         'quiz': ('5 questions', 'Answer five questions about budget, use and how hands-on you are, and get a shortlist of boxy 4x4s that fit.'),
+        'kits': ('$12 printable PDFs', "One printable PDF per truck: which years to buy, what it's worth, a tick-box inspection checklist, the known problems and what they cost, recalls and tires."),
         'best': ('Shortlists', 'The best boxy 4x4s under $15k and $30k, for a first truck, overlanding, rock crawling and the classics, plus the holiday gift guide.'),
         'bestyears': ('Every truck', 'The years to buy and the years to avoid for every boxy 4x4 we cover, with the reasons.'),
         'compare': ('Head to head', 'Side-by-side comparisons of the trucks people cross-shop: specs, prices, problems and a verdict.'),
@@ -1894,7 +1898,7 @@ def main():
         bk_items.append({**_k, 'fam': _f, 'gen': _s, 'stem': f'{_f}-{_s}'})
     bk_items.sort(key=lambda k: k['name'])
     if bk_items:
-        render('buyers_kits.html', 'buyers-kits/index.html', '../', active='', kits=bk_items, hide_newsletter=True,
+        render('buyers_kits.html', 'buyers-kits/index.html', '../', active='kits', kits=bk_items, hide_newsletter=True,
                crumbs=[('Garage', 'garage/'), ("Buyer's Kits", 'buyers-kits/')],
                title="Buyer's Kits: printable used 4x4 buying guides — BoxyTrucks", description=f"{len(bk_items)} printable Buyer's Kits for boxy 4x4s: years to buy, values, inspection checklist, known problems, recalls and tires in one PDF. $12 each.", credits='')
     _insp_path = DATA / 'inspectors.json'

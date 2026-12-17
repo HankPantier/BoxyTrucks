@@ -11,6 +11,7 @@
     <a href="{{ _href }}" target="_blank" rel="noopener" data-bks="{{ kit_place }}" data-kit="{{ it.key }}" style="display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 240px;text-decoration:none;color:inherit"><img src="{{ root }}img/kits/{{ it.fam }}-{{ it.gen }}.jpg" alt="" width="56" height="56" loading="lazy" style="width:56px;height:56px;border-radius:6px;flex:0 0 auto"><strong style="min-width:0">The {{ it.k.name }} Buyer's Kit</strong></a>
     <a class="btn solid" href="{{ _href }}" target="_blank" rel="noopener" data-bks="{{ kit_place }}" data-kit="{{ it.key }}" style="white-space:nowrap">Get the kit · ${{ it.k.price }} ↗</a>
   </div>{% endfor %}
+  <a href="{{ root }}buyers-kits/index.html?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content={{ kit_place }}-all" data-kitbar style="font-size:14px;color:#9A7A2E;text-decoration:none">See all {{ KITS_LIVE }} Buyer's Kits →</a>
 </aside>
 {% if not bks_js_done %}{% set bks_js_done = true %}<script>(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-bks]');if(!a)return;if(window.gtag)gtag('event','buyers_kit_click',{kit:a.getAttribute('data-kit'),placement:a.getAttribute('data-bks'),link_url:a.href});});})();</script>{% endif %}
 {% endif %}

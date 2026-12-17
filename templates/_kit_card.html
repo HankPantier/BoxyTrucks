@@ -3,4 +3,5 @@
   <div style="min-width:0;flex:1 1 260px"><strong>The {{ bk.name }} Buyer's Kit</strong>
     <span class="note" style="display:block">Everything on this page plus year-by-year picks, what it's worth, recalls, tire sizes and first services, in one {{ bk.pages ~ '-page ' if bk.pages }}PDF to take to the seller. ${{ bk.price }}.</span></div>
   <a class="btn solid" href="{{ bk.url }}?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=buying-section&amp;utm_term={{ fam.slug }}-{{ kit_gen }}" data-bk="buying-section" target="_blank" rel="noopener">Get the kit ↗</a>
+  <a href="{{ root }}buyers-kits/index.html?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=buying-section-all" data-kitbar style="flex:1 1 100%;font-size:14px;color:#9A7A2E;text-decoration:none">See all {{ KITS_LIVE }} Buyer's Kits →</a>
 </aside>{% endif %}

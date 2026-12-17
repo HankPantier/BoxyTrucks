@@ -12,6 +12,7 @@
     </div>
     <a class="bk-btn" href="{{ bk_href }}" target="_blank" rel="noopener" data-bk="{{ kit_place }}" style="flex:0 0 auto;background:#C9A24A;color:#141513;font-weight:700;font-size:18px;padding:16px 26px;border-radius:8px;text-decoration:none;white-space:nowrap">Get the kit · ${{ bk.price }} →</a>
   </div>
+  <div class="wrap" style="padding-bottom:14px;margin-top:-8px"><a href="{{ root }}buyers-kits/index.html?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content={{ kit_place }}-all" data-kitbar style="color:#C9A24A;font-size:14px;text-decoration:none">Shopping more than one truck? See all {{ KITS_LIVE }} Buyer's Kits →</a></div>
 </section>
 {% if not bk_sticky_done %}{% set bk_sticky_done = true %}
 <div id="bk-sticky" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141513;color:#F4F1EA;border-top:3px solid #C9A24A;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));align-items:center;gap:12px;box-shadow:0 -6px 24px rgba(0,0,0,.35)">
