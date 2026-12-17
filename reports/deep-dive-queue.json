@@ -1035,17 +1035,21 @@
     "path": "4runner/5th-gen/automatic-transmission-drain-and-fill",
     "impr_pre_drop": 18,
     "words_main": 367,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-17",
+    "words_after": 900
    },
    {
     "path": "land-cruiser/fj-cruiser/silence-a-squeaking-clutch-release-bearing",
     "impr_pre_drop": 17,
     "words_main": 283,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-17",
+    "words_after": 837
    },
    {
     "path": "4runner/5th-gen/brake-pads-and-rotors",
@@ -1059,9 +1063,11 @@
     "path": "nissan-patrol/y62/automatic-transmission-fluid-and-filter-service",
     "impr_pre_drop": 17,
     "words_main": 422,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+    "done": "2026-12-17",
+    "words_after": 853
    },
    {
     "path": "lexus/lx600/engine-recall-check",
@@ -1422,7 +1428,8 @@
   ],
   "progress": [
    "2026-12-15: GX 470 exhaust manifold (CarSpec, 2 IH8MUD threads, ClubLexus; ~660 words) and GX 550 TPMS/rotation (2 Lexus GX Forum threads; ~600 words). Tire pass finished the same day.",
-   "2026-12-16: deepened lx470 AHC sensor lift, TJ rear main seal, 4Runner 6th gen brake-squeal TSB (W460 diff locks skipped today: forum sources found were all W463)."
+   "2026-12-16: deepened lx470 AHC sensor lift, TJ rear main seal, 4Runner 6th gen brake-squeal TSB (W460 diff locks skipped today: forum sources found were all W463).",
+   "2026-12-17: 3 deepened (4Runner 5G ATF drain and fill, FJ Cruiser release bearing TSB, Y62 ATF service). W460 diff locks still skipped: sources found were W463 only."
   ]
  },
  "tire_pass": {

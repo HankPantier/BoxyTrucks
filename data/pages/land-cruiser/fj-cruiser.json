@@ -323,6 +323,31 @@
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/toyota,2011,fj+cruiser,4.0l+v6,1501578,transmission-manual,clutch+kit,1993"
     }
+   ],
+   "know": [
+    "Toyota's bulletin T-SB-0365-10 covers 2007–2011 FJ Cruisers and 2005–2011 Tacomas with the six-speed manual. The noise is a squeak or rattle from the transmission with the pedal up that stops when you push the clutch in.",
+    "The fix replaces three parts with updated ones: release bearing (Aisin 31230-60240 becomes 31230-60241; LuK 31230-60230 becomes 31230-60231), fork support (31236-60060 becomes 31236-35050) and, on the FJ, the release cylinder (31470-60360 becomes 31470-60361).",
+    "Match the bearing to the clutch maker stamped on the outer edge of the clutch cover, Aisin or LuK. The bulletin also says some wear on the transmission input sleeve is normal.",
+    "Toyota paid for it under the 5-year/60,000-mile powertrain warranty, at 3.2 hours flat rate for the FJ (op code TC1005). Any FJ is now well past that, so it's a customer-pay job.",
+    "The updated parts aren't always the end of it. On IH8MUD, mr jits says his FJ's previous owner had the bulletin done at about 60,000 miles and the chirp was back by the time he bought it at about 90,000.",
+    "mr jits then replaced the clutch with a replacement sleeve kit from RockAuto, which he says cost well under a quarter of URD's sleeve, and reported no noise 1,500 miles later. Another owner, -MaTTi-, runs URD's sleeve."
+   ],
+   "mistakes": [
+    "Ordering the release bearing without checking whether the clutch cover is Aisin or LuK.",
+    "Pulling the transmission for a bearing and putting a worn clutch back in. The bulletin says to inspect the clutch cover and replace it if worn.",
+    "Skipping the grease on the bearing contact and fork pivot points, which the bulletin calls for.",
+    "Rounding the hydraulic line fitting: the bulletin specifies a 10 mm union-nut (flare) wrench for the release cylinder line."
+   ],
+   "cost_note": "Toyota's flat-rate time is 3.2 hours for the FJ, plus parts. mr jits on IH8MUD found a RockAuto sleeve kit cost well under a quarter of URD's sleeve; neither gives a dollar figure.",
+   "refs": [
+    {
+     "name": "Toyota T-SB-0365-10: Clutch release bearing noise, FJ Cruiser and Tacoma six-speed (PDF via Phoenix Friction)",
+     "url": "https://www.phoenixfriction.com/Images/pdf/T-SB-0365-10 Toyota FJ Tacoma 6MT.pdf"
+    },
+    {
+     "name": "IH8MUD: Has the TSB addressed throw-out bearing issues on the MT?",
+     "url": "https://forum.ih8mud.com/threads/has-tsb-addressed-throw-out-bearing-issues-on-mt.1221977"
+    }
    ]
   },
   {

@@ -164,7 +164,7 @@
       "time": "Trail4R's author budgeted about 6 hours including parts runs",
       "cost": "≈ $174 in fluid and parts (Trail4R, Hawaii prices)",
       "symptoms": "Due on mileage or unknown history; dark or burnt-smelling fluid. There is no dipstick — the level is set at temperature through a check plug.",
-      "fix": "With the truck level, remove the 24 mm refill plug first, then the 14 mm drain plug (about 5 qt comes out). Drop the pan (20 × 10 mm bolts), replace the filter and O-ring, clean the magnets and fit a new pan gasket; pan bolts 62 in-lb, filter bolts 7 ft-lb. Refill (Trail4R used 5.5 qt), then jumper OBD-II pins 4 and 13 to enter maintenance mode, cycle the shifter until the 'D' light stays solid, and check level through the 5 mm Allen check plug at 104–113 °F (solid D = in range, blinking = too hot). Let it drip to a dribble, refit the plug at 15 ft-lb.",
+      "fix": "With the truck level, remove the 24 mm refill plug first, then the 14 mm drain plug (about 5 qt comes out). Drop the pan (20 × 10 mm bolts), replace the filter and O-ring, clean the magnets and fit a new pan gasket; pan bolts 62 in-lb, filter bolts 7 ft-lb. Refill (Trail4R used 5.5 qt after draining about 5), then jumper OBD-II pins 4 and 13 to enter maintenance mode, cycle the shifter until the 'D' light stays solid, and check level through the 5 mm Allen check plug at 104–113 °F (solid D = in range, blinking = too hot). Let it drip to a dribble, refit the check plug at 15 ft-lb (drain plug 21 ft-lb).",
       "tools": "10/12/14 mm and 24 mm sockets · 5 mm Allen · fluid pump · jumper wire · torque wrenches · Toyota ATF WS 00289-ATFWS · filter 35330-60050 · filter O-ring 90301-31014 · pan gasket 35168-60010 · plug gaskets (Trail4R and readers cite 35178-30010 for drain/check)",
       "parts": [
         {
@@ -186,6 +186,32 @@
           "name": "Drain/check plug crush washer (Toyota 35178-30010)",
           "supplier": "ToyotaPartsDeal (Toyota OEM)",
           "url": "https://www.toyotapartsdeal.com/oem/toyota~gasket~for~transfer~oil~pan~35178-30010.html"
+        }
+      ],
+      "know": [
+        "Trail4R's Lane Dalton points out that Toyota's 4Runner maintenance guide first calls for the transmission fluid at 60,000 miles, with the next look at 120,000; he plans a drain and fill every 30,000 miles instead.",
+        "The transmission holds about 11.3 quarts, and a drain and fill only swaps about 5 of them, so a single change refreshes less than half the fluid. Replacing it all means repeating the drain and fill, which is the route several Toyota-4Runner.org owners took, draining 2–3 quarts at a time and refilling until the fluid ran clear.",
+        "The level is set by temperature, not volume. In Trail4R's method the 'D' light on the dash is off below 104 °F, comes on solid at 104 °F and blinks above 113 °F; check and top up only while it's solid, with the engine idling.",
+        "Not every truck enters the temperature mode. On Toyota-4Runner.org, Mgltacoma and honda250xtitan (a 2017) couldn't get the jumper method to show a reading, and owners there suggested an infrared thermometer on the pan or a ScanGauge instead.",
+        "Trail4R's torque figures: valve body bolts 8 ft-lb, filter bolts 7 ft-lb, pan bolts 62 in-lb in a criss-cross pattern done twice, drain plug 21 ft-lb, check plug 15 ft-lb.",
+        "Commenters on Trail4R say the parts list's 90301-15004 number for the drain and check plug gasket is wrong; the right part is the metal crush washer 35178-30010."
+      ],
+      "mistakes": [
+        "Pulling the drain plug before you've proved the refill plug will come out.",
+        "Checking the level cold or with the engine off: Trail4R and its commenters say the engine must be running, or too much fluid drains out.",
+        "Assuming a dealer fill is right. Tinman1975 on Toyota-4Runner.org found his truck 1.75 quarts low after a dealer service.",
+        "Using anything but Toyota ATF WS, which the manual specifies.",
+        "Driving the truck before the fluid is back in."
+      ],
+      "cost_note": "Trail4R's supply bill came to about $174 at Hawaii prices: Toyota ATF WS at $9.45 a quart ($56.70 for six), the filter at $69.34, the pan gasket at $28.19 and small seals and gaskets at $2.84–3.99 each.",
+      "refs": [
+        {
+          "name": "Trail4R (Lane Dalton): How to drain and fill transmission fluid on the 5th gen 4Runner",
+          "url": "https://trail4runner.com/2023/05/07/transmission-fluid-change-5th-gen-4runner/"
+        },
+        {
+          "name": "Toyota-4Runner.org: Transmission fluid temperature mode (OBD2) thread",
+          "url": "https://www.toyota-4runner.org/5th-gen-t4rs/309508-transmission-fluid-temperature-mode-obd2-post3786782.html"
         }
       ]
     },

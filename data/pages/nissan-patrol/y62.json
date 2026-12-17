@@ -209,13 +209,18 @@
     "Nissan's own Y62 schedule lists the automatic transmission fluid as maintenance-free, so many trucks never get it done; towing owners do it anyway.",
     "On NissanPatrol.com.au, maxalby had his transmission fully serviced at 60,000 km and again at 100,000 km. His ScanGauge usually read transmission temperature in the mid-70s °C, peaking at 86 °C.",
     "Another member pointed to a deeper pan, which adds fluid volume and helps keep the transmission cooler.",
-    "Patrolapart sells an RE7 filter and gasket kit for the Y62, the parts you need for the pan-off service."
+    "Patrolapart sells an RE7 filter and gasket kit for the Y62, the parts you need for the pan-off service.",
+    "A Nissan service bulletin for Infiniti models with the RE7R01-series seven-speed on Matic S fluid (the same transmission family and fluid as the Y62) sets the level with the engine idling and the fluid at 95–113 °F, read on a scan tool. Below about 104 °F you shift through the gears and back to Park first.",
+    "That bulletin's method is to overfill, then drain to the right level: pump about 2 quarts in through the overflow plug hole, let it run out to a drip while keeping the temperature in range, then fit a new overflow plug at 9 ft-lb. It warns that the first fluid to run out doesn't mean the transmission is full, and that turning the engine off leaves the level well below where it should be.",
+    "On NissanPatrol.com.au, Tartrekka changed his fluid at 40,000 km when it was discoloured but not burnt and found the gearbox shifted much smoother afterward; his advice is not to leave the service too long if you tow a van.",
+    "tempestv8 posted genuine Nissan fluid part numbers and Australian prices on the same forum: 5 L bottle KE90899933 at $178.30, or a 20 L drum KLE2700002 at $397 for owners who change it often."
    ],
    "mistakes": [
     "Trusting 'maintenance-free' on a truck that tows heavily.",
     "Using a generic fluid instead of Matic-S.",
     "Setting the level without the temperature-based check procedure.",
-    "Reusing the pan gasket."
+    "Reusing the pan gasket.",
+    "Switching the engine off during the level check, which the bulletin says leaves it underfilled."
    ],
    "refs": [
     {
@@ -229,6 +234,14 @@
     {
      "name": "Patrolapart: RE7 filter and gasket kit, Y62",
      "url": "https://patrolapart.com.au/product/re7-auto-transmission-filter-and-gasket-kit-for-nissan-patrol-y62"
+    },
+    {
+     "name": "Vehicle Service Pros: Finicky Infiniti trans fill (Nissan bulletin, RE7R01 seven-speed, Matic S)",
+     "url": "https://www.vehicleservicepros.com/tsbs/article/53092221/finicky-infiniti-trans-fill-2014-07-11"
+    },
+    {
+     "name": "NissanPatrol.com.au: Y62 auto transmission service thread",
+     "url": "https://www.nissanpatrol.com.au/forums/archive/index.php/t-43908.html"
     }
    ]
   },
