@@ -247,3 +247,6 @@ Not sent:
 - CruiserTeq: site blocked for the browser and no published email found.
 - ARB: creator program needs an Impact.com account (Hank).
 Follow up in about a week if no reply.
+
+## Butter Classics (blog.butterclassics.com), Dec 17, 2026
+- Their CJ-7 and K5 Blazer buyer's guides cite BoxyTrucks pages and our auction-price analysis. Hank sent a partnership note through their contact form (butterclassics.com/contact-us) on Dec 17, 10:19 am ET. Ideas pitched: cross-linking our model pages with their listings, a referral link or discount code on Buyer's Kits for their buyers, a shared sold-price snapshot credited both ways, and a co-written guide. We also flagged a garbled credit line in their K5 guide (a The Drive quote credited "via Boxy Trucks"). Follow up around Dec 31 if there's no reply.
