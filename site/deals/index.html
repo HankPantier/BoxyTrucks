@@ -88,6 +88,10 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
   </article>
   <p class="deals-note">How this works: these shops give BoxyTrucks readers a discount, and some may later pay us a small commission on sales we send them. It never changes which parts or shops our guides recommend. Codes are set by each shop; check the terms at checkout. Run a shop and want to offer one? <a class="inline-link" href="/partner/">Partner with us</a>.</p>
 </div></div>
+<aside class="wrap" style="padding-block:8px 40px"><a href="/buyers-kits/?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=deals" onclick="if(window.gtag)gtag('event','buyers_kit_index_click',{placement:'deals'});" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;background:#141513;color:#F2EEE4;border:1px solid #C9A24A;border-radius:10px;padding:20px 22px;text-decoration:none">
+  <span style="display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 320px"><span class="eyebrow" style="color:#C9A24A">Buyer’s Kits · printable PDF · $12</span><strong style="font-size:21px;line-height:1.2">Want the whole buying guide on paper?</strong><span style="color:#D9D4C8;font-size:15px;line-height:1.5">One PDF per truck, 30 trucks so far: which years to buy, what it’s worth, a tick-box inspection checklist, the known problems and what they cost.</span></span>
+  <span class="btn light" style="flex:0 0 auto">See all 30 kits →</span>
+</a></aside>
 <script>
 document.querySelectorAll('.deal-code[data-copy]').forEach(function(c){c.addEventListener('click',function(){var t=c.getAttribute('data-copy'),o=c.textContent;function done(){c.textContent='Copied';setTimeout(function(){c.textContent=o;},1600);}if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){});}else{done();}if(typeof gtag==='function')gtag('event','deal_code_copy',{deal:c.closest('.deal-card').id});});});
 </script>

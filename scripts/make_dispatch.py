@@ -204,6 +204,16 @@ def build(issue_path):
                  + para(esc(D['text']), size=16) + button(D['url'], D.get('cta', 'Shop now')))
         rows.append(section(inner, pad='32px 32px 34px'))
 
+    # Buyer's Kits: standing block in every issue (Hank, Dec 17, 2026: the kits page is our best chance at revenue)
+    _live = sum(1 for k in KITS.values() if k.get('url'))
+    if _live and I.get('kits_block', True):
+        inner = (kicker("Buyer's Kits \u00b7 printable PDF \u00b7 $12") + h2('Take the whole guide to the seller') +
+                 para(f'One printable PDF per truck, {_live} trucks so far: which years to buy, what it\'s worth, '
+                      'a tick-box inspection checklist, the known problems and what they cost, recalls and tires.', size=16) +
+                 button(SITE_URL + 'buyers-kits/?utm_source=newsletter&utm_medium=email&utm_campaign=buyers-kit&utm_content=dispatch-block',
+                        f'See all {_live} kits'))
+        rows.append(section(inner, pad='28px 32px 32px'))
+
     # Show us your rig + sign-off
     inner = (f'<div style="border-top:1px solid {HAIR};padding-top:26px;"></div>' + kicker('Show us your rig') +
              para(f'Send a few photos of yours off-road and a line on what you\'ve done to it: '

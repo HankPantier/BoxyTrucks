@@ -17,4 +17,5 @@
   <h2 class="h-section">What’s covered</h2>
   {% for fam, items in groups %}<div class="cl-fam"><span class="eyebrow">{{ fam }}</span><p>{{ items|map(attribute='model')|join(' · ') }}</p></div>{% endfor %}
 </div></div>
+{% set kp_place = 'checklists' %}{% set kp_head = 'Want more than the checklist?' %}{% include "_kits_promo.html" %}
 {% endblock %}
