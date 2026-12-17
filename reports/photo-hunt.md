@@ -170,3 +170,15 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Grenadier station wagon:** only station-wagon-erbil-desert passes; goodwood-mud is an event and trailmaster-overland is a show/lawn shot.
 
 **Next run:** 80 Series (Pexels "land cruiser 80 offroad", Openverse "fzj80 trail"), LX 570 (Pexels "lexus lx570 desert", Openverse "lx570 offroad"), Comanche MJ, Scout 80/800, LJ80, Unimog U1300L.
+
+## 2026-12-17 (8:17 pm ET Dec 16 run, done the next morning at 7:35 am)
+**Added (Pexels licence):**
+- Land Cruiser 80 Series: `lc80-snow-forest-climb.jpg` (Rhys Abel, Pexels 20391034; a lifted 80 climbing a snowy forest trail; rear BC plate blurred), now the 80 Series hero. `lc80-zambia-dirt-road.jpg` (Floating Rabbit, Pexels 19955398; driving a red dirt road in Kafue, Zambia; front plate blurred).
+**Unblocked:** years-to-avoid Short for the 80 Series (status queued; spec swapped to the two new photos; the "Carsguide says…" slide shortened so it no longer ends in "…"; old MP4 deleted so the series renderer numbers it).
+**Searched, nothing usable:**
+- **LX 570:** Pexels "lexus lx570": every LX shot is parked (sand, beach, street). Still held.
+- **Comanche MJ:** Pexels "jeep comanche": no Comanches (Wranglers, a Gladiator, generic pickups).
+- **Scout 80/800:** Pexels "international scout": parked indoor or street, abandoned rust, or scouts (the youth group).
+- Seen in passing: Pexels 37934191 (an 80 Series on an Australian beach) is a campsite shot (awning out, chair), so skipped. Pexels 9420592 (a black 80 in fog) is parked.
+
+**Next run:** LX 570 (Openverse "lexus lx570 offroad", Unsplash "lexus lx desert"), Comanche MJ (Openverse "jeep comanche trail"), Scout 80/800 (Openverse "international scout 80"), LJ80, Unimog U1300L, Grenadier station wagon.
