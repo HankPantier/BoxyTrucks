@@ -46,7 +46,8 @@ def blocklist_files():
 
 
 # Kits whose remaining photos break the social photo rules (lot/museum, campsite, parked, close-up, yard): plain cover.
-TYPE_ONLY = {'land-cruiser/fj25', 'trooper/trooper-2', 'jeep/wagoneer-ws', 'g-class/g63-6x6', 'bronco/bronco-ii'}
+# g-class/g63-amg: its only usable hero is a military Top Gear shoot (wrong look for the kit); no licensed off-road 2012-18 G 63 shot found Dec 18.
+TYPE_ONLY = {'g-class/g63-amg', 'land-cruiser/fj25', 'trooper/trooper-2', 'jeep/wagoneer-ws', 'g-class/g63-6x6', 'bronco/bronco-ii'}
 
 
 def _hero(fam, page, gen=None):
