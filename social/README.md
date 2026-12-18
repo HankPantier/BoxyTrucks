@@ -281,3 +281,7 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-18 X kit posts (3): 3rd Gen Pajero 2133975123313188932, Wrangler JK 2133975351365648640, Patrol Y62 2133975461822702050. Note: a first Pajero attempt went out image-only (2133974853820756153; the text never reached X's new textarea). Delete only with Hank's OK. Method now: focus [role=dialog] textarea via JS, check value length before Post.
 - 2026-12-18 rig asks posted (Hank approved): txrovah, renegade85cj7, dan_86stang, jd_td5, landpiraten. Tracker docs written; follow up Dec 25.
 - 2026-12-18 midday: Keep only one #01 Land Cruiser posted to TikTok 7720696086616165663 and IG DhGSRWbOtPc. YouTube pending: Studio was signed into another account (asked Hank to switch back).
+- 2026-12-18 IG kit Reels: Prado 90 DhGShNmu8p8, Classic Defender 90/110 DhGSoqGO7w7. Next: Patrol 60, Samurai.
+- 2026-12-18: Keep only one #01 Land Cruiser on YouTube n_SSM5xTAgM (comment pinned) after Hank switched YouTube back.
+- 2026-12-18 tire Short #46 Wrangler JL Unlimited: YouTube 934sQvW3XA0 (comment pinned), TikTok 7720698701303352607, IG DhGTXm5uI5t, Pinterest 1128292512948870729.
+- 2026-12-18 Pinterest (5): spec sheets #35 Jimny JB74 (…870812; no price row, so title/description say tires not prices) and #36 FJ Cruiser (…870834), both linked to their kits; kit pins Hummer H1 …870858, CJ-7 …870882, Scout II …870906. G63 kit pin skipped: its cover photo is a military G-Wagen, not a G63 AMG (flagged to Hank).
