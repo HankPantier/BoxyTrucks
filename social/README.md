@@ -276,3 +276,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - Dec 17 IG kit Reels: LR3 DhEoJRUO03_, CJ-5 DhEoRRgOzS8. Next: Prado 90, Defender 90/110.
 - Dec 17 tire Short #45 Wrangler JL: YouTube kli0bUvbqJA (comment pinned), TikTok 7720458471811927327, IG DhEorWEOoYV, Pinterest 1128292512948824435.
 - 2026-12-17 Pinterest (5): spec sheets #33 LR4 (1128292512948824331) and #34 Patrol Y62 (…824347; description without prices: the sheet has no price row), both linked to their Buyer's Kits; kit pins Patrol 60 …824369, Discovery 2 …824388, Early Bronco …824404. No stack: row 13 still waits on Hank. Jimny JB74 spec sheet #35 rendered ahead.
+- 2026-12-17 IG follows: 10 followed (#discovery2, #cj7): txrovah, jd_td5, landpiraten, marfil.overland, etowah_valley_rovers, goldenrovers, renegade85cj7, 85.jeep, _jeep_cj_7_, civilianjeeps. Comment check on 5 newest posts: no comments.
