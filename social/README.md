@@ -269,3 +269,6 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-16 Pinterest (5): spec sheets #31 Prado 120 (1128292512948737987; description without prices: the sheet has no price row) and #32 Cherokee XJ (1128292512948738002); kit pins for 3 of today's new Gumroad kits: Grand Cherokee ZJ 1128292512948738031, Wrangler YJ …738060 (front plate blurred in site/img/jeep/yj-crystal-mountain-ledge.jpg first), LR4 …738094. No stack: row 13 (Series IIA) still waits on Hank. LR4 spec sheet rendered ahead (#33).
 - 2026-12-16 evening tire Short #44 Jeep Wrangler JK Unlimited: YouTube https://youtube.com/shorts/4D-SIl7XZNw (comment pinned, auto thumb), TikTok 7720047317151206686, IG Reel DhByJGmu6QH, Pinterest 1128292512948745474.
 - 2026-12-17 Fix it #22 Pinzgauer 710/712 valve lash: YouTube https://youtube.com/shorts/FUGp2G18QU4 (comment pinned), TikTok 7720292963305213214. Kit line added to the YouTube and TikTok descriptions.
+- Dec 17 (evening, from the 12:47 slot): Years #19 Land Cruiser 80 Series posted: YouTube UzXeK6L3GBE (comment pinned), TikTok 7720450342198054158, IG Reel DhElH9KO8ov.
+
+- Dec 17 X kit posts: Classic Defender 90/110 2133737407522701564, Patrol 60 2133737539181961675, Samurai 2133737614725537992.
