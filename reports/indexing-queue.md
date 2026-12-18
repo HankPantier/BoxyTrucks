@@ -103,3 +103,6 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 - Requested 11: the 6th-gen 4Runner brake squeal, TJ rear main seal and LX470 AHC sensor guides (deepened today, on Google, re-requested); Unimog U1300L, Prado 120, Prado 150, Defender 90/110, Defender L663 and Discovery 1 maintenance (not on Google); Prado 90 and Discovery 2 maintenance (unknown to Google).
 - Quota Exceeded on the 12th (LR3 maintenance, not on Google); it stays at the top for tomorrow.
 - Indexing > Pages not re-checked (no quota left). Click coordinates: frame 1324 wide, inspect box (520,22), Request indexing (1030,246), Dismiss (810,497).
+
+## 2026-12-17 (evening run)
+11 requested: 3 deepened repair pages (Y62 ATF, FJ clutch bearing, 5th Gen 4Runner ATF; already on Google, re-requested) and LR3, LR4, GX470, GX550, LX450, LX570, LX600, Y60 maintenance. Y61 maintenance hit Quota Exceeded; retry first.
