@@ -307,6 +307,43 @@
       "name": "Electrical switch and relay parts, 1995 Montero 3.0 V6",
       "supplier": "RockAuto",
       "url": "https://www.rockauto.com/en/catalog/mitsubishi,1995,montero,3.0l+v6,1207831,electrical-switch+%26+relay"
+     },
+     {
+      "name": "Freewheel clutch control solenoid valve MB620532 (sub. MR263723)",
+      "supplier": "PartSouq",
+      "url": "https://partsouq.com/en/shop/product/MB620532-mitsubishi-valve-freewhl-cl-cont-sol/2112335"
+     }
+    ],
+    "know": [
+     "It's a known Gen 2 trait. On ExplorOz, Ryan S (WA) called Super Select flashing 'very common in the NH/J/K/L' and suggested engaging 4WD more often and spraying the electrical connections with a contact cleaner.",
+     "Vacuum is the usual culprit. In an ExplorOz thread on the same symptom, Bradley reported that on a Pajero 'the main prob ended up being the vacuum solenoids', with one faulty valve causing it; another owner found a front-diff hose that 'sucked in a heap of air' and cured it by cleaning the diff breathers and actuator hoses.",
+     "John C (QLD), with a '99 3.5L, traced his to the two vacuum control switches on the inner driver's-side guard, and said infrequent 4WD use contributed; cleaning the hoses and switches helped over a few months.",
+     "On CarComplaints, a 1997 Pajero owner (hazeyboy94, 170,877 miles) whose 4WD light kept flashing and kept trying to engage 4WD in 2WD reports it 'all fixed' after replacing the front diff solenoid valve.",
+     "Flashing that gets worse on wet days points at moisture in the front-diff harness connector (Bradley, ExplorOz).",
+     "PartSouq lists the freewheel clutch control solenoid valve MB620532 for the Pajero/Montero, with MR263723 as its substitute. It doesn't list years or chassis codes, so confirm against your VIN before ordering."
+    ],
+    "mistakes": [
+     "Replacing the transfer case or front diff before testing the vacuum side; a cracked hose or a stuck solenoid is the common cause.",
+     "Leaving the truck in 2H for months. Owners on both ExplorOz threads say lack of use makes it worse.",
+     "Clearing the light by disconnecting the battery and calling it fixed. One owner suggested it as a reset, but noted the fault can come back."
+    ],
+    "cost_note": "Usually cheap: CarComplaints lists a typical $70 repair for the 1997 owner's solenoid valve, and PartSouq prices MB620532 at about $96. Labor is mostly diagnosis time.",
+    "refs": [
+     {
+      "name": "ExplorOz: 4WD light flashing on the dash (V6 Jackaroo / Pajero)",
+      "url": "https://www.exploroz.com/forum/27007/4wd-light-flashing-on-the-dash---v6-jack"
+     },
+     {
+      "name": "ExplorOz: Pajero electronic fault when engaging 4x4",
+      "url": "https://www.exploroz.com/forum/76230/pajero-nm-electronic-fault-when-engauging-4x4"
+     },
+     {
+      "name": "CarComplaints: 1997 Pajero 4WD lights flashing",
+      "url": "https://www.carcomplaints.com/Mitsubishi/Pajero/1997/wheels_hubs/4wd_lights_flashing.shtml"
+     },
+     {
+      "name": "PartSouq: MB620532 freewheel clutch control solenoid valve",
+      "url": "https://partsouq.com/en/shop/product/MB620532-mitsubishi-valve-freewhl-cl-cont-sol/2112335"
      }
     ]
    },

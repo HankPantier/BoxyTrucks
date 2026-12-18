@@ -268,6 +268,39 @@
      "supplier": "Offroad Design",
      "url": "https://www.offroaddesign.com/gm-d44-and-corporate-10-bolt-spindle-nut-kit-for-one-side-two-required-per-truck.html"
     }
+   ],
+   "know": [
+    "Check your axle shafts first. On CK5, campfire explains that there are two snap-ring patterns on these shafts: manual and automatic hubs use different grooves, and a shaft may have both, only the auto groove, or only the manual one.",
+    "Going from auto to manual, the axle snap ring often doesn't fit. Several CK5 members (frankin5, Stephen, campfire) run without it; campfire's caveat is that the internal snap ring must still hold the lockout in the hub.",
+    "If the manual hub won't seat far enough for its ring, pull the axle shaft all the way outward first (rampage and 6.2Blazer on CK5); rampage adds that a washer can be left off if it still won't seat.",
+    "Not every hub fits every year. On CK5, HankScorpio notes 'there is a year break where the warns don't fit' on an '89 Suburban, so confirm fitment by axle and year.",
+    "On GMSquareBody, jetman says stock GM manual hubs fit in place of the auto hubs and the existing spindle nuts can stay; removing them takes the 4-pin spindle-nut socket (Craig 85 used a 2.25-in one).",
+    "Field tip from jetman: put a small kink in the manual hub's retaining clip before installing, so it's easier to pull a hub on the trail.",
+    "WARN sells a separate spindle-nut conversion kit, 32720, for its manual hubs on Dana 44 19-spline axles; check whether your hub instructions call for it."
+   ],
+   "mistakes": [
+    "Forcing a manual hub onto a shaft cut only for the auto-hub snap ring.",
+    "Ordering hubs by 'K20' alone; fitment changes by year and axle, so match the spline count and axle.",
+    "Skipping the bearing check while the hub is off; the job puts you right at the wheel bearings and spindle seals."
+   ],
+   "cost_note": "A pair of hubs plus a spindle-nut socket. WARN lists the 32720 spindle-nut kit at $102.62, and one GMSquareBody owner priced stock GM manual hubs at about $140.",
+   "refs": [
+    {
+     "name": "CK5: Auto hub to manual swap help needed",
+     "url": "https://ck5.com/forums/threads/auto-hub-to-manual-swap-help-needed.331691/"
+    },
+    {
+     "name": "GMSquareBody: Auto to manual hubs",
+     "url": "https://www.gmsquarebody.com/goto/post?id=338060"
+    },
+    {
+     "name": "WARN: Locking hub conversion kit 32720",
+     "url": "https://www.warn.com/products/locking-hub-conversion-kit-d30-44-32720"
+    },
+    {
+     "name": "Offroad Design: Warn internal-style hubs for GM axles",
+     "url": "https://www.offroaddesign.com/warn-10-bolt-or-dana-44-internal-style-locking-hubs-fits-all-1-2t-gm-axles-and-77-and-newer-3-4t.html"
+    }
    ]
   },
   {

@@ -170,12 +170,17 @@
    "parts": [],
    "know": [
     "24V-381 covers 2022–2023 Tundras and LX 600s with the V35A, about 102,000 vehicles in total; the remedy is a free engine replacement, with LX letters going out in phases from February 2025 (NHTSA via Justia).",
-    "25V-767 expands it: machining debris may not have been cleared from the V35A, and if it lodges on the main bearings under load they can fail (CarExpert, quoting Lexus).",
-    "Buying used? Ask for the recall completion record and the inspection result."
+    "25V-767, filed with NHTSA on November 6, 2025, covers engines built after the first recall's window. NHTSA's Part 573 report lists 2022–2024 LX built February 26, 2022 to April 2, 2024 (9,895 trucks), 2024 GX built May 31, 2023 to April 10, 2024 (3,717) and 2022–2024 Tundra (113,079): 126,691 vehicles in total.",
+    "The cause is the same family of problem: machining debris of a particular size and amount may not have been cleared from the V35A during manufacturing, and the crankshaft main bearings can fail. NHTSA's report says an engine stall at higher speed can increase the risk of a crash.",
+    "When 25V-767 was filed there was no remedy yet; owner letters were planned in phases from December 22, 2025 to January 5, 2026. The later NHTSA record says dealers inspect the No. 1 main bearing using inspection software and drive data, and replace the engine if necessary (CarExpert reported the fix in September 2026).",
+    "Many trucks show no symptoms before a bearing fails, so a clean drive on a test drive proves nothing either way.",
+    "Buying used? Ask for the recall completion record and the inspection result, and run the VIN yourself rather than relying on a listing's 'no open recalls'."
    ],
    "mistakes": [
     "Assuming no symptoms means no risk; engines run normally until the bearing fails.",
-    "Buying an affected truck without written proof of the inspection or replacement."
+    "Checking only 24V-381. A truck built after that recall's window can still be covered by 25V-767, so check the VIN for both.",
+    "Buying an affected truck without written proof of the inspection or replacement.",
+    "Ignoring a knock or rough running while waiting for a dealer slot; the recall reports list knocking, rough running, a no-start and a stall as the warning signs."
    ],
    "refs": [
     {
@@ -190,7 +195,8 @@
      "name": "CarExpert: Lexus GX and LX fix announced (Sept 2026)",
      "url": "https://www.carexpert.com.au/car-news/lexus-gx-lx-fix-announced-for-potential-mechanical-failures-some-engines-to-be-replaced"
     }
-   ]
+   ],
+   "cost_note": "Both recalls are free at a Lexus dealer. The cost to a buyer is the risk of an uninspected engine, which is why the recall paperwork matters more than the price."
   },
   {
    "title": "Early differential, transfer case and transmission fluid service",

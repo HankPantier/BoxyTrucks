@@ -1,1566 +1,1572 @@
 {
- "_paused": false,
- "note": "RESUMED Dec 2, 2026 (Hank: \"i want the deep dive back in the daily schedule\"). Runs daily at 10:23 ET under the Google-recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md: deepen indexed and thin guides first (600+ words, 2+ named sources, then remove from noindex and add to the indexing queue), at most 2 new guides a day (noindexed until they meet the bar), no new maintenance pages. Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
- "queue": [
-  {
-   "gen": "nissan-patrol/y61",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 4,
-   "deepened": 0,
-   "maintenance": true
-  },
-  {
-   "gen": "nissan-patrol/y60",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No GQ factory schedule online; baseline + owner intervals"
-  },
-  {
-   "gen": "lexus/gx550",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/gx470",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "land-cruiser/prado-150",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/lx470",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "4runner/3rd-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
-  },
-  {
-   "gen": "lexus/gx460",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Rear air and crawl-control guides still thin"
-  },
-  {
-   "gen": "land-cruiser/prado-120",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Rear air springs guide still thin"
-  },
-  {
-   "gen": "land-cruiser/prado-90",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Maintenance page only; brake interchange guide still thin; no new well-sourced gaps found"
-  },
-  {
-   "gen": "jeep/yj",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Existing guides already cover the known YJ weak points; added refs to the thin one"
-  },
-  {
-   "gen": "hummer/h2",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Factory mileage table not readable online; hub bearing guide still thin"
-  },
-  {
-   "gen": "land-cruiser/80-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "hummer/h1",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Fuel shutoff solenoid guide still thin"
-  },
-  {
-   "gen": "lexus/lx570",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true,
-   "note": "Water pump, starter and spark plug guides still thin"
-  },
-  {
-   "gen": "chevrolet/k5-blazer-1st",
-   "status": "done",
-   "deepened": 4,
-   "note": "; wheel bearings sourced (ck5.com / Chiltons); maintenance (purchase baseline; no GM schedule online); +1 guide; Nov 22: hardtop reseal + rust repair deepened (ck5.com, AMD, Ecklers, Brothers Trucks)",
-   "maintenance": true,
-   "date": "2026-11-22"
-  },
-  {
-   "gen": "suzuki/samurai",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "No Suzuki schedule online; rear bearing, clutch, brakes guides still thin"
-  },
-  {
-   "gen": "unimog/unimog-u1300l",
-   "status": "done",
-   "date": "2026-11-22",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "diff-lock reseal + correct oils guides; air dryer deepened; maintenance from 1982 operating instructions (partly illegible scan) + purchase baseline"
-  },
-  {
-   "gen": "chevrolet/k5-blazer",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No GM schedule online; purchase baseline page. Leaf spring guide still thin"
-  },
-  {
-   "gen": "g-class/g55-amg",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Mounts, diff locks, axle seal, steering damper guides still thin"
-  },
-  {
-   "gen": "jeep/tj",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "grenadier/station-wagon",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Ineos does not publish per-service item lists; thin recall guides left as-is"
-  },
-  {
-   "gen": "land-cruiser/200-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "KDSS, oil cap, helper springs guides still thin"
-  },
-  {
-   "gen": "land-cruiser/fj40",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Carb and floor pan guides still thin; factory schedule not quotable online"
-  },
-  {
-   "gen": "4runner/5th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already strong; UCA guide still thin"
-  },
-  {
-   "gen": "land-cruiser/70-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "lexus/lx600",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "range-rover/l405",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Lift rods and aux battery guides still thin"
-  },
-  {
-   "gen": "suzuki/jimny-jb74",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Lift and locker guides still thin"
-  },
-  {
-   "gen": "trooper/trooper-2",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No Isuzu schedule online; 4L30-E, actuator, CV guides still thin"
-  },
-  {
-   "gen": "g-class/g500",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 1,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Front axle seal and steering damper guides still thin"
-  },
-  {
-   "gen": "range-rover/l322",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "trooper/trooper-1",
-   "status": "done",
-   "deepened": 2,
-   "note": "; timing belt sourced (Gates); Nov 22: head gasket/cracked head guide; cooling refresh deepened; maintenance purchase baseline + Gates belt interval. Wheel studs, hubs, CV, hinges still thin (no reliable sources found)",
-   "date": "2026-11-22",
-   "added": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "chevrolet/suburban-square",
-   "status": "done",
-   "deepened": 4,
-   "note": "; frame-at-steering-box guide sourced (ck5.com); maintenance (purchase baseline; no GM schedule online); +2 guides",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "pajero/pajero-gen1",
-   "status": "done",
-   "date": "2026-11-23",
-   "added": 3,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "No full factory schedule online; Mitsubishi EU oil/brake-fluid via Liqui Moly + Gates 4D56"
-  },
-  {
-   "gen": "land-cruiser/300-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "land-rover/defender-90-110",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "Swivel top-up, LT230 seal, outrigger and bulkhead guides still thin"
-  },
-  {
-   "gen": "land-cruiser/fj-cruiser",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Guides already strong; wheel hub guide still thin"
-  },
-  {
-   "gen": "4runner/1st-gen",
-   "status": "done",
-   "deepened": 1,
-   "note": "; solid-axle guide sourced (Trail-Gear); no factory schedule found online; maintenance (1993 Toyota schedule for same engines, framed); +1 guide",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "4runner/2nd-gen",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1993 Pickup/4Runner manual",
-   "deepened": 2,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "4runner/4th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Rear air, hub and VSC guides still thin"
-  },
-  {
-   "gen": "4runner/6th-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 5,
-   "maintenance": true
-  },
-  {
-   "gen": "bronco/bronco-ii",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance (purchase baseline; no Ford schedule online); +2 guides",
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "bronco/early-bronco",
-   "status": "done",
-   "date": "2026-11-23",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "No factory schedule online; 1967 owner manual Bronco items + baseline"
-  },
-  {
-   "gen": "bronco/full-size",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "E4OD guide still thin"
-  },
-  {
-   "gen": "bronco/sixth-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true,
-   "note": "Shock reservoir, hardtop, 35s, flares guides still thin"
-  },
-  {
-   "gen": "delica/delica-l300",
-   "status": "done",
-   "date": "2026-11-23",
-   "deepened": 1,
-   "note": "Deepened (not thin) timing-belt guide with Gates; no factory schedule online",
-   "added": 1,
-   "maintenance": true
-  },
-  {
-   "gen": "delica/delica-space-gear",
-   "status": "done",
-   "deepened": 0,
-   "date": "2026-11-23",
-   "added": 3,
-   "maintenance": true,
-   "note": "No factory schedule online; Delica.ca owner intervals"
-  },
-  {
-   "gen": "g-class/4x4-squared",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 3,
-   "deepened": 3,
-   "maintenance": true,
-   "note": "; maintenance from the M176 Canadian booklet plus an owner portal-hub interval"
-  },
-  {
-   "gen": "g-class/500ge",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "; no factory schedule online, baseline plus PistonHeads intervals"
-  },
-  {
-   "gen": "g-class/europa",
-   "status": "done",
-   "date": "2026-11-24",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "; no factory schedule online, baseline plus PistonHeads and PeachParts"
-  },
-  {
-   "gen": "g-class/g550",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 4,
-   "maintenance": true
-  },
-  {
-   "gen": "g-class/g63-6x6",
-   "status": "done",
-   "date": "2026-11-25",
-   "added": 3,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "M157 turbo oil lines, expansion tank, oil consumption/scoring; plugs guide deepened (7G deepened, still noindex); maintenance from MY2016 G-Class booklet + Euro Premium Parts"
-  },
-  {
-   "gen": "g-class/g63-amg",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true
-  },
-  {
-   "gen": "g-class/second-gen",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Transfer seal, hinge, infotainment, 9-speed guides still thin"
-  },
-  {
-   "gen": "g-class/w460",
-   "status": "done",
-   "deepened": 1,
-   "date": "2026-11-25",
-   "added": 2,
-   "maintenance": true,
-   "note": "OM616/617 vacuum shutoff, propshaft clunk/shudder; steering box deepened (cooling deepened, still noindex); maintenance as purchase baseline (no factory schedule online)"
-  },
-  {
-   "gen": "g-class/w461",
-   "status": "done",
-   "date": "2026-11-25",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "OM602 glow plugs/relay, propshaft shudder and lifted front shaft angle; steering box deepened; maintenance as purchase baseline + W463 Service B items"
-  },
-  {
-   "gen": "g-class/w463",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 3,
-   "maintenance": true
-  },
-  {
-   "gen": "grenadier/quartermaster",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance shared with the Station Wagon (Ineos + Auto Express)",
-   "deepened": 5,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "jeep/cherokee-xj",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Jeep 2001 XJ service manual L&M section",
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "jeep/cj-5",
-   "status": "done",
-   "deepened": 0,
-   "date": "2026-11-26",
-   "added": 2,
-   "maintenance": true,
-   "note": "Dana 30 hubs/bearings (ported, 4 sources), fuel gauge/sender; maintenance from 1979 CJ-5 manual + 1981 TSM"
-  },
-  {
-   "gen": "jeep/cj-7",
-   "status": "done",
-   "date": "2026-11-26",
-   "added": 2,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "clutch bellcrank (ported), fuel gauge/sender; maintenance from 1981 TSM"
-  },
-  {
-   "gen": "jeep/cj-8",
-   "status": "done",
-   "deepened": 1,
-   "date": "2026-11-26",
-   "added": 2,
-   "maintenance": true,
-   "note": "Dana 30 hubs/bearings, fuel gauge/sender; T-5 deepened (out of noindex); maintenance from 1981 TSM"
-  },
-  {
-   "gen": "jeep/comanche-mj",
-   "status": "done",
-   "deepened": 4,
-   "maintenance": "2026-11-27",
-   "note": "maintenance done Nov 27; 2 new guides Nov 28",
-   "done": "2026-11-28"
-  },
-  {
-   "gen": "jeep/gladiator-jt",
-   "status": "done",
-   "deepened": 3,
-   "note": "Deepened Pentastar housing, EcoDiesel pump, rear springs; no fetchable factory schedule yet; maintenance from Jeep 2023 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/grand-cherokee-zj",
-   "status": "done",
-   "deepened": 3,
-   "note": "OffroadXtreme sourced; no factory schedule yet; 2 new guides Nov 29; maintenance schedule still to source",
-   "done": "2026-11-29"
-  },
-  {
-   "gen": "jeep/grand-wagoneer",
-   "status": "done",
-   "deepened": 1,
-   "maintenance": "2026-11-27",
-   "note": "maintenance done Nov 27; 2 new guides Nov 28",
-   "done": "2026-11-28"
-  },
-  {
-   "gen": "jeep/jk",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 2,
-   "maintenance": true,
-   "note": "Clockspring recall and axle truss guides sourced; maintenance from 2010 and 2012 owner manuals"
-  },
-  {
-   "gen": "jeep/jk-unlimited",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already full; maintenance from 2010 and 2012 owner manuals"
-  },
-  {
-   "gen": "jeep/jl",
-   "status": "done",
-   "deepened": 4,
-   "note": "Deepened Pentastar housing, 2.0T hoses, hub and ball joints; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/jl-unlimited",
-   "status": "done",
-   "deepened": 1,
-   "note": "Pentastar housing sourced; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
-   "date": "2026-11-20",
-   "maintenance": true
-  },
-  {
-   "gen": "jeep/sj-wagoneer",
-   "status": "done",
-   "deepened": 1,
-   "done": "2026-11-29",
-   "note": "2 new guides Nov 29; maintenance schedule still to source"
-  },
-  {
-   "gen": "jeep/tj-unlimited",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Shares the TJ maintenance page content (Haynes)"
-  },
-  {
-   "gen": "jeep/wagoneer-ws",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Jeep 2025 Wagoneer handbook",
-   "deepened": 1,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/100-series",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 2,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "Torsion bar guide still thin"
-  },
-  {
-   "gen": "land-cruiser/250-series",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 2024 guide",
-   "deepened": 6,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/fj25",
-   "status": "done",
-   "date": "2026-11-30",
-   "new_guides": 1,
-   "note": "1 new guide (camshaft rocker oil feed, FJ25 build thread); no sourced FJ25 maintenance schedule found"
-  },
-  {
-   "gen": "land-cruiser/fj45-fj55",
-   "status": "done",
-   "deepened": 2,
-   "date": "2026-11-30",
-   "new_guides": 2,
-   "note": "2 new guides (drip-rail reseal, rear wheel cylinder placement); no FJ45/FJ55 owner's-manual schedule found online, maintenance still to source"
-  },
-  {
-   "gen": "land-cruiser/fj60",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1986 LC maintenance manual",
-   "deepened": 3,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/fj62",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Toyota 1989 FJ62 owner manual",
-   "deepened": 4,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-cruiser/mega-cruiser",
-   "status": "done",
-   "date": "2026-11-30",
-   "new_guides": 0,
-   "note": "No new sourced repair material found in English; guides left as they are; maintenance still to source"
-  },
-  {
-   "gen": "land-rover/defender-l663",
-   "status": "done",
-   "deepened": 3,
-   "note": "2 new guides (front air spring leak SSM 75281, 12 V battery drain); maintenance already present",
-   "maintenance": true,
-   "date": "2026-11-30",
-   "new_guides": 2
-  },
-  {
-   "gen": "land-rover/discovery-1",
-   "status": "done",
-   "deepened": 4,
-   "note": "IACV and propshaft coupler sourced; maintenance from LRNA 96-97 schedule",
-   "maintenance": true,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "land-rover/discovery-2",
-   "status": "done",
-   "deepened": 1,
-   "note": "Three amigos guide sourced; no detailed factory schedule found yet; maintenance from LRNA schedule",
-   "maintenance": true,
-   "date": "2026-11-20"
-  },
-  {
-   "gen": "land-rover/lr3",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 1,
-   "maintenance": true,
-   "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
-  },
-  {
-   "gen": "land-rover/lr4",
-   "status": "done",
-   "date": "2026-11-20",
-   "added": 0,
-   "deepened": 0,
-   "maintenance": true,
-   "note": "Guides already full; maintenance from LR 2014MY check sheet + Rimmer Bros"
-  },
-  {
-   "gen": "land-rover/series",
-   "status": "done",
-   "deepened": 4,
-   "date": "2026-12-01",
-   "new_guides": 1,
-   "note": "1 new guide (bulkhead footwell, Rovers North); no factory Series schedule found online, maintenance still to source"
-  },
-  {
-   "gen": "lexus/lx450",
-   "status": "done",
-   "deepened": 4,
-   "note": "Unsealed 4X4 sourced three guides; maintenance shared with the 80 Series (Toyota 1997 US guide)",
-   "date": "2026-11-20",
-   "added": 0,
-   "maintenance": true
-  },
-  {
-   "gen": "nissan-patrol/160-mq",
-   "status": "done",
-   "date": "2026-12-01",
-   "new_guides": 2,
-   "note": "2 new guides (rust spots, sliding window frames; ExplorOz); no MQ factory schedule found online, maintenance still to source"
-  },
-  {
-   "gen": "nissan-patrol/patrol-60",
-   "status": "done",
-   "deepened": 2,
-   "date": "2026-12-01",
-   "new_guides": 1,
-   "note": "1 new guide (P40 carb overfuelling, NissanPatrol.com.au); no G60 factory schedule online, maintenance still to source"
-  },
-  {
-   "gen": "nissan-patrol/y62",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Nissan NZ Y62 schedule",
-   "deepened": 6,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "niva/niva",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from Niva maintenance manual",
-   "deepened": 2,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "pajero/pajero-gen2",
-   "status": "done",
-   "date": "2026-12-01",
-   "new_guides": 1,
-   "note": "1 new guide (V6 idle/TPS/airflow sensors, ExplorOz); auto-abc schedule rejected (unreliable aggregator), maintenance still to source"
-  },
-  {
-   "gen": "pajero/pajero-gen3",
-   "status": "done",
-   "deepened": 2,
-   "date": "2026-12-02",
-   "new_guides": 0,
-   "note": "Recovery run: deepened HBB/accumulator guide (US recall 01V254001, NHTSA RQ06-007, AU REC-003136, Expedition Portal) to 600+ words and indexed it; no new guides; no new maintenance page (recovery rules)"
-  },
-  {
-   "gen": "pinzgauer/pinzgauer-710-712",
-   "status": "done",
-   "date": "2026-12-02",
-   "new_guides": 0,
-   "deepened": 1,
-   "note": "Recovery run: deepened split axle boot guide (4 Real4x4 threads, Expedition Imports) and indexed it; no new guides"
-  },
-  {
-   "gen": "pinzgauer/pinzgauer-716-718",
-   "status": "done",
-   "maintenance": true,
-   "note": "Recovery run: deepened D24T timing belt guide (Volvo Owners Club FAQ, Real4x4) and indexed it; replaced the [TO RESEARCH] time; no new guides",
-   "deepened": 2,
-   "date": "2026-12-02",
-   "new_guides": 0
-  },
-  {
-   "gen": "ramcharger/ramcharger-1st",
-   "status": "done",
-   "deepened": 2,
-   "date": "2026-12-02",
-   "new_guides": 0,
-   "note": "Recovery run: deepened NP203 service/reseal guide (Torque King, 2 GMSquareBody threads) and indexed it; no new guides"
-  },
-  {
-   "gen": "ramcharger/ramcharger-2nd",
-   "status": "done",
-   "done": "2026-12-03",
-   "deepened": 1,
-   "note": "Dec 3: CAD engagement guide deepened (Mopar1973Man, Torque King); 7 thin left"
-  },
-  {
-   "gen": "range-rover/classic",
-   "status": "done",
-   "deepened": 5,
-   "note": "Viscous coupling sourced (AULRO) · Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
-   "done": "2026-12-03"
-  },
-  {
-   "gen": "range-rover/l460",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from JLRNA prepaid plan brochure",
-   "deepened": 3,
-   "date": "2026-11-21"
-  },
-  {
-   "gen": "range-rover/p38",
-   "status": "done",
-   "deepened": 6,
-   "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left · Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
-   "done": "2026-12-03"
-  },
-  {
-   "gen": "scout/scout-80-800",
-   "status": "done",
-   "deepened": 3,
-   "done": "2026-12-03",
-   "note": "Dec 3: Dana 20 pop-out guide deepened (IHPA, Classic Broncos); 6 thin left"
-  },
-  {
-   "gen": "scout/scout-ii",
-   "status": "done",
-   "deepened": 1,
-   "done": "2026-12-04",
-   "note": "Dec 4: rear main seal guide deepened (IHPA, Scout Parts, Loadstar)"
-  },
-  {
-   "gen": "scout/scout-motors",
-   "status": "done",
-   "done": "2026-12-04",
-   "note": "Dec 4: skipped, no repair guides (truck not built yet)"
-  },
-  {
-   "gen": "suzuki/jimny-jb23",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from BigJimny wiki (Suzuki manual figures) · Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
-   "deepened": 3,
-   "done": "2026-12-04"
-  },
-  {
-   "gen": "suzuki/lj-series",
-   "status": "done",
-   "done": "2026-12-04",
-   "note": "Dec 4: chassis rust guide deepened (BigJimny wiki and forum, Auto Motor und Sport)"
-  },
-  {
-   "gen": "unimog/unimog-404",
-   "status": "done",
-   "maintenance": true,
-   "note": "; maintenance from owner-compiled 404.1 schedule",
-   "deepened": 1,
-   "date": "2026-11-21"
-  }
- ],
- "second_pass": {
-  "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22–Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+  "_paused": false,
+  "note": "RESUMED Dec 2, 2026 (Hank: \"i want the deep dive back in the daily schedule\"). Runs daily at 10:23 ET under the Google-recovery rules at the top of reports/DEEP_DIVE_PROCEDURE.md: deepen indexed and thin guides first (600+ words, 2+ named sources, then remove from noindex and add to the indexing queue), at most 2 new guides a day (noindexed until they meet the bar), no new maintenance pages. Deep-dive order: generations by 28-day GSC impressions (Nov 20, 2026), then the rest. Per gen: research common problems (leaks, mechanical, electrical, interior, body), add missing repair guides, deepen thin noindexed guides, write x.maintenance schedule.",
   "queue": [
-   {
-    "path": "lexus/gx550/12v-battery-test-jump-start-or-replace",
-    "impr_pre_drop": 71,
-    "words_main": 476,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-08"
-   },
-   {
-    "path": "lexus/gx460/coolant-valley-leak",
-    "impr_pre_drop": 42,
-    "words_main": 325,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-08"
-   },
-   {
-    "path": "jeep/jk-unlimited/chase-down-death-wobble",
-    "impr_pre_drop": 35,
-    "words_main": 346,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-08"
-   },
-   {
-    "path": "lexus/gx550/tire-rotation-wheel-swaps-and-tpms-registration",
-    "impr_pre_drop": 29,
-    "words_main": 388,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "log": [
-     "2026-12-09: skipped; the US GX 550 owner's manual (the source for its figures) is not online, only the Quick Guide and the JP manual. Needs the manual or another source first."
+    {
+      "gen": "nissan-patrol/y61",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 4,
+      "deepened": 0,
+      "maintenance": true
+    },
+    {
+      "gen": "nissan-patrol/y60",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No GQ factory schedule online; baseline + owner intervals"
+    },
+    {
+      "gen": "lexus/gx550",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/gx470",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "land-cruiser/prado-150",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/lx470",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "4runner/3rd-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No Toyota 1996–2002 schedule found online; owner/specialist intervals stated as such"
+    },
+    {
+      "gen": "lexus/gx460",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Rear air and crawl-control guides still thin"
+    },
+    {
+      "gen": "land-cruiser/prado-120",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Rear air springs guide still thin"
+    },
+    {
+      "gen": "land-cruiser/prado-90",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Maintenance page only; brake interchange guide still thin; no new well-sourced gaps found"
+    },
+    {
+      "gen": "jeep/yj",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Existing guides already cover the known YJ weak points; added refs to the thin one"
+    },
+    {
+      "gen": "hummer/h2",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Factory mileage table not readable online; hub bearing guide still thin"
+    },
+    {
+      "gen": "land-cruiser/80-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "hummer/h1",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Fuel shutoff solenoid guide still thin"
+    },
+    {
+      "gen": "lexus/lx570",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true,
+      "note": "Water pump, starter and spark plug guides still thin"
+    },
+    {
+      "gen": "chevrolet/k5-blazer-1st",
+      "status": "done",
+      "deepened": 4,
+      "note": "; wheel bearings sourced (ck5.com / Chiltons); maintenance (purchase baseline; no GM schedule online); +1 guide; Nov 22: hardtop reseal + rust repair deepened (ck5.com, AMD, Ecklers, Brothers Trucks)",
+      "maintenance": true,
+      "date": "2026-11-22"
+    },
+    {
+      "gen": "suzuki/samurai",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "No Suzuki schedule online; rear bearing, clutch, brakes guides still thin"
+    },
+    {
+      "gen": "unimog/unimog-u1300l",
+      "status": "done",
+      "date": "2026-11-22",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "diff-lock reseal + correct oils guides; air dryer deepened; maintenance from 1982 operating instructions (partly illegible scan) + purchase baseline"
+    },
+    {
+      "gen": "chevrolet/k5-blazer",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No GM schedule online; purchase baseline page. Leaf spring guide still thin"
+    },
+    {
+      "gen": "g-class/g55-amg",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Mounts, diff locks, axle seal, steering damper guides still thin"
+    },
+    {
+      "gen": "jeep/tj",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "grenadier/station-wagon",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Ineos does not publish per-service item lists; thin recall guides left as-is"
+    },
+    {
+      "gen": "land-cruiser/200-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "KDSS, oil cap, helper springs guides still thin"
+    },
+    {
+      "gen": "land-cruiser/fj40",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Carb and floor pan guides still thin; factory schedule not quotable online"
+    },
+    {
+      "gen": "4runner/5th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already strong; UCA guide still thin"
+    },
+    {
+      "gen": "land-cruiser/70-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "lexus/lx600",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "range-rover/l405",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Lift rods and aux battery guides still thin"
+    },
+    {
+      "gen": "suzuki/jimny-jb74",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Lift and locker guides still thin"
+    },
+    {
+      "gen": "trooper/trooper-2",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No Isuzu schedule online; 4L30-E, actuator, CV guides still thin"
+    },
+    {
+      "gen": "g-class/g500",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 1,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Front axle seal and steering damper guides still thin"
+    },
+    {
+      "gen": "range-rover/l322",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "trooper/trooper-1",
+      "status": "done",
+      "deepened": 2,
+      "note": "; timing belt sourced (Gates); Nov 22: head gasket/cracked head guide; cooling refresh deepened; maintenance purchase baseline + Gates belt interval. Wheel studs, hubs, CV, hinges still thin (no reliable sources found)",
+      "date": "2026-11-22",
+      "added": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "chevrolet/suburban-square",
+      "status": "done",
+      "deepened": 4,
+      "note": "; frame-at-steering-box guide sourced (ck5.com); maintenance (purchase baseline; no GM schedule online); +2 guides",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "pajero/pajero-gen1",
+      "status": "done",
+      "date": "2026-11-23",
+      "added": 3,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "No full factory schedule online; Mitsubishi EU oil/brake-fluid via Liqui Moly + Gates 4D56"
+    },
+    {
+      "gen": "land-cruiser/300-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "land-rover/defender-90-110",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "Swivel top-up, LT230 seal, outrigger and bulkhead guides still thin"
+    },
+    {
+      "gen": "land-cruiser/fj-cruiser",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Guides already strong; wheel hub guide still thin"
+    },
+    {
+      "gen": "4runner/1st-gen",
+      "status": "done",
+      "deepened": 1,
+      "note": "; solid-axle guide sourced (Trail-Gear); no factory schedule found online; maintenance (1993 Toyota schedule for same engines, framed); +1 guide",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "4runner/2nd-gen",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1993 Pickup/4Runner manual",
+      "deepened": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "4runner/4th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Rear air, hub and VSC guides still thin"
+    },
+    {
+      "gen": "4runner/6th-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 5,
+      "maintenance": true
+    },
+    {
+      "gen": "bronco/bronco-ii",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance (purchase baseline; no Ford schedule online); +2 guides",
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "bronco/early-bronco",
+      "status": "done",
+      "date": "2026-11-23",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "No factory schedule online; 1967 owner manual Bronco items + baseline"
+    },
+    {
+      "gen": "bronco/full-size",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "E4OD guide still thin"
+    },
+    {
+      "gen": "bronco/sixth-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true,
+      "note": "Shock reservoir, hardtop, 35s, flares guides still thin"
+    },
+    {
+      "gen": "delica/delica-l300",
+      "status": "done",
+      "date": "2026-11-23",
+      "deepened": 1,
+      "note": "Deepened (not thin) timing-belt guide with Gates; no factory schedule online",
+      "added": 1,
+      "maintenance": true
+    },
+    {
+      "gen": "delica/delica-space-gear",
+      "status": "done",
+      "deepened": 0,
+      "date": "2026-11-23",
+      "added": 3,
+      "maintenance": true,
+      "note": "No factory schedule online; Delica.ca owner intervals"
+    },
+    {
+      "gen": "g-class/4x4-squared",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 3,
+      "deepened": 3,
+      "maintenance": true,
+      "note": "; maintenance from the M176 Canadian booklet plus an owner portal-hub interval"
+    },
+    {
+      "gen": "g-class/500ge",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "; no factory schedule online, baseline plus PistonHeads intervals"
+    },
+    {
+      "gen": "g-class/europa",
+      "status": "done",
+      "date": "2026-11-24",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "; no factory schedule online, baseline plus PistonHeads and PeachParts"
+    },
+    {
+      "gen": "g-class/g550",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 4,
+      "maintenance": true
+    },
+    {
+      "gen": "g-class/g63-6x6",
+      "status": "done",
+      "date": "2026-11-25",
+      "added": 3,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "M157 turbo oil lines, expansion tank, oil consumption/scoring; plugs guide deepened (7G deepened, still noindex); maintenance from MY2016 G-Class booklet + Euro Premium Parts"
+    },
+    {
+      "gen": "g-class/g63-amg",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true
+    },
+    {
+      "gen": "g-class/second-gen",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Transfer seal, hinge, infotainment, 9-speed guides still thin"
+    },
+    {
+      "gen": "g-class/w460",
+      "status": "done",
+      "deepened": 1,
+      "date": "2026-11-25",
+      "added": 2,
+      "maintenance": true,
+      "note": "OM616/617 vacuum shutoff, propshaft clunk/shudder; steering box deepened (cooling deepened, still noindex); maintenance as purchase baseline (no factory schedule online)"
+    },
+    {
+      "gen": "g-class/w461",
+      "status": "done",
+      "date": "2026-11-25",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "OM602 glow plugs/relay, propshaft shudder and lifted front shaft angle; steering box deepened; maintenance as purchase baseline + W463 Service B items"
+    },
+    {
+      "gen": "g-class/w463",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 3,
+      "maintenance": true
+    },
+    {
+      "gen": "grenadier/quartermaster",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance shared with the Station Wagon (Ineos + Auto Express)",
+      "deepened": 5,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "jeep/cherokee-xj",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Jeep 2001 XJ service manual L&M section",
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "jeep/cj-5",
+      "status": "done",
+      "deepened": 0,
+      "date": "2026-11-26",
+      "added": 2,
+      "maintenance": true,
+      "note": "Dana 30 hubs/bearings (ported, 4 sources), fuel gauge/sender; maintenance from 1979 CJ-5 manual + 1981 TSM"
+    },
+    {
+      "gen": "jeep/cj-7",
+      "status": "done",
+      "date": "2026-11-26",
+      "added": 2,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "clutch bellcrank (ported), fuel gauge/sender; maintenance from 1981 TSM"
+    },
+    {
+      "gen": "jeep/cj-8",
+      "status": "done",
+      "deepened": 1,
+      "date": "2026-11-26",
+      "added": 2,
+      "maintenance": true,
+      "note": "Dana 30 hubs/bearings, fuel gauge/sender; T-5 deepened (out of noindex); maintenance from 1981 TSM"
+    },
+    {
+      "gen": "jeep/comanche-mj",
+      "status": "done",
+      "deepened": 4,
+      "maintenance": "2026-11-27",
+      "note": "maintenance done Nov 27; 2 new guides Nov 28",
+      "done": "2026-11-28"
+    },
+    {
+      "gen": "jeep/gladiator-jt",
+      "status": "done",
+      "deepened": 3,
+      "note": "Deepened Pentastar housing, EcoDiesel pump, rear springs; no fetchable factory schedule yet; maintenance from Jeep 2023 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/grand-cherokee-zj",
+      "status": "done",
+      "deepened": 3,
+      "note": "OffroadXtreme sourced; no factory schedule yet; 2 new guides Nov 29; maintenance schedule still to source",
+      "done": "2026-11-29"
+    },
+    {
+      "gen": "jeep/grand-wagoneer",
+      "status": "done",
+      "deepened": 1,
+      "maintenance": "2026-11-27",
+      "note": "maintenance done Nov 27; 2 new guides Nov 28",
+      "done": "2026-11-28"
+    },
+    {
+      "gen": "jeep/jk",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 2,
+      "maintenance": true,
+      "note": "Clockspring recall and axle truss guides sourced; maintenance from 2010 and 2012 owner manuals"
+    },
+    {
+      "gen": "jeep/jk-unlimited",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already full; maintenance from 2010 and 2012 owner manuals"
+    },
+    {
+      "gen": "jeep/jl",
+      "status": "done",
+      "deepened": 4,
+      "note": "Deepened Pentastar housing, 2.0T hoses, hub and ball joints; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/jl-unlimited",
+      "status": "done",
+      "deepened": 1,
+      "note": "Pentastar housing sourced; no fetchable factory schedule yet; maintenance from Jeep 2021 owner manual",
+      "date": "2026-11-20",
+      "maintenance": true
+    },
+    {
+      "gen": "jeep/sj-wagoneer",
+      "status": "done",
+      "deepened": 1,
+      "done": "2026-11-29",
+      "note": "2 new guides Nov 29; maintenance schedule still to source"
+    },
+    {
+      "gen": "jeep/tj-unlimited",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Shares the TJ maintenance page content (Haynes)"
+    },
+    {
+      "gen": "jeep/wagoneer-ws",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Jeep 2025 Wagoneer handbook",
+      "deepened": 1,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/100-series",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 2,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "Torsion bar guide still thin"
+    },
+    {
+      "gen": "land-cruiser/250-series",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 2024 guide",
+      "deepened": 6,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/fj25",
+      "status": "done",
+      "date": "2026-11-30",
+      "new_guides": 1,
+      "note": "1 new guide (camshaft rocker oil feed, FJ25 build thread); no sourced FJ25 maintenance schedule found"
+    },
+    {
+      "gen": "land-cruiser/fj45-fj55",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-11-30",
+      "new_guides": 2,
+      "note": "2 new guides (drip-rail reseal, rear wheel cylinder placement); no FJ45/FJ55 owner's-manual schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "land-cruiser/fj60",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1986 LC maintenance manual",
+      "deepened": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/fj62",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Toyota 1989 FJ62 owner manual",
+      "deepened": 4,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-cruiser/mega-cruiser",
+      "status": "done",
+      "date": "2026-11-30",
+      "new_guides": 0,
+      "note": "No new sourced repair material found in English; guides left as they are; maintenance still to source"
+    },
+    {
+      "gen": "land-rover/defender-l663",
+      "status": "done",
+      "deepened": 3,
+      "note": "2 new guides (front air spring leak SSM 75281, 12 V battery drain); maintenance already present",
+      "maintenance": true,
+      "date": "2026-11-30",
+      "new_guides": 2
+    },
+    {
+      "gen": "land-rover/discovery-1",
+      "status": "done",
+      "deepened": 4,
+      "note": "IACV and propshaft coupler sourced; maintenance from LRNA 96-97 schedule",
+      "maintenance": true,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "land-rover/discovery-2",
+      "status": "done",
+      "deepened": 1,
+      "note": "Three amigos guide sourced; no detailed factory schedule found yet; maintenance from LRNA schedule",
+      "maintenance": true,
+      "date": "2026-11-20"
+    },
+    {
+      "gen": "land-rover/lr3",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 1,
+      "maintenance": true,
+      "note": "ZF pan guide sourced; maintenance from Land Rover 2006–09 schedule"
+    },
+    {
+      "gen": "land-rover/lr4",
+      "status": "done",
+      "date": "2026-11-20",
+      "added": 0,
+      "deepened": 0,
+      "maintenance": true,
+      "note": "Guides already full; maintenance from LR 2014MY check sheet + Rimmer Bros"
+    },
+    {
+      "gen": "land-rover/series",
+      "status": "done",
+      "deepened": 4,
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (bulkhead footwell, Rovers North); no factory Series schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "lexus/lx450",
+      "status": "done",
+      "deepened": 4,
+      "note": "Unsealed 4X4 sourced three guides; maintenance shared with the 80 Series (Toyota 1997 US guide)",
+      "date": "2026-11-20",
+      "added": 0,
+      "maintenance": true
+    },
+    {
+      "gen": "nissan-patrol/160-mq",
+      "status": "done",
+      "date": "2026-12-01",
+      "new_guides": 2,
+      "note": "2 new guides (rust spots, sliding window frames; ExplorOz); no MQ factory schedule found online, maintenance still to source"
+    },
+    {
+      "gen": "nissan-patrol/patrol-60",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (P40 carb overfuelling, NissanPatrol.com.au); no G60 factory schedule online, maintenance still to source"
+    },
+    {
+      "gen": "nissan-patrol/y62",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Nissan NZ Y62 schedule",
+      "deepened": 6,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "niva/niva",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from Niva maintenance manual",
+      "deepened": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "pajero/pajero-gen2",
+      "status": "done",
+      "date": "2026-12-01",
+      "new_guides": 1,
+      "note": "1 new guide (V6 idle/TPS/airflow sensors, ExplorOz); auto-abc schedule rejected (unreliable aggregator), maintenance still to source"
+    },
+    {
+      "gen": "pajero/pajero-gen3",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "note": "Recovery run: deepened HBB/accumulator guide (US recall 01V254001, NHTSA RQ06-007, AU REC-003136, Expedition Portal) to 600+ words and indexed it; no new guides; no new maintenance page (recovery rules)"
+    },
+    {
+      "gen": "pinzgauer/pinzgauer-710-712",
+      "status": "done",
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "deepened": 1,
+      "note": "Recovery run: deepened split axle boot guide (4 Real4x4 threads, Expedition Imports) and indexed it; no new guides"
+    },
+    {
+      "gen": "pinzgauer/pinzgauer-716-718",
+      "status": "done",
+      "maintenance": true,
+      "note": "Recovery run: deepened D24T timing belt guide (Volvo Owners Club FAQ, Real4x4) and indexed it; replaced the [TO RESEARCH] time; no new guides",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0
+    },
+    {
+      "gen": "ramcharger/ramcharger-1st",
+      "status": "done",
+      "deepened": 2,
+      "date": "2026-12-02",
+      "new_guides": 0,
+      "note": "Recovery run: deepened NP203 service/reseal guide (Torque King, 2 GMSquareBody threads) and indexed it; no new guides"
+    },
+    {
+      "gen": "ramcharger/ramcharger-2nd",
+      "status": "done",
+      "done": "2026-12-03",
+      "deepened": 1,
+      "note": "Dec 3: CAD engagement guide deepened (Mopar1973Man, Torque King); 7 thin left"
+    },
+    {
+      "gen": "range-rover/classic",
+      "status": "done",
+      "deepened": 5,
+      "note": "Viscous coupling sourced (AULRO) · Dec 3: swivel seal guide deepened (AULRO, RoverParts, Rovers North); 3 thin left",
+      "done": "2026-12-03"
+    },
+    {
+      "gen": "range-rover/l460",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from JLRNA prepaid plan brochure",
+      "deepened": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "gen": "range-rover/p38",
+      "status": "done",
+      "deepened": 6,
+      "note": "Heater O-ring and blend motor guides sourced from AULRO; 3 thin left · Dec 3: EAS valve block/compressor guide deepened (two AULRO threads); 3 thin left",
+      "done": "2026-12-03"
+    },
+    {
+      "gen": "scout/scout-80-800",
+      "status": "done",
+      "deepened": 3,
+      "done": "2026-12-03",
+      "note": "Dec 3: Dana 20 pop-out guide deepened (IHPA, Classic Broncos); 6 thin left"
+    },
+    {
+      "gen": "scout/scout-ii",
+      "status": "done",
+      "deepened": 1,
+      "done": "2026-12-04",
+      "note": "Dec 4: rear main seal guide deepened (IHPA, Scout Parts, Loadstar)"
+    },
+    {
+      "gen": "scout/scout-motors",
+      "status": "done",
+      "done": "2026-12-04",
+      "note": "Dec 4: skipped, no repair guides (truck not built yet)"
+    },
+    {
+      "gen": "suzuki/jimny-jb23",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from BigJimny wiki (Suzuki manual figures) · Dec 4: G13BB timing belt guide deepened (4 BigJimny threads)",
+      "deepened": 3,
+      "done": "2026-12-04"
+    },
+    {
+      "gen": "suzuki/lj-series",
+      "status": "done",
+      "done": "2026-12-04",
+      "note": "Dec 4: chassis rust guide deepened (BigJimny wiki and forum, Auto Motor und Sport)"
+    },
+    {
+      "gen": "unimog/unimog-404",
+      "status": "done",
+      "maintenance": true,
+      "note": "; maintenance from owner-compiled 404.1 schedule",
+      "deepened": 1,
+      "date": "2026-11-21"
+    }
+  ],
+  "second_pass": {
+    "note": "Dec 7, 2026: the 44 rows marked kind \"indexed\" go first: guides still in Google that earned 8+ impressions Oct 22–Nov 20 and are under 600 words, by those impressions. Deepening them adds no new URLs, which suits the December core update. Then the noindexed rows. Dec 5, 2026: thin noindexed guides ranked by GSC impressions (90 days to Dec 5); those with <9 impressions or none follow by family later.",
+    "queue": [
+      {
+        "path": "lexus/gx550/12v-battery-test-jump-start-or-replace",
+        "impr_pre_drop": 71,
+        "words_main": 476,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-08"
+      },
+      {
+        "path": "lexus/gx460/coolant-valley-leak",
+        "impr_pre_drop": 42,
+        "words_main": 325,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-08"
+      },
+      {
+        "path": "jeep/jk-unlimited/chase-down-death-wobble",
+        "impr_pre_drop": 35,
+        "words_main": 346,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-08"
+      },
+      {
+        "path": "lexus/gx550/tire-rotation-wheel-swaps-and-tpms-registration",
+        "impr_pre_drop": 29,
+        "words_main": 388,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "log": [
+          "2026-12-09: skipped; the US GX 550 owner's manual (the source for its figures) is not online, only the Quick Guide and the JP manual. Needs the manual or another source first."
+        ],
+        "done": "2026-12-15"
+      },
+      {
+        "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
+        "impr_pre_drop": 27,
+        "words_main": 370,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-08"
+      },
+      {
+        "path": "suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator",
+        "impr_pre_drop": 24,
+        "words_main": 285,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-09",
+        "words_after": 789,
+        "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
+      },
+      {
+        "path": "jeep/jk/replace-the-clockspring",
+        "impr_pre_drop": 24,
+        "words_main": 472,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-09",
+        "words_after": 828,
+        "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
+      },
+      {
+        "path": "lexus/gx460/water-pump",
+        "impr_pre_drop": 23,
+        "words_main": 396,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-09",
+        "words_after": 784,
+        "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
+      },
+      {
+        "path": "lexus/gx470/exhaust-manifold-replacement",
+        "impr_pre_drop": 23,
+        "words_main": 279,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-15"
+      },
+      {
+        "path": "land-cruiser/100-series/flush-the-ahc-fluid",
+        "impr_pre_drop": 22,
+        "words_main": 267,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-09",
+        "words_after": 877,
+        "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
+      },
+      {
+        "path": "lexus/lx470/ahc-height-sensor-lift",
+        "impr_pre_drop": 22,
+        "words_main": 294,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-16"
+      },
+      {
+        "path": "g-class/w460/diff-locks-won-t-engage",
+        "impr_pre_drop": 22,
+        "words_main": 331,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "4runner/6th-gen/front-brake-squeal-fix",
+        "impr_pre_drop": 19,
+        "words_main": 311,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-16"
+      },
+      {
+        "path": "jeep/tj/replace-the-4-0-s-rear-main-seal",
+        "impr_pre_drop": 19,
+        "words_main": 324,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-16"
+      },
+      {
+        "path": "4runner/5th-gen/automatic-transmission-drain-and-fill",
+        "impr_pre_drop": 18,
+        "words_main": 367,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-17",
+        "words_after": 900
+      },
+      {
+        "path": "land-cruiser/fj-cruiser/silence-a-squeaking-clutch-release-bearing",
+        "impr_pre_drop": 17,
+        "words_main": 283,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-17",
+        "words_after": 837
+      },
+      {
+        "path": "4runner/5th-gen/brake-pads-and-rotors",
+        "impr_pre_drop": 17,
+        "words_main": 274,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "nissan-patrol/y62/automatic-transmission-fluid-and-filter-service",
+        "impr_pre_drop": 17,
+        "words_main": 422,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-17",
+        "words_after": 853
+      },
+      {
+        "path": "lexus/lx600/engine-recall-check",
+        "impr_pre_drop": 16,
+        "words_main": 333,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-18"
+      },
+      {
+        "path": "land-cruiser/300-series/rear-hatch-won-t-close",
+        "impr_pre_drop": 16,
+        "words_main": 210,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "pajero/pajero-gen2/cure-a-flashing-4wd-light",
+        "impr_pre_drop": 16,
+        "words_main": 302,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-18"
+      },
+      {
+        "path": "pajero/pajero-gen2/reset-or-upgrade-the-front-torsion-bars",
+        "impr_pre_drop": 15,
+        "words_main": 306,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "chevrolet/suburban-square/convert-automatic-locking-hubs-to-manual-hubs",
+        "impr_pre_drop": 15,
+        "words_main": 298,
+        "status": "done",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-18"
+      },
+      {
+        "path": "range-rover/l322/5-0-v8-timing-chains",
+        "impr_pre_drop": 14,
+        "words_main": 343,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "pajero/pajero-gen3/cure-a-flashing-4wd-light",
+        "impr_pre_drop": 14,
+        "words_main": 423,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "land-cruiser/80-series/front-knuckle-birfield-rebuild",
+        "impr_pre_drop": 14,
+        "words_main": 413,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox",
+        "impr_pre_drop": 13,
+        "words_main": 245,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "land-cruiser/70-series/adjust-or-replace-the-front-wheel-bearings",
+        "impr_pre_drop": 12,
+        "words_main": 299,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "g-class/w460/front-axle-rebuild",
+        "impr_pre_drop": 12,
+        "words_main": 359,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "lexus/gx550/oil-and-filter-change-on-the-v35a-fts",
+        "impr_pre_drop": 12,
+        "words_main": 418,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "jeep/cj-5/rear-main-seal",
+        "impr_pre_drop": 11,
+        "words_main": 436,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "land-cruiser/prado-150/timing-belt",
+        "impr_pre_drop": 11,
+        "words_main": 417,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "bronco/sixth-gen/hardtop-crazing-delamination-and-leaks",
+        "impr_pre_drop": 11,
+        "words_main": 470,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "suzuki/jimny-jb23/change-the-g13bb-timing-belt",
+        "impr_pre_drop": 10,
+        "words_main": 557,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "land-rover/series/gearbox-jumping-out-of-gear-find-the-cause",
+        "impr_pre_drop": 9,
+        "words_main": 361,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "nissan-patrol/y62/front-wheel-hub-and-bearing",
+        "impr_pre_drop": 9,
+        "words_main": 360,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "nissan-patrol/y62/front-inner-cv-boot",
+        "impr_pre_drop": 9,
+        "words_main": 222,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "range-rover/l405/front-lower-control-arms",
+        "impr_pre_drop": 9,
+        "words_main": 294,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "jeep/jk/replace-the-pentastar-oil-filter-housing",
+        "impr_pre_drop": 9,
+        "words_main": 404,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "land-cruiser/fj60/replace-the-front-heater-core",
+        "impr_pre_drop": 9,
+        "words_main": 231,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "suzuki/jimny-jb74/upgrade-the-gvm-for-touring",
+        "impr_pre_drop": 9,
+        "words_main": 253,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "suzuki/jimny-jb23/replace-the-kingpin-bearings-and-halfshaft-seal",
+        "impr_pre_drop": 8,
+        "words_main": 298,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "nissan-patrol/y61/caster-correction-after-a-lift",
+        "impr_pre_drop": 8,
+        "words_main": 286,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "ramcharger/ramcharger-2nd/diagnose-and-fix-cad-4wd-engagement",
+        "impr_pre_drop": 8,
+        "words_main": 570,
+        "status": "todo",
+        "kind": "indexed",
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+      },
+      {
+        "path": "4runner/5th-gen/aftermarket-upper-control-arms",
+        "impr_90d": 19,
+        "status": "done",
+        "done": "2026-12-05"
+      },
+      {
+        "path": "4runner/1st-gen/sunroof-drain-and-leak-control",
+        "impr_90d": 17,
+        "status": "todo",
+        "note": "Dec 6: skipped, no 1st-gen-specific sources found (ih8mud threads are 80 Series); retry with yotatech/toyota-4runner.org"
+      },
+      {
+        "path": "lexus/gx460/add-crawl-control-and-multi-terrain-select",
+        "impr_90d": 15,
+        "status": "done",
+        "done": "2026-12-05"
+      },
+      {
+        "path": "land-cruiser/prado-150/egr-and-intake-clean",
+        "impr_90d": 15,
+        "status": "done",
+        "done": "2026-12-05"
+      },
+      {
+        "path": "nissan-patrol/y61/rear-axle-seal-and-bearing-leak",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-05"
+      },
+      {
+        "path": "land-cruiser/prado-120/replace-a-front-wheel-bearing-hub",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-06"
+      },
+      {
+        "path": "g-class/g550/diff-locks-won-t-engage",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-06"
+      },
+      {
+        "path": "g-class/g500/rust-on-the-frame-and-body",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-07"
+      },
+      {
+        "path": "jeep/yj/replace-the-clutch-and-internal-slave-cylinder",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-06"
+      },
+      {
+        "path": "land-cruiser/100-series/replace-the-heater-hose-pipe-tees",
+        "impr_90d": 14,
+        "status": "done",
+        "done": "2026-12-06"
+      },
+      {
+        "path": "pajero/pajero-gen2/sill-and-chassis-rust-repair",
+        "impr_90d": 12,
+        "status": "todo"
+      },
+      {
+        "path": "land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head",
+        "impr_90d": 12,
+        "status": "done",
+        "done": "2026-12-07"
+      },
+      {
+        "path": "lexus/lx470/ahc-fluid-flush-and-bleed",
+        "impr_90d": 12,
+        "status": "done",
+        "done": "2026-12-07"
+      },
+      {
+        "path": "range-rover/l405/auxiliary-stop-start-battery",
+        "impr_90d": 11,
+        "status": "done",
+        "done": "2026-12-07"
+      },
+      {
+        "path": "lexus/lx570/starter-replacement",
+        "impr_90d": 11,
+        "status": "todo"
+      },
+      {
+        "path": "jeep/sj-wagoneer/fix-the-power-tailgate-window",
+        "impr_90d": 11,
+        "status": "todo"
+      },
+      {
+        "path": "g-class/g63-amg/spark-plugs-and-ignition-coils",
+        "impr_90d": 11,
+        "status": "todo"
+      },
+      {
+        "path": "jeep/yj/replace-leaf-springs-shackles-and-bushings",
+        "impr_90d": 10,
+        "status": "todo"
+      },
+      {
+        "path": "grenadier/station-wagon/door-doesn-t-latch-door-button-sticks",
+        "impr_90d": 10,
+        "status": "todo"
+      },
+      {
+        "path": "4runner/5th-gen/cv-boot-replacement",
+        "impr_90d": 10,
+        "status": "todo"
+      },
+      {
+        "path": "land-cruiser/80-series/re-set-the-rear-brake-proportioning-valve-after-a",
+        "impr_90d": 10,
+        "status": "todo"
+      },
+      {
+        "path": "land-cruiser/prado-120/clean-a-carboned-up-1kd-intake-and-egr-then",
+        "impr_90d": 10,
+        "status": "todo"
+      },
+      {
+        "path": "land-cruiser/prado-90/cooling-system-overhaul-on-a-1kz-te",
+        "impr_90d": 9,
+        "status": "todo"
+      },
+      {
+        "path": "land-cruiser/200-series/replace-leaking-injectors",
+        "impr_90d": 9,
+        "status": "todo"
+      },
+      {
+        "path": "land-rover/discovery-2/td5-fuel-pressure-regulator",
+        "impr_90d": 9,
+        "status": "todo"
+      },
+      {
+        "path": "lexus/gx460/p2714-p0761-cold-start-shift-problem",
+        "impr_90d": 9,
+        "status": "todo"
+      },
+      {
+        "path": "range-rover/l322/ride-height-sensor-replacement",
+        "impr_90d": 9,
+        "status": "todo"
+      }
     ],
-    "done": "2026-12-15"
-   },
-   {
-    "path": "nissan-patrol/y60/swivel-hub-bearing-and-seal-rebuild",
-    "impr_pre_drop": 27,
-    "words_main": 370,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-08"
-   },
-   {
-    "path": "suzuki/jimny-jb23/revive-the-push-button-transfer-case-actuator",
-    "impr_pre_drop": 24,
-    "words_main": 285,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-09",
-    "words_after": 789,
-    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
-   },
-   {
-    "path": "jeep/jk/replace-the-clockspring",
-    "impr_pre_drop": 24,
-    "words_main": 472,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-09",
-    "words_after": 828,
-    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
-   },
-   {
-    "path": "lexus/gx460/water-pump",
-    "impr_pre_drop": 23,
-    "words_main": 396,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-09",
-    "words_after": 784,
-    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
-   },
-   {
-    "path": "lexus/gx470/exhaust-manifold-replacement",
-    "impr_pre_drop": 23,
-    "words_main": 279,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-15"
-   },
-   {
-    "path": "land-cruiser/100-series/flush-the-ahc-fluid",
-    "impr_pre_drop": 22,
-    "words_main": 267,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-09",
-    "words_after": 877,
-    "change": "Deepened with sourced fix steps, know, mistakes, cost note and 2+ named refs."
-   },
-   {
-    "path": "lexus/lx470/ahc-height-sensor-lift",
-    "impr_pre_drop": 22,
-    "words_main": 294,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-16"
-   },
-   {
-    "path": "g-class/w460/diff-locks-won-t-engage",
-    "impr_pre_drop": 22,
-    "words_main": 331,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "4runner/6th-gen/front-brake-squeal-fix",
-    "impr_pre_drop": 19,
-    "words_main": 311,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-16"
-   },
-   {
-    "path": "jeep/tj/replace-the-4-0-s-rear-main-seal",
-    "impr_pre_drop": 19,
-    "words_main": 324,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-16"
-   },
-   {
-    "path": "4runner/5th-gen/automatic-transmission-drain-and-fill",
-    "impr_pre_drop": 18,
-    "words_main": 367,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-17",
-    "words_after": 900
-   },
-   {
-    "path": "land-cruiser/fj-cruiser/silence-a-squeaking-clutch-release-bearing",
-    "impr_pre_drop": 17,
-    "words_main": 283,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-17",
-    "words_after": 837
-   },
-   {
-    "path": "4runner/5th-gen/brake-pads-and-rotors",
-    "impr_pre_drop": 17,
-    "words_main": 274,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "nissan-patrol/y62/automatic-transmission-fluid-and-filter-service",
-    "impr_pre_drop": 17,
-    "words_main": 422,
-    "status": "done",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "done": "2026-12-17",
-    "words_after": 853
-   },
-   {
-    "path": "lexus/lx600/engine-recall-check",
-    "impr_pre_drop": 16,
-    "words_main": 333,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-cruiser/300-series/rear-hatch-won-t-close",
-    "impr_pre_drop": 16,
-    "words_main": 210,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "pajero/pajero-gen2/cure-a-flashing-4wd-light",
-    "impr_pre_drop": 16,
-    "words_main": 302,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "pajero/pajero-gen2/reset-or-upgrade-the-front-torsion-bars",
-    "impr_pre_drop": 15,
-    "words_main": 306,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "chevrolet/suburban-square/convert-automatic-locking-hubs-to-manual-hubs",
-    "impr_pre_drop": 15,
-    "words_main": 298,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "range-rover/l322/5-0-v8-timing-chains",
-    "impr_pre_drop": 14,
-    "words_main": 343,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "pajero/pajero-gen3/cure-a-flashing-4wd-light",
-    "impr_pre_drop": 14,
-    "words_main": 423,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-cruiser/80-series/front-knuckle-birfield-rebuild",
-    "impr_pre_drop": 14,
-    "words_main": 413,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox",
-    "impr_pre_drop": 13,
-    "words_main": 245,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-cruiser/70-series/adjust-or-replace-the-front-wheel-bearings",
-    "impr_pre_drop": 12,
-    "words_main": 299,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "g-class/w460/front-axle-rebuild",
-    "impr_pre_drop": 12,
-    "words_main": 359,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "lexus/gx550/oil-and-filter-change-on-the-v35a-fts",
-    "impr_pre_drop": 12,
-    "words_main": 418,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "jeep/cj-5/rear-main-seal",
-    "impr_pre_drop": 11,
-    "words_main": 436,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-cruiser/prado-150/timing-belt",
-    "impr_pre_drop": 11,
-    "words_main": 417,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "bronco/sixth-gen/hardtop-crazing-delamination-and-leaks",
-    "impr_pre_drop": 11,
-    "words_main": 470,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "suzuki/jimny-jb23/change-the-g13bb-timing-belt",
-    "impr_pre_drop": 10,
-    "words_main": 557,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-rover/series/gearbox-jumping-out-of-gear-find-the-cause",
-    "impr_pre_drop": 9,
-    "words_main": 361,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "nissan-patrol/y62/front-wheel-hub-and-bearing",
-    "impr_pre_drop": 9,
-    "words_main": 360,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "nissan-patrol/y62/front-inner-cv-boot",
-    "impr_pre_drop": 9,
-    "words_main": 222,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "range-rover/l405/front-lower-control-arms",
-    "impr_pre_drop": 9,
-    "words_main": 294,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "jeep/jk/replace-the-pentastar-oil-filter-housing",
-    "impr_pre_drop": 9,
-    "words_main": 404,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "land-cruiser/fj60/replace-the-front-heater-core",
-    "impr_pre_drop": 9,
-    "words_main": 231,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "suzuki/jimny-jb74/upgrade-the-gvm-for-touring",
-    "impr_pre_drop": 9,
-    "words_main": 253,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "suzuki/jimny-jb23/replace-the-kingpin-bearings-and-halfshaft-seal",
-    "impr_pre_drop": 8,
-    "words_main": 298,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "nissan-patrol/y61/caster-correction-after-a-lift",
-    "impr_pre_drop": 8,
-    "words_main": 286,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "ramcharger/ramcharger-2nd/diagnose-and-fix-cad-4wd-engagement",
-    "impr_pre_drop": 8,
-    "words_main": 570,
-    "status": "todo",
-    "kind": "indexed",
-    "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
-   },
-   {
-    "path": "4runner/5th-gen/aftermarket-upper-control-arms",
-    "impr_90d": 19,
-    "status": "done",
-    "done": "2026-12-05"
-   },
-   {
-    "path": "4runner/1st-gen/sunroof-drain-and-leak-control",
-    "impr_90d": 17,
-    "status": "todo",
-    "note": "Dec 6: skipped, no 1st-gen-specific sources found (ih8mud threads are 80 Series); retry with yotatech/toyota-4runner.org"
-   },
-   {
-    "path": "lexus/gx460/add-crawl-control-and-multi-terrain-select",
-    "impr_90d": 15,
-    "status": "done",
-    "done": "2026-12-05"
-   },
-   {
-    "path": "land-cruiser/prado-150/egr-and-intake-clean",
-    "impr_90d": 15,
-    "status": "done",
-    "done": "2026-12-05"
-   },
-   {
-    "path": "nissan-patrol/y61/rear-axle-seal-and-bearing-leak",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-05"
-   },
-   {
-    "path": "land-cruiser/prado-120/replace-a-front-wheel-bearing-hub",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-06"
-   },
-   {
-    "path": "g-class/g550/diff-locks-won-t-engage",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-06"
-   },
-   {
-    "path": "g-class/g500/rust-on-the-frame-and-body",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-07"
-   },
-   {
-    "path": "jeep/yj/replace-the-clutch-and-internal-slave-cylinder",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-06"
-   },
-   {
-    "path": "land-cruiser/100-series/replace-the-heater-hose-pipe-tees",
-    "impr_90d": 14,
-    "status": "done",
-    "done": "2026-12-06"
-   },
-   {
-    "path": "pajero/pajero-gen2/sill-and-chassis-rust-repair",
-    "impr_90d": 12,
-    "status": "todo"
-   },
-   {
-    "path": "land-cruiser/prado-90/replace-a-cracked-1kz-te-cylinder-head",
-    "impr_90d": 12,
-    "status": "done",
-    "done": "2026-12-07"
-   },
-   {
-    "path": "lexus/lx470/ahc-fluid-flush-and-bleed",
-    "impr_90d": 12,
-    "status": "done",
-    "done": "2026-12-07"
-   },
-   {
-    "path": "range-rover/l405/auxiliary-stop-start-battery",
-    "impr_90d": 11,
-    "status": "done",
-    "done": "2026-12-07"
-   },
-   {
-    "path": "lexus/lx570/starter-replacement",
-    "impr_90d": 11,
-    "status": "todo"
-   },
-   {
-    "path": "jeep/sj-wagoneer/fix-the-power-tailgate-window",
-    "impr_90d": 11,
-    "status": "todo"
-   },
-   {
-    "path": "g-class/g63-amg/spark-plugs-and-ignition-coils",
-    "impr_90d": 11,
-    "status": "todo"
-   },
-   {
-    "path": "jeep/yj/replace-leaf-springs-shackles-and-bushings",
-    "impr_90d": 10,
-    "status": "todo"
-   },
-   {
-    "path": "grenadier/station-wagon/door-doesn-t-latch-door-button-sticks",
-    "impr_90d": 10,
-    "status": "todo"
-   },
-   {
-    "path": "4runner/5th-gen/cv-boot-replacement",
-    "impr_90d": 10,
-    "status": "todo"
-   },
-   {
-    "path": "land-cruiser/80-series/re-set-the-rear-brake-proportioning-valve-after-a",
-    "impr_90d": 10,
-    "status": "todo"
-   },
-   {
-    "path": "land-cruiser/prado-120/clean-a-carboned-up-1kd-intake-and-egr-then",
-    "impr_90d": 10,
-    "status": "todo"
-   },
-   {
-    "path": "land-cruiser/prado-90/cooling-system-overhaul-on-a-1kz-te",
-    "impr_90d": 9,
-    "status": "todo"
-   },
-   {
-    "path": "land-cruiser/200-series/replace-leaking-injectors",
-    "impr_90d": 9,
-    "status": "todo"
-   },
-   {
-    "path": "land-rover/discovery-2/td5-fuel-pressure-regulator",
-    "impr_90d": 9,
-    "status": "todo"
-   },
-   {
-    "path": "lexus/gx460/p2714-p0761-cold-start-shift-problem",
-    "impr_90d": 9,
-    "status": "todo"
-   },
-   {
-    "path": "range-rover/l322/ride-height-sensor-replacement",
-    "impr_90d": 9,
-    "status": "todo"
-   }
-  ],
-  "progress": [
-   "2026-12-15: GX 470 exhaust manifold (CarSpec, 2 IH8MUD threads, ClubLexus; ~660 words) and GX 550 TPMS/rotation (2 Lexus GX Forum threads; ~600 words). Tire pass finished the same day.",
-   "2026-12-16: deepened lx470 AHC sensor lift, TJ rear main seal, 4Runner 6th gen brake-squeal TSB (W460 diff locks skipped today: forum sources found were all W463).",
-   "2026-12-17: 3 deepened (4Runner 5G ATF drain and fill, FJ Cruiser release bearing TSB, Y62 ATF service). W460 diff locks still skipped: sources found were W463 only."
-  ]
- },
- "tire_pass": {
-  "note": "Hank, Dec 9, 2026 (weekly audit move 1): for the week Dec 10–16 the daily deep dive deepens tire pages instead of repair guides, 2–3 a day, highest Search Console impressions first (90 days, as of Dec 9). Tire pages were 5 of the 6 Google clicks in the week to Dec 7. Edit data/extra/<fam>/<gen>.json 'fitment': fuller max_tire tiers (stock, level, 2-3 in, 4+ in where owners document them) with what each takes (trimming, offset, body mount chop), wheel specs (bolt pattern, center bore, offset, lug thread, lug torque) and a fitment 'sources' list [{name,url}] with 2+ named sources. Add or improve the generation page's FAQ answer to 'What's the biggest tire I can fit without a lift?' (it renders as the tire page's short answer and FAQ schema). Never invent sizes, offsets or torques: source and attribute each. Then add the tire URL to reports/indexing-queue.json (note 'deepened tire page, re-request') and mark the row done. After Dec 16, or when this queue is done, go back to second_pass.",
-  "queue": [
-   {
-    "path": "models/lexus/gx550/tires/",
-    "gen": "lexus/gx550",
-    "impr_90d": 91,
-    "clicks_90d": 3,
-    "status": "done",
-    "done": "2026-12-10"
-   },
-   {
-    "path": "models/jeep/yj/tires/",
-    "gen": "jeep/yj",
-    "impr_90d": 66,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-10"
-   },
-   {
-    "path": "models/lexus/gx470/tires/",
-    "gen": "lexus/gx470",
-    "impr_90d": 63,
-    "clicks_90d": 2,
-    "status": "done",
-    "done": "2026-12-11"
-   },
-   {
-    "path": "models/suzuki/jimny-jb74/tires/",
-    "gen": "suzuki/jimny-jb74",
-    "impr_90d": 53,
-    "clicks_90d": 3,
-    "status": "done",
-    "done": "2026-12-10"
-   },
-   {
-    "path": "models/hummer/h2/tires/",
-    "gen": "hummer/h2",
-    "impr_90d": 52,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-11"
-   },
-   {
-    "path": "models/land-cruiser/prado-90/tires/",
-    "gen": "land-cruiser/prado-90",
-    "impr_90d": 52,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-11"
-   },
-   {
-    "path": "models/lexus/lx570/tires/",
-    "gen": "lexus/lx570",
-    "impr_90d": 46,
-    "clicks_90d": 3,
-    "status": "done",
-    "done": "2026-12-12"
-   },
-   {
-    "path": "models/land-cruiser/prado-120/tires/",
-    "gen": "land-cruiser/prado-120",
-    "impr_90d": 41,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-12"
-   },
-   {
-    "path": "models/nissan-patrol/y60/tires/",
-    "gen": "nissan-patrol/y60",
-    "impr_90d": 36,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-12"
-   },
-   {
-    "path": "models/pinzgauer/pinzgauer-710-712/tires/",
-    "gen": "pinzgauer/pinzgauer-710-712",
-    "impr_90d": 34,
-    "clicks_90d": 2,
-    "status": "done",
-    "done": "2026-12-13"
-   },
-   {
-    "path": "models/land-cruiser/80-series/tires/",
-    "gen": "land-cruiser/80-series",
-    "impr_90d": 34,
-    "clicks_90d": 2,
-    "status": "done",
-    "done": "2026-12-13"
-   },
-   {
-    "path": "models/land-rover/series/tires/",
-    "gen": "land-rover/series",
-    "impr_90d": 30,
-    "clicks_90d": 2,
-    "status": "done",
-    "done": "2026-12-13"
-   },
-   {
-    "path": "models/land-cruiser/200-series/tires/",
-    "gen": "land-cruiser/200-series",
-    "impr_90d": 28,
-    "clicks_90d": 2,
-    "status": "done",
-    "done": "2026-12-14"
-   },
-   {
-    "path": "models/land-cruiser/70-series/tires/",
-    "gen": "land-cruiser/70-series",
-    "impr_90d": 27,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-15"
-   },
-   {
-    "path": "models/g-class/g500/tires/",
-    "gen": "g-class/g500",
-    "impr_90d": 22,
-    "clicks_90d": 1,
-    "status": "done",
-    "done": "2026-12-14"
-   }
-  ],
-  "progress": [
-   "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different.",
-   "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers).",
-   "2026-12-12: LX570 (6 tiers from 4 IH8MUD threads: 275/60R20 fits on AHC, 285/60R20 rubs, LT285/75R17, 295/70R18, 35s on spacers, 37s with body lift; FAQ rewritten), Prado 120 (2 sources: ExplorOz thread, Koleso specs; 285/70R17 note gains the body-mount plasma cut), Y60 (4 tiers incl. stock, 2+2 lift and 5 in; 2 NissanPatrol.com.au sources).",
-   "2026-12-15: land-cruiser/70-series (fitment tiers for older 70/75 and 76/78/79, lug torque, 5 sources; FAQ rewritten). Tire pass complete: 15/15."
-  ]
- }
+    "progress": [
+      "2026-12-15: GX 470 exhaust manifold (CarSpec, 2 IH8MUD threads, ClubLexus; ~660 words) and GX 550 TPMS/rotation (2 Lexus GX Forum threads; ~600 words). Tire pass finished the same day.",
+      "2026-12-16: deepened lx470 AHC sensor lift, TJ rear main seal, 4Runner 6th gen brake-squeal TSB (W460 diff locks skipped today: forum sources found were all W463).",
+      "2026-12-17: 3 deepened (4Runner 5G ATF drain and fill, FJ Cruiser release bearing TSB, Y62 ATF service). W460 diff locks still skipped: sources found were W463 only."
+    ],
+    "log": [
+      "2026-12-18: deepened LX600 engine recall, Pajero Gen2 flashing 4WD light, square Suburban auto-to-manual hubs. Skipped W460 diff locks (sources found were W463 only) and 300 Series hatch (sources were LC250)."
+    ]
+  },
+  "tire_pass": {
+    "note": "Hank, Dec 9, 2026 (weekly audit move 1): for the week Dec 10–16 the daily deep dive deepens tire pages instead of repair guides, 2–3 a day, highest Search Console impressions first (90 days, as of Dec 9). Tire pages were 5 of the 6 Google clicks in the week to Dec 7. Edit data/extra/<fam>/<gen>.json 'fitment': fuller max_tire tiers (stock, level, 2-3 in, 4+ in where owners document them) with what each takes (trimming, offset, body mount chop), wheel specs (bolt pattern, center bore, offset, lug thread, lug torque) and a fitment 'sources' list [{name,url}] with 2+ named sources. Add or improve the generation page's FAQ answer to 'What's the biggest tire I can fit without a lift?' (it renders as the tire page's short answer and FAQ schema). Never invent sizes, offsets or torques: source and attribute each. Then add the tire URL to reports/indexing-queue.json (note 'deepened tire page, re-request') and mark the row done. After Dec 16, or when this queue is done, go back to second_pass.",
+    "queue": [
+      {
+        "path": "models/lexus/gx550/tires/",
+        "gen": "lexus/gx550",
+        "impr_90d": 91,
+        "clicks_90d": 3,
+        "status": "done",
+        "done": "2026-12-10"
+      },
+      {
+        "path": "models/jeep/yj/tires/",
+        "gen": "jeep/yj",
+        "impr_90d": 66,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-10"
+      },
+      {
+        "path": "models/lexus/gx470/tires/",
+        "gen": "lexus/gx470",
+        "impr_90d": 63,
+        "clicks_90d": 2,
+        "status": "done",
+        "done": "2026-12-11"
+      },
+      {
+        "path": "models/suzuki/jimny-jb74/tires/",
+        "gen": "suzuki/jimny-jb74",
+        "impr_90d": 53,
+        "clicks_90d": 3,
+        "status": "done",
+        "done": "2026-12-10"
+      },
+      {
+        "path": "models/hummer/h2/tires/",
+        "gen": "hummer/h2",
+        "impr_90d": 52,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-11"
+      },
+      {
+        "path": "models/land-cruiser/prado-90/tires/",
+        "gen": "land-cruiser/prado-90",
+        "impr_90d": 52,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-11"
+      },
+      {
+        "path": "models/lexus/lx570/tires/",
+        "gen": "lexus/lx570",
+        "impr_90d": 46,
+        "clicks_90d": 3,
+        "status": "done",
+        "done": "2026-12-12"
+      },
+      {
+        "path": "models/land-cruiser/prado-120/tires/",
+        "gen": "land-cruiser/prado-120",
+        "impr_90d": 41,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-12"
+      },
+      {
+        "path": "models/nissan-patrol/y60/tires/",
+        "gen": "nissan-patrol/y60",
+        "impr_90d": 36,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-12"
+      },
+      {
+        "path": "models/pinzgauer/pinzgauer-710-712/tires/",
+        "gen": "pinzgauer/pinzgauer-710-712",
+        "impr_90d": 34,
+        "clicks_90d": 2,
+        "status": "done",
+        "done": "2026-12-13"
+      },
+      {
+        "path": "models/land-cruiser/80-series/tires/",
+        "gen": "land-cruiser/80-series",
+        "impr_90d": 34,
+        "clicks_90d": 2,
+        "status": "done",
+        "done": "2026-12-13"
+      },
+      {
+        "path": "models/land-rover/series/tires/",
+        "gen": "land-rover/series",
+        "impr_90d": 30,
+        "clicks_90d": 2,
+        "status": "done",
+        "done": "2026-12-13"
+      },
+      {
+        "path": "models/land-cruiser/200-series/tires/",
+        "gen": "land-cruiser/200-series",
+        "impr_90d": 28,
+        "clicks_90d": 2,
+        "status": "done",
+        "done": "2026-12-14"
+      },
+      {
+        "path": "models/land-cruiser/70-series/tires/",
+        "gen": "land-cruiser/70-series",
+        "impr_90d": 27,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-15"
+      },
+      {
+        "path": "models/g-class/g500/tires/",
+        "gen": "g-class/g500",
+        "impr_90d": 22,
+        "clicks_90d": 1,
+        "status": "done",
+        "done": "2026-12-14"
+      }
+    ],
+    "progress": [
+      "2026-12-10: GX550, YJ, Jimny JB74 deepened (fitment tiers, wheel specs where sourced, sources lists, FAQ answers). GX470 skipped today to keep families different.",
+      "2026-12-11: GX470, H2, Prado 90 deepened (more owner fitment evidence, sources lists with 3–4 named links, GX470 and H2 FAQ answers).",
+      "2026-12-12: LX570 (6 tiers from 4 IH8MUD threads: 275/60R20 fits on AHC, 285/60R20 rubs, LT285/75R17, 295/70R18, 35s on spacers, 37s with body lift; FAQ rewritten), Prado 120 (2 sources: ExplorOz thread, Koleso specs; 285/70R17 note gains the body-mount plasma cut), Y60 (4 tiers incl. stock, 2+2 lift and 5 in; 2 NissanPatrol.com.au sources).",
+      "2026-12-15: land-cruiser/70-series (fitment tiers for older 70/75 and 76/78/79, lug torque, 5 sources; FAQ rewritten). Tire pass complete: 15/15."
+    ]
+  }
 }
