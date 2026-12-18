@@ -272,3 +272,7 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - Dec 17 (evening, from the 12:47 slot): Years #19 Land Cruiser 80 Series posted: YouTube UzXeK6L3GBE (comment pinned), TikTok 7720450342198054158, IG Reel DhElH9KO8ov.
 
 - Dec 17 X kit posts: Classic Defender 90/110 2133737407522701564, Patrol 60 2133737539181961675, Samurai 2133737614725537992.
+- Dec 17 Gumroad: 10 more kits live (40 of 67): Discovery 2, Square Body K5 Blazer, G63 AMG W463, Ineos Grenadier, Early Bronco, GX 470, CJ-7, Hummer H1, Scout II, Delica Space Gear. G500 PDF replacement still to do.
+- Dec 17 IG kit Reels: LR3 DhEoJRUO03_, CJ-5 DhEoRRgOzS8. Next: Prado 90, Defender 90/110.
+- Dec 17 tire Short #45 Wrangler JL: YouTube kli0bUvbqJA (comment pinned), TikTok 7720458471811927327, IG DhEorWEOoYV, Pinterest 1128292512948824435.
+- 2026-12-17 Pinterest (5): spec sheets #33 LR4 (1128292512948824331) and #34 Patrol Y62 (…824347; description without prices: the sheet has no price row), both linked to their Buyer's Kits; kit pins Patrol 60 …824369, Discovery 2 …824388, Early Bronco …824404. No stack: row 13 still waits on Hank. Jimny JB74 spec sheet #35 rendered ahead.
