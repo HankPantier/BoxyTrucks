@@ -1055,9 +1055,10 @@
         "path": "4runner/5th-gen/brake-pads-and-rotors",
         "impr_pre_drop": 17,
         "words_main": 274,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-19"
       },
       {
         "path": "nissan-patrol/y62/automatic-transmission-fluid-and-filter-service",
@@ -1099,9 +1100,10 @@
         "path": "pajero/pajero-gen2/reset-or-upgrade-the-front-torsion-bars",
         "impr_pre_drop": 15,
         "words_main": 306,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-19"
       },
       {
         "path": "chevrolet/suburban-square/convert-automatic-locking-hubs-to-manual-hubs",
@@ -1116,9 +1118,10 @@
         "path": "range-rover/l322/5-0-v8-timing-chains",
         "impr_pre_drop": 14,
         "words_main": 343,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-19"
       },
       {
         "path": "pajero/pajero-gen3/cure-a-flashing-4wd-light",
@@ -1435,7 +1438,8 @@
       "2026-12-17: 3 deepened (4Runner 5G ATF drain and fill, FJ Cruiser release bearing TSB, Y62 ATF service). W460 diff locks still skipped: sources found were W463 only."
     ],
     "log": [
-      "2026-12-18: deepened LX600 engine recall, Pajero Gen2 flashing 4WD light, square Suburban auto-to-manual hubs. Skipped W460 diff locks (sources found were W463 only) and 300 Series hatch (sources were LC250)."
+      "2026-12-18: deepened LX600 engine recall, Pajero Gen2 flashing 4WD light, square Suburban auto-to-manual hubs. Skipped W460 diff locks (sources found were W463 only) and 300 Series hatch (sources were LC250).",
+      "2026-12-19: deepened 4Runner 5th-gen brake pads and rotors (Trail4R + Paul's Travel Pictures; reader torque figures flagged to check against the FSM), L322 5.0 V8 timing chains (FullFatRR x2, Land Rover World), Pajero Gen2 front torsion bars (ExplorOz x3)."
     ]
   },
   "tire_pass": {

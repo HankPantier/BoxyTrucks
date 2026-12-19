@@ -412,9 +412,9 @@
       "diff": "2 / 5",
       "time": "≈ 4–6 hours front and rear with two people (Trail4R)",
       "cost": "Parts plus your Saturday",
-      "symptoms": "Steering-wheel shake under braking (warped rotors — Trail4R blamed cold water crossings), noise, thin pads.",
-      "fix": "Front: unbolt the brake-line bracket (12 mm) and the caliper bolts, hang the caliper, push the pistons back, swap pads, pins and anti-rattle spring, knock off and replace the rotor. Rear: remove the caliper bracket bolts, release the parking brake before pulling the rotor (it has a drum-in-hat parking brake), fit new rotor, bracket and pads. Pump the pedal before driving. Trail4R lists 17 mm front caliper bolts but a reader reports 19 mm at 91 lb-ft — confirm against the FSM.",
-      "tools": "12/17/19 mm sockets · piston compressor or clamp · mallet · brake grease · torque wrench · e.g. Powerstop kit (fits 2013+ per Trail4R)",
+      "symptoms": "Steering-wheel shake under braking from warped rotors (Trail4R blamed cold water crossings), squeal or grinding, or pads worn thin. At the rear, a rotor that won't come off is usually the parking-brake shoes holding it, not a seized rotor.",
+      "fix": "Work one side at a time and keep the other three wheels on the ground. Break the lug nuts loose before lifting, then support the truck on stands. Front: the 5th gen's front calipers have four pistons. Remove the 12 mm bolt on the brake-line bracket so the caliper has slack, then the two caliper bolts, and hang the caliper on a stand rather than the hose. Clamp an old pad against the pistons to push them back, pop out the inner spring that retains the pad pins, push out the bottom anti-rattle (spreader) spring, pull the pins and remove the pads. Grease the pins and the pad contact points, fit one pad, start the pins, fit the second pad and new spreader spring, push the pins through and refit the clips; Trail4R uses needle-nose pliers to rotate the spring into place. If the rotor is stuck, Trail4R knocks it off with a rubber mallet, and a reader threads the brake-line bracket bolt into the rotor's two threaded holes, alternating, to push it off. Rear: remove the 17 mm and 19 mm bolts and lift off the caliper support bracket with the caliper. Release the parking brake before you pull the rotor, because the parking brake is a small drum inside the rotor hat. If the shoes have worn a lip, readers back off the star adjuster through the round access hole in the rotor with a screwdriver, or thread two M8×1.25 bolts into the rotor's holes to jack it off. Fit the new rotor, the bracket with its pad clips (fit the clips with pliers, not fingers), then the pads, and push the piston back with a clamp; this is easier with a second person. Trail4R torques the caliper body to the bracket at 30 ft-lbs. Before you drive, start the engine and pump the pedal until it is firm, because the pistons are pushed back and the first press goes to the floor. Check the fluid level, then avoid hard stops for the first few hundred miles while the pads bed in.",
+      "tools": "12, 17 and 19 mm sockets (6-point grips stuck bolts better) · C-clamp or piston compressor · needle-nose pliers · rubber mallet · brake grease and brake cleaner · torque wrench · jack and stands",
       "parts": [
         {
           "name": "Brake pads (front & rear)",
@@ -430,6 +430,31 @@
           "name": "Rotor & pad kits",
           "supplier": "RockAuto",
           "url": "https://www.rockauto.com/en/catalog/toyota,2015,4runner,4.0l+v6,3310139,brake+&+wheel+hub,rotor+&+brake+pad+kit,13824"
+        }
+      ],
+      "know": [
+        "Torque figures on Trail4R's page come partly from readers: one gives 19 mm front caliper bolts at 91 lb-ft (the article itself says 17 mm), and another lists the rear caliper mounting bolts at 74 lb-ft and the rear slide pins at 65 lb-ft. Check them against the factory manual for your year before you rely on them.",
+        "Trail4R's job took about 5 hours front and rear with photos; plan on 4 to 6 hours with two people, or more alone.",
+        "Trail4R fitted a Powerstop kit (listed for 2013-on trucks, not 2011 and earlier) and later reported the rotors warped and said he would go back to factory brakes for off-road use. A reader reported Powerstop rotors warping within 5,000 miles.",
+        "Paul's Travel Pictures notes the 17 mm bracket bolts only need to come out if you are replacing the rotors; pads alone come out with the pins and clips.",
+        "If the pedal was soft before the job, bleed the brakes; top up with DOT 3 or DOT 4 only."
+      ],
+      "mistakes": [
+        "Pulling a rear rotor with the parking brake on, or forcing it past worn shoes.",
+        "Letting the caliper hang on its brake hose.",
+        "Using a steel hammer on the rotor; Trail4R warns it can warp it.",
+        "Driving off before pumping the pedal firm.",
+        "Trusting a single torque figure from a comment thread over the factory manual."
+      ],
+      "cost_note": "The cost is the pads and rotors you choose. RockAuto lists pads, rotors and pad-and-rotor kits for the 5th gen; the parts list below links them.",
+      "refs": [
+        {
+          "name": "Trail4R: Replacing brake pads and rotors on the 4Runner (with reader comments)",
+          "url": "https://trail4runner.com/2018/03/26/replacing-brake-pads-rotors-4runner/"
+        },
+        {
+          "name": "Paul's Travel Pictures: 2010–2016 Toyota 4Runner front brake pads replacement guide",
+          "url": "https://www.paulstravelpictures.com/2010-2016-Toyota-4Runner-Front-Brake-Pads-Replacement-Guide"
         }
       ]
     },

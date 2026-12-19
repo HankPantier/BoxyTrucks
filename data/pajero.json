@@ -373,8 +373,8 @@
     "diff": "2 / 5",
     "time": "≈ 1 hour to adjust; half a day to replace the bars",
     "cost": "Free to adjust; uprated bars and rear coils as a kit",
-    "symptoms": "The nose sits low. One ExplorOz contributor says many high-mileage Pajeros 'almost look like they're sitting on the front bump stops.' A heavy steel bull bar makes it worse.",
-    "fix": "If the bars aren't badly sagged, wind the adjusters up evenly to restore ride height. Measure both sides and get an alignment. Be aware that winding them up adds preload and puts more twist on tired bars. If the bars have sagged a lot, or you run a bar and winch, fit uprated torsion bars and match them with stiffer rear coils so the front and rear balance. One Australian owner reported 65 mm of lift and a firm ride from a TJM kit.",
+    "symptoms": "The nose sits low. One ExplorOz contributor says many high-mileage Pajeros 'almost look like they're sitting on the front bump stops.' A heavy steel bull bar makes it worse, and an ExplorOz regular notes that 'the front end does sag with age.'",
+    "fix": "The NA to NL Pajeros use torsion bars at the front, with a bolt adjuster at the rear end of each bar; ExplorOz members say no special tools are needed. To reset: park on level ground and measure each side, for example from the wheel-arch lip to the hub centre, before you touch anything so you have a reference. Jack the front up so the wheels are off the ground and wind both adjuster bolts the same number of turns. One ExplorOz regular suggests starting with about two turns, lowering the truck, bouncing it to settle, and measuring again, rather than winding them right out and back. Check that the upper and lower arms sit an equal distance from their bump stops, then get a four-wheel alignment, because changing the height changes camber, castor and toe. Expect only a small gain from the standard bars: on a 1995 NJ, the same regular said setting them slightly higher might give 5 to 10 mm, and that bigger tyres are an easier route to clearance. Winding them up adds preload, puts more twist on tired bars and reduces downward wheel travel. If the bars have sagged a lot, or you run a bar and winch, fit uprated torsion bars and match them with stiffer rear coils so the front and rear balance. ExplorOz members say the replacement bars are the same length but stiffer. One Australian owner reported 65 mm of lift and a firm ride from a TJM kit, and another said 50 mm is about the most Mitsubishi recommends.",
     "tools": "Jack and stands · tape measure · socket set for the adjusters · alignment afterwards.",
     "parts": [
      {
@@ -391,6 +391,33 @@
       "name": "Suspension parts, 1995 Montero 3.0 V6",
       "supplier": "RockAuto",
       "url": "https://www.rockauto.com/en/catalog/mitsubishi,1995,montero,3.0l+v6,1207831,suspension"
+     }
+    ],
+    "know": [
+     "Any lift on independent front suspension trades downward wheel travel for upward travel, and ExplorOz members say the ride gets firmer and less absorbent on the highway.",
+     "Fit new shocks with uprated bars; one NJ owner who lifted 50 mm with TJM parts also fitted heavy-duty rear coils and airbags for load.",
+     "One member warns that raising the truck this way can reduce stability and speed up tyre wear."
+    ],
+    "mistakes": [
+     "Winding the adjusters right out and back, which loses your reference height.",
+     "Adjusting with the wheels on the ground.",
+     "Winding one side more than the other without measuring.",
+     "Skipping the alignment afterwards.",
+     "Expecting the standard bars to give a real lift."
+    ],
+    "cost_note": "Adjusting the standard bars costs nothing but an alignment. Uprated bars are sold as a pair, often with matching rear coils and shocks as a kit; the parts list below links examples.",
+    "refs": [
+     {
+      "name": "ExplorOz: Pajero front end lift 2\" (1995 NJ)",
+      "url": "https://www.exploroz.com/forum/71233/pajero-front-end-lift-2"
+     },
+     {
+      "name": "ExplorOz: Pajero lifting (1993–95 NJ, uprated bars)",
+      "url": "https://www.exploroz.com/forum/80776/pajero-lifting"
+     },
+     {
+      "name": "ExplorOz: Accurate way of setting torsion bars",
+      "url": "https://exploroz.com/forum/28882/accurate-way-of-setting-torsion-bars"
      }
     ]
    },

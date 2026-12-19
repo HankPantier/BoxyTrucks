@@ -393,8 +393,8 @@
       "diff": "5 / 5",
       "time": "Varies",
       "cost": "Genuine kit TCK5030 lists at $1,499.95. The special tool kit lists at $1,249.95",
-      "symptoms": "A rattle on cold starts from worn tensioner-to-guide contact. Ignore it and the chain can jump timing or snap.",
-      "fix": "Atlantic British says this job is not recommended for DIY. It means stripping the front of the engine, replacing all three chains, the guides, shoes and tensioners, and usually the water pump, thermostat and cam sprockets as well. Fit the updated parts and keep the receipts, because buyers will ask for them.",
+      "symptoms": "A clatter or rattle on cold starts that quietens once oil pressure comes up, from tensioners and guides wearing. One landroverworld owner said his 5.0 'sounded like a diesel' on cold start at 67,000 miles. Left alone, a failed guide can let the chain jump timing.",
+      "fix": "Atlantic British says this job is not recommended for DIY. It means stripping the front of the engine and replacing the chains, guides, shoes and tensioners, and usually the water pump, thermostat and cam sprockets while it is apart. Before you commit, rule out the supercharger coupler, which makes a similar noise on the supercharged engine. Listen at the front with the bonnet up on a cold start; FullFatRR members say that is where the chain noise is easiest to hear, and one says a chain that can be lifted about half an inch off its guide needs replacing. If it is the chains, use genuine parts. A FullFatRR member who did the job recommends genuine JLR parts and avoiding aftermarket kits, citing reports of some lasting under a year, and his order included new camshaft-variator bolts (LR010694, twelve of them) and a new crankshaft pulley bolt (LR011952). Landroverworld members say the later revision added a hardened steel insert where the tensioner pin bears on the guide, and call it the 2013 change. Fit the updated parts, refill with the specified oil, and keep the receipts, because buyers will ask for them.",
       "tools": "TCK5030 kit · TCK5030TOOL timing/crank tool set · crank holding tool · front seal tool",
       "parts": [
         {
@@ -416,18 +416,34 @@
       "know": [
         "A FullFatRR member's 2010 L322 5.0 SC at 108,000 miles still had a near-normal cold idle; owners say the noise is easiest to hear standing at the front with the bonnet up.",
         "A worn supercharger coupler makes a similar noise; check it first.",
-        "A member says fitting the latest parts should make the engine good for another 150,000-plus miles."
+        "On FullFatRR, one member priced the chains and related parts at about £430 plus about £560 for the special tools; another's genuine-parts order came to just short of £1,200 with spark plugs and other bits.",
+        "Atlantic British lists the genuine TCK5030 kit at $1,499.95 and the TCK5030TOOL special tool kit at $1,249.95.",
+        "A landroverworld owner paid $5,500 for the repair on another 5.0 Land Rover with worn tensioner rails.",
+        "A member says fitting the latest parts should make the engine good for another 150,000-plus miles.",
+        "Landroverworld members disagree about the cause: one blames soot from direct injection clogging the tensioners' oil passages, another points to long oil-change intervals. Neither is a confirmed finding."
       ],
       "mistakes": [
         "Stretching oil changes, which members link to chain wear.",
-        "Reusing old tensioners or guides."
+        "Reusing old tensioners or guides.",
+        "Fitting an aftermarket kit; members report some failing within a year.",
+        "Reusing the camshaft-variator bolts and crankshaft pulley bolt.",
+        "Blaming the chains before checking the supercharger coupler."
       ],
       "refs": [
         {
           "name": "FullFatRR: 5.0 supercharged timing chain thread",
           "url": "https://www.fullfatrr.com/forum/topic56678.html"
+        },
+        {
+          "name": "FullFatRR: 5.0 V8 timing chain tensioners, parts and costs",
+          "url": "https://fullfatrr.com/forum/topic58206.html"
+        },
+        {
+          "name": "Land Rover World: Let's try to get the facts down on tensioner issues",
+          "url": "https://www.landroverworld.org/goto/post?id=217698"
         }
-      ]
+      ],
+      "cost_note": "UK owners on FullFatRR quote £430 to about £1,200 in genuine parts, plus about £560 for the tools if you buy them. A US owner on landroverworld paid $5,500 at a shop."
     }
   ],
   "faq": [
