@@ -106,3 +106,6 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 
 ## 2026-12-17 (evening run)
 11 requested: 3 deepened repair pages (Y62 ATF, FJ clutch bearing, 5th Gen 4Runner ATF; already on Google, re-requested) and LR3, LR4, GX470, GX550, LX450, LX570, LX600, Y60 maintenance. Y61 maintenance hit Quota Exceeded; retry first.
+
+## 2026-12-19 (1:37 pm ET run)
+11 requested: the 6 deepened repair guides (LX600 engine recall, Pajero Gen2 flashing 4WD light, Suburban manual hubs, 4Runner 5th-gen brakes, L322 5.0 timing chains, Pajero Gen2 torsion bars; all already on Google, re-requested) and 5 maintenance pages (Y61, Niva, Pinzgauer 716/718, L322, L405; all "Discovered – currently not indexed"). Quota Exceeded on Jimny JB23 maintenance — retry that first. Method: the "Request indexing" button is found with the find tool (the visible one is the newest ref) and clicked by ref; Dismiss at (800,523) in the 1288 frame. Indexing > Pages not re-scanned this run (128 not indexed).
