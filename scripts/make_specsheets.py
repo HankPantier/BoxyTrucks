@@ -1,3 +1,4 @@
+import re
 """Spec Sheet series (Hank approved Nov 11, 2026): a one-image "build sheet" post for a truck, twice a week as a change of pace.
 
   python3 scripts/make_specsheets.py queue      # (re)build social/specsheets/queue.json + one JSON spec per truck, keeping posted items
@@ -119,7 +120,7 @@ def build(fam, g, page, x):
         bp = (fit.get('wheel') or {}).get('bolt_pattern', '').split(' (')[0]
         specs.append(['Stock tire', f'{st} · {bp}' if bp and len(st) < 22 else st])
     if mt and str(mt[0].get('lift', '')).lower().startswith('stock'):
-        specs.append(['Biggest, no lift', cut(mt[0]['size'], 34)])
+        specs.append(['Biggest, no lift', cut(re.sub(r'\s*\(.*$','',mt[0]['size']), 34)])
     for k, lab in (('Towing', 'Towing'), ('Fuel economy', 'Fuel')):
         if cap.get(k):
             specs.append([lab, cut(cap[k].split(' (')[0], 34)])
