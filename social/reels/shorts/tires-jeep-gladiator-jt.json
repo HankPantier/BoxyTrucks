@@ -1,7 +1,7 @@
 {
  "out": "social/posts/shorts/tires-jeep-gladiator-jt.mp4",
  "url": "boxytrucks.com/models/jeep/gladiator-jt/tires",
- "credit": "Photos: Clay Copeland / Pexels · Chris Cordes / Unsplash · Devin Reed / Pexels",
+ "credit": "Photos: Clay Copeland / Pexels · Chris Cordes / Unsplash",
  "scenes": [
   {
    "photo": "site/img/jeep/jt-overland-snowy-sagebrush.jpg",
@@ -41,7 +41,7 @@
    ]
   },
   {
-   "photo": "site/img/jeep/jt-rally-salt-flat.jpg",
+   "photo": "site/img/jeep/jt-overland-snowy-sagebrush.jpg",
    "pos": "50% 55%",
    "dur": 3.0,
    "eyebrow": "With a 2 in (AEV Upcountry, 2024+) lift",
@@ -65,5 +65,6 @@
     1.12
    ]
   }
- ]
+ ],
+ "badge": "#47"
 }
