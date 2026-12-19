@@ -182,3 +182,15 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - Seen in passing: Pexels 37934191 (an 80 Series on an Australian beach) is a campsite shot (awning out, chair), so skipped. Pexels 9420592 (a black 80 in fog) is parked.
 
 **Next run:** LX 570 (Openverse "lexus lx570 offroad", Unsplash "lexus lx desert"), Comanche MJ (Openverse "jeep comanche trail"), Scout 80/800 (Openverse "international scout 80"), LJ80, Unimog U1300L, Grenadier station wagon.
+
+## 2026-12-19 (8:17 pm ET Dec 18 run)
+**Added (Pexels licence):**
+- Lada Niva: `niva-legend-mountain-gravel-track.jpg` (Tahir Xəlfəquliyev, Pexels 35353704; a black late-model three-door Niva on a rocky gravel mountain track; front plate blurred). Now the second photo on the Niva page.
+**Not unblocked:** the Niva spec sheet still needs a third off-road photo. The other page photos fail the rule: mud-volcanoes is parked with a crowd and a second car, dirt-road-farmland is parked with the tailgate open, offroad-competition is an event. Hold reason updated.
+**Searched, nothing usable:**
+- **G63 AMG (2012–18), for the Buyer's Kit cover:** all 107 Commons files in "Mercedes-Benz W463 G 63 AMG (2012–2018)" are parked, street or show shots; Unsplash "g63 amg offroad" is all parked, mostly the 2018-on W463A. The kit now uses the plain title cover (TYPE_ONLY).
+- **LX 570, Grenadier station wagon:** Openverse returned 0 results. Pexels "ineos grenadier": rally/event shots and look-alikes (34901311 is a Jetour, not a Grenadier).
+- **Comanche MJ:** Openverse "jeep comanche trail" returned 1 unrelated result (Grand Canyon).
+- **Scout 80/800, LJ80:** Openverse results are all parked, street or show shots, or a period advert.
+
+**Next run:** Niva (Pexels "lada niva offroad", Unsplash "lada niva mud"), Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II.
