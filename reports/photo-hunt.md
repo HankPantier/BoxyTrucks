@@ -194,3 +194,15 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Scout 80/800, LJ80:** Openverse results are all parked, street or show shots, or a period advert.
 
 **Next run:** Niva (Pexels "lada niva offroad", Unsplash "lada niva mud"), Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II.
+
+## 2026-12-20 (8:17 pm ET Dec 19 run)
+**Added (Pexels licence):**
+- Lada Niva: `niva-mud-splash-meadow.jpg` (Alex Urezkov, Pexels 32282274; a yellow Niva splashing through a muddy meadow crossing; front plate blurred). Third photo on the Niva page.
+- Jeep Gladiator JT: `jt-aerial-forest-trail.jpg` (Amar Preciado, Pexels 34854581; a drone view of a black Gladiator with a covered bed on a rocky scrub trail; no plate visible). Third photo on the JT page.
+**Unblocked:** the Niva spec sheet (#46) and the Gladiator JT spec sheet (#47) are both re-queued and re-rendered. The JT sheet's aerial tile is aimed at the truck (pos 64% 44%), and its credit line now names each photo's source.
+**Also:** tonight's tire Short #47 (Gladiator JT) blurred the front plate in jt-overland-snowy-sagebrush.jpg; jt-rally-salt-flat.jpg is already on the blocklist.
+**Searched, nothing usable:**
+- **Niva:** Pexels "lada niva offroad": 8086551 (black Niva on a rocky streambed) has a group of hikers behind it; 11689755 is parked with the door open; 21875995 is a race-numbered competition truck.
+- **Gladiator JT:** Pexels "jeep gladiator": 15223425 is at a dealer lot; 8643197 is the salt-flat event truck; 34854591 and 18813734 are Wranglers.
+
+**Next run:** Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II, Comanche MJ.
