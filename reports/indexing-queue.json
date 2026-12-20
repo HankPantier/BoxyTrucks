@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://boxytrucks.com/models/suzuki/jimny-jb23/maintenance/",
+    "status": "todo",
+    "date": "2026-11-27",
+    "note": "GSC Discovered - not indexed (Nov 27) | 2026-12-19: Quota Exceeded on this one; retry first"
+  },
+  {
+    "url": "https://boxytrucks.com/repairs/land-cruiser/300-series/rear-hatch-won-t-close/",
+    "status": "todo",
+    "note": "deepened, re-request",
+    "added": "2026-12-20"
+  },
+  {
+    "url": "https://boxytrucks.com/repairs/land-cruiser/80-series/front-knuckle-birfield-rebuild/",
+    "status": "todo",
+    "note": "deepened, re-request",
+    "added": "2026-12-20"
+  },
+  {
+    "url": "https://boxytrucks.com/repairs/pajero/pajero-gen3/cure-a-flashing-4wd-light/",
+    "status": "todo",
+    "note": "deepened, re-request",
+    "added": "2026-12-20"
+  },
+  {
     "url": "https://boxytrucks.com/repairs/nissan-patrol/y62/automatic-transmission-fluid-and-filter-service/",
     "status": "requested",
     "note": "deepened, re-request",
@@ -871,12 +895,6 @@
     "note": "GSC Discovered - not indexed (Nov 27)",
     "requested": "2026-12-19",
     "result": "not on Google (Discovered); Indexing requested"
-  },
-  {
-    "url": "https://boxytrucks.com/models/suzuki/jimny-jb23/maintenance/",
-    "status": "todo",
-    "date": "2026-11-27",
-    "note": "GSC Discovered - not indexed (Nov 27) | 2026-12-19: Quota Exceeded on this one; retry first"
   },
   {
     "url": "https://boxytrucks.com/models/suzuki/jimny-jb74/maintenance/",

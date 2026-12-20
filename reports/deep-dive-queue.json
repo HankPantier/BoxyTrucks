@@ -1011,7 +1011,8 @@
         "words_main": 331,
         "status": "todo",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "note2": "Dec 20: skipped for now; W460-specific sources (BenzWorld, Club G-Wagen, GWOA, PointedThree) would not load; MBWorld threads are W463 only"
       },
       {
         "path": "4runner/6th-gen/front-brake-squeal-fix",
@@ -1083,9 +1084,11 @@
         "path": "land-cruiser/300-series/rear-hatch-won-t-close",
         "impr_pre_drop": 16,
         "words_main": 210,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-20",
+        "changed": "Dec 20: deepened (ClubLexus LX600 + LandCruiserForum + LexusPartsNow diagram; pinch-sensor diagnosis, heat pattern, both sides)"
       },
       {
         "path": "pajero/pajero-gen2/cure-a-flashing-4wd-light",
@@ -1127,17 +1130,21 @@
         "path": "pajero/pajero-gen3/cure-a-flashing-4wd-light",
         "impr_pre_drop": 14,
         "words_main": 423,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-20",
+        "changed": "Dec 20: deepened (CarsGuide Graham Smith, Expedition Portal Gen III codes 32/34 and solenoid tests; dropped the unlinked BaT mention)"
       },
       {
         "path": "land-cruiser/80-series/front-knuckle-birfield-rebuild",
         "impr_pre_drop": 14,
         "words_main": 413,
-        "status": "todo",
+        "status": "done",
         "kind": "indexed",
-        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")"
+        "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
+        "done": "2026-12-20",
+        "changed": "Dec 20: deepened (IH8MUD birf repack, CruiserTeq FA9097 contents, IH8MUD preload and post-rebuild pull threads)"
       },
       {
         "path": "suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox",

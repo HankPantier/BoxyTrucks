@@ -275,8 +275,8 @@
    "diff": "2 / 5",
    "time": "≈ 1–3 hours to diagnose",
    "cost": "Usually a solenoid, hose, switch or sensor",
-   "symptoms": "The 4WD indicator keeps flashing after you shift, or the front axle won't engage.",
-   "fix": "CarsGuide's expert says it's 'likely to be a problem with the actuation system for the front diff' and lists the solenoids, vacuum line, actuator and diff sensor. Start with the cheap parts: check every vacuum hose to the front-diff actuator for cracks and loose ends, test the solenoids, then the actuator and sensor. Bring a Trailer's 2001 Limited had its transfer-case switches replaced, so check those and their wiring too. Afterwards, cycle through every mode on loose ground and use 4WD regularly.",
+   "symptoms": "The 4WD indicator keeps flashing after you shift, or the front axle won't engage. On Gen III trucks owners also report the green front-wheel lamps blinking in 2WD, then the orange centre lamp flashing after a while on the road. One CarsGuide reader's 2003 Pajero showed the flashing orange centre light after about 20 minutes of driving.",
+   "fix": "CarsGuide's Graham Smith answered that reader that it's \"likely to be a problem with the actuation system for the front diff\" and listed the solenoids, vacuum line, actuator and the sensor in the differential. Start with the cheap parts: check every vacuum hose to the front-diff actuator for cracks and loose ends, test the solenoids, then the actuator and sensor. Check the transfer-case switches and their wiring too. Afterwards, cycle through every mode on loose ground and use 4WD regularly.\n\nRead the codes before buying parts. On Expedition Portal's \"Gen III Super Select blinky lights\" thread, the owner pulled code 32 (transfer position switch / shift mechanism) and code 34 (free-wheel engage solenoid). The free-wheel clutch solenoids are the usual suspects there: one member found a crack in a solenoid housing that brought the flashing on after about 15 miles, and another says new solenoids cured his identical symptom. They're cheap and, per that thread, don't need the wheels off. Measure each solenoid's resistance across its terminals: that owner read about 26 ohms against 39 or 45 ohms in his references, and no reading at all suggests a dead solenoid. Note his case wasn't solved by solenoids alone, so test the free-wheel switch, the vacuum lines and the connectors as well.",
    "tools": "Hand vacuum pump with gauge · multimeter · scan tool · basic hand tools.",
    "parts": [
     {
@@ -295,12 +295,22 @@
     "Don't trust the lights alone. Check whether the front wheels actually engage.",
     "Diagnosis path from that thread: check the actuator's position sensor switch for sticking, look behind the accordion boot at the front diff actuator for a missing joint pin, apply vacuum to move the actuator shaft both ways, and check the cup around the rod.",
     "The confirmed fault on that truck: the rods at the front diff actuator weren't joined by a pin. A spring pin through the joint fixed it, and the transfer case cycled again.",
-    "Grease the rod near the diff, and replace the actuator if its internal valve won't respond to vacuum."
+    "Grease the rod near the diff, and replace the actuator if its internal valve won't respond to vacuum.",
+    "Owners on that thread note the codes clear when the engine is switched off, so read them before you shut down.",
+    "Driving in 4H with the centre diff unlocked avoids the fault in the meantime, but it costs fuel and adds driveline wear."
    ],
    "mistakes": [
     "Leaving a torn actuator boot unsecured; clamp or zip-tie it until a new one goes on."
    ],
    "refs": [
+    {
+     "name": "CarsGuide: 2003 Pajero, why is the four-wheel-drive symbol flashing? (Graham Smith)",
+     "url": "https://www.carsguide.com.au/car-advice/q-and-a/mitsubishi-pajero-2003-why-is-the-four-wheel-drive-symbol-flashing-75373"
+    },
+    {
+     "name": "Expedition Portal: Gen III Super Select blinky lights",
+     "url": "https://forum.expeditionportal.com/goto/post?id=2189301"
+    },
     {
      "name": "Expedition Portal: Gen 3 transfer case lights flashing under engagement",
      "url": "https://forum.expeditionportal.com/threads/gen-3-transfer-case-lights-flashing-under-engagement.150856/post-1965309"

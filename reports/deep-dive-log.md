@@ -1,0 +1,1 @@
+- 2026-12-20: deepened LC300 rear hatch won't close, 80 Series knuckle/Birfield rebuild, Pajero Gen 3 flashing 4WD light (3 guides, 863–1044 words, 2–4 linked sources each). W460 diff locks skipped: W460 forum sources wouldn't load.

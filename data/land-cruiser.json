@@ -472,7 +472,7 @@
     "time": "≈ A full weekend for both sides",
     "cost": "Kit about $125 (Cruiser Outfitters FA9097) plus bearings, grease and labor",
     "symptoms": "Gear oil and grease caked on the outside of the knuckles, runny grease at the knuckle fill plug, wheel-bearing play or noise, or a seal that started weeping after the last service.",
-    "fix": "Remove the wheel, hang the caliper on wire, then pull the dust cap, snap ring, flange nuts and cone washers (a brass drift loosens the cone washers). Remove the lock nuts with a 54 mm hub socket and pull the hub and rotor. Unbolt the spindle, unplug the ABS sensor gently, then with the wheel straight ahead and the Birfield flats vertical, slide the axle out. Replace the inner axle seal, knuckle bearings and wiper seals, clean the Birfield and repack it and the knuckle with moly grease, then reassemble with new gaskets. IH8MUD's guide sets bearing preload by torquing the inner nut to 43 ft-lb, backing off, then 48 in-lb, with the lock nut at 47 ft-lb, and suggests checking the result with a spring scale. IH8MUD's guide torques the flange nuts to 26 ft-lb and the caliper bolts to 90 ft-lb on reassembly.",
+    "fix": "Remove the wheel, hang the caliper on wire, then pull the dust cap, snap ring, flange nuts and cone washers (a brass drift loosens the cone washers). Remove the lock nuts with a 54 mm hub socket and pull the hub and rotor. Unbolt the spindle, unplug the ABS sensor gently, then with the wheel straight ahead and the Birfield flats vertical, slide the axle out. Replace the inner axle seal, knuckle bearings and wiper seals, clean the Birfield and repack it and the knuckle with moly grease, then reassemble with new gaskets. IH8MUD's guide sets bearing preload by torquing the inner nut to 43 ft-lb, backing off, then 48 in-lb, with the lock nut at 47 ft-lb, and suggests checking the result with a spring scale. IH8MUD's guide torques the flange nuts to 26 ft-lb and the caliper bolts to 90 ft-lb on reassembly. On reassembly, IH8MUD's guide torques the wheel nuts to 76 ft-lb on alloy wheels or 109 ft-lb on steel wheels.",
     "tools": "54 mm (2-1/8\") hub socket · torque wrench to 100 ft-lb · brass drift · seal puller and driver · snap-ring pliers · 6–12 lb spring scale · Cruiser Outfitters FA9097 kit (Koyo knuckle bearings, NOK inner axle and hub seals, gaskets, wiper seals) · moly and high-temp grease. Note: drive flanges got thicker after April 1994 (43421-60040 vs. early 43421-60022), so check before you mix parts.",
     "parts": [
      {
@@ -489,6 +489,42 @@
       "name": "Front hub dust seal, FJ80 1990–97",
       "supplier": "Cruiser Corps",
       "url": "https://www.cruisercorps.com/products/dust-seal-front-hub-80-series"
+     }
+    ],
+    "know": [
+     "IH8MUD's birf repack write-up (Jim Phillips) lists the consumables honestly: one cartridge of MP grease for the wheel bearings, four 500 g tubs of moly for the knuckles and Birfields, anti-seize, and about six cans of brake cleaner.",
+     "Its preload check is 6–12 lb on a spring scale pulled at a wheel stud after the nut sequence. A spring scale from a fishing-tackle shop works.",
+     "A blue tint on a cleaned Birfield is normal; the guide says it comes from the factory heat treatment.",
+     "If the outer wheel bearing drops onto concrete, the guide says it likely needs replacing.",
+     "CruiserTeq's FA9097 kit (fits 1/1990–1/1998 80 Series and LX450) includes Koyo knuckle bearings and races, NOK inner axle and hub seals, the shim-and-gasket kit, ABS sensor O-rings and spindle lock washers. A reviewer notes it does not include knuckle shims, so keep and label your originals.",
+     "The kit has two hub gaskets: AISIN free-wheel hub gaskets only if your truck has them, otherwise the drive-flange gasket.",
+     "Knuckle (trunnion) bearing preload is set with shims. On an IH8MUD thread, a member quoted the 80 Series FSM figure as 5.6–9.9 lb on the scale; if the knuckles and shims come from the same axle, owners reuse the original shims in their original positions.",
+     "After the job, drive a few miles and recheck. On another IH8MUD thread, an FJ80 pulled to one side after a knuckle rebuild, and members pointed to wheel-bearing nuts that had settled loose or a dragging brake."
+    ],
+    "mistakes": [
+     "Prying the plastic ABS sensor out with a screwdriver; twist it gently and pull it up.",
+     "Forgetting the bucket under the hub: oil pours out when the axle comes out.",
+     "Putting anti-seize between the cone washer and the wheel; it goes on the cone washers only, for easier removal next time.",
+     "Mixing early and late drive flanges (they got thicker after April 1994).",
+     "Driving off without checking brake fluid and pedal feel after the caliper has been hanging."
+    ],
+    "cost_note": "CruiserTeq lists the FA9097 kit at $125, with optional wheel bearings at $100 (Timken) or $105 (Koyo). Add grease and brake cleaner.",
+    "refs": [
+     {
+      "name": "IH8MUD: 80 Series Birfield repack (Jim Phillips)",
+      "url": "https://www.ih8mud.com/tech/birf-repack.php"
+     },
+     {
+      "name": "CruiserTeq: 80 Series knuckle rebuild kit FA9097",
+      "url": "https://cruiserteq.com/toyota-knuckle-rebuild-kit-80-series-fa9097"
+     },
+     {
+      "name": "IH8MUD: knuckle rebuild low preload (FSM preload figures)",
+      "url": "https://forum.ih8mud.com/threads/knuckle-rebuild-low-preload.1384772/"
+     },
+     {
+      "name": "IH8MUD: FJ80 pulls after knuckle rebuild",
+      "url": "https://forum.ih8mud.com/threads/fj80-post-knuckle-rebuild-pull-edit-problem-found.1283041/"
      }
     ]
    },

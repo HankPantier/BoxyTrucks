@@ -274,13 +274,40 @@
    "diff": "2 / 5",
    "time": "≈ 1 hour",
    "cost": "Pinch sensor plus labor",
-   "symptoms": "You press the hatch button, it beeps once as if it's going to close, then beeps twice and doesn't move.",
-   "fix": "First, clean the rubber pinch strips along both sides of the hatch opening and check nothing is caught in them. On the IH8MUD owner's truck the left-side pinch sensor was sticking, and replacing it fixed the problem. Under warranty, let the dealer do it.",
+   "symptoms": "You press the hatch button and it beeps once as if it's going to close, then beeps twice and doesn't move, so you end up shutting it by hand. On the LX600, which shares the 300 Series' platform and power back door, ClubLexus owners say it can be intermittent: one found it failed in direct sun and worked early in the morning, and another said it was worst at midday after the truck had sat in the sun.",
+   "fix": "The two beeps are the power back door's jam protection stopping the close because it thinks something is in the way. The likely culprits are the pinch (touch) sensors, rubber strips that run down each side of the hatch opening. A ClubLexus member describes them as sensors that \"overreact and think there is an obstacle.\"\n\nStart with the free checks. Clean both rubber strips along the sides of the opening and make sure nothing is caught in them or pressing on them: a strap, the cargo cover, or the edge of a load. Close from the button with nothing near the opening; owners of other Toyota and Lexus power doors note the sensors can be set off by someone standing close. Cycle the ignition off and on and try again.\n\nIf it still beeps twice, have the sensors checked. The IH8MUD owner's 300 Series had a sticking left-side pinch sensor, and replacing it fixed the problem. On the LX600 thread, dealers found faulty sensors on several trucks: one owner's left sensor wasn't working, another's was sticking, and a third had stored codes for both sides. One owner had both sides replaced under warranty in about 90 minutes, and another said the part was on backorder for a while. The sensors are separate left and right parts (Toyota's diagram lists them as \"Sensor Assy, Power Back Door\" LH and RH), so make sure the side that failed is the one that gets replaced. On a truck this new, let the dealer do it under warranty.",
    "tools": "Trim tools · replacement pinch sensor (left or right as diagnosed).",
    "parts": [
     {
      "name": "OEM back door diagram — 'Sensor Assy, Power Back Door' LH/RH (pinch sensors)",
      "supplier": "LexusPartsNow",
+     "url": "https://www.lexuspartsnow.com/parts-list/2023-lexus-lx600/body/back_door_lock_hinge.html"
+    }
+   ],
+   "know": [
+    "The hatch opening normally is not a sign the motor is healthy or faulty: it opens fine and refuses to close when a pinch sensor reads an obstacle.",
+    "A heat-related pattern (fails in the afternoon sun, works in the cool morning) was reported by more than one LX600 owner on ClubLexus, and still traced back to the sensors.",
+    "On a 2024 Land Cruiser forum thread (the 250 Series, which uses a similar Toyota power back door), the dealer found a bad right-side back door sensor, and the owner noted the left and right are different parts.",
+    "Simple resets helped some owners but not others: on that thread one owner's issue cleared after an ignition cycle or a battery disconnect, while the original poster's didn't.",
+    "Dealers may replace one side and then the other weeks later, so ask them to test both sensors while the trim is off."
+   ],
+   "mistakes": [
+    "Forcing the hatch shut against the motor over and over; close it gently by hand until the fault is fixed.",
+    "Replacing the struts or motor first: on the LX600 and 300 Series reports, the open-but-won't-close symptom traced to the pinch sensors.",
+    "Pulling the sensor strips and refitting them loosely; a strip that isn't seated can read as an obstacle."
+   ],
+   "cost_note": "Owners didn't post prices; the cases above were fixed under warranty. Out of warranty you'd pay for one or two pinch sensors plus about an hour or two of dealer labor.",
+   "refs": [
+    {
+     "name": "ClubLexus: LX600 tailgate opens automatically but won't close automatically",
+     "url": "https://www.clublexus.com/forums/lx-4th-gen-2022-present/1042372-tailgate-opens-automatically-but-won-t-close-automatically.html"
+    },
+    {
+     "name": "LandCruiserForum: Back door opens but won't close (2024 Land Cruiser)",
+     "url": "https://www.landcruiserforum.com/threads/back-door-opens-but-wont-close.9920/"
+    },
+    {
+     "name": "LexusPartsNow: LX600 back door diagram (Sensor Assy, Power Back Door LH/RH)",
      "url": "https://www.lexuspartsnow.com/parts-list/2023-lexus-lx600/body/back_door_lock_hinge.html"
     }
    ]
