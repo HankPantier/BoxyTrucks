@@ -205,4 +205,4 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Niva:** Pexels "lada niva offroad": 8086551 (black Niva on a rocky streambed) has a group of hikers behind it; 11689755 is parked with the door open; 21875995 is a race-numbered competition truck.
 - **Gladiator JT:** Pexels "jeep gladiator": 15223425 is at a dealer lot; 8643197 is the salt-flat event truck; 34854591 and 18813734 are Wranglers.
 
-**Next run:** Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II, Comanche MJ.
+**Next run:** Comanche MJ and Wrangler TJ Unlimited first (the only tire Shorts left, both held for parked photos), then Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II.
