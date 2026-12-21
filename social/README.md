@@ -305,3 +305,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
   - Midday Years #17 Discovery Series II: YT Z0Fl6US9spY (Public, in-depth comment pinned), TT 7721557091281849631, IG DhMQlROuJLF; all end with the Discovery 2 kit line.
   - IG kit Reels: 3rd Gen Pajero DhMQyirOOEm, Wrangler JK DhMQ6wsuYE1 (both end with the kit line). Next: Patrol Y62, Bronco II.
   - IG tip: after Original crop, click Next with JS (find the dialog button whose text is "Next"); a coordinate click once missed and typing went into the Search panel (nothing posted).
+- 2026-12-20 Pinterest (evening): spec sheets #39 Grand Cherokee ZJ 1128292512949058360 and #40 Wrangler TJ 1128292512949058381. No stack (row 13 awaits Hank) and no pin-queue rows, so no v2 pins tonight; next run should make v2 pins from analytics. Next sheets: #41, #42, then Niva #46 and JT #47 in number order.
