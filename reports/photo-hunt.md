@@ -206,3 +206,20 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 - **Gladiator JT:** Pexels "jeep gladiator": 15223425 is at a dealer lot; 8643197 is the salt-flat event truck; 34854591 and 18813734 are Wranglers.
 
 **Next run:** Comanche MJ and Wrangler TJ Unlimited first (the only tire Shorts left, both held for parked photos), then Grenadier station wagon (Unsplash "ineos grenadier offroad"), LX 570 (Unsplash "lexus lx desert"), Unimog U1300L, CJ-8, Bronco II.
+
+## 2026-12-20 (8:17 pm run, done ~8:40 pm after the catch-up)
+- **Jeep Comanche MJ:**
+  - Pexels "jeep comanche": the only MJ in motion-free trail settings is already on the page (17767359). 17767192 is a campsite shot. The blue "Jeep" pickups are J-series, not MJ. 36790359 is parked in town.
+  - Unsplash (free): one street-parked red pickup.
+  - Openverse: 20 results, all street, lot, show or ad photos.
+  - Nothing usable, so it's added to photo-outreach.md.
+- **Wrangler TJ Unlimited (LJ):** Openverse "jeep wrangler LJ unlimited" returned 0 results. The page's two photos are both group stops (Hell's Revenge with people and a UTV; Antler Mine with four Jeeps parked at a headframe), so the tire Short stays held.
+- **Not reached tonight:** Grenadier SW, LX570, Unimog U1300L, CJ-8, Bronco II.
+
+**Next run:**
+1. TJ Unlimited: Pexels and Unsplash "jeep wrangler unlimited rubicon trail", plus a Commons category search for "Jeep Wrangler Unlimited (TJ)".
+2. Grenadier station wagon (Unsplash "ineos grenadier offroad").
+3. LX 570 (Unsplash "lexus lx desert").
+4. Unimog U1300L.
+5. CJ-8.
+6. Bronco II.
