@@ -1,11 +1,12 @@
-# Posting cadence: 3 Shorts a day (Hank, Dec 4, 2026: "yes set that up")
+# Posting cadence: 2 Shorts a day, Fix it 3 a week (Hank, Dec 21, 2026: "yes" to the Dec 18 review)
 
-Two-week trial from Dec 5 to Dec 18, 2026. Review on Dec 18: views per Short by slot and format, against the Nov 20–Dec 4 baseline. Keep it if the extra posts don't pull views away from the existing ones.
+The Dec 5–18 trial of 3 Shorts a day cut views per Short by about 40% age-matched (reports/cadence-review-2026-12-18.md). From Dec 21, 2026: keep the 12:47 pm Years to avoid slot (with the weekly compare Short) and the 6:23 pm evening slot; the 8:41 am "Fix it" Short runs **Monday, Wednesday and Friday only**. The midday slot no longer falls back to Fix it. Re-check on Jan 2, 2027 with first-7-day views from YouTube Analytics.
+(Earlier: 3 Shorts a day, Hank, Dec 4, 2026: "yes set that up"; trial Dec 5–18.)
 
 | Slot (ET) | Format | Queue | YouTube | TikTok | Instagram | Pinterest |
 |---|---|---|---|---|---|---|
-| 8:41 am | "Fix it #NN": one repair, from the symptoms to the fix | `social/shorts-repair.json` (`scripts/make_repair_shorts.py`) | yes, with a pinned comment | yes | no | no |
-| 12:47 pm | "Years to avoid", the best-performing format. If none is queued, the next "Fix it" | `social/shorts-years.json`, else `shorts-repair.json` | yes, with a pinned comment | yes | Reel | no |
+| 8:41 am, **Mon/Wed/Fri only** | "Fix it #NN": one repair, from the symptoms to the fix | `social/shorts-repair.json` (`scripts/make_repair_shorts.py`) | yes, with a pinned comment | yes | no | no |
+| 12:47 pm | "Years to avoid", the best-performing format; the weekly "Which would you buy?" / format-experiment Short on its planned day. If no years item is queued, post a queued compare or format-experiment Short if there is one, otherwise skip the slot and tell Hank the years queue is empty (no Fix it fallback since Dec 21) | `social/shorts-years.json`, `social/shorts-compare.json` | yes, with a pinned comment | yes | Reel | no |
 | 6:23 pm | "Biggest tire #NN" (the existing evening run) | `social/shorts.json` | yes, with a pinned comment | yes | Reel | video pin |
 | 4:07 pm | Pinterest images (existing run, 5 a day: spec sheets, stacks, v2 pins) | `social/specsheets/queue.json`, `social/pins/queue.json` | – | – | – | 5 pins |
 | 8:17 pm | **Photo hunt** (no posting): find licensed off-road photos for held items | `reports/photo-hunt.md` | – | – | – | – |

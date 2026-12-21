@@ -1,6 +1,6 @@
 # Free Buyer's Kits for reviews: drafts for Hank (Dec 21, 2026)
 
-**Status: drafts. Nothing is sent and no Gumroad code is made without Hank's yes.**
+**Status: approved by Hank Dec 21; all 4 DMs sent from @boxytrucks Dec 21, 11:49–11:50 ET.** Codes (100% off, 1 use, that kit only): RIVERHOUSE110 (Classic Defender 90/110), ROXYRRC (Range Rover Classic). Send the code when they reply. Red5's 2021 G-Class isn't covered by the G500 kit (W463, pre-2019), so Ferdie got the kit-of-his-choice version (sent text below); make his and Boggie's codes for whichever kit they pick.
 
 Why: the kits have no reviews yet, and a $12 PDF from a new site sells more easily with an owner's honest line under it. These four owners have already been featured as reader rigs and know us.
 
@@ -12,8 +12,8 @@ Setup needed first (Hank's OK; it's a Gumroad settings change): a 100%-off, sing
 **2. @islandrangerover (Roxy, 1971 Range Rover): Range Rover Classic kit**
 > Hi! Roxy is still one of our favorite features. We've made a printable Buyer's Kit for the Range Rover Classic and would love to send you a free copy. If it's useful, an honest line about it would help other buyers; if you spot anything wrong, we want to know that even more. Want the code?
 
-**3. @retired_veteran21 (Red5 G-Wagen): G500 kit**
-> Hi! Thanks again for sharing Red5 with us. We've made a printable Buyer's Kit for the G 500 (years, values, inspection checklist, known problems and costs). We'd love to send you a free copy. If it's useful, an honest line we could quote would mean a lot. Want the code?
+**3. @retired_veteran21 (Red5, 2021 G-Class): kit of his choice (as sent)**
+> Hi Ferdie! Thanks again for sharing Red5 with us. We've just made printable Buyer's Kits for 50 boxy 4x4s (which years to buy, values, an inspection checklist, the known problems and what they cost). We don't have one for the current-shape G-Class yet, but if any of our kits would help you or a friend, we'd love to send a copy free. And if you'd tell us what a new-G buyer should check, it would shape the kit we make for it. Interested?
 
 **4. @dogoff.road (Boggie, 1983 Patrol): kit of his choice**
 > Hi! Boggie is still getting love on our page. We don't have a kit for the 160-series Patrol yet, but if one of our 50 Buyer's Kits would help you or a friend, we'd love to send a copy free. And if you'd tell us what a 160 buyer should check, it would shape the Patrol kit we make next. Interested?
