@@ -888,7 +888,7 @@ def main():
         env.globals['pg_fams'] = {'4runner','bronco','chevrolet','ramcharger','trooper','hummer','lexus','land-cruiser','jeep','g-class','range-rover','land-rover','suzuki'}  # Parts Geek (CJ) carries these US-market makes
         env.globals['OWNED_PHOTO'] = {'g-class/g500': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.'), 'g-class/w463': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.')}
         env.globals['HANK_VIDEOS'] = hank_videos()
-        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ', 'land-cruiser/fj60': 'owned a 1985 FJ60',
+        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned a 1996 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ', 'land-cruiser/fj60': 'owned a 1985 FJ60',
                                    # Dec 21, 2026: the rest of the garage on the About page, for the visible byline
                                    '4runner/3rd-gen': 'owned a 2002 4Runner', '4runner/4th-gen': 'owned a 2007 4Runner', '4runner/5th-gen': 'owns a 2024 and owned a 2016 4Runner', 'land-cruiser/fj-cruiser': 'owned an FJ Cruiser'}
         # "Watch on YouTube" CTA (Hank, Nov 6, 2026): link the truck's own posted Short when there is one, else the channel.
@@ -1222,7 +1222,7 @@ def main():
         if _avd_a: faq_ld.insert(0, {'@type': 'Question', 'name': f'What {_short} years should I avoid?', 'acceptedAnswer': {'@type': 'Answer', 'text': _avd_a}})
         if _rel_a: faq_ld.insert(0, {'@type': 'Question', 'name': f'What year {_short} is most reliable?', 'acceptedAnswer': {'@type': 'Answer', 'text': _rel_a}})
         # Dec 2, 2026 (Hank: "i like the first hand notes"): show Hank's own-truck notes on the family best-years page too.
-        _own_owned = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ'}
+        _own_owned = {'land-cruiser/80-series': 'owned a 1996 80 Series', 'g-class/g500': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ'}
         _own_g = next((g for g in gens if f"{slug}/{g['slug']}" in _own_owned), None)
         _own = {'g': {'slug': _own_g['slug']}, 'owned': _own_owned[f"{slug}/{_own_g['slug']}"], 'notes': (pages[slug].get(_own_g['slug']) or {}).get('owner_notes') or [], 'title': _own_g['title']} if _own_g else None
         render('best_years.html', f'models/{slug}/best-years.html', '../../', fam=fam, gens=gens, lead=lead, compares=fam_compares, active='models', rel_buy=_rel_buy, rel_avoid=_rel_avoid, short=_short, own=_own,
