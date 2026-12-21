@@ -30,3 +30,6 @@ Work down the held items (`hold`/`held` in shorts.json, shorts-years.json, short
 - **Logging:** record what was searched and found in `reports/photo-hunt.md`, with the date, the truck, the photos added and the sources tried with no luck. Commit and push.
 - **Reporting:** tell Hank only when something unlocks a held item or a whole truck, in one line.
 - **Owner asks:** when a truck has no free photos anywhere, add it to `reports/photo-outreach.md` (the owner-photo ask list). Hank sends those.
+
+## Dec 21, 2026: evening slot = "What's it worth?" (Hank: "oh i like the 'what it's worth'")
+The Biggest tire series is finished. The 6:23 pm slot now runs `scripts/make_worth_shorts.py` (queue `social/shorts-worth.json`): a hook, then the project, driver and excellent price ranges with the month they were checked, then the page's one-line summary of what moves the price, then a CTA to the guide's #values section. make_reel.js adds the Buyer's Kit card. Facts come only from data/extra/<fam>/<gen>.json "values". Trucks with a live kit go first. It posts to YouTube (pinned comment), TikTok, an Instagram Reel and a Pinterest video pin, with the same photo checks as every slot.
