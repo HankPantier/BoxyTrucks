@@ -1398,5 +1398,341 @@
   "value": null,
   "period": "Not read: the Bing Webmaster account signed in on Chrome still has no sites (shows \"add your site\")",
   "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "search_clicks",
+  "label": "Search clicks",
+  "value": 2,
+  "period": "Dec 13–19",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "search_impressions",
+  "label": "Search impressions",
+  "value": 400,
+  "period": "Dec 13–19 (daily 58, 49, 54, 39, 28, 68, 104; 28 days Nov 22–Dec 19: 1.91K impressions, 18 clicks)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "search_position",
+  "label": "Average search position",
+  "value": 37.9,
+  "period": "Dec 13–19",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "pages_indexed",
+  "label": "Pages indexed",
+  "value": 1470,
+  "period": "as of Dec 21 (shown as 1.47K; 111 not indexed: 63 Discovered, 26 canonical alternates, 15 Crawled (validation failed), 4 noindex, 3 redirects)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "page_views",
+  "label": "Page views",
+  "value": 266,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "users",
+  "label": "Users",
+  "value": 141,
+  "period": "Dec 14–20 (active users; 160 sessions)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_instagram",
+  "label": "Sessions from Instagram",
+  "value": 22,
+  "period": "Dec 14–20 (instagram 11 + ig 10 + instagram.com 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_x",
+  "label": "Sessions from X",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_pinterest",
+  "label": "Sessions from Pinterest",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_tiktok",
+  "label": "Sessions from TikTok",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_reddit",
+  "label": "Sessions from Reddit",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_youtube",
+  "label": "Sessions from YouTube",
+  "value": 1,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_google",
+  "label": "Sessions from Google",
+  "value": 1,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_chatgpt",
+  "label": "Sessions from ChatGPT",
+  "value": 38,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_bing",
+  "label": "Sessions from Bing",
+  "value": 16,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_duckduckgo",
+  "label": "Sessions from DuckDuckGo",
+  "value": 11,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_perplexity",
+  "label": "Sessions from Perplexity",
+  "value": 3,
+  "period": "Dec 14–20 (perplexity 2 + perplexity.ai 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "sessions_ai_other",
+  "label": "Sessions from other AI assistants (Gemini, Copilot, Claude, Meta AI)",
+  "value": 0,
+  "period": "Dec 14–20 (none of the four appeared; 28 days: Meta AI 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks",
+  "label": "Affiliate clicks",
+  "value": 9,
+  "period": "Dec 14–20 (6 users; was 0 for the two weeks before)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "newsletter_signups",
+  "label": "Newsletter signups",
+  "value": 0,
+  "period": "Dec 14–20 (event not fired)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "deal_clicks",
+  "label": "Deal clicks",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "deal_code_copies",
+  "label": "Deal code copies",
+  "value": 0,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "form_submits",
+  "label": "Form submits",
+  "value": 1,
+  "period": "Dec 14–20 (4 form_start)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "buyers_kit_clicks",
+  "label": "Buyer's Kit clicks",
+  "value": 3,
+  "period": "Dec 14–20 (buyers_kit_click 3, buyers_kit_index_click 1; buyers_kit_view 50)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/land-cruiser/250-series/",
+  "value": 2,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/nissan-patrol/y61/",
+  "value": 2,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /repairs/trooper/trooper-1/replace-a-blown-head-gasket-or-cracked-head/",
+  "value": 2,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/land-rover/defender-l663/tires/",
+  "value": 1,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/lexus/gx470/",
+  "value": 1,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /repairs/delica/delica-l300/glow-plugs-and-the-super-quick-glow-controller/",
+  "value": 1,
+  "period": "Dec 14–20",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/jeep-glut",
+  "value": 3,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/buyers-kit",
+  "value": 2,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-gladiator-jt",
+  "value": 2,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/tire-jk-unlimited",
+  "value": 2,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/cmp-fj-vs-4runner",
+  "value": 1,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-hummer-h1",
+  "value": 1,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/years-80-series",
+  "value": 1,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/years-discovery-2",
+  "value": 1,
+  "period": "Dec 14–20 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "genai_impressions",
+  "label": "Google AI Overviews / AI Mode impressions",
+  "value": 41,
+  "period": "Dec 13–19 (1 click, Land Cruiser 250 sunroof leak guide; top pages: G-Class W463 12, Jimny JB74 4, then 2 each for Samurai vs Jimny, 4Runner 3rd Gen, G500 tires, LC 250)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "bing_clicks",
+  "label": "Bing search clicks",
+  "value": null,
+  "period": "Not read: Bing Webmaster Tools showed its signed-out sign-up page (no account signed in on Chrome); never signed in",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "bing_impressions",
+  "label": "Bing search impressions",
+  "value": null,
+  "period": "Not read: Bing Webmaster Tools showed its signed-out sign-up page (no account signed in on Chrome); never signed in",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-21",
+  "metric": "bing_ai_citations",
+  "label": "Bing AI citations",
+  "value": null,
+  "period": "Not read: Bing Webmaster Tools showed its signed-out sign-up page (no account signed in on Chrome); never signed in",
+  "source": "Bing Webmaster Tools"
  }
 ]

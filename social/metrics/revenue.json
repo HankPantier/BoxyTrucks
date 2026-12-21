@@ -52,7 +52,7 @@
  {
   "month": "2026-12",
   "program": "Amazon Associates",
-  "detail": "Tracking ID boxytrucks-20 only. Read Dec 14 for the last 30 days (Nov 14–Dec 13) with the Tracking ID filter set to boxytrucks-20: 0 clicks, 0 items, $0.00. The unfiltered account (28 clicks, 2 items, $2.47) is all pullabook-20. Month-to-date view not available, so this is the 30-day view",
+  "detail": "Tracking ID boxytrucks-20 only. Read Dec 21 for the last 30 days (Nov 21–Dec 20) with the Tracking ID filter set to boxytrucks-20: 0 clicks, 0 items, $0.00. The unfiltered account (27 clicks, 2 items, $2.47) is all pullabook-20. Month-to-date view not available, so this is the 30-day view",
   "earnings": 0,
   "clicks": 0,
   "orders": 0,
@@ -62,7 +62,7 @@
  {
   "month": "2026-12",
   "program": "CJ",
-  "detail": "Parts Geek, TOPOAK, Eastwood. Dec 14: members.cj.com redirects to the CJ sign-in page (also Dec 7)",
+  "detail": "Dec 21: members.cj.com redirects to the CJ sign-in page, so this week was not read. Last reading Dec 14 with Hank signed in: $0 earnings, 0 orders; joined Eastwood 5%, KSP Performance 7.5%, Mavis Tires 5%, PartsGeek 5%, TOPOAK 4.2%; pending since Oct 27: CanvasCamp, CJ Pony Parts, FinditParts, Valvoline",
   "earnings": null,
   "clicks": null,
   "orders": null,
@@ -71,18 +71,8 @@
  },
  {
   "month": "2026-12",
-  "program": "Sovrn Commerce",
-  "detail": "Dec 14: Sovrn session expired, asks for a log-in (also Dec 7)",
-  "earnings": null,
-  "clicks": null,
-  "orders": null,
-  "status": "Needs Hank sign-in",
-  "source": "platform.sovrn.com"
- },
- {
-  "month": "2026-12",
   "program": "eBay Partner Network",
-  "detail": "Campaign \"default\" (5339233573). Dec 14: partner.ebay.com shows the login page (also Dec 7)",
+  "detail": "Campaign \"default\" (5339233573). Dec 21: partner.ebay.com shows the login page (third week)",
   "earnings": null,
   "clicks": null,
   "orders": null,
@@ -92,22 +82,12 @@
  {
   "month": "2026-12",
   "program": "Sponsors",
-  "detail": "DVA Mechanics: free run through Apr 1, 2027 (brand-sponsor offer out). Checked Dec 14",
+  "detail": "DVA Mechanics: free run through Apr 1, 2027 (brand-sponsor offer out). Checked Dec 21",
   "earnings": 0,
   "clicks": null,
   "orders": null,
   "status": "Confirmed",
   "source": "data/sponsors.json"
- },
- {
-  "month": "2026-12",
-  "program": "CJ",
-  "detail": "Checked Dec 14 with Hank signed in. Joined: Eastwood 5%, KSP Performance 7.5%, Mavis Tires 5%, PartsGeek 5%, TOPOAK 4.2%. Pending since Oct 27: CanvasCamp, CJ Pony Parts, FinditParts, Valvoline. Pending offer: GearUP (electronic games, not relevant). Tire Rack not among joined or pending.",
-  "earnings": 0,
-  "clicks": null,
-  "orders": 0,
-  "status": "Confirmed",
-  "source": "members.cj.com"
  },
  {
   "month": "2026-12",
@@ -118,5 +98,15 @@
   "orders": null,
   "status": "Denied",
   "source": "platform.sovrn.com"
+ },
+ {
+  "month": "2026-12",
+  "program": "Gumroad (Buyer's Kits)",
+  "detail": "Read Dec 21, last 30 days (Nov 21–Dec 21): 0 sales, $0, 202 product views; first checkout visit Dec 15; checkout opened 2–3 times each on JL, Defender 90/110, K5, G63, early Bronco, H1, Scout II, Delica, H2, XJ kits and more, none bought. Views by referrer: direct 151, boxytruckster.gumroad.com 32, boxytrucks.com 16",
+  "earnings": 0,
+  "clicks": 202,
+  "orders": 0,
+  "status": "Confirmed",
+  "source": "gumroad.com/dashboard/sales"
  }
 ]

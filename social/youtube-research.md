@@ -135,3 +135,41 @@ Same three as last week with "mishaps" replacing "superlatives". Questions and h
 **Last week's experiments:** "why" titles as the tire default worked against plain titles (230 vs 89, +158%) but not against the old tire average (301). **Experiment E (hidden detail) did not run**: E2 (Suzuki LJ frame rust) and E3 (Hummer H1 hub bubbles) are queued but unposted, and no E1 was tagged. B1 ran once and was average on YouTube.
 
 **YouTube change for next week:** (1) **Post Experiment E now**: E2 "Where rust hides on a Suzuki LJ: inside the frame rails" and E3 "The hidden air leak that fills a Hummer H1 hub with bubbles", plus one Fix it retitled as a mishap (pattern 3) (the job that went sideways, using only the guide's own sourced symptoms and costs), tagged EXP-E1. Measure 7-day views against 134 (this week's Fix it average on YouTube). (2) Keep "why" titles on every tire Short; drop the plain "#NN tire size" title and its custom-thumbnail test (EXP-D: 89 average on the last two). (3) Refill years-to-avoid first: they average 498, and a week without them halved the new-Short average.
+
+## Dec 21, 2026
+
+Read from YouTube Studio > Research (Boxy Trucks channel, Shorts, "Outliers in my niche"), read only. "Recent uploads in my niche" was not opened this week.
+
+**Relevant outliers (multiple · views · channel subscribers):**
+- "How the 80 Series Land Cruiser 4WD System Works" · >100x · 618K · Dan And Dave's Garage (19.6K). A "how it works" explainer on one truck we cover.
+- "My Land Cruiser Isn't Street Legal" · >100x · 1.3M · Austin St Onge (15.2K)
+- "My new triple locked 80 series Land Cruiser!" · 96x · 96K · shootandcruise (**3.2K subs**)
+- "Meet our latest 80-Series Toyota Land Cruiser" · 81x · 160K · TLC4X4 (19.1K)
+- "IS THE JEEP CHEROKEE XJ OVERRATED?" · 81x · 94K · FOREGONE TRAILS (**2.13K subs**). A question title, a truck we cover.
+- "What is a Center Differential and Why Lock It" · 73x · 91K · Off-Road Discovery (**6.52K subs**)
+- "200 Series Toyota Land Cruiser" · 52x · 154K · Cruiser Patch (7.48K)
+- "The XJ Cherokee is Going Up in Value" · 30x · 353K · Dust Runners Automotive Journal (183K)
+- "Why are Land Cruisers SO Expensive?" · 20x · 592K · TFLoffroad (529K)
+- "Our 1984 Toyota Land Cruiser FJ60 with 255k miles" · 15x · 30K · Mission Off-Road (**1.86K subs**)
+- "One Fails: Jeep vs Ford vs Land Rover" · 15x · 870K · The Fast Lane Car (1.6M)
+- "Which 80 series is the Best?" · 10x · 39K · Cruising The Land (41.7K). Our "which year" question as a Short.
+- Pattern only (general auto): "WHO MAKES RUBICONS LOOK LIKE THEY'RE STANDING STILL?" (>100x, 4M), "Vintage Ford Parts Catalog" (>100x, 3.4M), "SAME ENGINE. 10x PRICE." (64x, 2.8M), "You were NEVER supposed to own these GM wheels." (87x, 2.1M).
+
+The 80 Series dominates this week's grid (5 of the top relevant outliers), the week our 80 Series years Short became the week's best (693 on YouTube).
+
+**YouTube's title-pattern summary (80 outlier Shorts, 23.7M views):**
+1. **Curiosity gap and surprising hooks**: withhold the key detail ("The Very Strange Dualmatic Unlocking Hub").
+2. **"Why" and "how" mechanical explainers**: one specific question the viewer already has ("How the 80 Series 4WD System Works", "Why are Land Cruisers SO Expensive?", "What is a Center Differential and Why Lock It").
+3. **Direct comparisons and debates**: two trucks, parts or eras against each other ("One Fails: Jeep vs Ford vs Land Rover", "Manual vs Automatic Locking Hubs").
+"Why/how" questions have now been in the top 3 four weeks running; comparisons are new this week and match our "Which would you buy?" and "Keep only one" Shorts.
+
+**How our Shorts did this week (Dec 14–20, 20 new Shorts, average 181 views, was 146):**
+- **Years to avoid (3):** 80 Series 693 (4 days, 86% viewed, 33% stayed), Prado 90 422 (2 days, 105% / 25.6%), Discovery II 87 (1 day). The best format again; 3 posted against a plan of 7.
+- **Biggest tire (5):** JK Unlimited 285, Wrangler JL Unlimited 187, JK 147 ("why" title), Gladiator JT 128, JL 127 = 175 average. Four of five went out with the plain "#NN … tire size" title, not the "why" default. Tire series is now exhausted (#47 was the last with photos).
+- **Fix it (9):** 123 average. Best Unimog 404 carb 197, Trooper head gasket 158, Prado 90 axle seals 139. Worst H1 halfshaft 79 (72% viewed, 34% stayed), 4Runner knock sensor 80 (1 day), Delica clunk 96.
+- **Which would you buy? #02 (FJ vs 4Runner):** 202. **Keep only one #01 (F1, Land Cruiser):** 147 in 3 days. **Field note (Jeep production pause):** 93.
+- **Retention (top 3 vs bottom 3):** 80 Series 86% / 33.0%, Prado 90 105% / 25.6%, JK Unlimited tires 81% / 26.5%; H1 halfshaft 72% / 34.0%, 4Runner knock sensor (not ready) / 13.0%, Discovery II (not ready) / 20.0%. Again the winners win on **reach**, not on the swipe: the H1 Short held viewers best and got the fewest views.
+
+**Last week's experiments:** (1) **Experiment E (hidden detail) did not run for the second week**: E2 and E3 are still queued, no Short was tagged EXP-E. (2) "Why" titles as the tire default were **not applied** (1 of 5); this week the plain titles averaged 182 vs 147 for the one "why" title, so the plain title is not the problem it looked like last week (one post is not a test). (3) Years refill: **3 years Shorts went out (plan 7)** and the new-Short average rose from 146 to 181.
+
+**YouTube change for next week:** (1) **Years to avoid every day** at 12:47: they average 401 this week vs 175 tires and 123 Fix it. (2) Replace the finished tire series with a **"why/how" explainer** from our own data, YouTube's pattern 2 (e.g. "Why a Land Cruiser 80 has a locking center diff", from the 80 Series page), tagged EXP-F; measure 7-day views vs 181. (3) Post **E2 and E3** or drop Experiment E. Last week's experiment did not beat our average because it did not run.
