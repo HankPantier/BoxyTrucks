@@ -9,6 +9,7 @@ site's years pages, each sourced there); photos only from that generation's lice
 """
 import json, re, subprocess, sys
 import shortlink  # noqa: E402
+import kit_links  # noqa: E402
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -96,9 +97,9 @@ def spec_for(fam, g, page, avoid, buy, photos):
                            f'Every year with the reasons and sources: {link}?utm_source=youtube&utm_medium=social\n\nSubscribe for a new boxy truck every day.\n\n{spec["credit"]}'),
         'tt_description': f'{lab} years to avoid: {av}. The sweet spot: {by}. Every year with the reasons at boxytrucks.com. Follow for a new truck every day ',
         'tt_hashtags': [tag, '#offroad', '#carbuying'],
-        'ig_caption': (f'{lab}: the years to avoid, and the one to buy.\n\nAvoid {av}: {why_av}\n\nBuy {by}: {why_by}\n\n'
+        'ig_caption': kit_links.with_kit(f'{lab}: the years to avoid, and the one to buy.\n\nAvoid {av}: {why_av}\n\nBuy {by}: {why_by}\n\n'
                        f'Every year with the reasons and a free inspection checklist: {shortlink.caption_line('years', fam['slug'], g['slug'], link)}.\n\nWhich year is yours?\n\nFollow for a new truck every day.\n\n{spec["credit"]}\n\n'
-                       + ' '.join([tag, '#offroad', '#carbuying', '#overland'])),
+                       + ' '.join([tag, '#offroad', '#carbuying', '#overland']), f"{fam['slug']}/{g['slug']}", 'instagram', top=True),
         'x_text': (f'{lab} years to avoid: {av}. The sweet spot: {by}.\n\nEvery year, with the reasons: {link}?utm_source=x&utm_medium=social')[:270],
         'pin_title': f'{lab} years to avoid, and the best year to buy'[:100],
         'pin_description': (f'{lab} buying guide: avoid {av} ({why_av}) The sweet spot is {by}. Every model year with the reasons and sources.')[:480],

@@ -50,11 +50,16 @@ def kit_line(g, utm_source, path=None):
     return f"Buying one? The Buyer's Kit (${k.get('price', 12)}): {url}{sep}utm_source={utm_source}&utm_medium=social&utm_campaign=buyers-kit"
 
 
-def with_kit(text, g, utm_source, path=None):
-    """Text with the kit line appended as its last paragraph, or unchanged when there is no kit (or it is already there)."""
+def with_kit(text, g, utm_source, path=None, top=False):
+    """Text with the kit line added, or unchanged when there is no kit (or it is already there).
+    By default the line is the last paragraph. top=True puts it right after the first paragraph, so it shows
+    before Instagram's "more" cut (used for years-to-avoid captions, our best-performing posts; Hank, Dec 21, 2026)."""
     line = kit_line(g, utm_source, path)
     if not line or "Buyer's Kit" in (text or ''):
         return text
+    if top:
+        head, sep, rest = (text or '').partition('\n\n')
+        return f"{head}\n\n{line}" + (f"\n\n{rest}" if rest else '')
     return f"{(text or '').rstrip()}\n\n{line}"
 
 

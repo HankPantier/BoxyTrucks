@@ -5,8 +5,17 @@
   <h1 style="font-size:clamp(40px,5.4vw,72px);line-height:1;letter-spacing:-0.02em">You’re in.</h1>
   <p class="serif" style="margin:0;font-size:20px;line-height:31px;color:var(--on-dark)">The Boxy Dispatch brings you the best boxy trucks for sale this week, a featured reader rig, and the new guides and recalls worth knowing about. No spam, and you can unsubscribe from any email in one click.</p>
   <p id="my-cl" hidden style="margin:8px 0 0"><a class="btn light" id="my-cl-a" href="#" target="_blank" rel="noopener">Download your checklist</a></p>
+  {# Dec 21, 2026 (Hank: "implement your suggestions"): the subscriber's own truck's Buyer's Kit, under its free checklist. #}
+  <div id="my-kit" hidden style="margin:4px 0 0;border:1px solid rgba(201,162,74,.5);border-radius:10px;padding:16px 18px;max-width:640px">
+    <span class="eyebrow brass">Buying one?</span>
+    <p style="margin:6px 0 12px;color:var(--on-dark)">The checklist is the free part. The <strong id="my-kit-name"></strong> Buyer's Kit adds which years to buy, what it's worth, the known problems and what they cost, recalls and tires, in one PDF to take to the seller.</p>
+    <a class="btn" id="my-kit-a" href="#" target="_blank" rel="noopener" data-bk="welcome" style="background:#C9A24A;color:#141513;border-color:#C9A24A">Get the kit</a>
+  </div>
 </div></section>
-<script>try{var c=localStorage.getItem('nl_cl'),n=localStorage.getItem('nl_name');if(c&&/^\/checklists\/[a-z0-9-]+\.pdf$/.test(c)){var a=document.getElementById('my-cl-a');a.href=c;a.textContent='Download your '+(n||'')+' checklist (PDF)';document.getElementById('my-cl').hidden=false;}}catch(e){}</script>
+<script>try{var KITS={{ live_kits|map(attribute='stem')|list|tojson }},KU={{ live_kits|map(attribute='url')|list|tojson }},KN={{ live_kits|map(attribute='name')|list|tojson }},KP={{ live_kits|map(attribute='price')|list|tojson }};
+var c=localStorage.getItem('nl_cl'),n=localStorage.getItem('nl_name');if(c&&/^\/checklists\/[a-z0-9-]+\.pdf$/.test(c)){var a=document.getElementById('my-cl-a');a.href=c;a.textContent='Download your '+(n||'')+' checklist (PDF)';document.getElementById('my-cl').hidden=false;
+var s=c.replace('/checklists/','').replace('.pdf',''),i=KITS.indexOf(s);if(i>=0){var k=document.getElementById('my-kit-a');k.href=KU[i]+'?utm_source=boxytrucks&utm_medium=site&utm_campaign=buyers-kit&utm_content=welcome&utm_term='+s;k.textContent='Get the kit · $'+(KP[i]||12)+' ↗';document.getElementById('my-kit-name').textContent=KN[i];document.getElementById('my-kit').hidden=false;
+k.addEventListener('click',function(){if(window.gtag)gtag('event','buyers_kit_click',{kit:s,placement:'welcome',link_url:k.href});});}}}catch(e){}</script>
 <div class="wrap section">
   <p style="margin:0 0 40px"><a class="inline-link" href="{{ root }}for-sale/index.html#picks">See this week's best boxy trucks for sale →</a></p>
   {% if cl_groups %}<section id="checklists" style="margin-bottom:56px;max-width:960px"><h2 class="h-section">Your inspection checklists</h2>
