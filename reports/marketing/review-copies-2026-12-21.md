@@ -19,3 +19,7 @@ Setup needed first (Hank's OK; it's a Gumroad settings change): a 100%-off, sing
 > Hi! Boggie is still getting love on our page. We don't have a kit for the 160-series Patrol yet, but if one of our 50 Buyer's Kits would help you or a friend, we'd love to send a copy free. And if you'd tell us what a 160 buyer should check, it would shape the Patrol kit we make next. Interested?
 
 Send from @boxytrucks as DMs (Hank sends or approves each). Log replies here.
+
+## Replies
+- 2026-12-21 @islandrangerover (Paul): said yes ("I would like to see a copy of the buyers guide"). Hank asked to set it up. Code ROXYRRC (100% off the Range Rover Classic kit, 1 use, live) was already in Gumroad. Replied in the IG thread at ~12:05 pm with https://boxytruckster.gumroad.com/l/range-rover-classic-buyers-kit/ROXYRRC (checked: shows $0, "100% off will be applied at checkout"). Waiting for his feedback or quote.
+- RIVERHOUSE110 (Classic Defender 90/110) is also live in Gumroad, 0/1 used.
