@@ -423,9 +423,9 @@
    "diff": "4 / 5",
    "time": "≈ A weekend",
    "cost": "About £700 at a shop, per BigJimny",
-   "symptoms": "Grinding or whining when cruising in 3rd or 4th on 2005-ish to 2008 petrol trucks, and a furry drain plug or metal chunks in the oil.",
-   "fix": "Remove the gearbox, split the three-piece case and replace the open deep-groove bearings with metal-shielded ones, as Suzuki's later parts do. BigJimny suspects early oil starvation (some trucks also had leaking prop-shaft center caps). Keep the synchro rings, clips and needle bearings in order. The procedure is in Suzuki supplementary manual 99501-81A10-01E. Do the clutch while the box is out.",
-   "tools": "Transmission jack · bearing pullers · impact sockets for pressing bearings · liquid gasket.",
+   "symptoms": "Grinding or whining when cruising in 3rd or 4th on 2005-on petrol trucks, and a furry drain plug or metal chunks in the oil. BigJimny's wiki calls grinding in 3rd and/or 4th \"a sure sign\" of the bearing problem. Owners also describe it as a ticking in 3rd and 4th: one forum member's 2005 started ticking at about 50,000 miles, and another found swarf on the magnetic drain plug.",
+   "fix": "Remove the gearbox, split the three-piece case and replace the open deep-groove bearings with metal-shielded ones, as Suzuki's later parts do. BigJimny suspects early oil starvation (some trucks also had leaking prop-shaft center caps). Keep the synchro rings, clips and needle bearings in order. The procedure is in Suzuki supplementary manual 99501-81A10-01E. Do the clutch while the box is out.\n\nBigJimny's rebuild page sets out the order. Drain the oil and take off the gear-change cover (4 bolts). Remove the locating bolts, springs and balls, then the reverse shaft bolt. Lift out the output shaft, then the synchro ring, circlip and needle roller bearing. Remove the reverse gear and the 5th-gear inverse lever (2 bolts). Release the large circlip at the base of the input shaft and lift out the input and counter shafts with the shift rods. The counter-shaft top bearing came off with a hydraulic puller; the output-shaft bearings need a splitter and a press. Fit new oil seals while it's apart: two on the input shaft at the bell housing and one output seal in the rear case.\n\nIts torque figures for reassembly: 5th-gear inverse lever bolts 23 Nm with threadlock; gear-shift locating bolts 13 Nm with threadlock; reverse gear shaft bolt 23 Nm; gearbox case bolts 23 Nm, no threadlock; rear case bolts 23 Nm with sealant; gear-shift plate bolts 23 Nm with threadlock and sealant. The page notes it does not apply to diesel (DDiS) Jimnys, which use a different gearbox.",
+   "tools": "Transmission jack · bearing pullers and a bearing separator, or a hydraulic press · impact sockets for pressing bearings · a metal tube about 25 mm inside diameter and at least 130 mm long · circlip pliers for 25 mm circlips · two large flat screwdrivers · copper or plastic mallet · torque wrench covering 23–90 Nm · liquid gasket and threadlock.",
    "parts": [
     {
      "name": "Gearbox Rear Oil Seal",
@@ -436,6 +436,34 @@
      "name": "Clutch Kit, Exedy Safari Tuff",
      "supplier": "BigJimny",
      "url": "https://bigjimny.com/store/jimny-gen3/jimny-gen3/parts-service/jimny-gen3/parts-service/braking/clutch-parts/clutch-kit-exedy-safari-tuff"
+    }
+   ],
+   "know": [
+    "Don't keep driving on the noise: BigJimny members warn it gets worse and can damage more of the box.",
+    "One member found the failing bearing himself and replaced two bearings for about £70 in parts, over about three days of his own labour. He said reassembly was \"a bit tricky.\"",
+    "On another thread a dealer quoted £3,500 for a new gearbox and clutch; a member estimated a bearing repair at \"less than £1000 including the parts,\" and another fitted a 2016 gearbox and new clutch for about £1,100.",
+    "Used and reconditioned R72 boxes are hard to find, and members point out a used box can have the same fault.",
+    "Check the prop-shaft centre caps for leaks while you're under there; BigJimny links leaking caps to the problem."
+   ],
+   "mistakes": [
+    "Lifting the reverse lever or shift rod too far: the synchro sleeve can pop off and the synchro keys fall out.",
+    "Losing the detent bearing; refit a bolt loosely to hold it.",
+    "Driving a new bearing on without protecting it; put the old bearing on top, and keep taps centred so the race doesn't slip.",
+    "Fitting the first input seal the wrong way or scoring the casting; grease its lip and fit it solid face down.",
+    "Using too much instant gasket, which oozes into the box; a light bead is enough."
+   ],
+   "refs": [
+    {
+     "name": "BigJimny wiki: Gearbox R72 rebuild",
+     "url": "https://bigjimny.com/mediawiki/index.php/Gearbox_R72_rebuild"
+    },
+    {
+     "name": "BigJimny forum: the dreaded 2005 gearbox issue",
+     "url": "https://bigjimny.com/index.php/forum/7-jimny-technical/64044-the-dreaded-2005-gearbox-issue"
+    },
+    {
+     "name": "BigJimny forum: recon gearboxes (bearings replaced for about £70)",
+     "url": "https://www.bigjimny.com/forum/7-jimny-technical/58553-cam-suzuki-recon-gearboxes?start=6"
     }
    ]
   },

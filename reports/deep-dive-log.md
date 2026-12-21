@@ -1,1 +1,2 @@
 - 2026-12-20: deepened LC300 rear hatch won't close, 80 Series knuckle/Birfield rebuild, Pajero Gen 3 flashing 4WD light (3 guides, 863–1044 words, 2–4 linked sources each). W460 diff locks skipped: W460 forum sources wouldn't load.
+- 2026-12-21: deepened Jimny JB23 R72 gearbox rebuild (BigJimny wiki + 2 threads). Skipped LC70 front wheel bearings and Prado 150 timing belt (no usable model-specific sources found today); W460 diff locks still waiting on W460 sources.

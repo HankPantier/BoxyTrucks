@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-20
+Source: https://boxytrucks.com/ · generated 2026-12-21
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -26288,9 +26288,9 @@ Tools: Bush press or drawbolt set · straight edge · torque wrench.
 
 #### Rebuild a noisy R72 gearbox
 Difficulty 4 / 5 · time ≈ A weekend · cost About £700 at a shop, per BigJimny
-Symptoms: Grinding or whining when cruising in 3rd or 4th on 2005-ish to 2008 petrol trucks, and a furry drain plug or metal chunks in the oil.
-Fix: Remove the gearbox, split the three-piece case and replace the open deep-groove bearings with metal-shielded ones, as Suzuki's later parts do. BigJimny suspects early oil starvation (some trucks also had leaking prop-shaft center caps). Keep the synchro rings, clips and needle bearings in order. The procedure is in Suzuki supplementary manual 99501-81A10-01E. Do the clutch while the box is out.
-Tools: Transmission jack · bearing pullers · impact sockets for pressing bearings · liquid gasket.
+Symptoms: Grinding or whining when cruising in 3rd or 4th on 2005-on petrol trucks, and a furry drain plug or metal chunks in the oil. BigJimny's wiki calls grinding in 3rd and/or 4th "a sure sign" of the bearing problem. Owners also describe it as a ticking in 3rd and 4th: one forum member's 2005 started ticking at about 50,000 miles, and another found swarf on the magnetic drain plug.
+Fix: Remove the gearbox, split the three-piece case and replace the open deep-groove bearings with metal-shielded ones, as Suzuki's later parts do. BigJimny suspects early oil starvation (some trucks also had leaking prop-shaft center caps). Keep the synchro rings, clips and needle bearings in order. The procedure is in Suzuki supplementary manual 99501-81A10-01E. Do the clutch while the box is out. BigJimny's rebuild page sets out the order. Drain the oil and take off the gear-change cover (4 bolts). Remove the locating bolts, springs and balls, then the reverse shaft bolt. Lift out the output shaft, then the synchro ring, circlip and needle roller bearing. Remove the reverse gear and the 5th-gear inverse lever (2 bolts). Release the large circlip at the base of the input shaft and lift out the input and counter shafts with the shift rods. The counter-shaft top bearing came off with a hydraulic puller; the output-shaft bearings need a splitter and a press. Fit new oil seals while it's apart: two on the input shaft at the bell housing and one output seal in the rear case. Its torque figures for reassembly: 5th-gear inverse lever bolts 23 Nm with threadlock; gear-shift locating bolts 13 Nm with threadlock; reverse gear shaft bolt 23 Nm; gearbox case bolts 23 Nm, no threadlock; rear case bolts 23 Nm with sealant; gear-shift plate bolts 23 Nm with threadlock and sealant. The page notes it does not apply to diesel (DDiS) Jimnys, which use a different gearbox.
+Tools: Transmission jack · bearing pullers and a bearing separator, or a hydraulic press · impact sockets for pressing bearings · a metal tube about 25 mm inside diameter and at least 130 mm long · circlip pliers for 25 mm circlips · two large flat screwdrivers · copper or plastic mallet · torque wrench covering 23–90 Nm · liquid gasket and threadlock.
 
 #### Change the G13BB timing belt (1998–2001 JB33)
 Difficulty 3 / 5 · time ≈ Half a day · cost Parts plus labor
