@@ -7,6 +7,7 @@ date | community | thread URL | page linked or none | status
 2026-11-16 | IH8MUD (100 Series) | https://forum.ih8mud.com/threads/intro-as-prospective-owner.1384386/ | none (fits /models/lexus/lx470/problems/) | suggested
 2026-11-16 | 4Runner6G | https://www.4runner6g.com/forum/threads/former-5g-owner-thinking-about-getting-a-6g-looking-forward-to-the-comments%E2%80%A6.12398/ | none (fits /models/4runner/6th-gen/problems/) | suggested
 2026-11-16 | Expedition Portal | https://forum.expeditionportal.com/threads/strange-day-opinions-needed.251573/ | none (fits /models/land-rover/lr3/problems/) | suggested
+2026-12-21 | IH8MUD (80-Series Tech) | https://forum.ih8mud.com/threads/trading-from-100-to-80-series-advice.1387296/ | none (fits /models/land-cruiser/80-series/problems/ and /compare/80-series-vs-100-series/) | suggested
 
 ## Checked and skipped (2026-11-16)
 - IH8MUD: thoughts-on-buying-or-passing-on-this-100-series.1383756, looking-for-advice-on-this-99-100-series.1383760, real-time-question-100-deries-buyers-guide.1383554, opinions-on-possible-1999-100-series-purchase.1383036 (all closed to replies); found-an-80-series-after-buying-lc-100.1382926 (Jul), 80-series-questions.1379486 (Apr), 200-series-quality-reliability-and-next-vehicle.1380059 (Apr) (too old)
@@ -45,3 +46,13 @@ No drafts this week: nothing fresh, open, unanswered and on a topic our pages co
 - MBWorld/ClubGWagen, Expedition Portal: search returned only 2025-or-older threads
 - Reddit: no Reddit results; one Reddit-restricted search was refused by the search proxy
 - Off-list: 4x4community.co.za "80 Series in 2026 - still worth it?" (South African forum, not in FORUMS.md) failed to load
+
+## Checked and skipped (2026-12-21)
+One draft this week (the IH8MUD 100-to-80 thread above; only page 1 of 3 could be read, so skim pages 2–3 before posting).
+- 4Runner6G: Tires/Wheels/Brakes listing loaded and showed fresh, open fitment questions: will-wheels-with-12-offset-fit-stock-2026-sr5.13892 (Dec 18, 2 replies), stock-tires-sizes-trim-appearances.13879 (Dec 18), what-are-the-tallest-tires...stock-26-4runner-trd-pro...13811 (Dec 11), mickey-thompson-baja-boss-at-285-65r18-on-stock-orp-wheels.13788 (Dec 9, 2 replies), anyone-off-road-their-truck-with-295s.13659 (Dec 1). None could be opened (the fetch tool only reads URLs a web search returns, and search hasn't indexed them). Worth a manual look; /models/4runner/6th-gen/tires/ fits them.
+- 4Runner6G: will-these-wheels-tires-fit-stock-2026-sr5...9567 (Mar 2026, answered); can-someone-give-me-a-quick-education.11854 (Aug, 49 replies, answered)
+- IH8MUD 100 Series listing loaded, with fresh threads including new-to-me-2005-lx470-clear-coolant-and-weak-front-heater-what-to-check.1387395 (Dec 18, 1 reply), grandpa-handed-me-down-his-lx470.1387358 (Dec 16) and the 100-series-buying-selling-advice-rust-check sticky 1385364 (active Dec 19). None could be opened (same fetch limit), so not suggested.
+- Expedition Portal: advice.252070 (Aug, truck-camper choice, not our topic); reo-trucks-simple-and-inexpensive-4x4.252721 (Nov 24, 44 replies, not a truck we cover)
+- MBWorld/ClubGWagen, Toyota-4Runner.org: search returned only 2025-or-older threads
+- Reddit: site-restricted searches were refused by the search proxy
+
