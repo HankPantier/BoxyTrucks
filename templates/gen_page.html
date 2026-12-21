@@ -14,6 +14,7 @@
       <div class="hs-title">
         <div class="eyebrow brass">{{ p.eyebrow }}</div>
         <h1>{{ p.title }}</h1>
+        {% include "_byline.html" %}
         <div class="chips">{% for c in p.codes %}<span class="chip brass">{{ c }}</span>{% endfor %}</div>
       </div>
       <p class="verdict">“{{ p.verdict }}”</p>

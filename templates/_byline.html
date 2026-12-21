@@ -1,0 +1,5 @@
+{# Visible byline (Dec 21, 2026, core-update work: show who wrote it, what he's owned, and when it last changed).
+   <!--UPD--> is replaced after the build with this page's honest modified date from data/page_dates.json.
+   build.py strips .byline before content hashing, so adding it doesn't mark every page as changed. #}
+{% set _ok = (fam.slug ~ '/' ~ (g.slug if (g is defined and g) else (gs if gs is defined else (gen_slug if gen_slug is defined else '')))) if fam is defined else '' %}{% set _own = OWNED.get(_ok) %}
+<p class="byline">By <a href="{{ root }}about/index.html">Hank</a>, BoxyTrucks founder{% if _own %} ({{ _own }}){% endif %} · Updated <!--UPD--> · Sources listed below</p>

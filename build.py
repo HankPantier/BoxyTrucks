@@ -888,7 +888,9 @@ def main():
         env.globals['pg_fams'] = {'4runner','bronco','chevrolet','ramcharger','trooper','hummer','lexus','land-cruiser','jeep','g-class','range-rover','land-rover','suzuki'}  # Parts Geek (CJ) carries these US-market makes
         env.globals['OWNED_PHOTO'] = {'g-class/g500': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.'), 'g-class/w463': ('g-class', 'hank-g500-front-woods.jpg', 'My 2007 G500.')}
         env.globals['HANK_VIDEOS'] = hank_videos()
-        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ', 'land-cruiser/fj60': 'owned a 1985 FJ60'}
+        env.globals['OWNED'] = {'land-cruiser/80-series': 'owned an 80 Series', 'g-class/g500': 'owns a 2007 G500', 'g-class/w463': 'owns a 2007 G500', 'jeep/tj-unlimited': 'owned a 2004 and a 2005 LJ', 'land-cruiser/fj60': 'owned a 1985 FJ60',
+                                   # Dec 21, 2026: the rest of the garage on the About page, for the visible byline
+                                   '4runner/3rd-gen': 'owned a 2002 4Runner', '4runner/4th-gen': 'owned a 2007 4Runner', '4runner/5th-gen': 'owns a 2024 and owned a 2016 4Runner', 'land-cruiser/fj-cruiser': 'owned an FJ Cruiser'}
         # "Watch on YouTube" CTA (Hank, Nov 6, 2026): link the truck's own posted Short when there is one, else the channel.
         _yt = {}
         try:
@@ -1415,7 +1417,7 @@ def main():
                          'step': [{'@type': 'HowToStep', 'position': i + 1, 'text': st} for i, st in enumerate(steps)],
                          'publisher': {'@type': 'Organization', 'name': SITE_NAME, 'url': SITE_URL}}
                 others = [o for o in reps if o is not r]
-                render('repair.html', f'repairs/{slug}/{gs}/{r["slug"]}.html', '../../../', fam=fam, p=p, r=r, noindex=(f'{slug}/{gs}/{r["slug"]}' in REPAIR_NOINDEX), og_image=(f'img/{slug}/{p["hero_photo"]}' if p.get('hero_photo') else None), model=model, steps=steps, others=others,
+                render('repair.html', f'repairs/{slug}/{gs}/{r["slug"]}.html', '../../../', fam=fam, p=p, r=r, gs=gs, noindex=(f'{slug}/{gs}/{r["slug"]}' in REPAIR_NOINDEX), og_image=(f'img/{slug}/{p["hero_photo"]}' if p.get('hero_photo') else None), model=model, steps=steps, others=others,
                        gen_href=f'../../../models/{slug}/{gs}.html', fam_slug=slug, gen_slug=gs, active='repairs', has_specs=bool(p.get('plate') or (p.get('baseline_service') or {}).get('items')), og_type='article', part_search=suppliers_cfg.get(slug, []),
                        crumbs=[('Repair guides', 'repairs/'), (model, f'models/{slug}/{gs}/'), (rt, f'repairs/{slug}/{gs}/{r["slug"]}/')],
                        jsonld=[howto], title=(r.get('seo_title') or repair_title(slug, gs, rt, model)),
@@ -2145,6 +2147,7 @@ def main():
             html = f.read_text()
             m = re.search(r'<main\b.*?</main>', html, re.S)
             main = re.sub(r'<(script|style)\b.*?</\1>', ' ', m.group(0) if m else html, flags=re.S)
+            main = re.sub(r'<p class="byline">.*?</p>', ' ', main, flags=re.S)  # byline carries the date; keep it out of the hash
             text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', main)).strip()
             _t1 = re.search(r'<title>(.*?)</title>', html, re.S)
             _d1 = re.search(r'<meta name="description" content="([^"]*)"', html)
@@ -2170,13 +2173,20 @@ def main():
     _pd_file.write_text(json.dumps(dict(sorted(_pd.items())), indent=0))
     _dm = re.compile(r'"dateModified": "' + _today + '"')
     for u, d in _mod.items():
-        if d == _today:
-            continue
         f = SITE / (u[len(SITE_URL):] + 'index.html')
+        if not f.exists():
+            continue
         h0 = f.read_text()
-        h1 = _dm.sub(f'"dateModified": "{d}"', h0)
+        _dd = datetime.date.fromisoformat(d)
+        h1 = h0.replace('<!--UPD-->', f'<time datetime="{d}">{_dd:%b} {_dd.day}, {_dd.year}</time>')
+        if d != _today:
+            h1 = _dm.sub(f'"dateModified": "{d}"', h1)
         if h1 != h0:
             f.write_text(h1)
+    for f in list((SITE / 'models').rglob('index.html')) + list((SITE / 'repairs').rglob('index.html')):  # noindexed pages aren't in the sitemap
+        h0 = f.read_text()
+        if '<!--UPD-->' in h0:
+            f.write_text(h0.replace(' · Updated <!--UPD-->', ''))
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{_mod.get(u, _today)}</lastmod></url>\n' for u in sorted(set(SITEMAP))) + '</urlset>\n')
 
     n = sum(1 for _ in SITE.rglob('*.html'))

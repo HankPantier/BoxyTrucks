@@ -1347,3 +1347,7 @@ html.lb-open { overflow: hidden; }
 .fn-grid .fn-card-txt { padding: 24px 26px 26px; flex-grow: 1; }
 .fn-grid .fn-card-txt .go { margin-top: auto; padding-top: 6px; font-size: 15px; }
 @media (max-width: 600px) { .fn-grid .fn-card-txt { padding: 20px; } }
+/* Visible byline under page titles (Dec 21, 2026) */
+.byline { margin: 0; font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; line-height: 1.6; color: var(--on-dark); opacity: .85; }
+.byline a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.byline time { white-space: nowrap; }

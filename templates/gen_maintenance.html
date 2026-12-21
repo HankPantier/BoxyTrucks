@@ -5,6 +5,7 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}models/index.html">Models</a><span>/</span><a href="{{ gen_href }}">{{ model }}</a><span>/</span><span>Maintenance schedule</span></nav>
   <span class="eyebrow brass">Maintenance schedule · {{ g.years }}</span>
   <h1 style="font-size:clamp(32px,4.6vw,56px);line-height:1.04;letter-spacing:-0.02em;text-wrap:balance;max-width:960px">{{ model }} maintenance schedule</h1>
+  {% include "_byline.html" %}
   <p class="serif" style="margin:0;max-width:760px;font-size:19px;line-height:29px;color:#D9D4C8">{{ m.intro|lk }}</p>
   <div class="sp-actions"><button class="btn light" type="button" onclick="window.print()">Print this page</button><a class="btn ghost-brass" href="{{ gen_href }}">Read the full guide</a></div>
 </div></section>

@@ -4,6 +4,7 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}repairs/index.html">Repair guides</a><span>/</span><a href="{{ gen_href }}#repairs">{{ model }}</a><span>/</span><span>{{ r.title|striplk }}</span></nav>
   <span class="eyebrow brass">DIY repair · {{ model }}</span>
   <h1 style="font-size:clamp(32px,4.6vw,56px);line-height:1.04;letter-spacing:-0.02em;text-wrap:balance;max-width:960px">{{ r.title|striplk }}</h1>
+  {% include "_byline.html" %}
   <div class="rp-chips"><span><b>DIFFICULTY</b> {{ r.diff }}</span><span><b>TIME</b> {{ r.time }}</span><span><b>COST</b> {{ r.cost }}</span></div>
 </div></section>
 
