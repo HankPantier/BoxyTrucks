@@ -300,3 +300,8 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-20 4:07 Pinterest run: held for Chrome approval (unanswered since ~11:45). Next up: spec sheets #39 Grand Cherokee ZJ and #40 TJ (not rendered yet; Niva #46 and Gladiator JT #47 re-queued Dec 20); no stack row queued (row 13 awaits Hank); no pins/queue.json rows queued, so v2 pins come from Pinterest analytics, which needs Chrome.
 - 2026-12-20 5:31 IG kit Reels: Pajero Gen 3 and JK rendered, checked and staged (d20k-reel-*.mp4 in social-upload); not posted yet: Chrome approval pending since ~11:45.
 - 2026-12-20 6:23 tire Short: nothing to post. All 55 tire Shorts are posted or held; the only unheld-able ones are Comanche MJ (all photos parked) and TJ Unlimited (parked trailhead photo, slide 2 text cut off). Photo hunt moved them to the top of its list. Asked Hank what the 6:23 slot should run once the series is done.
+- 2026-12-20 evening catch-up (Hank approved Chrome at 8 pm):
+  - X kit posts: 6th Gen Bronco 2134816541338386825, Grand Cherokee ZJ 2134816677577499023, Wrangler YJ 2134816781357436969. Next: JKU, JL, JLU and the rest of today's new kits (Suburban still held).
+  - Midday Years #17 Discovery Series II: YT Z0Fl6US9spY (Public, in-depth comment pinned), TT 7721557091281849631, IG DhMQlROuJLF; all end with the Discovery 2 kit line.
+  - IG kit Reels: 3rd Gen Pajero DhMQyirOOEm, Wrangler JK DhMQ6wsuYE1 (both end with the kit line). Next: Patrol Y62, Bronco II.
+  - IG tip: after Original crop, click Next with JS (find the dialog button whose text is "Next"); a coordinate click once missed and typing went into the Search panel (nothing posted).
