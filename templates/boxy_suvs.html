@@ -11,6 +11,8 @@
   {% if picks %}<section id="short-answer" style="display:flex;flex-direction:column;gap:14px">
     <h2 class="h-section">The short answer: the best boxy SUVs to buy</h2>
     <div class="bx-picks">{% for k in picks %}<a class="bx-pick" href="{{ root }}{{ k.href }}">{% if k.img %}<img src="{{ root }}{{ k.img }}" alt="" loading="lazy" width="320" height="200">{% endif %}<span class="eyebrow brass">{{ k.label }}</span><strong>{{ k.name }}</strong><span class="note">{{ k.years }}{% if k.price %} · {{ k.price }}{% endif %}</span><span class="why">{{ k.why }}</span></a>{% endfor %}</div>
+    {# M-20261222-1 (Hank approved Dec 22): kit strip for the picks with a live kit #}
+    <div style="max-width:820px">{% set kit_keys = ["grenadier/station-wagon", "g-class/g500"] %}{% set kit_place = "boxy-suvs" %}{% include "_kit_strip.html" %}</div>
     {% if verdict %}<div style="max-width:820px">{% include "_verdict.html" %}</div>{% endif %}
     <p class="sub-intro" style="margin:0">Every other boxy SUV, new, used and classic, is in the tables below, with its years to avoid.</p>
   </section>{% endif %}
