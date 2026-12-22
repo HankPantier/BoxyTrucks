@@ -1,0 +1,76 @@
+{
+ "slug": "series-iia-early-vs-late",
+ "eyebrow": "Best years · Land Rover Series IIA",
+ "title": "Early or late Series IIA?",
+ "url": "boxytrucks.com/compare",
+ "sources": [
+  "site/models/land-rover/series/years/ (years page data: data/extra/land-rover/series.json timeline + identify)"
+ ],
+ "note": "Hank's own photos (social/hank/), OK'd Dec 21 for stack row 13; plates already blurred in the source files, grille badge blurred here (no brand logos).",
+ "trucks": [
+  {
+   "name": "Early IIA",
+   "years": "1961–69",
+   "photo": "social/hank/series-early-iia-88.jpg",
+   "pos": "15% 50%",
+   "blur": [
+    [
+     110,
+     194,
+     40,
+     38
+    ],
+    [
+     30,
+     240,
+     42,
+     34
+    ]
+   ],
+   "credit": "88 Station Wagon · Photo: Hank / Boxy Trucks",
+   "specs": [
+    [
+     "buy",
+     "An 88 or 109 IIA is the Series sweet spot (Classic Car Hub)"
+    ],
+    [
+     "engine",
+     "2.25 diesel arrives with the IIA in 1961"
+    ],
+    [
+     "engine",
+     "2.6 six in the 109 from 1967"
+    ],
+    [
+     "note",
+     "Looks almost the same as a Series II"
+    ]
+   ]
+  },
+  {
+   "name": "Late IIA",
+   "years": "1969–71",
+   "photo": "social/hank/series-late-iia-109.jpg",
+   "pos": "30% 50%",
+   "credit": "109 Station Wagon · Photo: Hank / Boxy Trucks",
+   "specs": [
+    [
+     "note",
+     "Headlamps in the wings (home market, Feb 1969 on)"
+    ],
+    [
+     "buy",
+     "Same sweet-spot verdict, 88 or 109"
+    ],
+    [
+     "note",
+     "Chassis 241–245: IIA 88 petrol; 251–255: 109 petrol"
+    ],
+    [
+     "note",
+     "1971 Series III brings all-synchro box, plastic grille"
+    ]
+   ]
+  }
+ ]
+}
