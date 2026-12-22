@@ -36,8 +36,8 @@ The Biggest tire series is finished. The 6:23 pm slot now runs `scripts/make_wor
 
 ## Dec 22, 2026: weekly plan (Dec 23–29)
 Morning Fix it (Mon/Wed/Fri 8:41, YouTube + TikTok), first items in shorts-repair.json, now with question titles (series number in the description), kit lines and pinned-comment drafts:
-- Wed Dec 23 Fix it #28: Jimny JB74 GVM upgrade ("jimny gvm upgrade" search demand).
-- Fri Dec 25 Fix it #27: G 500 722.6 connector leak (kit truck).
+- Wed Dec 23 Fix it #27: G 500 722.6 connector leak (kit truck).
+- Fri Dec 25 Fix it #28: Jimny JB74 GVM upgrade ("jimny gvm upgrade" search demand).
 - Mon Dec 28 Fix it #29: Discovery II "three amigos" lights (kit truck).
 Midday (12:47), shorts-years.json then shorts-compare.json:
 - Dec 23 years: 5th Gen 4Runner (last item: the other 50 years pages lack both an "avoid" and a "buy" year, so the format can't be refilled as is).
