@@ -2,7 +2,7 @@
  "out": "social/posts/shorts/worth-jeep-cj-5.mp4",
  "url": "boxytrucks.com/models/jeep/cj-5",
  "kit": "jeep/cj-5",
- "credit": "Photos: Rafael Vianna Croffi · CC BY 2.0 · BLM Oregon & Washington · Public domain",
+ "credit": "Photos: Rafael Vianna Croffi · CC BY 2.0",
  "scenes": [
   {
    "photo": "site/img/jeep/cj5-trilha-da-placa.jpg",
@@ -18,8 +18,8 @@
    ]
   },
   {
-   "photo": "site/img/jeep/cj5-liberty-camp.jpg",
-   "pos": "50% 55%",
+   "photo": "site/img/jeep/cj5-cachorro-louco-trail.jpg",
+   "pos": "45% 55%",
    "dur": 2.4,
    "eyebrow": "Project / needs work",
    "title": "$1k–7k",
@@ -51,8 +51,8 @@
    ]
   },
   {
-   "photo": "site/img/jeep/cj5-liberty-camp.jpg",
-   "pos": "50% 55%",
+   "photo": "site/img/jeep/cj5-cachorro-louco-trail.jpg",
+   "pos": "45% 55%",
    "dur": 3.6,
    "eyebrow": "What moves the price",
    "title": "",
@@ -75,5 +75,6 @@
     1.12
    ]
   }
- ]
+ ],
+ "badge": "#02"
 }
