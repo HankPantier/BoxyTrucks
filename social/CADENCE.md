@@ -35,12 +35,14 @@ Work down the held items (`hold`/`held` in shorts.json, shorts-years.json, short
 The Biggest tire series is finished. The 6:23 pm slot now runs `scripts/make_worth_shorts.py` (queue `social/shorts-worth.json`): a hook, then the project, driver and excellent price ranges with the month they were checked, then the page's one-line summary of what moves the price, then a CTA to the guide's #values section. make_reel.js adds the Buyer's Kit card. Facts come only from data/extra/<fam>/<gen>.json "values". Trucks with a live kit go first. It posts to YouTube (pinned comment), TikTok, an Instagram Reel and a Pinterest video pin, with the same photo checks as every slot.
 
 ## Dec 22, 2026: weekly plan (Dec 23–29)
-Midday (12:47), from shorts-years.json then shorts-compare.json by "planned" date:
-- Dec 23 years: 5th Gen 4Runner (last item in the years queue; the other 50 years pages lack both an "avoid" and a "buy" year in their timelines, so the format can't be refilled as is).
-- Dec 24 Fix it #28: Jimny JB74 GVM upgrade ("jimny gvm upgrade" search demand). Question title, series number in the description.
-- Dec 25 Why? #01 (EXP-F1, YouTube pattern 2): why an 80 Series has a lockable center diff, with Hank's own unplugged-plug note.
-- Dec 26 Fix it #27: G 500 722.6 connector leak (kit truck).
-- Dec 27 Which would you buy? #03 (EXP-B3): Wrangler JL or 6th-gen Bronco (both kit trucks).
-- Dec 28 Fix it #29: Discovery II "three amigos" lights (kit truck).
+Morning Fix it (Mon/Wed/Fri 8:41, YouTube + TikTok), first items in shorts-repair.json, now with question titles (series number in the description), kit lines and pinned-comment drafts:
+- Wed Dec 23 Fix it #28: Jimny JB74 GVM upgrade ("jimny gvm upgrade" search demand).
+- Fri Dec 25 Fix it #27: G 500 722.6 connector leak (kit truck).
+- Mon Dec 28 Fix it #29: Discovery II "three amigos" lights (kit truck).
+Midday (12:47), shorts-years.json then shorts-compare.json:
+- Dec 23 years: 5th Gen 4Runner (last item: the other 50 years pages lack both an "avoid" and a "buy" year, so the format can't be refilled as is).
+- Dec 24 Why? #01 (EXP-F1, YouTube pattern 2): why an 80 Series has a lockable center diff, with Hank's unplugged-plug note.
+- Dec 26 Which would you buy? #03 (EXP-B3): Wrangler JL or 6th-gen Bronco.
+- Dec 25, 27, 28: nothing queued yet (see Hank's options in README).
 Evening (6:23): What's it worth #02 onward (skipped Dec 22 because #01 went out at noon).
 Experiment E dropped: E2 (LJ rust) and E3 (H1 hub) were held for photos three weeks running. Range Rover Classic air-to-coil Fix it held (rally photo).
