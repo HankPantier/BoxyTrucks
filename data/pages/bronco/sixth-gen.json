@@ -209,7 +209,7 @@
    "time": "≈ 30 minutes to inspect and reseat",
    "cost": "Covered by Ford's program and recall on eligible tops; Bronco Nation cites out-of-warranty figures of $2,000 to $5,000+",
    "symptoms": "Spider-web crazing or bubbling in the outer skin of a molded-in-color top, water dripping at panel joints, or a roof panel that won't latch flush.",
-   "fix": "Look over every panel in daylight for crazing and delamination. Affected 2021-on tops were replaced with MIC 2.0 tops under Ford's August 2021 customer-satisfaction program, and recall 26V-299 (2021–22) covers roof panels whose outer skin can separate on the road; owners were notified in May 2026, and the remedy is expected in November 2026. For leaks, remove each panel, clean the seals and sealing faces, check that no seal is pinched or folded, and refit, latching the panels in the order the owner's manual shows.",
+   "fix": "Start with the VIN. Recall 26V-299 (Ford 26S32) covers molded-in-color tops on early 2021-22 builds, and because Broncos weren't built in VIN order, 4WDTalk and Ford both say build date matters more than model year: check the 17-digit VIN (lower driver-side windshield corner or door-jamb sticker) at nhtsa.gov/recalls, on Ford's recall site, or through Ford's recall line, 1-866-436-7332. Ford sent remedy letters on November 5, 2026, and the remedy is a free dealer inspection with replacement of any panel that shows cracking or delamination, whatever the truck's warranty status. Then inspect every panel in daylight, top and edges: bubbling, lifting edges, spider-web crazing or fine cracks in the outer skin. 4WDTalk adds new wind noise at speed as a warning sign. Bronco6G owners who dug into the filings describe the top as a thin acrylic (PMMA) outer skin over a polyurethane-and-fiberglass shell with a paper honeycomb core, and Ford's report notes that the skin can crack under heat cycling once an area has delaminated, so a small bubble is worth reporting now rather than later. Tops built after the window, and 2023-on tops, aren't in the recall; Bronco6G owners report dealers replacing out-of-scope panels under warranty when they show the same failure, so document it with dated photos and take it in while the truck is covered. For leaks, remove each panel, clean the seals and sealing faces with mild soap and water, check that no seal is pinched or folded, and refit, latching the panels in the order the owner's manual shows. One Bronco6G owner traced drips on the rear window sill to a hairline crack above the window, so check the skin above any leak before blaming the seals.",
    "tools": "Mild soap and water · seal conditioner · the factory panel bags for storage.",
    "parts": [
     {
@@ -228,15 +228,28 @@
     "Ford's filing says the outer roof skin can delaminate or crack, and in severe cases sections can detach while driving. Owners may notice spreading delamination or more wind noise.",
     "Cause per the filing: the supplier, Webasto, hadn't optimised its process and equipment settings; fixes went in September 2021 (5-door) and December 2021 (3-door).",
     "Remedy: dealers inspect and replace tops that show cracking or delamination, free, with tops made under the updated process. Affected parts are the left and right front panels, rear cap and, on 5-doors, the mid panel.",
-    "Trucks aren't built in VIN order, so check eligibility by VIN with Ford or a dealer. Remedy owner letters were scheduled for November 5, 2026."
+    "Trucks aren't built in VIN order, so check eligibility by VIN with Ford or a dealer. Remedy owner letters were scheduled for November 5, 2026.",
+    "4WDTalk's summary of the filing: 16,200 trucks in all, 15,045 of them 2021 and 1,155 2022. Soft-top Broncos are not affected.",
+    "Several Bronco6G owners report the same rear panel replaced more than once, and some say a replacement panel can sit next to older panels that don't quite match."
    ],
    "mistakes": [
-    "Ignoring early delamination on an in-scope top; Ford's filing says it can progress to sections detaching."
+    "Ignoring early delamination on an in-scope top; Ford's filing says it can progress to sections detaching.",
+    "Checking eligibility by model year instead of VIN: the recall goes by build date.",
+    "Resealing a leaking panel without checking the skin above it for a hairline crack.",
+    "Letting an out-of-scope top's warranty lapse before showing the dealer the delamination."
    ],
    "refs": [
     {
      "name": "NHTSA: Ford recall 26V-299 defect report (Bronco MIC hardtops)",
      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V299-2713.pdf"
+    },
+    {
+     "name": "4WDTalk: Ford Bronco recall 26S32 MIC hardtop overview",
+     "url": "https://www.4wdtalk.com/?p=30370"
+    },
+    {
+     "name": "Bronco6G forum: MIC hardtop recall discussion (construction, leaks, replacements)",
+     "url": "https://www.bronco6g.com/forum/posts/2881219/"
     }
    ]
   },

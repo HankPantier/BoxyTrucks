@@ -203,8 +203,8 @@
    "time": "≈ 1 hour",
    "cost": "Oil, a filter and a drain-plug gasket",
    "symptoms": "The oil maintenance reminder is on, or it's been 10,000 miles or 12 months since the last change. Lexus's schedule cuts that to 5,000 miles or 6 months if you mostly drive dirt or dusty roads, make short trips below freezing, or idle a lot.",
-   "fix": "Lexus's GX 550 owner's manual calls for ILSAC GF-6A SAE 0W-20. You can use 5W-20 in a pinch, but the manual says to go back to 0W-20 at the next change. It lists 7.7 qt with the filter and 7.4 qt without. The filter and drain plug are underneath. On the LC250, which shares the GA-F body but not the engine, owners on IH8MUD's oil-change thread say only the front skid plate has to come off. Several found the factory filter fitted very tightly, so have a cap-style wrench ready. AMSOIL's GX 550 lookup gives 30 ft-lb for the drain plug with a new gasket. Refill, warm the engine, shut it off, wait about five minutes and read the dipstick, as the manual describes. Then reset the oil maintenance reminder, which the manual lists among the items to initialize.",
-   "tools": "Cap-style filter wrench · drain pan · torque wrench · tools for the front skid plate · a funnel that reaches into the filler neck (an LC250 owner found a standard funnel won't stay upright) · new drain-plug gasket. An LX 600 owner on the same thread, whose truck has the same V35A, uses Toyota filter 90915-10010. Confirm the filter for your VIN with a Lexus parts counter.",
+   "fix": "Lexus's GX 550 owner's manual calls for ILSAC GF-6A SAE 0W-20; you can use 5W-20 in a pinch, but go back to 0W-20 at the next change. Capacity is 7.7 qt with the filter (Lexus dealer TV Lexus and AMSOIL's lookup agree), 7.4 qt without. Unlike the GX 460, which used a cartridge filter in a housing with its own cap and drain plug, TV Lexus says the GX 550's V35A-FTS takes a conventional spin-on canister filter, OEM 90915-10010, with no filter cap and no housing drain plug. The filter and drain plug are underneath, behind the front skid plate. On the IH8MUD oil-change thread for the GX 550 and Land Cruiser 250 (same GA-F body), one owner with the heavier Toyota skids says only the front skid plate has to come off; another says to back the slider bolts well out first, and one found the skid mounts rusted. Several owners found the factory filter fitted very tightly: one partly crushed it getting it off, another got it off by hand. Have a cap-style wrench ready and put a drain pan under the filter before you crack it. Pull the drain plug, let the oil drain fully, and fit a new gasket. AMSOIL's GX 550 lookup gives 30 ft-lb for the drain plug, with a new gasket and only an OE plug; one owner on the thread used 28 ft-lb and the gasket 90430-12031 while waiting for a confirmed spec. Oil the new filter's seal and fit it by hand. Refill with about 7.7 qt, start the engine, check for leaks, shut it off, wait about five minutes on level ground and read the dipstick, as the manual describes; top up to the upper mark and don't overfill. Then reset the oil maintenance reminder, which the manual lists among the items to initialize, and refit the skid plate.",
+   "tools": "Cap-style filter wrench · drain pan · torque wrench · sockets for the front skid plate bolts · funnel or a cut-down 1-qt bottle (an owner on IH8MUD found a standard funnel won't stay upright in the filler) · new drain-plug gasket. OEM filter 90915-10010 per TV Lexus; owners on IH8MUD also report 90915-YZZN1 on US trucks. Confirm the filter for your VIN with a Lexus parts counter.",
    "parts": [
     {
      "name": "Oil filter, 2024 GX 550",
@@ -225,6 +225,34 @@
      "name": "Genuine oil filter (search by VIN)",
      "supplier": "Lexus Genuine Parts",
      "url": "https://parts.lexus.com/search?search_str=oil+filter"
+    }
+   ],
+   "know": [
+    "Oil: SAE 0W-20 full synthetic, API SP / ILSAC GF-6A (TV Lexus).",
+    "Capacity: 7.7 qt (7.3 L) with a filter change (TV Lexus, AMSOIL).",
+    "The GX 550 uses a spin-on canister filter, not the GX 460's cartridge housing; there's no filter cap or housing drain plug (TV Lexus).",
+    "OEM filter 90915-10010 (TV Lexus). On IH8MUD, one owner says 90915-YZZN1 is the Thai-made US filter and 90915-10009 the Chinese-made one for other markets, otherwise the same.",
+    "Drain plug: 30 ft-lb with a new gasket, OE plug only (AMSOIL lookup).",
+    "Interval: 10,000 miles or 12 months; 5,000 miles or 6 months under special operating conditions such as towing, dusty roads or lots of idling (TV Lexus)."
+   ],
+   "mistakes": [
+    "Reusing the old drain-plug gasket.",
+    "Overfilling: check on level ground after a few minutes and fill only to the upper mark.",
+    "Fighting a tight factory filter with the wrong tool and crushing it; use a cap-style wrench.",
+    "Forgetting to reset the oil maintenance reminder."
+   ],
+   "refs": [
+    {
+     "name": "TV Lexus (dealer): Lexus GX oil type and capacity, GX 460 and GX 550",
+     "url": "https://www.tvlexus.com/service/service-and-parts-tips/lexus-gx-oil-type-and-capacity/"
+    },
+    {
+     "name": "IH8MUD forum: Oil change thread (GX 550 / Land Cruiser 250)",
+     "url": "https://forum.ih8mud.com/threads/oil-change-thread.1341752/"
+    },
+    {
+     "name": "AMSOIL lookup: 2024 Lexus GX 550 3.4L V35A-FTS (capacity, drain plug torque)",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2024/lexus/gx550/3-4l-6-cyl-engine-code-v35a-fts-8-turbo/?volume=us-volume"
     }
    ]
   },

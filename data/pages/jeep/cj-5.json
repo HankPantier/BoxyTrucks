@@ -345,9 +345,9 @@
    "diff": "3 / 5",
    "time": "≈ Half a day to a day",
    "cost": "Seal and pan gaskets plus labor",
-   "symptoms": "Oil dripping from the joint between the engine and bellhousing.",
-   "fix": "Following Jeep's 1973 service-manual procedure (via IFSJA): drain the oil and remove the pan. Remove the rear main cap and discard the lower seal half, loosen the other caps and tap out the upper half with a brass drift. Oil the crank, fit the new upper half with the lip facing the front of the engine, put sealant only on the lower half's end tabs, and seat it in the cap. Seal the cap's chamfered edges, torque the caps to spec and refit the pan with new gaskets. Always replace both halves together.",
-   "tools": "Brass drift · torque wrench · Permatex No. 2 or equivalent · two-piece rear main seal · oil pan gasket set",
+   "symptoms": "Oil dripping from the joint between the engine and bellhousing, oil on the bottom of the bellhousing or the clutch, or a spot under the back of the engine after the Jeep sits.",
+   "fix": "Find the leak first. Owners on Jeep-CJ.com describe a pro-installed rear main that kept leaking because the oil was coming from elsewhere: a loose breather or valve-cover gasket, the pan gasket, a rear freeze plug or the plugs behind the flywheel can all wet the back of the engine. Clean everything, drive, and look for the highest wet spot before you commit. The seal can be done with the engine and crank in the Jeep. Following Jeep's 1973 service-manual procedure (via IFSJA): drain the oil and remove the pan, and clean the sludge out of its sump. Remove the rear main cap and discard the lower seal half. Loosen the other main caps (owners say the next two, loosened but not removed) and tap the upper half out with a brass drift; one owner tapped the end of the old seal round with the drift and pulled it out with pliers from the other side. Don't pry the crank down with only the rear cap off: an owner on the thread warns it can bend it. Oil the crank journal. Soap the back of the new upper half, oil its lip, and fit it with the lip facing the front of the engine. Owners push it round with plastic or wood, not metal, so nothing scratches the sealing faces; one trick is a T-shaped strip of oiled packaging plastic laid in the groove so the seal slides past the sharp edges where the cap meets the block. Seat the lower half in the cap, put Permatex No. 2 or equivalent only on its end tabs and on the cap's chamfered edges, and keep sealer off the lip. Refit the cap, torque all the caps to the manual's figure, and refit the pan with new side gaskets and new front and rear pan seals. Always replace both halves together.",
+   "tools": "Brass drift · long punch · pliers · torque wrench · plastic or wooden seal tool (or a strip of packaging plastic) · Permatex No. 2 or equivalent · two-piece rear main seal (owners suggest buying a spare) · oil pan gasket set · gasket scraper",
    "parts": [
     {
      "name": "CJ rear main seals (by engine)",
@@ -365,17 +365,30 @@
     "The job is done with the oil pan off: remove the rear main cap, discard the lower half, loosen the other main caps, then tap the upper half out with a brass drift.",
     "Soap the new upper seal's back, oil its lip, and fit it with the lip facing the front of the engine.",
     "Put Permatex No. 2 (or equivalent) on the lower seal's end tabs and the cap's chamfered edges, keeping it off the lip, then torque the cap to the manual's figure.",
-    "Refit the pan with new side gaskets and new front and rear pan seals."
+    "Refit the pan with new side gaskets and new front and rear pan seals.",
+    "Owners on Jeep-CJ.com say the worst part is scraping the old pan gasket off, and suggest doing the oil pump while the pan is off.",
+    "A rear main leak that survives a new seal often isn't the seal: owners point to the breather, valve covers, pan gasket, rear freeze plug and the plugs behind the flywheel."
    ],
    "mistakes": [
     "Replacing only one half of the seal.",
     "Getting sealer on the seal lip.",
-    "Fitting the upper seal backwards; the lip faces forward."
+    "Fitting the upper seal backwards; the lip faces forward.",
+    "Pushing the upper half round with a metal tool and scratching the crank or block.",
+    "Prying the crank down with only the rear cap loose.",
+    "Replacing the seal before ruling out a breather, valve-cover or pan-gasket leak."
    ],
    "refs": [
     {
      "name": "IFSJA: Rear main seal replacement (1973 Jeep service manual)",
      "url": "https://www.ifsja.org/tech/motors/rearmainseal.html"
+    },
+    {
+     "name": "Jeep-CJ.com forum: Replacing rear main (258/360 owners' tips)",
+     "url": "https://jeep-cj.com/community/threads/replacing-rear-main.50966"
+    },
+    {
+     "name": "Jeep-CJ.com forum: Rear oil seal on a 1973 CJ-5 inline six",
+     "url": "https://jeep-cj.com/community/threads/oil-seal.79686"
     }
    ]
   },
