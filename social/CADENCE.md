@@ -43,6 +43,8 @@ Midday (12:47), shorts-years.json then shorts-compare.json:
 - Dec 23 years: 5th Gen 4Runner (last item: the other 50 years pages lack both an "avoid" and a "buy" year, so the format can't be refilled as is).
 - Dec 24 Why? #01 (EXP-F1, YouTube pattern 2): why an 80 Series has a lockable center diff, with Hank's unplugged-plug note.
 - Dec 26 Which would you buy? #03 (EXP-B3): Wrangler JL or 6th-gen Bronco.
-- Dec 25, 27, 28: nothing queued yet (see Hank's options in README).
+- Dec 25 How often? Ineos Grenadier service (F2, "ineos grenadier service" search demand).
+- Dec 27 How often? Defender L663 service (F2).
+- Dec 28: nothing queued (Hank said yes to filling with service and Why? Shorts; the LC250, GX550 and 6th Gen 4Runner pages only have parked/show/street photos).
 Evening (6:23): What's it worth #02 onward (skipped Dec 22 because #01 went out at noon).
 Experiment E dropped: E2 (LJ rust) and E3 (H1 hub) were held for photos three weeks running. Range Rover Classic air-to-coil Fix it held (rally photo).
