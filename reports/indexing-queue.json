@@ -1,21 +1,33 @@
 [
  {
-  "url": "https://boxytrucks.com/models/land-cruiser/best-years/",
+  "url": "https://boxytrucks.com/repairs/lexus/gx460/oil-in-the-spark-plug-wells/",
   "status": "todo",
+  "date": "2026-11-27",
+  "note": "GSC Discovered - not indexed (Nov 27); Dec 22: Quota Exceeded, retry first"
+ },
+ {
+  "url": "https://boxytrucks.com/models/land-cruiser/best-years/",
+  "status": "requested",
   "note": "page changed, re-request: Hank's own 80 Series notes (Dec 21)",
-  "added": "2026-12-21"
+  "added": "2026-12-21",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/80-series/",
-  "status": "todo",
+  "status": "requested",
   "note": "page changed, re-request: Hank's own 80 Series notes (Dec 21)",
-  "added": "2026-12-21"
+  "added": "2026-12-21",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/suzuki/jimny-jb23/rebuild-a-noisy-r72-gearbox/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-21"
+  "added": "2026-12-21",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/suzuki/jimny-jb23/maintenance/",
@@ -315,7 +327,8 @@
   "status": "requested",
   "added": "2026-12-07",
   "note": "page changed, re-request: Hank's first-hand garage notes added Dec 7 · Dec 10: Indexing requested",
-  "requested": "2026-12-10"
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/jeep/best-years/",
@@ -984,21 +997,27 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/grenadier/station-wagon/water-leaks-safari-windows-and-rear-door-latches/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27); Dec 20: Quota Exceeded, retry first; Dec 21 2 pm: still \"not on Google\" (Discovered), Quota Exceeded again (yesterday's 8 pm requests still in the rolling window)"
+  "note": "GSC Discovered - not indexed (Nov 27); Dec 20: Quota Exceeded, retry first; Dec 21 2 pm: still \"not on Google\" (Discovered), Quota Exceeded again (yesterday's 8 pm requests still in the rolling window)",
+  "requested": "2026-12-22",
+  "result": "was Discovered - not indexed; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/hummer/h1/transfer-case-vampire-transmission-fluid-in-the-transfer-case/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-22",
+  "result": "was not on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/100-series/brake-booster-pump-and-accumulator-failure/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-22",
+  "result": "was not on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/100-series/cracked-exhaust-manifold/",
@@ -1014,9 +1033,11 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/80-series/rear-heater-lines-replace-or-bypass-before-they-rust/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-22",
+  "result": "was unknown to Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/prado-120/cracked-dashboard/",
@@ -1026,21 +1047,17 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/prado-150/1kd-cracked-piston-diagnosis/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-22",
+  "result": "was not on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/prado-150/front-cv-boot-replacement/",
   "status": "skip-noindex",
   "date": "2026-11-27",
   "note": "GSC Discovered - not indexed (Nov 27); noindexed Nov 30 (thin guide, Google recovery)"
- },
- {
-  "url": "https://boxytrucks.com/repairs/lexus/gx460/oil-in-the-spark-plug-wells/",
-  "status": "todo",
-  "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx470/cracked-dashboard-top/",
@@ -3116,20 +3133,26 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx550/oil-and-filter-change-on-the-v35a-fts/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/cj-5/rear-main-seal/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/bronco/sixth-gen/hardtop-crazing-delamination-and-leaks/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "requested": "2026-12-22",
+  "result": "was on Google; Indexing requested"
  }
 ]
