@@ -331,3 +331,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-22 IG kit Reels: Ford Bronco II DhRghg4ObVW, Lada Niva DhRgqaMuJVk (both end with the kit line). Next: 6th Gen Bronco, Pinzgauer 710/712.
 - 2026-12-22 Pinterest: spec sheets #43 JL 1128292512949211635, #44 JL Unlimited 1128292512949211666 (descriptions end with the kit link). The 3 other pins and today's rig-ask drafts weren't done.
 - 2026-12-23 Fix it #27 G 500 connector leak (question title, EXP pattern 1): YouTube VrQhSHbXPt4 (Public, comment pinned with the part numbers), TikTok 7722502798587268382 (TikTok text rewritten without the '…' cut). Next: #28 Jimny GVM (rendered Dec 22, checked).
+- 2026-12-23 holiday post (Willys, Corolla Village Inn): IG DhTAPTdOVje (tagged @corollavillageinn), YT POoRqBAgf-4 (comment pinned), TT 7722537123441609998, Pin 1128292512949253740
