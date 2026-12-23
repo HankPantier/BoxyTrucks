@@ -333,4 +333,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2026-12-23 Fix it #27 G 500 connector leak (question title, EXP pattern 1): YouTube VrQhSHbXPt4 (Public, comment pinned with the part numbers), TikTok 7722502798587268382 (TikTok text rewritten without the '…' cut). Next: #28 Jimny GVM (rendered Dec 22, checked).
 - 2026-12-23 holiday post (Willys, Corolla Village Inn): IG DhTAPTdOVje (tagged @corollavillageinn), YT POoRqBAgf-4 (comment pinned), TT 7722537123441609998, Pin 1128292512949253740
 - 2026-12-23 X kit posts: Unimog 404 2135800060642308138, Range Rover Classic 2135804589139955896, 1st Gen K5 Blazer & Jimmy 2135804774889160960 (11:43 run held: X was on @webhank; posted after Hank switched back). Post button: use find ref for the dialog's Post, the JS testid click didn't fire; K5 needed a second click.
-- 2026-12-23 midday Short: 4Runner 5th Gen years #18 on YouTube woJuWMQcOAQ (comment pinned). TikTok/IG pending, retry 15:20.
+- 2026-12-23 midday Short: 4Runner 5th Gen years #18: YT woJuWMQcOAQ (comment pinned), TT 7722574321981361439, IG Reel DhTUVGuOyV7.
