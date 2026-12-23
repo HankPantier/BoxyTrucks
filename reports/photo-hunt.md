@@ -223,3 +223,18 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 4. Unimog U1300L.
 5. CJ-8.
 6. Bronco II.
+
+## 2026-12-22 (8:17 pm run): no search, Chrome approval prompts timing out all afternoon
+- Did the non-browser part only. Gaps found during the day's planning, added to the list below:
+  - Grenadier SW: only `station-wagon-erbil-desert.jpg` passes the photo rules. goodwood-mud is an event shot, prototype-meadow is parked, and trailmaster-overland is a parked camp setup. The worth-grenadier Short uses those three, so it will be held when it comes up.
+  - Land Cruiser 250, GX 550 and 6th Gen 4Runner: every page photo is parked, show or street. This blocks service, years and worth Shorts for three of the newest trucks.
+  - Range Rover Classic: `range-rover-classic-rally-mud.jpg` is a rally/event shot (race number 228), so the air-to-coil Fix it is held.
+  - CJ-5: `cj5-liberty-camp.jpg` is a campsite shot. It's swapped out of worth #02, but it's still in the CJ-5 gallery.
+
+**Next run:**
+1. Grenadier station wagon (Unsplash/Pexels "ineos grenadier offroad", "grenadier trail").
+2. Land Cruiser 250 (Pexels/Unsplash "land cruiser 250 offroad", Commons "Toyota Land Cruiser (J250)").
+3. 6th Gen 4Runner (Unsplash "2025 4runner trail").
+4. GX 550 (Unsplash "lexus gx 550 offroad").
+5. TJ Unlimited (carried over).
+6. Range Rover Classic, non-event off-road shot.
