@@ -1,3 +1,5 @@
+> **Dec 23, 2026: Instagram Reels lose their caption on the web share flow (21 Reels from Dec 15–23 went up blank).** After EVERY Reel, open the post and read the caption. If it is blank, add it with ... → Edit: click the caption box, type it with real keystrokes (computer `type`; newlines are fine), then Done (in the 1288 frame: Edit dialog caption box ≈ (900,234), Done ≈ (1046,166)). A JS paste changes the box but does NOT save. Never type until a script has confirmed the Edit dialog's caption box is focused: keys typed onto the post page trigger Instagram shortcuts (one opened "Delete post?" on Dec 23; Cancel). Reload and confirm the caption shows.
+
 # Second daily post: the Short, on every platform
 
 > **Buyer's Kit rule (Hank, Dec 14, 2026): every post ends with that truck's Buyer's Kit on Gumroad, when one is on sale.**
