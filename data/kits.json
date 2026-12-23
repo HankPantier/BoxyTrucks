@@ -3,472 +3,606 @@
  "kits": {
   "land-cruiser/80-series": {
    "url": "https://boxytruckster.gumroad.com/l/80-series-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "80 Series Land Cruiser",
    "pages": 10,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-cruiser/fj-cruiser": {
    "url": "https://boxytruckster.gumroad.com/l/toyota-fj-cruiser-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Toyota FJ Cruiser",
    "pages": 8,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "g-class/g500": {
    "url": "https://boxytruckster.gumroad.com/l/g500-g-wagon-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "G500 G-Wagon",
    "pages": 10,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "suzuki/jimny-jb74": {
    "url": "https://boxytruckster.gumroad.com/l/suzuki-jimny-jb74-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Suzuki Jimny JB74",
    "pages": 9,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "nissan-patrol/y61": {
    "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-gu-y61-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Nissan Patrol GU (Y61)",
    "pages": 11,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "4runner/3rd-gen": {
    "url": "https://boxytruckster.gumroad.com/l/3rd-gen-4runner-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "3rd Gen 4Runner",
    "pages": 10,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-rover/lr3": {
    "url": "https://boxytruckster.gumroad.com/l/land-rover-lr3-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Land Rover LR3",
    "pages": 8,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/cj-5": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-cj-5-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep CJ-5",
    "pages": 10,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-cruiser/prado-90": {
    "url": "https://boxytruckster.gumroad.com/l/land-cruiser-prado-90-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Land Cruiser Prado 90",
    "pages": 9,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-rover/defender-90-110": {
    "url": "https://boxytruckster.gumroad.com/l/classic-defender-90-110-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Classic Defender 90/110",
    "pages": 11,
-   "live": "2026-12-14"
+   "live": "2026-12-14",
+   "pwyw": true,
+   "min_price": 5
   },
   "nissan-patrol/patrol-60": {
    "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-60-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Nissan Patrol 60",
    "pages": 8,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "suzuki/samurai": {
    "url": "https://boxytruckster.gumroad.com/l/suzuki-samurai-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Suzuki Samurai",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "pajero/pajero-gen3": {
    "url": "https://boxytruckster.gumroad.com/l/3rd-gen-pajero-montero-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "3rd Gen Pajero / Montero",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/jk": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-jk-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler JK",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "nissan-patrol/y62": {
    "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-y62-armada-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Nissan Patrol Y62 / Armada",
    "pages": 8,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "chevrolet/suburban-square": {
    "url": "https://boxytruckster.gumroad.com/l/square-body-suburban-4x4-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Square Body Suburban 4x4",
    "pages": 8,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "bronco/bronco-ii": {
    "url": "https://boxytruckster.gumroad.com/l/ford-bronco-ii-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Ford Bronco II",
    "pages": 10,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "niva/niva": {
    "url": "https://boxytruckster.gumroad.com/l/lada-niva-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Lada Niva",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "pinzgauer/pinzgauer-710-712": {
    "url": "https://boxytruckster.gumroad.com/l/pinzgauer-710-712-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Pinzgauer 710 / 712",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "bronco/sixth-gen": {
    "url": "https://boxytruckster.gumroad.com/l/6th-gen-ford-bronco-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "6th Gen Ford Bronco",
    "pages": 9,
-   "live": "2026-12-15"
+   "live": "2026-12-15",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/grand-cherokee-zj": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-grand-cherokee-zj-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Grand Cherokee ZJ",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/yj": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-yj-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler YJ",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-rover/lr4": {
    "url": "https://boxytruckster.gumroad.com/l/land-rover-lr4-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Land Rover LR4",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "delica/delica-l300": {
    "url": "https://boxytruckster.gumroad.com/l/delica-l300-star-wagon-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Delica L300 Star Wagon",
    "pages": 10,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "trooper/trooper-1": {
    "url": "https://boxytruckster.gumroad.com/l/1st-gen-isuzu-trooper-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "1st Gen Isuzu Trooper",
    "pages": 8,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "bronco/full-size": {
    "url": "https://boxytruckster.gumroad.com/l/full-size-ford-bronco-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Full-Size Ford Bronco",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/tj": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-tj-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler TJ",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "unimog/unimog-404": {
    "url": "https://boxytruckster.gumroad.com/l/unimog-404-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Unimog 404",
    "pages": 9,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "range-rover/classic": {
    "url": "https://boxytruckster.gumroad.com/l/range-rover-classic-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Range Rover Classic",
    "pages": 11,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "chevrolet/k5-blazer-1st": {
    "url": "https://boxytruckster.gumroad.com/l/1st-gen-k5-blazer-jimmy-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "1st Gen K5 Blazer & Jimmy",
    "pages": 7,
-   "live": "2026-12-16"
+   "live": "2026-12-16",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-rover/discovery-2": {
    "url": "https://boxytruckster.gumroad.com/l/discovery-2-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Discovery 2",
    "pages": 10,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "chevrolet/k5-blazer": {
    "url": "https://boxytruckster.gumroad.com/l/square-body-k5-blazer-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Square Body K5 Blazer",
    "pages": 10,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "g-class/g63-amg": {
    "url": "https://boxytruckster.gumroad.com/l/g63-amg-w463-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "G63 AMG (W463)",
    "pages": 8,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "grenadier/station-wagon": {
    "url": "https://boxytruckster.gumroad.com/l/ineos-grenadier-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Ineos Grenadier",
    "pages": 10,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "bronco/early-bronco": {
    "url": "https://boxytruckster.gumroad.com/l/early-ford-bronco-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Early Ford Bronco",
    "pages": 10,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "lexus/gx470": {
    "url": "https://boxytruckster.gumroad.com/l/lexus-gx-470-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Lexus GX 470",
    "pages": 9,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/cj-7": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-cj-7-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep CJ-7",
    "pages": 11,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "hummer/h1": {
    "url": "https://boxytruckster.gumroad.com/l/hummer-h1-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Hummer H1",
    "pages": 11,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "scout/scout-ii": {
    "url": "https://boxytruckster.gumroad.com/l/international-scout-ii-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "International Scout II",
    "pages": 8,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "delica/delica-space-gear": {
    "url": "https://boxytruckster.gumroad.com/l/delica-space-gear-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Delica Space Gear",
    "pages": 9,
-   "live": "2026-12-17"
+   "live": "2026-12-17",
+   "pwyw": true,
+   "min_price": 5
   },
   "g-class/g63-6x6": {
    "url": "https://boxytruckster.gumroad.com/l/g63-amg-6x6-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "G63 AMG 6x6",
    "pages": 7,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "hummer/h2": {
    "url": "https://boxytruckster.gumroad.com/l/hummer-h2-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Hummer H2",
    "pages": 11,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/cherokee-xj": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-cherokee-xj-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Cherokee XJ",
    "pages": 9,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/cj-8": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-cj-8-scrambler-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep CJ-8 Scrambler",
    "pages": 7,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/comanche-mj": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-comanche-mj-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Comanche MJ",
    "pages": 9,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/gladiator-jt": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-gladiator-jt-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Gladiator JT",
    "pages": 10,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/grand-wagoneer": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-grand-wagoneer-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Grand Wagoneer",
    "pages": 8,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/jk-unlimited": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-jk-unlimited-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler JK Unlimited",
    "pages": 9,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/jl": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-jl-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler JL",
    "pages": 9,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/jl-unlimited": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-jl-unlimited-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler JL Unlimited",
    "pages": 10,
-   "live": "2026-12-20"
+   "live": "2026-12-20",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/sj-wagoneer": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-sj-wagoneer-cherokee-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep SJ Wagoneer & Cherokee",
    "pages": 9,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/tj-unlimited": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wrangler-lj-unlimited-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wrangler LJ Unlimited",
    "pages": 8,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "jeep/wagoneer-ws": {
    "url": "https://boxytruckster.gumroad.com/l/jeep-wagoneer-ws-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Jeep Wagoneer (WS)",
    "pages": 9,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-cruiser/fj25": {
    "url": "https://boxytruckster.gumroad.com/l/land-cruiser-fj25-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Land Cruiser FJ25",
    "pages": 7,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "land-cruiser/mega-cruiser": {
    "url": "https://boxytruckster.gumroad.com/l/toyota-mega-cruiser-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Toyota Mega Cruiser",
    "pages": 7,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "nissan-patrol/160-mq": {
    "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-mq-160-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Nissan Patrol MQ (160)",
    "pages": 8,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "nissan-patrol/y60": {
    "url": "https://boxytruckster.gumroad.com/l/nissan-patrol-y60-gq-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Nissan Patrol Y60 (GQ)",
    "pages": 9,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "pajero/pajero-gen1": {
    "url": "https://boxytruckster.gumroad.com/l/1st-gen-pajero-montero-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "1st Gen Pajero / Montero",
    "pages": 9,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "pajero/pajero-gen2": {
    "url": "https://boxytruckster.gumroad.com/l/2nd-gen-pajero-montero-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "2nd Gen Pajero / Montero",
    "pages": 10,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "pinzgauer/pinzgauer-716-718": {
    "url": "https://boxytruckster.gumroad.com/l/pinzgauer-716-718-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "name": "Pinzgauer 716 / 718",
    "pages": 8,
-   "live": "2026-12-21"
+   "live": "2026-12-21",
+   "pwyw": true,
+   "min_price": 5
   },
   "ramcharger/ramcharger-1st": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/1st-gen-dodge-ramcharger-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 8,
-   "name": "1st Gen Dodge Ramcharger"
+   "name": "1st Gen Dodge Ramcharger",
+   "pwyw": true,
+   "min_price": 5
   },
   "ramcharger/ramcharger-2nd": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/2nd-gen-dodge-ramcharger-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 9,
-   "name": "2nd Gen Dodge Ramcharger"
+   "name": "2nd Gen Dodge Ramcharger",
+   "pwyw": true,
+   "min_price": 5
   },
   "scout/scout-80-800": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/international-scout-80-800-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 8,
-   "name": "International Scout 80 / 800"
+   "name": "International Scout 80 / 800",
+   "pwyw": true,
+   "min_price": 5
   },
   "suzuki/jimny-jb23": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/suzuki-jimny-jb23-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 9,
-   "name": "Suzuki Jimny JB23"
+   "name": "Suzuki Jimny JB23",
+   "pwyw": true,
+   "min_price": 5
   },
   "suzuki/lj-series": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/suzuki-lj-jimny-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 5,
-   "name": "Suzuki LJ Jimny"
+   "name": "Suzuki LJ Jimny",
+   "pwyw": true,
+   "min_price": 5
   },
   "trooper/trooper-2": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/2nd-gen-isuzu-trooper-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 9,
-   "name": "2nd Gen Isuzu Trooper"
+   "name": "2nd Gen Isuzu Trooper",
+   "pwyw": true,
+   "min_price": 5
   },
   "unimog/unimog-u1300l": {
    "live": "2026-12-22",
    "url": "https://boxytruckster.gumroad.com/l/unimog-u1300l-buyers-kit",
-   "price": 12,
+   "price": "5+",
    "pages": 9,
-   "name": "Unimog U1300L"
+   "name": "Unimog U1300L",
+   "pwyw": true,
+   "min_price": 5
   }
  }
 }

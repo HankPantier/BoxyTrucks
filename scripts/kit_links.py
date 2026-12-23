@@ -45,9 +45,9 @@ def kit_line(g, utm_source, path=None):
         return None
     if utm_source in SHORT_SOURCES:
         name = f"{k['name']} " if k.get('name') else ''
-        return f"Buying one? The {name}Buyer's Kit, a ${k.get('price', 12)} PDF to take to the seller: boxytrucks.com/r/{kit_code(g, utm_source)}"
+        return f"Buying one? The {name}Buyer's Kit, a pay-what-you-want PDF (from $5) to take to the seller: boxytrucks.com/r/{kit_code(g, utm_source)}"
     sep = '&' if '?' in url else '?'
-    return f"Buying one? The Buyer's Kit (${k.get('price', 12)}): {url}{sep}utm_source={utm_source}&utm_medium=social&utm_campaign=buyers-kit"
+    return f"Buying one? The Buyer's Kit (pay what you want, from $5): {url}{sep}utm_source={utm_source}&utm_medium=social&utm_campaign=buyers-kit"
 
 
 def with_kit(text, g, utm_source, path=None, top=False):

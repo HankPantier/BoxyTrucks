@@ -14,7 +14,7 @@
 </div></section>
 <script>try{var KITS={{ live_kits|map(attribute='stem')|list|tojson }},KU={{ live_kits|map(attribute='url')|list|tojson }},KN={{ live_kits|map(attribute='name')|list|tojson }},KP={{ live_kits|map(attribute='price')|list|tojson }};
 var c=localStorage.getItem('nl_cl'),n=localStorage.getItem('nl_name');if(c&&/^\/checklists\/[a-z0-9-]+\.pdf$/.test(c)){var a=document.getElementById('my-cl-a');a.href=c;a.textContent='Download your '+(n||'')+' checklist (PDF)';document.getElementById('my-cl').hidden=false;
-var s=c.replace('/checklists/','').replace('.pdf',''),i=KITS.indexOf(s);if(i>=0){var k=document.getElementById('my-kit-a');k.href=KU[i]+'?utm_source=boxytrucks&utm_medium=site&utm_campaign=buyers-kit&utm_content=welcome&utm_term='+s;k.textContent='Get the kit · $'+(KP[i]||12)+' ↗';document.getElementById('my-kit-name').textContent=KN[i];document.getElementById('my-kit').hidden=false;
+var s=c.replace('/checklists/','').replace('.pdf',''),i=KITS.indexOf(s);if(i>=0){var k=document.getElementById('my-kit-a');k.href=KU[i]+'?utm_source=boxytrucks&utm_medium=site&utm_campaign=buyers-kit&utm_content=welcome&utm_term='+s;k.textContent='Get the kit · from $5 ↗';document.getElementById('my-kit-name').textContent=KN[i];document.getElementById('my-kit').hidden=false;
 k.addEventListener('click',function(){if(window.gtag)gtag('event','buyers_kit_click',{kit:s,placement:'welcome',link_url:k.href});});}}}catch(e){}</script>
 <div class="wrap section">
   <p style="margin:0 0 40px"><a class="inline-link" href="{{ root }}for-sale/index.html#picks">See this week's best boxy trucks for sale →</a></p>

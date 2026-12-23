@@ -18,7 +18,7 @@ def html(d):
 <div style="font-family:Courier New,monospace;letter-spacing:.14em;color:#C9A24A;font-size:30px;text-transform:uppercase">Buyer's Kit · {_short_years(d['years'])}</div>
 <div style="font-size:92px;font-weight:700;line-height:1;letter-spacing:-.02em;margin-top:16px">{d['name']}</div>
 <div style="font-size:36px;line-height:1.45;margin-top:30px;opacity:.92">Which years to buy · What it's worth · Inspection checklist · Known problems · Recalls · Tires · First services</div>
-<div style="margin-top:40px;display:inline-block;background:#C9A24A;color:#141513;font-weight:700;font-size:40px;padding:20px 34px;border-radius:10px">Printable PDF · $12</div></div>
+<div style="margin-top:40px;display:inline-block;background:#C9A24A;color:#141513;font-weight:700;font-size:40px;padding:20px 34px;border-radius:10px">Printable PDF · from $5</div></div>
 <div style="position:absolute;left:64px;bottom:40px;font-size:20px;opacity:.6">{cred}</div></body></html>"""
 
 def make(gs):

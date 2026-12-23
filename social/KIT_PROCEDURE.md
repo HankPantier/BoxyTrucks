@@ -9,10 +9,10 @@
 > - **Dec 15, 2026 (Hank: "offer the PDF directly from our social media"):** Instagram and TikTok captions can't hold clickable links, so `kit_links.py` gives them a short link that redirects straight to the Gumroad page: `boxytrucks.com/r/kit-<gen>` (Instagram) and `boxytrucks.com/r/kit-<gen>-tt` (TikTok). build.py writes these for every live kit automatically (codes in `kit_code()`). YouTube and Pinterest keep the full Gumroad URL.
 > - **Pinned comments:** on YouTube, the pinned comment of every Short for a truck with a kit ends with the kit line (edit the existing pinned comment rather than adding a second one). On TikTok, pin a comment with the short link.
 > - **When a new kit goes live**, go back to that truck's years-to-avoid posts (social/shorts-years.json and posts.json) and add the kit line to the YouTube description and pinned comment, the Instagram caption and a TikTok pinned comment. Years posts are our best format and their viewers are shopping.
-> - Profiles: YouTube channel's first link is the Gumroad shop (it shows in the channel header); the Instagram bio says "$12 Buyer's Kits + free guides below" and /links shows every live kit. Add the Gumroad shop as a second Instagram bio link from the phone app (the web editor can't change links).
+> - Profiles: YouTube channel's first link is the Gumroad shop (it shows in the channel header); the Instagram bio says "Buyer's Kits from $5 + free guides below" (pay what you want since Dec 23, 2026) and /links shows every live kit. Add the Gumroad shop as a second Instagram bio link from the phone app (the web editor can't change links).
 
 
-One $12 PDF per generation, sold on Gumroad (shop: boxytruckster.gumroad.com, payouts at $100).
+One pay-what-you-want PDF per generation (from $5 since Dec 23, 2026; was $12), sold on Gumroad (shop: boxytruckster.gumroad.com, payouts at $100).
 Design: docs/superpowers/specs/2026-12-14-buyers-kit-design.md. Kits are built from the same data as the site pages.
 
 ## 1. Make a batch
@@ -35,7 +35,7 @@ Values must show "Checked <month>"; re-check prices older than about 6 months be
 ## 3. Put it on Gumroad
 
 Only Hank's signed-in tab, and only with his OK for that batch. Otherwise Hank does it from the listing JSON.
-Per product: name = listing `title`, price $12, description = listing `description`, cover = `-cover.png`, file = the PDF.
+Per product: name = listing `title`, price: pay what you want, minimum $5 (Amount 5 + "Allow customers to pay what they want" on), description = listing `description`, cover = `-cover.png`, file = the PDF.
 Never enter Hank's payment or personal details anywhere.
 
 ## 4. Switch the site card and the social line on

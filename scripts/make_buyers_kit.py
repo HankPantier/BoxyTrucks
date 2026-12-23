@@ -195,7 +195,7 @@ def kit_listing(d):
     lst = ', '.join(parts[:-1]) + ' and ' + parts[-1] if len(parts) > 1 else parts[0]
     return {
         'title': f"{d['name']} ({(re.match(r'\d{4}\s*[–-]\s*(\d{4}|present)', d['years'] or '') or re.match(r'.*', d['years'] or '')).group(0).strip()}) Buyer's Kit",
-        'price': 12,
+        'price': '5+',
         'summary': f"Everything to check before you buy {_a(d['name'])} {d['name']}, in one printable PDF.",
         'description': (f"Looking at {_a(d['name'])} {d['name']}? This kit puts {lst} in one printable PDF you can take to the viewing. "
                         f"Printable PDF, Letter size. Every fact is sourced; the full guide stays free at {d['page_url']}"),

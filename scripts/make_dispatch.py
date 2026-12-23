@@ -161,7 +161,7 @@ def build(issue_path):
                  + para(esc(p['context']), size=16) +
                  f'<div style="font-family:{SANS};font-size:15px;"><a href="{p["url"]}" style="{link_style()}">See the auction</a>'
                  f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{check}" style="{link_style()}">What to check before you bid</a>'
-                 + (f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{kit_link(p)}" style="{link_style()}">Buyer\'s Kit (${KITS[p["fam"] + "/" + p["gen"]].get("price", 12)})</a>' if kit_link(p) else '') + '</div>')
+                 + (f'<span style="color:{HAIR};"> &nbsp;|&nbsp; </span><a href="{kit_link(p)}" style="{link_style()}">Buyer\'s Kit (from $5)</a>' if kit_link(p) else '') + '</div>')
         rows.append(section(body, pad='18px 32px 26px'))
     more = I.get('picks_more', 'All the picks')
     rows.append(section(button(SITE_URL + 'for-sale/#picks', more) +
@@ -207,7 +207,7 @@ def build(issue_path):
     # Buyer's Kits: standing block in every issue (Hank, Dec 17, 2026: the kits page is our best chance at revenue)
     _live = sum(1 for k in KITS.values() if k.get('url'))
     if _live and I.get('kits_block', True):
-        inner = (kicker("Buyer's Kits \u00b7 printable PDF \u00b7 $12") + h2('Take the whole guide to the seller') +
+        inner = (kicker("Buyer's Kits \u00b7 printable PDF \u00b7 pay what you want, from $5") + h2('Take the whole guide to the seller') +
                  para(f'One printable PDF per truck, {_live} trucks so far: which years to buy, what it\'s worth, '
                       'a tick-box inspection checklist, the known problems and what they cost, recalls and tires.', size=16) +
                  button(SITE_URL + 'buyers-kits/?utm_source=newsletter&utm_medium=email&utm_campaign=buyers-kit&utm_content=dispatch-block',

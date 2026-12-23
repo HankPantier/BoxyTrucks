@@ -25,7 +25,7 @@
     <ol class="mr-notable">{% for n in r.notable %}<li><span class="mono mr-price">${{ '{:,}'.format(n.price) }}</span><span><a class="inline-link" href="{{ n.url }}" target="_blank" rel="noopener">{{ n.title }} ↗</a> <span class="mr-date">{{ n.date_h }}</span>{% if n.href %} · <a class="inline-link" href="{{ root }}{{ n.href }}">our guide</a>{% endif %}</span></li>{% endfor %}</ol>
   </section>
 
-  <div style="max-width:820px;margin-top:24px">{% set bb_page = none %}{% set bb_years = '' %}{% set bb_more %}<p class="bb-gens"><a class="inline-link" href="{{ root }}buyers-kits/index.html">Buyer's Kits: what to check, by truck ($12 PDF) →</a></p>{% endset %}{% include "_buy_box.html" %}</div>
+  <div style="max-width:820px;margin-top:24px">{% set bb_page = none %}{% set bb_years = '' %}{% set bb_more %}<p class="bb-gens"><a class="inline-link" href="{{ root }}buyers-kits/index.html">Buyer's Kits: what to check, by truck (pay what you want, from $5) →</a></p>{% endset %}{% include "_buy_box.html" %}</div>
   {% set nl_id = 'mr' %}{% include "_nl_inline.html" %}
 
   <section class="mr-method"><h2 class="h-section">How we counted</h2>

@@ -39,7 +39,7 @@ def slides(g, tmp):
 <img src="file://{png}" style="width:100%;display:block"><div style="position:absolute;left:0;right:0;bottom:0;height:360px;background:linear-gradient(180deg,rgba(20,21,19,0),#141513)"></div></div>
 <div style="position:absolute;left:80px;right:80px;bottom:200px;font-size:44px;opacity:.9">{name} Buyer's Kit · real page</div></body>""")
     html.append(f"""<body><div class="brand" style="position:absolute;left:80px;top:150px">BOXY<span>TRUCKS</span></div>
-<div style="position:absolute;left:80px;right:80px;top:520px"><div class="lab">Buyer's Kit · $12</div>
+<div style="position:absolute;left:80px;right:80px;top:520px"><div class="lab">Buyer's Kit · from $5</div>
 <div style="font-size:104px;font-weight:700;line-height:1.02;letter-spacing:-.02em;margin-top:20px">{name}</div>
 <div style="font-size:44px;line-height:1.4;margin-top:36px;opacity:.92">Years to buy · What it's worth · Inspection checklist · Known problems · Recalls · Tires · First services</div>
 <div style="margin-top:70px;display:inline-block;background:#C9A24A;color:#141513;font-weight:700;font-size:52px;padding:26px 44px;border-radius:12px">Link in bio</div>

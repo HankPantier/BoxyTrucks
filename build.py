@@ -1626,7 +1626,7 @@ def main():
     # Buying / Owning hubs (Hank, Nov 6, 2026: nav split from Garage)
     _hubtext = {
         'quiz': ('5 questions', 'Answer five questions about budget, use and how hands-on you are, and get a shortlist of boxy 4x4s that fit.'),
-        'kits': ('$12 printable PDFs', "One printable PDF per truck: which years to buy, what it's worth, a tick-box inspection checklist, the known problems and what they cost, recalls and tires."),
+        'kits': ('Printable PDFs, pay what you want from $5', "One printable PDF per truck: which years to buy, what it's worth, a tick-box inspection checklist, the known problems and what they cost, recalls and tires."),
         'best': ('Shortlists', 'The best boxy 4x4s under $15k and $30k, for a first truck, overlanding, rock crawling and the classics, plus the holiday gift guide.'),
         'bestyears': ('Every truck', 'The years to buy and the years to avoid for every boxy 4x4 we cover, with the reasons.'),
         'compare': ('Head to head', 'Side-by-side comparisons of the trucks people cross-shop: specs, prices, problems and a verdict.'),
@@ -1711,7 +1711,7 @@ def main():
             _p['href'] = _gen_link(_p['fam'], _p.get('gen'), 'problems')
             _k = _kits_all.get(f"{_p['fam']}/{_p.get('gen')}") if _p.get('gen') else None
             if _k and _k.get('url'):
-                _p['kit_url'] = _k['url'] + '?utm_source=boxytrucks&utm_medium=referral&utm_campaign=for-sale-picks'; _p['kit_price'] = _k.get('price', 12)
+                _p['kit_url'] = _k['url'] + '?utm_source=boxytrucks&utm_medium=referral&utm_campaign=for-sale-picks'; _p['kit_price'] = _k.get('price', '5+')
             _pg = pages.get(_p['fam'], {}).get(_p.get('gen') or '') or {}
             _hf = _pg.get('hero_photo')
             if _hf:
@@ -1902,7 +1902,7 @@ def main():
     if bk_items:
         render('buyers_kits.html', 'buyers-kits/index.html', '../', active='kits', kits=bk_items, hide_newsletter=True,
                crumbs=[('Garage', 'garage/'), ("Buyer's Kits", 'buyers-kits/')],
-               title="Buyer's Kits: printable used 4x4 buying guides — BoxyTrucks", description=f"{len(bk_items)} printable Buyer's Kits for boxy 4x4s: years to buy, values, inspection checklist, known problems, recalls and tires in one PDF. $12 each.", credits='')
+               title="Buyer's Kits: printable used 4x4 buying guides — BoxyTrucks", description=f"{len(bk_items)} printable Buyer's Kits for boxy 4x4s: years to buy, values, inspection checklist, known problems, recalls and tires in one PDF. Pay what you want, from $5.", credits='')
     _insp_path = DATA / 'inspectors.json'
     _insp = json.loads(_insp_path.read_text()) if _insp_path.exists() else {}
     inspectors = []

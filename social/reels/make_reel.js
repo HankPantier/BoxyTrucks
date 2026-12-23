@@ -18,7 +18,7 @@ const mark = `<svg viewBox="0 0 64 64" width="64"><path d="M1 1 H63 V63 H53 A13 
   if (!k || !k.url || spec.no_kit_card || spec.scenes.some(s => s.kit)) return;
   const last = spec.scenes[spec.scenes.length - 1];
   spec.scenes.push({ photo: last.photo, pos: last.pos, zoom: [1.0, 1.05], dur: 3.4, cta: true, kit: true,
-    eyebrow: "Buyer's Kit · $" + (k.price || 12), title: (k.name || '') + " Buyer's Kit",
+    eyebrow: "Buyer's Kit · from $5", title: (k.name || '') + " Buyer's Kit",
     body: 'Years, values, checklist, problems, tires. ' + k.url.replace(/^https?:\/\//, '') });
 })();
 let t0 = 0;
