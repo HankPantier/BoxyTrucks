@@ -1,21 +1,24 @@
 [
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx460/oil-in-the-spark-plug-wells/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27); Dec 22: Quota Exceeded, retry first"
+  "note": "GSC Discovered - not indexed (Nov 27); Dec 22: Quota Exceeded, retry first",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/jk/replace-the-pentastar-oil-filter-housing/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-rover/series/gearbox-jumping-out-of-gear-find-the-cause/",
-  "status": "todo",
+  "status": "requested",
   "note": "deepened, re-request",
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/models/land-cruiser/best-years/",
@@ -1073,33 +1076,38 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx470/cracked-dashboard-top/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/gx470/driveshaft-clunk-when-stopping-or-pulling-away/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/lx470/brake-booster-pump-and-accumulator-failure/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/lexus/lx470/replace-the-plastic-heater-hose-tees/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y60/replace-leaking-rear-axle-seals-and-wheel-bearings/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y61/bubbling-dashboard-replacement-and-goodwill/",
@@ -1109,15 +1117,17 @@
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y61/manual-gearbox-fifth-gear-stops-driving/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y61/replace-the-front-radius-arm-bushes/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-27",
-  "note": "GSC Discovered - not indexed (Nov 27)"
+  "note": "GSC Discovered - not indexed (Nov 27)",
+  "requested": "2026-12-23"
  },
  {
   "url": "https://boxytrucks.com/repairs/g-class/europa/crumbling-engine-wiring-harness/",
@@ -1243,7 +1253,7 @@
   "status": "todo",
   "date": "2026-11-25",
   "src": "deep-dive-2026-11-25",
-  "note": "new or deepened page Nov 25"
+  "note": "new or deepened page Nov 25; Dec 23: Quota Exceeded, first next run"
  },
  {
   "url": "https://boxytrucks.com/models/g-class/w460/maintenance/",
