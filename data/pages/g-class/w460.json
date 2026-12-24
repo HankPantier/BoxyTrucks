@@ -175,7 +175,7 @@
    "time": "A full weekend (estimate)",
    "cost": "Kit $610 plus bronze bushing (Expedition Imports)",
    "symptoms": "Oil or grease weeping from the steering ball (the big swivel housing behind the hub), play at the wheel, clicking on full lock, torn CV boots.",
-   "fix": "Do the whole corner at once, as specialists recommend, because bearings, kingpins and CVs wear together. Lift and support the axle and pull the wheel and brake caliper. Remove the hub nut and lock with the W460 hub-nut socket, then pull the hub and wheel bearings. Remove the kingpin caps and bearings, lift off the knuckle, and withdraw the axle shaft and CV. Replace the wheel bearings and seals, kingpin bearings and seals, steering-ball gasket and wipe seals, inner axle seal and bronze bushing, then repack and reassemble. Ask the supplier for written instructions, which Expedition Imports provides on request.",
+   "fix": "Do the whole corner at once, as specialists recommend, because bearings, kingpins and CVs wear together. Expedition Imports puts it this way: when the wheel bearings need attention, the steering knuckles and CVs usually do too. Lift and support the axle on stands at the proper lift points and pull the wheel and brake caliper. Remove the hub nut and lock with the W460 hub-nut socket, then pull the hub and wheel bearings. Remove the kingpin caps and bearings, lift off the knuckle, and withdraw the axle shaft and CV. Replace the wheel bearings and seals, kingpin bearings and seals, steering-ball gasket and wipe seals, inner axle seal and bronze bushing, then repack and reassemble. When the steering-ball (joint housing) seal goes back on, Mercedes' workshop procedure for models 460, 461 and 463 (shared by an MBWorld member) has you measure and note the wheel-angle stop screw before removing it and set it back to the same value, mark the seal retainer against the housing, always fit a new paper gasket under the retainer, and pack the housing with multipurpose grease through the screw plug. Ask the supplier for written instructions, which Expedition Imports provides on request, and have the alignment checked afterwards.",
    "tools": "W460 front axle service kit (W460AXLEKIT) · bronze inner bushing 463 337 00 49 (sold separately) · kingpin bearing 000 981 59 05 ×4, seal 460 997 00 40, cap 460 332 00 33 · steering-ball wipe seal 460 331 01 80 · W460 hub-nut socket 460 589 02 07 00 · 1979–81 trucks use different inner axle seals",
    "parts": [
     {
@@ -197,6 +197,41 @@
      "name": "CV joint kit — W460",
      "supplier": "Expedition Imports",
      "url": "https://expedition-imports.com/cv-joint-kit-w460-460cvkit/"
+    }
+   ],
+   "know": [
+    "What the kit covers: Expedition Imports' W460 front axle service kit (W460AXLEKIT, $610 when checked) lists inner and outer hub seals, axle-nut lock washers, kingpin bearings, kingpin caps and seals, CV boots with clamps, new CV clips and packing grease, late-style inner axle seals and steering-ball seals. The bronze inner bushing is sold separately.",
+    "Early trucks differ: the same listing says 1979–1981 trucks use different inner axle seals and 1982 is a toss-up; the late seal fits from axle number 10 7023947.",
+    "Kingpin bearings by year: Expedition Imports' kingpin kit (4 caps, 4 seals, 4 bearings) fits W460 and W463 up to model year 2001. It says 2002-on trucks use a different lower bearing.",
+    "Workshop figures for the steering ball (models 460, 461, 463): the joint-housing screw plug is 100 Nm, the seal-retainer bolts to the joint housing are 25 Nm, and the housing takes 250 g of multipurpose grease, per the Mercedes procedure an MBWorld member posted. That procedure covers the split-type seal, which can be fitted without pulling the knuckle.",
+    "Not every noise needs a rebuild: an MBWorld member answering a front-axle-noise thread said that on a later G it is usually either the wheel bearings or a CV joint, so diagnose before ordering the full kit."
+   ],
+   "mistakes": [
+    "Losing the steering-lock setting: measure the wheel-angle stop screw before you remove it and set it back to the noted dimension (Mercedes procedure).",
+    "Reusing the paper gasket under the seal retainer; the procedure says it must always be replaced.",
+    "Ordering the late kingpin kit for a 2002-on truck, or the late inner axle seals for a 1979–1981 truck (Expedition Imports fitment notes).",
+    "Working on a badly placed jack: the Mercedes procedure warns of the vehicle slipping or toppling off the lift if the support plates aren't at the specified lift points."
+   ],
+   "refs": [
+    {
+     "name": "Expedition Imports: Front Axle Service Kit, W460 (W460AXLEKIT)",
+     "url": "https://expedition-imports.com/front-axle-service-kit-w460axlekit/"
+    },
+    {
+     "name": "Expedition Imports: kingpin bearing kit (W460/W463 to MY2001)",
+     "url": "https://expedition-imports.com/kingpin-bearing-kit-0009815905kit/"
+    },
+    {
+     "name": "Expedition Imports: G-Wagon front axle service kits (instructions on request)",
+     "url": "https://expedition-imports.com/assorted-collections/g-wagon-front-axle-service-kits"
+    },
+    {
+     "name": "Mercedes workshop procedure AR33.20-P-0602A, replace sealing ring on joint housing, models 460/461/463 (posted on MBWorld)",
+     "url": "https://mbworld.org/forums/attachments/g-class-w460-w461-w463/432286d1638235667-my-g55-journey-replace-sealing-ring-joint-housing.pdf"
+    },
+    {
+     "name": "MBWorld: front axle noise (2007 G55) thread",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/791018-front-axel-noise-2007-g55.html?nojs=1"
     }
    ]
   },

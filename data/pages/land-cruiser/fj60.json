@@ -353,7 +353,7 @@
    "time": "≈ Half a day",
    "cost": "Core about $230 (Cruiser Corps)",
    "symptoms": "Coolant smell in the cabin, a damp passenger carpet, poor heat or unexplained coolant loss.",
-   "fix": "Drain the coolant, disconnect the heater hoses at the firewall, remove the dash panels and heater box, and swap the core. Refill and bleed. Cruiser Corps warns that a leaking core can corrode the floorboards under wet carpet, so dry and check the floor while it's apart.",
+   "fix": "Confirm the core is the leak first: green coolant on the floor, a sweet smell or a fogging windscreen point to it. One IH8MUD member who found coolant in both front footwells bypassed the heater core so he could clean up and keep driving until the parts arrived; looping the two heater hoses together at the firewall does that. Then drain the coolant, disconnect the heater hoses at the firewall, remove the dash panels and heater box, and swap the core. Owners on IH8MUD describe the dash removal as the big part of the job, and an FJ60 owner in one thread had the dash about three-quarters out before the core was reachable. Refill and bleed. IH8MUD members note that inconsistent heat afterwards usually means an air pocket, so bleed again before suspecting the new core. Cruiser Corps warns that a leaking core can corrode the floorboards under wet carpet, so dry and check the floor while it's apart.",
    "tools": "Basic hand tools · coolant · Cruiser Corps 520-127 front heater core (8/1980–8/1987)",
    "parts": [
     {
@@ -370,6 +370,49 @@
      "name": "Coolant / antifreeze (1985 4.2L)",
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/toyota,1985,land+cruiser,4.2l+l6,1276523,cooling+system,coolant+/+antifreeze,11393"
+    }
+   ],
+   "know": [
+    "Aftermarket cores are hit and miss: one IH8MUD member got a Murray core from O'Reilly for about $50 that 'fit very well' and said a RockAuto core matched the stock part, while another member believes these are Spectra Premium 94658. But in a 1986 FJ60 thread the owner bought two aftermarket cores and neither fit the original pipes, which seat about an inch into the core; he says sanding them to fit is not a good fix.",
+    "Re-coring the original: that same 1986 FJ60 owner had a radiator shop re-core his original core for about $280 US and wrote that he should have done that from the start. The shop said it could solder the original pipes back on if needed.",
+    "Rear cores are harder: an IH8MUD member asking about the FJ60 rear heater core suspected new replacements are no longer made, so look after the rear one and have it repaired if it leaks.",
+    "Flushing first: owners point out that removing an FJ60/62 core is a big job, and some flush a clogged core in place first by isolating it from the engine with hoses at the firewall. Do that only for poor heat; a leaking core still has to come out.",
+    "Cruiser Corps lists its front core as 520-127 for 8/1980–8/1987 trucks; check your build date before ordering.",
+    "Pipe clasps are scarce: the same owner called the heater-pipe clasps 'unicorn status' and reused second-hand ones, replacing one that was worn. He fitted new O-rings from Toyota lubricated with dielectric grease, and another member warns the O-rings must match both diameter and thickness or the seal will fail.",
+    "Reassembly order, from an IH8MUD member: wiring harness, defrost vent, heater box, fan box, A/C box, dash ducting, metal dash, heater controls, then trim and glove box. He says the long defrost vent is easier to fit before the heater box. The thread starter left the control-head cables loose until the control head was back in.",
+    "While it's apart: the 1986 owner also replaced the heater control valve and some heater hoses, and noted the firewall grommets were still available new from Toyota.",
+    "Test before the dash goes back: he ran the engine for about 20 minutes and checked for leaks under the hood and behind the dash, then bled the cooling system."
+   ],
+   "mistakes": [
+    "Breaking the old seals on the hard lines without a reason: the thread starter in one IH8MUD FJ60 heater-core thread says they get more difficult to seal up over time.",
+    "Buying a core without checking fitment: the same member received one that was not the correct core for his application.",
+    "Losing track of the O-rings: one owner kept the new core's ports capped with the supplied caps until fitting.",
+    "Leaving the carpet and padding wet, which rusts the floor (Cruiser Corps)."
+   ],
+   "refs": [
+    {
+     "name": "IH8MUD: FJ60 heater core concerns (part fitment and hard-line seals)",
+     "url": "https://forum.ih8mud.com/threads/fj60-heater-core-concerns.899499/page-4"
+    },
+    {
+     "name": "IH8MUD: heater core swap, 1986 FJ60 (re-core, clasps, O-rings, reassembly order)",
+     "url": "https://forum.ih8mud.com/threads/heater-core-swap-fj60-1986-version.1138888/page-3"
+    },
+    {
+     "name": "IH8MUD: Front heater core, 86 FJ60 (bypass while waiting for parts)",
+     "url": "https://forum.ih8mud.com/threads/front-heater-core-86-fj60.745458/latest"
+    },
+    {
+     "name": "IH8MUD: heater core cleaning/removal (FJ60/62 flush in place)",
+     "url": "https://forum.ih8mud.com/threads/heater-core-cleaning-removal.118008/page-2"
+    },
+    {
+     "name": "IH8MUD: FJ60 rear heater core",
+     "url": "https://forum.ih8mud.com/threads/fj60-rear-heater-core.1321023/"
+    },
+    {
+     "name": "IH8MUD: heater core replacement (air pocket)",
+     "url": "https://forum.ih8mud.com/threads/heater-core-replacement.982807/page-3"
     }
    ]
   },

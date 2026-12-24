@@ -229,7 +229,7 @@
    "time": "Varies",
    "cost": "Around £700 fitted for the common arm pair (PistonHeads); arms from about $290 a pair aftermarket, $785 genuine, $489 polybushed",
    "symptoms": "Knocks or clunks from the front over broken surfaces and under moderate braking; vague steering; uneven tyre wear.",
-   "fix": "First run the VIN for the 2014–2017 front-knuckle recall, because a cracking upper knuckle joint can also make noises and is fixed free by dealers. If the knuckles are clear, support the truck on stands, remove the wheel, unbolt the lower arm from the knuckle and the subframe, swap in the new arm, and do the final bush torque with the suspension at ride height. Recalibrate the ride height if a height sensor was disturbed, then align.",
+   "fix": "First run the VIN for the front-knuckle recall, because a cracking upper knuckle joint can also make noises and is fixed free by dealers. NHTSA campaign 25V514 covers 121,509 2014–2017 Range Rover and Range Rover Sport trucks, and the earlier campaign 24V840 (Land Rover N759) covered certain 2014–2016 Range Rovers. If the knuckles are clear, check the arm bushes: one L405 owner on FullFatRR found movement in the large front bush of the front lower arm by twisting the arm by hand with the wheels on the ground. Check the anti-roll bar end links at the same time. To replace an arm, support the truck on stands, remove the wheel, unbolt the lower arm from the knuckle and the subframe, swap in the new arm, and do the final bush torque with the suspension at ride height. Recalibrate the ride height if a height sensor was disturbed, then align.",
    "tools": "Jack and stands · large sockets and breaker bar · ball-joint separator · LR072469 (LH) / LR072471 (RH) arms, or Lucky8 polybushed kit NFLCKPB · alignment afterwards",
    "parts": [
     {
@@ -246,6 +246,48 @@
      "name": "Genuine front lower control arms (RH/LH)",
      "supplier": "Lucky8",
      "url": "https://lucky8llc.com/products/lower-control-arm-rh-lh-front-genuine"
+    }
+   ],
+   "know": [
+    "Recall scope: NHTSA's 25V514 report says the front suspension upper knuckle joint may crack and the upper suspension arm can detach, on 2014–2017 Range Rover and Range Rover Sport. Land Rover's D027 bulletin for the L405 lists 2015–2017 model years.",
+    "Which trucks: the 25V514 part 573 report says the at-risk US and Canadian trucks were built between October 1, 2014 and November 10, 2017 with front knuckles sourced from SAI in Taiwan, covering 54,720 Range Rovers and 66,789 Range Rover Sports.",
+    "Two arms per side: a 2013 L405 owner on FullFatRR whose independent found play in the end links and the front lower forward arms said fitting those firmed everything up, but a bang on hard acceleration remained until the rearward lower arm was done.",
+    "Bush instead of arm: Polybush says the front lower arm bush on the L405, L494 and Discovery 5 'constantly failed' in its talks with repair centres and was unavailable separately, so owners had to buy a whole arm. Its 1DU bush and KIT 203 for the L405 let the bush be replaced on its own. The claim that its bushes last 4–5 times longer than rubber is the maker's own.",
+    "Genuine arms LR072469 (LH) and LR072471 (RH) are listed by Lucky8, alongside aftermarket and polybushed kits."
+   ],
+   "mistakes": [
+    "Paying for arms before the recall check: an open knuckle recall is done free by the dealer (NHTSA 25V514).",
+    "Changing one arm and stopping: the FullFatRR owner's knock only went once both the forward and rearward lower arms were addressed.",
+    "Tightening the bushes with the suspension hanging, which preloads the rubber; do the final torque at ride height."
+   ],
+   "refs": [
+    {
+     "name": "NHTSA recall acknowledgement 25V514: upper suspension arm may detach (2014–2017 Range Rover and Range Rover Sport)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V514-3553.pdf"
+    },
+    {
+     "name": "Land Rover recall D027: Range Rover (L405) front suspension knuckle crack",
+     "url": "https://static.nhtsa.gov/odi/rcl/2025/RCRIT-25V514-8737.pdf"
+    },
+    {
+     "name": "NHTSA part 573 report 25V514 (build dates and knuckle supplier)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V514-6426.pdf"
+    },
+    {
+     "name": "Justia: NHTSA campaign 24V840 (N759), 2014–2016 Range Rover",
+     "url": "https://auto-recalls.justia.com/land-rover/range-rover/2014/24v840000"
+    },
+    {
+     "name": "FullFatRR: front lower front control arm bush, L405",
+     "url": "https://www.fullfatrr.com/forum/post674092.html"
+    },
+    {
+     "name": "FullFatRR: knocking noise from offside front (2013 L405)",
+     "url": "https://fullfatrr.com/forum/post605185.html"
+    },
+    {
+     "name": "Polybush: new product for L462, L494 and L405 (KIT 203)",
+     "url": "https://www.polybush.co.uk/new-product-l462-l494-l405"
     }
    ]
   },

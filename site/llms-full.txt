@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-23
+Source: https://boxytrucks.com/ · generated 2026-12-24
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -3774,7 +3774,7 @@ The W460 is about as simple as a serious 4×4 can be. A separate steel ladder fr
 #### Front axle rebuild (bearings, kingpins, swivel seals, CVs)
 Difficulty 4 / 5 · time A full weekend (estimate) · cost Kit $610 plus bronze bushing (Expedition Imports)
 Symptoms: Oil or grease weeping from the steering ball (the big swivel housing behind the hub), play at the wheel, clicking on full lock, torn CV boots.
-Fix: Do the whole corner at once, as specialists recommend, because bearings, kingpins and CVs wear together. Lift and support the axle and pull the wheel and brake caliper. Remove the hub nut and lock with the W460 hub-nut socket, then pull the hub and wheel bearings. Remove the kingpin caps and bearings, lift off the knuckle, and withdraw the axle shaft and CV. Replace the wheel bearings and seals, kingpin bearings and seals, steering-ball gasket and wipe seals, inner axle seal and bronze bushing, then repack and reassemble. Ask the supplier for written instructions, which Expedition Imports provides on request.
+Fix: Do the whole corner at once, as specialists recommend, because bearings, kingpins and CVs wear together. Expedition Imports puts it this way: when the wheel bearings need attention, the steering knuckles and CVs usually do too. Lift and support the axle on stands at the proper lift points and pull the wheel and brake caliper. Remove the hub nut and lock with the W460 hub-nut socket, then pull the hub and wheel bearings. Remove the kingpin caps and bearings, lift off the knuckle, and withdraw the axle shaft and CV. Replace the wheel bearings and seals, kingpin bearings and seals, steering-ball gasket and wipe seals, inner axle seal and bronze bushing, then repack and reassemble. When the steering-ball (joint housing) seal goes back on, Mercedes' workshop procedure for models 460, 461 and 463 (shared by an MBWorld member) has you measure and note the wheel-angle stop screw before removing it and set it back to the same value, mark the seal retainer against the housing, always fit a new paper gasket under the retainer, and pack the housing with multipurpose grease through the screw plug. Ask the supplier for written instructions, which Expedition Imports provides on request, and have the alignment checked afterwards.
 Tools: W460 front axle service kit (W460AXLEKIT) · bronze inner bushing 463 337 00 49 (sold separately) · kingpin bearing 000 981 59 05 ×4, seal 460 997 00 40, cap 460 332 00 33 · steering-ball wipe seal 460 331 01 80 · W460 hub-nut socket 460 589 02 07 00 · 1979–81 trucks use different inner axle seals
 
 #### Diff locks won't engage (hydraulic system)
@@ -14052,7 +14052,7 @@ Tools: Transmission jack · 32 mm and 36 mm sockets · clutch alignment tool · 
 #### Replace the front heater core
 Difficulty 3 / 5 · time ≈ Half a day · cost Core about $230 (Cruiser Corps)
 Symptoms: Coolant smell in the cabin, a damp passenger carpet, poor heat or unexplained coolant loss.
-Fix: Drain the coolant, disconnect the heater hoses at the firewall, remove the dash panels and heater box, and swap the core. Refill and bleed. Cruiser Corps warns that a leaking core can corrode the floorboards under wet carpet, so dry and check the floor while it's apart.
+Fix: Confirm the core is the leak first: green coolant on the floor, a sweet smell or a fogging windscreen point to it. One IH8MUD member who found coolant in both front footwells bypassed the heater core so he could clean up and keep driving until the parts arrived; looping the two heater hoses together at the firewall does that. Then drain the coolant, disconnect the heater hoses at the firewall, remove the dash panels and heater box, and swap the core. Owners on IH8MUD describe the dash removal as the big part of the job, and an FJ60 owner in one thread had the dash about three-quarters out before the core was reachable. Refill and bleed. IH8MUD members note that inconsistent heat afterwards usually means an air pocket, so bleed again before suspecting the new core. Cruiser Corps warns that a leaking core can corrode the floorboards under wet carpet, so dry and check the floor while it's apart.
 Tools: Basic hand tools · coolant · Cruiser Corps 520-127 front heater core (8/1980–8/1987)
 
 #### Two-inch lift with fresh springs
@@ -25295,7 +25295,7 @@ Tools: Basic hand tools · Proud Rhino PR25DEF-1 (1 in), PR25DEF-1.5 (1.5 in) or
 #### Front lower control arms (clunk fix)
 Difficulty 3 / 5 · time Varies · cost Around £700 fitted for the common arm pair (PistonHeads); arms from about $290 a pair aftermarket, $785 genuine, $489 polybushed
 Symptoms: Knocks or clunks from the front over broken surfaces and under moderate braking; vague steering; uneven tyre wear.
-Fix: First run the VIN for the 2014–2017 front-knuckle recall, because a cracking upper knuckle joint can also make noises and is fixed free by dealers. If the knuckles are clear, support the truck on stands, remove the wheel, unbolt the lower arm from the knuckle and the subframe, swap in the new arm, and do the final bush torque with the suspension at ride height. Recalibrate the ride height if a height sensor was disturbed, then align.
+Fix: First run the VIN for the front-knuckle recall, because a cracking upper knuckle joint can also make noises and is fixed free by dealers. NHTSA campaign 25V514 covers 121,509 2014–2017 Range Rover and Range Rover Sport trucks, and the earlier campaign 24V840 (Land Rover N759) covered certain 2014–2016 Range Rovers. If the knuckles are clear, check the arm bushes: one L405 owner on FullFatRR found movement in the large front bush of the front lower arm by twisting the arm by hand with the wheels on the ground. Check the anti-roll bar end links at the same time. To replace an arm, support the truck on stands, remove the wheel, unbolt the lower arm from the knuckle and the subframe, swap in the new arm, and do the final bush torque with the suspension at ride height. Recalibrate the ride height if a height sensor was disturbed, then align.
 Tools: Jack and stands · large sockets and breaker bar · ball-joint separator · LR072469 (LH) / LR072471 (RH) arms, or Lucky8 polybushed kit NFLCKPB · alignment afterwards
 
 #### 5.0 supercharged cooling-pipe and water-pump refresh
