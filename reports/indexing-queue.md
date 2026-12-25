@@ -118,3 +118,9 @@ Requested 0. The first URL, the new Roxy reader-rig page (/field-notes/reader-ri
 ## 2026-12-24 (13:37 run)
 - First URL tried: /repairs/g-class/w460/front-axle-rebuild/ (deepened today, URL is on Google) → Request indexing → **Quota Exceeded**. Yesterday's 11 requests (made ~13:40–14:30 Dec 23) are still inside the rolling 24 h window. Nothing requested today.
 - Next run, in order: the three pages deepened Dec 24 (W460 front axle rebuild, FJ60 front heater core, L405 front lower control arms), then G63 6x6 maintenance, then down the todo list. Consider running at ~14:45 instead so the previous day's requests have aged out.
+
+## 2026-12-25 (13:37 run)
+Requested (9, no quota error yet): the six deepened repair guides (W460 front axle, FJ60 heater core, L405 front lower arms, Ramcharger CAD, Y61 caster correction, Jimny JB74 GVM; all already on Google, re-requested) and maintenance pages G63 6x6 (unknown to Google), W460 and W461 (not on Google).
+Already on Google, marked done: bronco/full-size/tires, bronco/sixth-gen/tires, bronco/early-bronco/problems.
+Note: __gscread's header can read the referring sitemap URL instead of the inspected URL; confirm with a zoom on the header (260,50)-(760,80). Dismiss button is at (775,525) in the 1248 frame (__gscpoll's dismiss coords are CSS px).
+Next run: continue from bronco/full-size/problems.

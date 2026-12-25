@@ -1250,42 +1250,48 @@
  },
  {
   "url": "https://boxytrucks.com/models/g-class/g63-6x6/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-25",
   "src": "deep-dive-2026-11-25",
-  "note": "new or deepened page Nov 25; Dec 23: Quota Exceeded, first next run"
+  "note": "new or deepened page Nov 25; Dec 23: Quota Exceeded, first next run",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/g-class/w460/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-25",
   "src": "deep-dive-2026-11-25",
-  "note": "new or deepened page Nov 25"
+  "note": "new or deepened page Nov 25",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/g-class/w461/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-25",
   "src": "deep-dive-2026-11-25",
-  "note": "new or deepened page Nov 25"
+  "note": "new or deepened page Nov 25",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/bronco/full-size/tires/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-25: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/bronco/sixth-gen/tires/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-25: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/bronco/early-bronco/problems/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-25: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/bronco/full-size/problems/",
@@ -3181,36 +3187,42 @@
   "url": "https://boxytrucks.com/repairs/g-class/w460/front-axle-rebuild/",
   "note": "deepened, re-request; Dec 24 13:40: on Google, re-request hit Quota Exceeded (yesterday's requests still in the rolling window); first next run",
   "added": "2026-12-24",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/fj60/replace-the-front-heater-core/",
   "note": "deepened, re-request",
   "added": "2026-12-24",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/range-rover/l405/front-lower-control-arms/",
   "note": "deepened, re-request",
   "added": "2026-12-24",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/ramcharger/ramcharger-2nd/diagnose-and-fix-cad-4wd-engagement/",
   "note": "deepened, re-request",
   "added": "2026-12-25",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y61/caster-correction-after-a-lift/",
   "note": "deepened, re-request",
   "added": "2026-12-25",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/suzuki/jimny-jb74/upgrade-the-gvm-for-touring/",
   "note": "deepened, re-request",
   "added": "2026-12-25",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-25: Indexing requested"
  }
 ]
