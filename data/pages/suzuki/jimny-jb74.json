@@ -260,7 +260,7 @@
       "time": "≈ A day plus certification",
       "cost": "Parts plus fitting and engineering",
       "symptoms": "A bull bar, winch, roof rack, fridge and two adults put the truck over its factory gross vehicle mass of 1,435–1,450 kg.",
-      "fix": "Fit a federally approved GVM kit with matched springs and shocks. Ironman's kit raises GVM from 1,435 kg to 1,785 kg (axle limits 800 kg front, 1,100 kg rear) and lifts the truck 45 mm; TJM's XGS GVM+ goes to 1,800 kg. Fitted before registration, the truck gets a new compliance plate. Fitted afterward, a state-approved engineer must inspect it and issue a modification plate.",
+      "fix": "Fit a federally approved GVM kit with matched springs and shocks. Ironman's kit raises GVM from 1,435 kg to 1,785 kg (axle limits 800 kg front, 1,100 kg rear) and lifts the truck 45–50 mm (Unsealed 4X4 says 45 mm, Ironman's own page 50 mm); TJM's XGS GVM+ goes to 1,800 kg. Fitted before registration, the truck gets a new compliance plate. Fitted afterward, a state-approved engineer must inspect it and issue a modification plate.",
       "tools": "As for a lift kit · approved installer for certification.",
       "parts": [
         {
@@ -272,6 +272,44 @@
           "name": "TJM XGS suspension and GVM+, Suzuki Jimny",
           "supplier": "TJM",
           "url": "https://www.tjm.com.au/your-4-x-4/suzuki/jimny"
+        }
+      ],
+      "know": [
+        "CarAdvice lists the standard Jimny's payload as 325 kg for the automatic and 340 kg for the manual, so a bull bar, winch and two adults can use most of it before any gear goes in.",
+        "Ironman's figures, quoted by Unsealed 4X4: front and rear axle limits rise from the factory 680 kg and 880 kg to 800 kg and 1,100 kg, and payload more than doubles to 690 kg.",
+        "4X4 Australia lists what the Ironman kit includes: four Nitro Gas shocks, four coil springs, extended brake hoses, an extended headlight-sensor bracket, front crossmember drop brackets and an amended tyre placard for higher-rated tyres.",
+        "Price: CarAdvice and WhichCar give a starting price of $2,571 for the components; 4X4 Australia puts the total at about $3,000 pre-registration.",
+        "WhichCar says the kit can go on before registration or on a Jimny that's already registered, but either way it still needs engineering sign-off from your state authority."
+      ],
+      "mistakes": [
+        "Expecting more towing capacity. CarAdvice notes the towing figures stay at 1,300 kg braked and 350 kg unbraked after the upgrade.",
+        "Treating a plain lift kit as a GVM upgrade. Only a federally approved GVM kit with the right certification raises the legal limit (Ironman, WhichCar).",
+        "Forgetting the tyres. The Ironman kit comes with an amended tyre placard for higher-rated tyres (4X4 Australia), so the tyres have to match it."
+      ],
+      "refs": [
+        {
+          "name": "Ironman 4x4: GVM upgrade for Suzuki Jimny JB74",
+          "url": "https://www.ironman4x4.com.au/blogs/news/gvm-upgrade-for-my-suzuki-jimny"
+        },
+        {
+          "name": "Unsealed 4X4: Ironman 4X4 Jimny GVM upgrade doubles payload",
+          "url": "https://unsealed4x4.com.au/?p=34099"
+        },
+        {
+          "name": "CarAdvice: Suzuki Jimny gets a GVM upgrade via Ironman 4×4",
+          "url": "https://www.caradvice.com.au/news/suzuki-jimny-gets-a-gvm-upgrade-via-ironman-4x4/"
+        },
+        {
+          "name": "4X4 Australia: Ironman 4x4 Jimny GVM kit",
+          "url": "https://www.4x4australia.com.au/?p=368744"
+        },
+        {
+          "name": "WhichCar: Ironman GVM upgrade for Jimny doubles payload",
+          "url": "https://whichcar.com.au/gear/suspension/ironman-4x4-jimny-gvm-kit"
+        },
+        {
+          "name": "4X4 Australia: Do you really need a GVM upgrade?",
+          "url": "https://www.4x4australia.com.au/gear/do-you-really-need-a-gvm-upgrade"
         }
       ]
     },

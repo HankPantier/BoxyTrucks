@@ -282,7 +282,10 @@
      "Mopar1973Man's CAD troubleshooting guide is written for 1994–2002 Rams, which use the same vacuum disconnect idea. It explains that the switch on the transfer case only swaps vacuum between the two lines to the axle: one line has vacuum while the other is vented.",
      "The same guide says mud is a common culprit. Blow through every line, and check the switch's ports and its large connector, before you buy parts.",
      "Off the truck, the vacuum motor should move in and out easily when you apply vacuum by hand. If it doesn't, Mopar1973Man says replace it.",
-     "If you'd rather not chase vacuum at all, the guide suggests a cable-operated kit (it names Posi-Lok) that engages the CAD by hand. Our guide to locking the CAD covers the other options."
+     "If you'd rather not chase vacuum at all, the guide suggests a cable-operated kit (it names Posi-Lok) that engages the CAD by hand. Our guide to locking the CAD covers the other options.",
+     "A DodgeForum checklist for later Rams with the same CAD gives numbers to test against: with the engine running in park or neutral, one line at the axle should show about 20 in of vacuum and the other none, and off the axle the shift motor's plunger should move at least 1/2 in when you switch between 2WD and 4WD.",
+     "A wheel test from the Mopar1973Man forum needs no gauge on the lines: with the transfer case in 4WD and the right front wheel jacked up, put vacuum on one CAD port with a hand pump, leaving the other vented, and turn the wheel. Swap ports and repeat. One test should let the wheel spin and the other should lock it.",
+     "DodgeForum members also report that the steel vacuum lines between the switch and the axle rust through and leak, so check them along their whole length, not just at the rubber ends."
     ],
     "mistakes": [
      "Replacing the vacuum motor before confirming that vacuum actually reaches it (Mopar1973Man).",
@@ -301,6 +304,18 @@
      {
       "name": "Torque King 4x4: QA4628 CAD shift fork with pads",
       "url": "https://torqueking.com/products/4628-qa4628-aluminum-cad-shift-fork-with-pads-for-dodge-jeep-dana-axles"
+     },
+     {
+      "name": "DodgeForum: 4WD not engaging (vacuum and shift-motor checklist)",
+      "url": "https://dodgeforum.com/forum/2nd-gen-ram-tech/240409-4wd-not-engaging.html"
+     },
+     {
+      "name": "Mopar1973Man forum: 4x4 won't work (hand-pump CAD test)",
+      "url": "https://mopar1973man.com/topic/13447-4x4-won%E2%80%99t-work-help"
+     },
+     {
+      "name": "DodgeForum: '99 Ram 2500 4x4 will not engage (rusted steel lines)",
+      "url": "https://dodgeforum.com/forum/2nd-gen-ram-tech/451069-99-ram-2500-5-9-dsl-turbo-4x4-will-not-engage.html"
      }
     ]
    },
