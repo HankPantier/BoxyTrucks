@@ -264,6 +264,39 @@
      "supplier": "Expedition Imports",
      "url": "https://expedition-imports.com/differential-lock-indicator-switch-0005455011/"
     }
+   ],
+   "know": [
+    "Lockers that were never used are the usual case. MBWorld members often describe buying a G whose previous owner never touched the locks, and a flush and bleed of the front and rear locker hydraulics with DOT 4 brake fluid is the first thing they try.",
+    "Test with the truck lifted so you can turn the wheels by hand: one MBWorld owner found his front and rear locks engaged sometimes straight away and sometimes not, which pointed to the hydraulics rather than the switches.",
+    "A stuck slave cylinder can sometimes be freed without a rebuild: an MBWorld member suggests pressure bleeding while someone presses the locker button.",
+    "Old fluid leaves a waxy build-up in the master and slave cylinders, Pinzgauer owners (whose lockers are also hydraulic) report. Their fix is to clean the reservoir, refill with clean brake fluid and bleed each slave cylinder until clear fluid comes out, topping up as you go."
+   ],
+   "mistakes": [
+    "Rebuilding cylinders before trying a full flush and bleed: on the forums the flush alone often brings the locks back.",
+    "Blowing the lines out with compressed air: a long-time Pinzgauer and W460 owner on Real4x4 advises against it.",
+    "Letting the reservoir run low while bleeding, which pulls air back into the system."
+   ],
+   "refs": [
+    {
+     "name": "MBWorld: Diff locks (bleed front and rear with DOT 4)",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/680729-diff-locks.html"
+    },
+    {
+     "name": "MBWorld: Finally repaired my lockers",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/818902-finally-repaired-my-lockers.html"
+    },
+    {
+     "name": "MBWorld: G63 front locker troubleshooting (pressure bleed tip)",
+     "url": "https://mbworld.org/forums/g-class-w460-w461-w463/865323-g63-front-locker-troubleshooting.html"
+    },
+    {
+     "name": "Real4x4 Pinzgauer BBS: flushing locker hydraulics",
+     "url": "https://www.real4x4forums.com/PinzgauerBBS/viewtopic.php?p=68270"
+    },
+    {
+     "name": "Real4x4 Pinzgauer BBS: Locker rebuild?? (waxy build-up)",
+     "url": "https://real4x4forums.com/PinzgauerBBS/viewtopic.php?p=53432"
+    }
    ]
   },
   {

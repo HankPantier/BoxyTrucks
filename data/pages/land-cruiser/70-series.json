@@ -191,6 +191,39 @@
           "supplier": "CruiserTeq",
           "url": "https://cruiserteq.com/7x-series-knuckle-rebuild-kit-08-12-7x-series-solid-front-axle-w-abs-brakes-fa1219/"
         }
+      ],
+      "know": [
+        "Check which nut setup your truck has before you buy parts. An IH8MUD member working on a 2001 HZJ79 found a single nut held by the auto-hub's locking cup, where his own 75 Series has two nuts with a tab lock washer between them.",
+        "The 54 mm hub socket is shared across Toyota's solid-axle trucks: Laser Tools lists its 4835 socket for 40, 60, 70, 80 and 100 Series Land Cruisers and Y60/GQ/MQ/MK Patrols, so a borrowed one will usually fit.",
+        "On the two-nut type, fold the lock washer's tabs flat before undoing the outer nut. Unsealed 4X4's 80 Series guide (same layout) flattens the washer to reuse it only if it's still in good shape.",
+        "Set the bearing by feel on a spring scale, not by nut torque. IH8MUD members turn the hub at least one full turn, then pull a wheel stud at 90° in the direction of travel, and treat the scale reading as the target. Use the range in the factory manual for your model: the 80 and 100 Series manuals give different figures, so don't borrow one."
+      ],
+      "mistakes": [
+        "Chasing a torque figure on the adjusting nut instead of the spring-scale reading.",
+        "Setting preload before the hub and rotor are fully seated: an IH8MUD member traced a loose bearing to a rotor that wasn't all the way on.",
+        "Reusing a cracked or fatigued lock washer, or one whose tab doesn't sit well into the groove."
+      ],
+      "refs": [
+        {
+          "name": "IH8MUD: Wheel bearings preload adjust (just 1 nut), HZJ79 vs 75",
+          "url": "https://forum.ih8mud.com/threads/wheel-bearings-preload-adjust-just-1-nut.1375433/"
+        },
+        {
+          "name": "Laser Tools 4835 hub nut socket (fitment list, PDF)",
+          "url": "https://www.lasertools.co.uk/PIS/4835_PIS.pdf"
+        },
+        {
+          "name": "Unsealed 4X4: How to check wheel bearings",
+          "url": "https://unsealed4x4.com.au/?p=32115"
+        },
+        {
+          "name": "IH8MUD: Wheel bearing FSM torque, too light or just right?",
+          "url": "https://forum.ih8mud.com/threads/wheel-bearing-fsm-torque-to-light-or-just-right.420496/page-3"
+        },
+        {
+          "name": "IH8MUD: Replacing front rotors (seat the rotor before setting bearings)",
+          "url": "https://forum.ih8mud.com/threads/replacing-front-rotors-brake-pads.292265/"
+        }
       ]
     },
     {
