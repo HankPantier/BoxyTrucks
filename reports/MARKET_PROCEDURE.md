@@ -20,3 +20,6 @@ Bring a Trailer's own pages are the source. WebFetch can't reach them, so use Ch
 Each card shows our own licensed hero photo for that generation, captioned "Same model, not this truck · credit". We never use Bring a Trailer's listing photos. Before publishing, check every card's photo:
 - No readable plates. If one is readable, blur it in the source under site/img/ and delete its site/img/_r/ variants.
 - No parked, street or lot shots. If the generation only has parked photos (as with the GX 470 on Nov 25), swap that pick for a truck whose generation has an off-road photo.
+
+## Run notes
+- 2026-12-26 (December report): the Nov grouping regexes weren't saved, so they were rebuilt in the browser. Gotchas: a "toy" exclusion matched "Toyota" (use \btoy\b); "Bronco Sport" is a real 1966–77 trim, only exclude it for 2021+; "Super Scout II Tribute" is a real Scout, not a replica; keep G 500 Cabriolets out of the G 500 wagon group (list them in notable). Groups with no sales break the page build (median None), so leave them out. Use the Nov fam/gen keys (e.g. land-rover/defender-90-110, jeep/sj-wagoneer) so links and kit strips match.

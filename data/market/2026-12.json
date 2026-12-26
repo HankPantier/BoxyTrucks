@@ -1,0 +1,596 @@
+{
+ "month": "2026-12",
+ "title": "December 2026",
+ "window": "November 25 – December 24, 2026",
+ "source": "Bring a Trailer completed auctions",
+ "source_url": "https://bringatrailer.com/auctions/results/",
+ "collected": "2026-12-26",
+ "method": "Every Bring a Trailer auction that ended between November 25 and December 24, 2026 and matched a search for one of our trucks, sorted by generation from the listing title. Prices are the winning bid in US dollars as shown on BaT (BaT's buyer's fee is on top). \"No sale\" means the bidding didn't meet the reserve. The G 500 group counts wagons only; the one G 500 Cabriolet that sold is listed under the top sales. Groups with fewer than five sales are a thin sample, so read them as anecdotes, not market prices. Cars & Bids results aren't included yet: we haven't found a way to read them as carefully as BaT's.",
+ "groups": [
+  {
+   "fam": "g-class",
+   "gen": "g500",
+   "label": "G 500 and G 55 (W463, to 2008)",
+   "listed": 4,
+   "sold": 4,
+   "no_sale": 0,
+   "median": 25125,
+   "low": 20000,
+   "high": 48250
+  },
+  {
+   "fam": "g-class",
+   "gen": "g550",
+   "label": "G 550 (2009–18)",
+   "listed": 7,
+   "sold": 6,
+   "no_sale": 1,
+   "median": 65000,
+   "low": 47700,
+   "high": 78000
+  },
+  {
+   "fam": "g-class",
+   "gen": "second-gen",
+   "label": "G 550 (2019 on)",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 147777,
+   "low": 147777,
+   "high": 147777
+  },
+  {
+   "fam": "g-class",
+   "gen": "g63-amg",
+   "label": "Mercedes-AMG G 63",
+   "listed": 11,
+   "sold": 4,
+   "no_sale": 7,
+   "median": 107500,
+   "low": 79500,
+   "high": 200000
+  },
+  {
+   "fam": "g-class",
+   "gen": "w460",
+   "label": "250GD, 300GD and 230GE (W460/W461)",
+   "listed": 4,
+   "sold": 3,
+   "no_sale": 1,
+   "median": 46000,
+   "low": 37500,
+   "high": 133000
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "fj40",
+   "label": "Land Cruiser 40 Series",
+   "listed": 14,
+   "sold": 10,
+   "no_sale": 4,
+   "median": 35550,
+   "low": 17500,
+   "high": 85500
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "fj60",
+   "label": "Land Cruiser 60 Series (FJ60/FJ62)",
+   "listed": 13,
+   "sold": 8,
+   "no_sale": 5,
+   "median": 29675,
+   "low": 12000,
+   "high": 53000
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "70-series",
+   "label": "Land Cruiser 70 Series",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 32750,
+   "low": 32750,
+   "high": 32750
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "80-series",
+   "label": "Land Cruiser 80 Series",
+   "listed": 9,
+   "sold": 7,
+   "no_sale": 2,
+   "median": 21000,
+   "low": 8500,
+   "high": 33000
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "100-series",
+   "label": "Land Cruiser 100 Series",
+   "listed": 15,
+   "sold": 12,
+   "no_sale": 3,
+   "median": 25388.5,
+   "low": 6800,
+   "high": 48000
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "200-series",
+   "label": "Land Cruiser 200 Series",
+   "listed": 5,
+   "sold": 4,
+   "no_sale": 1,
+   "median": 68300,
+   "low": 18000,
+   "high": 136000
+  },
+  {
+   "fam": "land-cruiser",
+   "gen": "fj-cruiser",
+   "label": "FJ Cruiser",
+   "listed": 7,
+   "sold": 6,
+   "no_sale": 1,
+   "median": 36000,
+   "low": 15250,
+   "high": 66000
+  },
+  {
+   "fam": "lexus",
+   "gen": null,
+   "label": "Lexus LX 450 and LX 470",
+   "listed": 12,
+   "sold": 11,
+   "no_sale": 1,
+   "median": 23500,
+   "low": 8900,
+   "high": 61000
+  },
+  {
+   "fam": "lexus",
+   "gen": "gx470",
+   "label": "Lexus GX 470",
+   "listed": 7,
+   "sold": 6,
+   "no_sale": 1,
+   "median": 20250,
+   "low": 7300,
+   "high": 40000
+  },
+  {
+   "fam": "4runner",
+   "gen": "1st-gen",
+   "label": "4Runner 1st Gen",
+   "listed": 3,
+   "sold": 3,
+   "no_sale": 0,
+   "median": 10250,
+   "low": 7950,
+   "high": 29500
+  },
+  {
+   "fam": "4runner",
+   "gen": "3rd-gen",
+   "label": "4Runner 3rd Gen",
+   "listed": 13,
+   "sold": 12,
+   "no_sale": 1,
+   "median": 16250,
+   "low": 6100,
+   "high": 27500
+  },
+  {
+   "fam": "4runner",
+   "gen": "4th-gen",
+   "label": "4Runner 4th Gen",
+   "listed": 8,
+   "sold": 5,
+   "no_sale": 3,
+   "median": 14550,
+   "low": 6500,
+   "high": 23250
+  },
+  {
+   "fam": "land-rover",
+   "gen": "defender-90-110",
+   "label": "Defender 90/110/130 (to 2016)",
+   "listed": 20,
+   "sold": 11,
+   "no_sale": 9,
+   "median": 63805,
+   "low": 34000,
+   "high": 130000
+  },
+  {
+   "fam": "land-rover",
+   "gen": "defender-l663",
+   "label": "Defender (2020 on)",
+   "listed": 3,
+   "sold": 2,
+   "no_sale": 1,
+   "median": 33000,
+   "low": 33000,
+   "high": 33000
+  },
+  {
+   "fam": "land-rover",
+   "gen": "series",
+   "label": "Land Rover Series",
+   "listed": 3,
+   "sold": 3,
+   "no_sale": 0,
+   "median": 24750,
+   "low": 22000,
+   "high": 30000
+  },
+  {
+   "fam": "land-rover",
+   "gen": "discovery-1",
+   "label": "Discovery, LR3 and LR4",
+   "listed": 4,
+   "sold": 4,
+   "no_sale": 0,
+   "median": 9325,
+   "low": 2000,
+   "high": 10000
+  },
+  {
+   "fam": "range-rover",
+   "gen": "classic",
+   "label": "Range Rover Classic",
+   "listed": 3,
+   "sold": 3,
+   "no_sale": 0,
+   "median": 24500,
+   "low": 9154,
+   "high": 110027
+  },
+  {
+   "fam": "bronco",
+   "gen": "early-bronco",
+   "label": "Early Bronco (1966–77)",
+   "listed": 29,
+   "sold": 15,
+   "no_sale": 14,
+   "median": 52000,
+   "low": 10900,
+   "high": 175000
+  },
+  {
+   "fam": "bronco",
+   "gen": "full-size",
+   "label": "Full-size Bronco (1978–96)",
+   "listed": 12,
+   "sold": 10,
+   "no_sale": 2,
+   "median": 18500,
+   "low": 7500,
+   "high": 46000
+  },
+  {
+   "fam": "bronco",
+   "gen": "sixth-gen",
+   "label": "Bronco (2021 on)",
+   "listed": 9,
+   "sold": 5,
+   "no_sale": 4,
+   "median": 67000,
+   "low": 34500,
+   "high": 188000
+  },
+  {
+   "fam": "jeep",
+   "gen": "sj-wagoneer",
+   "label": "Wagoneer and Grand Wagoneer (SJ)",
+   "listed": 4,
+   "sold": 4,
+   "no_sale": 0,
+   "median": 11125.5,
+   "low": 6500,
+   "high": 41550
+  },
+  {
+   "fam": "jeep",
+   "gen": "cherokee-xj",
+   "label": "Cherokee XJ",
+   "listed": 11,
+   "sold": 8,
+   "no_sale": 3,
+   "median": 7888,
+   "low": 6000,
+   "high": 22750
+  },
+  {
+   "fam": "jeep",
+   "gen": null,
+   "label": "CJ-5, CJ-7 and CJ-8",
+   "listed": 14,
+   "sold": 9,
+   "no_sale": 5,
+   "median": 17000,
+   "low": 6401,
+   "high": 36250
+  },
+  {
+   "fam": "jeep",
+   "gen": "yj",
+   "label": "Wrangler YJ",
+   "listed": 6,
+   "sold": 4,
+   "no_sale": 2,
+   "median": 9552.5,
+   "low": 3500,
+   "high": 14777
+  },
+  {
+   "fam": "jeep",
+   "gen": "tj",
+   "label": "Wrangler TJ",
+   "listed": 14,
+   "sold": 14,
+   "no_sale": 0,
+   "median": 14500,
+   "low": 6000,
+   "high": 32500
+  },
+  {
+   "fam": "jeep",
+   "gen": "jk",
+   "label": "Wrangler JK",
+   "listed": 16,
+   "sold": 12,
+   "no_sale": 4,
+   "median": 23000,
+   "low": 12050,
+   "high": 34500
+  },
+  {
+   "fam": "scout",
+   "gen": null,
+   "label": "International Scout",
+   "listed": 17,
+   "sold": 11,
+   "no_sale": 6,
+   "median": 26500,
+   "low": 7000,
+   "high": 116000
+  },
+  {
+   "fam": "chevrolet",
+   "gen": null,
+   "label": "K5 Blazer and Jimmy",
+   "listed": 13,
+   "sold": 7,
+   "no_sale": 6,
+   "median": 30250,
+   "low": 9175,
+   "high": 70000
+  },
+  {
+   "fam": "unimog",
+   "gen": null,
+   "label": "Unimog",
+   "listed": 5,
+   "sold": 2,
+   "no_sale": 3,
+   "median": 100000,
+   "low": 80000,
+   "high": 120000
+  },
+  {
+   "fam": "hummer",
+   "gen": "h1",
+   "label": "Hummer H1",
+   "listed": 4,
+   "sold": 2,
+   "no_sale": 2,
+   "median": 174500,
+   "low": 174000,
+   "high": 175000
+  },
+  {
+   "fam": "pajero",
+   "gen": null,
+   "label": "Mitsubishi Montero and Pajero",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 8888,
+   "low": 8888,
+   "high": 8888
+  },
+  {
+   "fam": "ramcharger",
+   "gen": null,
+   "label": "Dodge Ramcharger",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 8600,
+   "low": 8600,
+   "high": 8600
+  },
+  {
+   "fam": "trooper",
+   "gen": null,
+   "label": "Isuzu Trooper",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 3900,
+   "low": 3900,
+   "high": 3900
+  },
+  {
+   "fam": "grenadier",
+   "gen": "station-wagon",
+   "label": "Ineos Grenadier",
+   "listed": 1,
+   "sold": 1,
+   "no_sale": 0,
+   "median": 49000,
+   "low": 49000,
+   "high": 49000
+  },
+  {
+   "fam": "range-rover",
+   "gen": "l322",
+   "label": "Range Rover L322 (2003–12)",
+   "listed": 10,
+   "sold": 9,
+   "no_sale": 1,
+   "median": 10500,
+   "low": 7000,
+   "high": 18995
+  },
+  {
+   "fam": "jeep",
+   "gen": "jl",
+   "label": "Wrangler JL",
+   "listed": 4,
+   "sold": 2,
+   "no_sale": 2,
+   "median": 57500,
+   "low": 56500,
+   "high": 58500
+  },
+  {
+   "fam": "pinzgauer",
+   "gen": null,
+   "label": "Pinzgauer 710/712",
+   "listed": 2,
+   "sold": 2,
+   "no_sale": 0,
+   "median": 19875,
+   "low": 15750,
+   "high": 24000
+  },
+  {
+   "fam": "4runner",
+   "gen": "2nd-gen",
+   "label": "4Runner 2nd Gen",
+   "listed": 2,
+   "sold": 2,
+   "no_sale": 0,
+   "median": 22375,
+   "low": 19250,
+   "high": 25500
+  },
+  {
+   "fam": "range-rover",
+   "gen": "p38",
+   "label": "Range Rover P38 (1995–2002)",
+   "listed": 2,
+   "sold": 2,
+   "no_sale": 0,
+   "median": 33944,
+   "low": 28888,
+   "high": 39000
+  },
+  {
+   "fam": "4runner",
+   "gen": "5th-gen",
+   "label": "4Runner 5th Gen",
+   "listed": 2,
+   "sold": 2,
+   "no_sale": 0,
+   "median": 52750,
+   "low": 40000,
+   "high": 65500
+  }
+ ],
+ "notable": [
+  {
+   "title": "2026 Mercedes-AMG G63",
+   "price": 200000,
+   "date": "2026-12-09",
+   "url": "https://bringatrailer.com/listing/2026-mercedes-benz-g63-amg-8/",
+   "fam": "g-class",
+   "gen": "g63-amg"
+  },
+  {
+   "title": "2001 Mercedes-Benz G500 Cabriolet Europa",
+   "price": 192000,
+   "date": "2026-11-27",
+   "url": "https://bringatrailer.com/listing/2001-mercedes-benz-g500-20/",
+   "fam": "g-class",
+   "gen": "g500"
+  },
+  {
+   "title": "Original-Owner 2023 Ford Bronco DR",
+   "price": 188000,
+   "date": "2026-11-30",
+   "url": "https://bringatrailer.com/listing/2023-ford-bronco-dr-16/",
+   "fam": "bronco",
+   "gen": "sixth-gen"
+  },
+  {
+   "title": "Duramax-Powered 1997 AM General Hummer Wagon by Plan B Supply",
+   "price": 175000,
+   "date": "2026-12-08",
+   "url": "https://bringatrailer.com/listing/1997-am-general-hummer-18/",
+   "fam": "hummer",
+   "gen": "h1"
+  },
+  {
+   "title": "Coyote-Powered 1972 Ford Bronco by Velocity Restorations",
+   "price": 175000,
+   "date": "2026-12-09",
+   "url": "https://bringatrailer.com/listing/1972-ford-bronco-292/",
+   "fam": "bronco",
+   "gen": "early-bronco"
+  },
+  {
+   "title": "13k-Mile 2006 Hummer H1 Alpha Open Top",
+   "price": 174000,
+   "date": "2026-12-22",
+   "url": "https://bringatrailer.com/listing/2006-hummer-h1-alpha-78/",
+   "fam": "hummer",
+   "gen": "h1"
+  },
+  {
+   "title": "Custom 2025 Ford Bronco 2-Door by Vintage Modern",
+   "price": 158000,
+   "date": "2026-11-27",
+   "url": "https://bringatrailer.com/listing/2025-ford-bronco-2-door-4/",
+   "fam": "bronco",
+   "gen": "sixth-gen"
+  },
+  {
+   "title": "2024 Mercedes-Benz G550 Stronger Than Diamonds Edition",
+   "price": 147777,
+   "date": "2026-12-21",
+   "url": "https://bringatrailer.com/listing/2024-mercedes-benz-g550-11/",
+   "fam": "g-class",
+   "gen": "second-gen"
+  },
+  {
+   "title": "7k-Mile 2021 Toyota Land Cruiser URJ200 Heritage Edition",
+   "price": 136000,
+   "date": "2026-12-02",
+   "url": "https://bringatrailer.com/listing/2021-toyota-land-cruiser-107/",
+   "fam": "land-cruiser",
+   "gen": "200-series"
+  },
+  {
+   "title": "Coyote-Powered 1975 Ford Bronco",
+   "price": 133000,
+   "date": "2026-11-28",
+   "url": "https://bringatrailer.com/listing/1975-ford-bronco-211/",
+   "fam": "bronco",
+   "gen": "early-bronco"
+  }
+ ],
+ "takeaways": [
+  "**Early Bronco prices cooled.** 15 of 29 sold at a $52,000 median, down from $72,000 in November. Restomods still top the chart: a Coyote-powered 1972 by Velocity Restorations made $175,000.",
+  "**Wrangler JK sellers met the market.** 12 of 16 sold this month (7 of 17 in November), at a $23,000 median and $12,050–34,500 overall.",
+  "**Every Wrangler TJ sold.** All 14 found buyers, at a $14,500 median and a $6,000–32,500 range.",
+  "**Classic Defenders sold higher, but still only about half sold.** 11 of 20 met reserve at a $63,805 median, up from $43,250 in November.",
+  "**An early W463 is still the cheap way into a G-Class.** Four G 500 wagons sold for $20,000–48,250 (median $25,125), against a $65,000 median for 2009–18 G 550s. A 2001 G500 Cabriolet Europa made $192,000."
+ ],
+ "vs_last_month": "Biggest moves against November (groups with five or more sales in both months): Wrangler JK median up 55% ($14,800 to $23,000), classic Defender up 48% ($43,250 to $63,805), Early Bronco down 28% ($72,000 to $52,000), and Land Cruiser 80 Series down 21% ($26,500 to $21,000, on only 7 sales). Volume was lower across the board in the holiday weeks: 9 80 Series were listed against 18 in November."
+}

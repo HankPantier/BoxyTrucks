@@ -8,6 +8,7 @@
 <div class="wrap section"><div class="mr-wrap">
   <section class="mr-take"><h2 class="h-section">What the numbers say</h2>
     <ul class="mr-bullets">{% for t in r.takeaways %}<li>{{ t|md_inline }}</li>{% endfor %}</ul>
+    {% if r.vs_last_month %}<p style="max-width:820px"><strong>Vs last month:</strong> {{ r.vs_last_month }}</p>{% endif %}
   </section>
   {# M-20261222-1 (Hank approved Dec 22): kits for the first 3 trucks in the report that have one #}
   {% set _mk = [] %}{% for gr in groups %}{% if gr.gen and kit_for(gr.fam, gr.gen) and (gr.fam ~ '/' ~ gr.gen) not in _mk and _mk|length < 3 %}{% set _ = _mk.append(gr.fam ~ '/' ~ gr.gen) %}{% endif %}{% endfor %}
