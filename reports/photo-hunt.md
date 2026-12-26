@@ -238,3 +238,16 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 4. GX 550 (Unsplash "lexus gx 550 offroad").
 5. TJ Unlimited (carried over).
 6. Range Rover Classic, non-event off-road shot.
+
+## 2026-12-25 (8:17 pm run, ran late ~10:15 pm after a Chrome stall)
+- **Jimny JB74:** added `jimny-jb74-peru-mountain-trail.jpg`, Renzo Alarco / Pexels (https://www.pexels.com/photo/suzuki-jimny-in-the-mountains-14863394/): black 3-door JB74 on a dry mountain trail, Huarochirí, Peru; plate blurred. This unblocked the four JB74 Fix it items (GVM upgrade, steering wobble, 40–50 mm lift, rust-proofing), which `make_repair_shorts.py queue` had dropped after the Dec 25 blocklist of the grassy-hillside and forestry-path shots; they are queued again using Peru + Iceland. Rejected: Pexels 35441452 (Himachal) — it's the 5-door Jimny, not JB74; 15226559 (parked on road); 29847092 (parked at a lake); 40799643 (event lot with a Defender).
+- **Early Bronco (Worth + repair + pin holds):** Pexels "classic ford bronco offroad" — only 6th-gen Broncos plus one classic parked in a park (38345881). No keeper.
+- Not reached: Grenadier, LC250, 6th Gen 4Runner, GX 550.
+
+**Next run:**
+1. Early Bronco: Commons "Ford Bronco (first generation)" category, Unsplash "1970s ford bronco trail", Openverse "early bronco off road".
+2. Grenadier station wagon (Unsplash/Pexels "ineos grenadier offroad").
+3. Land Cruiser 250.
+4. 6th Gen 4Runner.
+5. GX 550.
+6. Range Rover Classic (non-event off-road).
