@@ -124,3 +124,7 @@ Requested (9, no quota error yet): the six deepened repair guides (W460 front ax
 Already on Google, marked done: bronco/full-size/tires, bronco/sixth-gen/tires, bronco/early-bronco/problems.
 Note: __gscread's header can read the referring sitemap URL instead of the inspected URL; confirm with a zoom on the header (260,50)-(760,80). Dismiss button is at (775,525) in the 1248 frame (__gscpoll's dismiss coords are CSS px).
 Next run: continue from bronco/full-size/problems.
+
+## 2026-12-26 (13:37 run)
+Requested (4): /market-report/2026-12/ (new, was unknown to Google), and the three deepened guides (W460 diff locks, 70 Series front wheel bearings, Jimny JB23 kingpins; all on Google, re-requested). Already on Google, marked done: bronco/full-size/problems, land-rover/discovery-1, land-rover/discovery-2. No quota error.
+Next run: continue from land-rover/discovery-1/years/.

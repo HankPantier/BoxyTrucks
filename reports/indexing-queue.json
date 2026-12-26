@@ -1,5 +1,12 @@
 [
  {
+  "url": "https://boxytrucks.com/market-report/2026-12/",
+  "note": "new page (December market report)",
+  "added": "2026-12-26",
+  "status": "requested",
+  "result": "2026-12-26: was unknown to Google; Indexing requested"
+ },
+ {
   "url": "https://boxytrucks.com/repairs/lexus/gx460/oil-in-the-spark-plug-wells/",
   "status": "requested",
   "date": "2026-11-27",
@@ -1295,21 +1302,24 @@
  },
  {
   "url": "https://boxytrucks.com/models/bronco/full-size/problems/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-26: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/discovery-1/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-26: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/discovery-2/",
-  "status": "todo",
+  "status": "done",
   "date": null,
-  "src": "gsc-discovered-2026-11-09"
+  "src": "gsc-discovered-2026-11-09",
+  "result": "2026-12-26: already on Google, no request needed"
  },
  {
   "url": "https://boxytrucks.com/models/land-rover/discovery-1/years/",
@@ -3229,18 +3239,21 @@
   "url": "https://boxytrucks.com/repairs/g-class/w460/diff-locks-won-t-engage/",
   "note": "deepened, re-request",
   "added": "2026-12-26",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-26: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/land-cruiser/70-series/adjust-or-replace-the-front-wheel-bearings/",
   "note": "deepened, re-request",
   "added": "2026-12-26",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-26: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/suzuki/jimny-jb23/replace-the-kingpin-bearings-and-halfshaft-seal/",
   "note": "deepened, re-request",
   "added": "2026-12-26",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-26: Indexing requested"
  }
 ]
