@@ -128,3 +128,9 @@ Next run: continue from bronco/full-size/problems.
 ## 2026-12-26 (13:37 run)
 Requested (4): /market-report/2026-12/ (new, was unknown to Google), and the three deepened guides (W460 diff locks, 70 Series front wheel bearings, Jimny JB23 kingpins; all on Google, re-requested). Already on Google, marked done: bronco/full-size/problems, land-rover/discovery-1, land-rover/discovery-2. No quota error.
 Next run: continue from land-rover/discovery-1/years/.
+
+## 2026-12-27 run (13:37)
+- Re-requested 4 deepened guides (all already on Google): Prado 150 timing belt, Y62 front hub, Pajero Gen2 sill/chassis rust, LX570 starter.
+- Queue top: 14 URLs inspected (Land Rover years/tires/problems, Lexus GX460/years pages) — all already on Google, marked indexed.
+- Pages report: Discovered - currently not indexed 52, Crawled - currently not indexed 15 (validation Failed), canonical alternates 26, noindex 5, redirects 3. Requested indexing for /buyers-kits/, /buying/, 3 field notes, Full-Size Bronco years, and W460 maintenance (already on Google). 11 requests total; no Quota Exceeded.
+- Next run: page through the rest of the 52 Discovered URLs (only 10 shown per page) and the 15 Crawled-not-indexed, then continue the queue from lexus/gx460/tires/.
