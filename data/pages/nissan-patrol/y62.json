@@ -352,7 +352,7 @@
    "time": "≈ 2 hours per side",
    "cost": "Parts plus labor",
    "symptoms": "A hum or grinding that rises with road speed, vibration through the wheel, or an ABS light.",
-   "fix": "The Y62's front bearing comes as a hub assembly with the bearing pre-greased and the ABS speed sensor attached. Patrolapart's unit fits either side. Remove the wheel, caliper and rotor and the axle nut, unplug the ABS sensor, unbolt the hub from the knuckle and fit the new assembly. Torque the hub bolts and axle nut to the manual.",
+   "fix": "The Y62's front bearing comes as a hub assembly with the bearing pre-greased and the ABS speed sensor attached. Patrolapart's unit fits either side. Remove the wheel, caliper and rotor and the axle nut, unplug the ABS sensor, unbolt the hub from the knuckle and fit the new assembly. Torque the hub bolts and axle nut to the manual. Before buying a hub, make sure the noise is a bearing. Nissan's bulletin NTB12-055I (amended September 2022) covers a clicking noise from the front or rear axle on take-off or acceleration on 2017–2022 Armadas, the US Y62. The fix there is not a hub: remove the cotter pin and axle lock nut, push the axle back, put a moderate coat of Molykote M77 grease (Nissan 44003-7S000) on the hub's bearing face, then fit the lock nut and a new cotter pin to the service manual's torque. A steady hum or growl that rises with speed points to the bearing; a click as you pull away points to the bulletin. To narrow down the side, jack the wheel up, rock it top to bottom by hand for play and spin it to feel for roughness.",
    "tools": "Axle nut socket · breaker bar · torque wrench · puller if the hub is seized",
    "parts": [
     {
@@ -364,25 +364,52 @@
      "name": "Wheel bearing & hub, 2018 Armada 5.6L",
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/nissan,2018,armada,5.6l+v8,3440133,brake+%26+wheel+hub,wheel+bearing+%26+hub,1636"
+    },
+    {
+     "name": "Front wheel bearing hub assembly, Y62 (Basco)",
+     "supplier": "Bunnings",
+     "url": "https://www.bunnings.com.au/front-wheel-bearing-hub-assembly-for-nissan-patrol-y62-5-6l-v8-2013-2022_p1052875"
     }
    ],
    "know": [
     "Nissan's genuine Y62 front hub (402021LB0C) fits either side on 2012-on Y62s and comes as an assembly with the bearings pressed in and greased.",
     "The ABS/speed sensor comes attached to the genuine hub and, per Patrolapart, can't be bought separately, so a damaged sensor means a hub.",
-    "Patrolapart listed the genuine hub at about A$1,026, which is why many owners look at aftermarket hub assemblies."
+    "Patrolapart listed the genuine hub at about A$1,026, which is why many owners look at aftermarket hub assemblies.",
+    "Aftermarket units are much cheaper: Patrolapart listed a FEBEST front hub (0282-Y62F) for either side at A$296.01, and Bunnings' Basco front hub at A$195.58 (December 2026).",
+    "Basco lists its front hub for 2013–2024 Y62 Patrols and the 2015–2020 Infiniti QX80 (Z62), with six mounting bolts and ABS.",
+    "The rear hub is a different part: Basco's rear Y62 assembly has six M14x1.5 studs on a 140 mm PCD and a 34-spline axle.",
+    "Nissan's bulletin says the axle lock nut is single-use and the cotter pin (40073-0L700) is replaced every time."
    ],
    "mistakes": [
     "Damaging the attached ABS sensor during removal, which turns a sensor fix into a hub.",
     "Not checking both sides; the same hub fits either.",
-    "Skipping the axle nut torque from the manual."
+    "Skipping the axle nut torque from the manual.",
+    "Replacing a hub for a take-off click that Nissan's bulletin fixes with grease on the hub face.",
+    "Reusing the axle lock nut or the old cotter pin."
    ],
    "refs": [
     {
      "name": "Patrolapart: genuine Nissan Patrol Y62 front hub assembly",
      "url": "https://patrolapart.com.au/product/genuine-nissan-patrol-y62-vk56-front-left-or-right-hub-assembly"
+    },
+    {
+     "name": "Nissan TSB NTB12-055I: Clicking noise from front or rear axle during take-off (NHTSA copy)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10222714-0001.pdf"
+    },
+    {
+     "name": "Patrolapart: FEBEST front wheel hub assembly, Y62",
+     "url": "https://patrolapart.com.au/product/wheel-hub-assembly-suit-nissan-patrol-y62-left-or-right-front"
+    },
+    {
+     "name": "Bunnings (Basco): Front wheel bearing hub assembly, Y62",
+     "url": "https://www.bunnings.com.au/front-wheel-bearing-hub-assembly-for-nissan-patrol-y62-5-6l-v8-2013-2022_p1052875"
+    },
+    {
+     "name": "Bunnings (Basco): Rear wheel bearing hub assembly, Y62",
+     "url": "https://www.bunnings.com.au/rear-wheel-bearing-hub-assembly-for-nissan-patrol-y62-5-6l-v8-2013-2022_p1052676"
     }
    ],
-   "cost_note": "A genuine hub is about A$1,000; aftermarket assemblies cost less."
+   "cost_note": "Genuine hub about A$1,026; aftermarket front hubs listed at A$195.58 (Basco) and A$296.01 (FEBEST) in December 2026."
   },
   {
    "title": "Serpentine belt and tensioner",

@@ -305,10 +305,10 @@
   {
    "title": "Starter replacement",
    "diff": "3 / 5",
-   "time": "Parts plus labor",
+   "time": "About 8 hours on the ground, by one owner's count",
    "cost": "Parts plus labor (the replacement starter is noticeably smaller than the original)",
    "symptoms": "A sudden no-crank, usually with no warning. The failure is typically in the solenoid, the high-current relay built onto the back of the starter.",
-   "fix": "Disconnect the battery, gain access to the starter, unplug and unbolt it, and fit the replacement. Some owners do it proactively at high mileage instead of waiting to get stranded.",
+   "fix": "Disconnect the battery, gain access to the starter, unplug and unbolt it, and fit the replacement. Some owners do it proactively at high mileage instead of waiting to get stranded. IH8MUD member airdzi's 2010 LX570 starter died at 125,125 miles; he says the failure is almost always the solenoid while the motor itself is still good. His job took about 8 hours: roughly 5 to get to and remove the old starter and 3 to fit the new one. He took off the plastic undercover (six 12 mm bolts), left the exhaust manifold on and lowered the catalytic converter instead, soaked the bolts in PB Blaster overnight and needed no heat. He rated it 6.75 out of 10. If the truck is stranded first, his thread describes an emergency start that feeds battery power straight to the starter's solenoid lead with a heavy insulated cable. It risks sparks and a short to the frame, and he says to do it at your own risk; it is a way to get home, not a fix.",
    "tools": "Metric sockets · long extensions · battery terminal wrench · new or reman starter",
    "parts": [
     {
@@ -327,16 +327,29 @@
     "Soak the fasteners with penetrating oil ahead of time, then remove the heat shields and cats, unplug the solenoid connector and release the plastic wiring retainer before unbolting the starter.",
     "Have a new solenoid connector ready; member Bryanseye says the old one will likely be brittle and snap, and it did on Scott's truck.",
     "Member Scott loosened the 19mm motor mount nut and raised the engine an inch or two to get the starter out over the frame. Teddy hadn't heard of needing to do that.",
-    "A lift makes it far easier. Members took two sessions and three days respectively doing it on the ground."
+    "A lift makes it far easier. Members took two sessions and three days respectively doing it on the ground.",
+    "After the battery is disconnected the engine may stall once the brake is released; airdzi says that's normal. Member bloc suggests leaving the ignition on for about 60 seconds before cranking.",
+    "airdzi tried tapping the solenoid with a piece of wood and it didn't work.",
+    "A wrong jumper while testing the starter relay can do far more damage than a dead starter: overLXnder bridged the wrong pins in the relay socket on his 2010 LX570, heard a pop, and was left with no crank, no click and VSC/VGRS warnings even with a new starter and relay. Lexus blamed high resistance in the junction block."
    ],
    "mistakes": [
     "Pulling the exhaust manifold when you don't need to, and breaking a stud.",
-    "Forcing the brittle solenoid connector without a spare on hand."
+    "Forcing the brittle solenoid connector without a spare on hand.",
+    "Jumping pins in the starter relay socket without the wiring diagram; follow the factory manual's starting-circuit tests instead.",
+    "Expecting a tap on the solenoid to get a dead LX570 starter going."
    ],
    "refs": [
     {
      "name": "IH8MUD: 200 starter",
      "url": "https://forum.ih8mud.com/threads/200-starter.1382006/"
+    },
+    {
+     "name": "IH8MUD: Broken starter, emergency start procedure which worked for me (2010 LX570)",
+     "url": "https://forum.ih8mud.com/threads/broken-starter-emergency-start-procedure-which-worked-for-me.1356718"
+    },
+    {
+     "name": "IH8MUD: No-crank and no click after accidental short at starter relay on 2010 LX570",
+     "url": "https://forum.ih8mud.com/threads/need-help-diagnosing-no-crank-and-no-click-after-accidental-short-at-starter-relay-on-2010-lx570.1371862/"
     }
    ]
   },

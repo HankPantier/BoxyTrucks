@@ -174,23 +174,35 @@
    "time": "Most of a day",
    "cost": "Parts plus labor",
    "symptoms": "None until it fails. Toyota New Zealand's diesel schedule replaces the timing belt at 150,000 km or 10 years (its service D, with the coolant), and Unsealed 4X4 and Auto Buyers Guide give the same 150,000 km. A 1KD without a receipt is due.",
-   "fix": "Replace the belt with its tensioner and idlers to the factory procedure. Unsealed 4X4's warning: a fragile coolant return fitting on the radiator sits right in the way and can't be replaced on its own. Break it and you're buying a radiator, so protect it before you start. The 2.8 1GD-FTV uses a chain and has no belt interval. Toyota New Zealand adds two conditions to the schedule: on unsealed or dusty roads, inspect the belt and pulleys every 30,000 km and clear dust out of the belt cover; with frequent off-road use, count engine hours as well as kilometres (the schedule equates 150 hours to 7,500 km) and change the belt by the equivalent of 150,000 km. Replace the coolant at the same time, since the schedule pairs them.",
+   "fix": "Replace the belt with its tensioner and idlers to the factory procedure. Unsealed 4X4's warning: a fragile coolant return fitting on the radiator sits right in the way and can't be replaced on its own. Break it and you're buying a radiator, so protect it before you start. The 2.8 1GD-FTV uses a chain and has no belt interval. Toyota New Zealand adds two conditions to the schedule: on unsealed or dusty roads, inspect the belt and pulleys every 30,000 km and clear dust out of the belt cover; with frequent off-road use, count engine hours as well as kilometres (the schedule equates 150 hours to 7,500 km) and change the belt by the equivalent of 150,000 km. Replace the coolant at the same time, since the schedule pairs them. Avtotachki's Prado 150 walkthrough gives the outline of the job: turn the crank clockwise until the timing marks line up, take off the tensioner and old belt, then turn the crank back 90 degrees counterclockwise so the valves can't touch the pistons if a cam moves while the belt is off. The hydraulic tensioner is compressed slowly in a vise until its holes line up and held with a 1.27 mm pin while the new belt goes on. Pull the pin, turn the engine by hand two full turns (720 degrees) and check that every mark lines up again before anything is refitted. Avtotachki gives no torque figures, so take every bolt torque from the factory manual. The same page says the dash shows a reminder when the belt is due and that the reminder has to be reset by hand; TAT's KDJ150R repair file covers that reset.",
    "tools": "Factory repair manual (Toyota TIS) · crank pulley holder · timing belt kit for 1KD-FTV",
    "parts": [
     {
      "name": "150 Series / GX460 parts catalogue (check 1KD-FTV fitment)",
      "supplier": "CruiserTeq",
      "url": "https://cruiserteq.com/150-series/"
+    },
+    {
+     "name": "Timing belt kit with hydraulic tensioner and water pump, KDJ150R 1KD-FTV (Basco)",
+     "supplier": "Bunnings",
+     "url": "https://www.bunnings.com.au/timing-belt-kit-for-toyota-prado-kdj150r-kdj155r-1kd-ftv-1kdftv_p1032121"
     }
    ],
    "know": [
     "Toyota NZ's schedule pairs the belt with the first coolant change (then coolant every 75,000 km).",
     "The 2.8 1GD-FTV (2015 on) uses a timing chain, so this job only applies to the 3.0 1KD.",
-    "Dusty-road trucks need the belt cover checked every 30,000 km under Toyota NZ's severe schedule."
+    "Dusty-road trucks need the belt cover checked every 30,000 km under Toyota NZ's severe schedule.",
+    "Intervals conflict: Toyota New Zealand's schedule and Unsealed 4X4 say 150,000 km, while Avtotachki says the manual lists 120,000 km and recommends 100,000 km. Go by the schedule for your market and the service book.",
+    "Basco's KDJ150R kit on Bunnings (fitment 11/2009–8/2015; KDJ155R to 10/2013) includes a Gates belt, the tensioner bearing, the hydraulic tensioner, a one-piece water pump, a Gates drive belt and four cam and crank seals. It was listed at A$292.72 in December 2026.",
+    "Gates lists its TCKH1511 timing kit for the KDJ150 1KD-FTV and cross-references Dayco KTBA221H, SKF VKMA91711 and Repco RTTKH1511.",
+    "Kits like Basco's bundle a water pump with the belt; check whether your kit includes one before you start."
    ],
    "mistakes": [
     "Snapping the radiator's coolant return fitting, which Unsealed 4X4 says can't be bought separately.",
-    "Going by kilometres alone on a truck that idles or crawls off-road a lot."
+    "Going by kilometres alone on a truck that idles or crawls off-road a lot.",
+    "Turning a camshaft with the belt off and the crank at the marks: Avtotachki says to back the crank 90 degrees first.",
+    "Pulling the tensioner pin and refitting covers without turning the engine two full turns by hand to recheck the marks.",
+    "Forgetting to reset the dash reminder after the job."
    ],
    "refs": [
     {
@@ -200,8 +212,25 @@
     {
      "name": "Unsealed 4X4: Toyota Prado 150 problems",
      "url": "https://unsealed4x4.com.au/toyota-prado-150-problems/"
+    },
+    {
+     "name": "Avtotachki: Replacing the timing belt on the Prado 150",
+     "url": "https://en.avtotachki.com/zamena-remnya-grm-na-prado/"
+    },
+    {
+     "name": "Bunnings (Basco): Timing belt kit for Prado KDJ150R/KDJ155R 1KD-FTV",
+     "url": "https://www.bunnings.com.au/timing-belt-kit-for-toyota-prado-kdj150r-kdj155r-1kd-ftv-1kdftv_p1032121"
+    },
+    {
+     "name": "Supercheap Auto: Gates TCKH1511 timing kit, 1KD-FTV/2KD-FTV",
+     "url": "https://www.supercheapauto.com.au/p/gates-tckh1511-timing-component-kit/SPO3378414.html"
+    },
+    {
+     "name": "TAT: 2010 Prado KDJ150R timing belt light reset",
+     "url": "https://www.tat.net.au/tatsafact/2007"
     }
-   ]
+   ],
+   "cost_note": "Basco's full kit with water pump was A$292.72 and Gates' TCKH1511 belt kit A$499 at Supercheap in December 2026; labour is most of a day."
   },
   {
    "title": "1KD injector service and seat washers",

@@ -490,7 +490,7 @@
     "time": "≈ A weekend to several, depending on what you find",
     "cost": "From a can of cavity wax to a fabrication bill",
     "symptoms": "Bubbling at the sills and rear wheel arches, flaking chassis rails and soft spring mounts. Steven Taylor's Mk2 Pajero video shows sill replacement and chassis welding on a 2.8, and BaT's 1998 Montero needed its underside treated.",
-    "fix": "Get the truck on stands, wash the underside and scrape off loose underseal. Probe the sills, the rear chassis rails and the spring mounts with a pick or screwdriver. Surface rust can be ground or blasted back, treated, primed and painted. Holed sills have to be cut out and replaced with new sections: weld-through primer on the joint faces, short stitch welds, then seam sealer and paint. Rotten chassis or spring-mount metal is structural and is a job for a fabricator. Finish by spraying a cavity coating inside the sills and rails.",
+    "fix": "Get the truck on stands, wash the underside and scrape off loose underseal. Probe the sills, the rear chassis rails and the spring mounts with a pick or screwdriver. Surface rust can be ground or blasted back, treated, primed and painted. Holed sills have to be cut out and replaced with new sections: weld-through primer on the joint faces, short stitch welds, then seam sealer and paint. Rotten chassis or spring-mount metal is structural and is a job for a fabricator. Finish by spraying a cavity coating inside the sills and rails. Where to look first: the rear sills behind the plastic bodykit, the rear chassis rails just behind the trailing arm mounts, the rear body mounts and the spring seats. Rear body mounts that are too far gone can be remade from flat and box steel using the old ones as a pattern before the old ones are cut off. Patch chassis holes with new steel let into sound metal, not plates over rot. When it's welded and painted, wax the inside of the rails and sills through the factory holes.",
     "tools": "Jack stands · pick or screwdriver · angle grinder · MIG welder · panel clamps · seam sealer · cavity-spray wand.",
     "parts": [
      {
@@ -508,7 +508,36 @@
       "supplier": "RockAuto",
       "url": "https://www.rockauto.com/en/catalog/mitsubishi,1995,montero,3.0l+v6,1207831,body+&+lamp+assembly"
      }
-    ]
+    ],
+    "know": [
+     "Autoshite member Scrubworks found the rear sills on his 1993 Mk2 Pajero 2.5 SWB had rotted out behind the plastic bodykit, so pull or look behind the kit; he says rot there near the seatbelts would fail an MOT.",
+     "The same truck's chassis was heavily surface rusted but holed in only one spot. Its rear body mounts were crusty, so he planned to make new mounts using the old ones as templates.",
+     "His underside plan: wire brush, several coats of chassis paint, then cavity wax.",
+     "On Retro Rides, Mk2 owner Ryannn said his truck had needed a chassis patch and had a fair few holes in the body. Another poster sold a Mk2 because it was so rusty underneath.",
+     "A Mk1 owner on the same thread said rust starts on the rear chassis just behind the trailing arm mounts and can go paper thin from the inside without showing a hole. That was a Mk1, not a Mk2, but it is a cheap place to probe.",
+     "Carsales' buying guide notes that the coil-sprung rear can suffer from loose trailing arm bolts and bushes, so check those while you're under there."
+    ],
+    "mistakes": [
+     "Judging the sills from the outside: bodykit mouldings hide the rot.",
+     "Tapping the chassis instead of probing it; rot from inside can leave a thin skin of paint.",
+     "Welding over rust without weld-through primer and cavity wax afterwards, which starts the rot again.",
+     "Buying a truck with fresh underseal over unknown repairs."
+    ],
+    "refs": [
+     {
+      "name": "Autoshite: Scrubworks fleet, 1993 Mitsubishi Pajero 2.5 SWB",
+      "url": "https://autoshite.com/topic/62931-scrubworks-fleet-1993-mitsubishi-pajero-25-swb"
+     },
+     {
+      "name": "Retro Rides: Tell me about Mitsubishi Shoguns/Pajeros",
+      "url": "https://forum.retro-rides.org/thread/170698/tell-me-mitsubishi-shoguns-pajeros"
+     },
+     {
+      "name": "Carsales: Buying a used Mitsubishi Pajero 1987–2010",
+      "url": "https://www.carsales.com.au/editorial/details/buying-a-used-mitsubishi-pajero-1987-2010-22865"
+     }
+    ],
+    "cost_note": "Costs run from a few cans of chassis paint and cavity wax to a fabricator's bill for rails and mounts; no source gave a typical price."
    },
    {
     "title": "V6 idles badly or stalls: check the idle control, TPS and airflow sensor",

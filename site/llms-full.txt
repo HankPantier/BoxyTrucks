@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-26
+Source: https://boxytrucks.com/ · generated 2026-12-27
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -16466,7 +16466,7 @@ The 150 uses a ladder frame (Toyota's F2 platform) with independent front suspen
 #### Timing belt (1KD-FTV 3.0 diesel)
 Difficulty 3 / 5 · time Most of a day · cost Parts plus labor
 Symptoms: None until it fails. Toyota New Zealand's diesel schedule replaces the timing belt at 150,000 km or 10 years (its service D, with the coolant), and Unsealed 4X4 and Auto Buyers Guide give the same 150,000 km. A 1KD without a receipt is due.
-Fix: Replace the belt with its tensioner and idlers to the factory procedure. Unsealed 4X4's warning: a fragile coolant return fitting on the radiator sits right in the way and can't be replaced on its own. Break it and you're buying a radiator, so protect it before you start. The 2.8 1GD-FTV uses a chain and has no belt interval. Toyota New Zealand adds two conditions to the schedule: on unsealed or dusty roads, inspect the belt and pulleys every 30,000 km and clear dust out of the belt cover; with frequent off-road use, count engine hours as well as kilometres (the schedule equates 150 hours to 7,500 km) and change the belt by the equivalent of 150,000 km. Replace the coolant at the same time, since the schedule pairs them.
+Fix: Replace the belt with its tensioner and idlers to the factory procedure. Unsealed 4X4's warning: a fragile coolant return fitting on the radiator sits right in the way and can't be replaced on its own. Break it and you're buying a radiator, so protect it before you start. The 2.8 1GD-FTV uses a chain and has no belt interval. Toyota New Zealand adds two conditions to the schedule: on unsealed or dusty roads, inspect the belt and pulleys every 30,000 km and clear dust out of the belt cover; with frequent off-road use, count engine hours as well as kilometres (the schedule equates 150 hours to 7,500 km) and change the belt by the equivalent of 150,000 km. Replace the coolant at the same time, since the schedule pairs them. Avtotachki's Prado 150 walkthrough gives the outline of the job: turn the crank clockwise until the timing marks line up, take off the tensioner and old belt, then turn the crank back 90 degrees counterclockwise so the valves can't touch the pistons if a cam moves while the belt is off. The hydraulic tensioner is compressed slowly in a vise until its holes line up and held with a 1.27 mm pin while the new belt goes on. Pull the pin, turn the engine by hand two full turns (720 degrees) and check that every mark lines up again before anything is refitted. Avtotachki gives no torque figures, so take every bolt torque from the factory manual. The same page says the dash shows a reminder when the belt is due and that the reminder has to be reset by hand; TAT's KDJ150R repair file covers that reset.
 Tools: Factory repair manual (Toyota TIS) · crank pulley holder · timing belt kit for 1KD-FTV
 
 #### 1KD injector service and seat washers
@@ -19598,9 +19598,9 @@ Fix: With the wheels on the ground, chocked and the parking brake on, remove the
 Tools: 12 mm and 14 mm sockets · 14 mm wrench · extensions · torque wrench · pry bar · paint pen · grease gun with MP grease
 
 #### Starter replacement
-Difficulty 3 / 5 · time Parts plus labor · cost Parts plus labor (the replacement starter is noticeably smaller than the original)
+Difficulty 3 / 5 · time About 8 hours on the ground, by one owner's count · cost Parts plus labor (the replacement starter is noticeably smaller than the original)
 Symptoms: A sudden no-crank, usually with no warning. The failure is typically in the solenoid, the high-current relay built onto the back of the starter.
-Fix: Disconnect the battery, gain access to the starter, unplug and unbolt it, and fit the replacement. Some owners do it proactively at high mileage instead of waiting to get stranded.
+Fix: Disconnect the battery, gain access to the starter, unplug and unbolt it, and fit the replacement. Some owners do it proactively at high mileage instead of waiting to get stranded. IH8MUD member airdzi's 2010 LX570 starter died at 125,125 miles; he says the failure is almost always the solenoid while the motor itself is still good. His job took about 8 hours: roughly 5 to get to and remove the old starter and 3 to fit the new one. He took off the plastic undercover (six 12 mm bolts), left the exhaust manifold on and lowered the catalytic converter instead, soaked the bolts in PB Blaster overnight and needed no heat. He rated it 6.75 out of 10. If the truck is stranded first, his thread describes an emergency start that feeds battery power straight to the starter's solenoid lead with a heavy insulated cable. It risks sparks and a short to the frame, and he says to do it at your own risk; it is a way to get home, not a fix.
 Tools: Metric sockets · long extensions · battery terminal wrench · new or reman starter
 
 #### Spark plugs
@@ -22214,7 +22214,7 @@ Tools: Compression and leak-down tester · spark-plug-hole air adapter and compr
 #### Sill and chassis rust repair
 Difficulty 4 / 5 · time ≈ A weekend to several, depending on what you find · cost From a can of cavity wax to a fabrication bill
 Symptoms: Bubbling at the sills and rear wheel arches, flaking chassis rails and soft spring mounts. Steven Taylor's Mk2 Pajero video shows sill replacement and chassis welding on a 2.8, and BaT's 1998 Montero needed its underside treated.
-Fix: Get the truck on stands, wash the underside and scrape off loose underseal. Probe the sills, the rear chassis rails and the spring mounts with a pick or screwdriver. Surface rust can be ground or blasted back, treated, primed and painted. Holed sills have to be cut out and replaced with new sections: weld-through primer on the joint faces, short stitch welds, then seam sealer and paint. Rotten chassis or spring-mount metal is structural and is a job for a fabricator. Finish by spraying a cavity coating inside the sills and rails.
+Fix: Get the truck on stands, wash the underside and scrape off loose underseal. Probe the sills, the rear chassis rails and the spring mounts with a pick or screwdriver. Surface rust can be ground or blasted back, treated, primed and painted. Holed sills have to be cut out and replaced with new sections: weld-through primer on the joint faces, short stitch welds, then seam sealer and paint. Rotten chassis or spring-mount metal is structural and is a job for a fabricator. Finish by spraying a cavity coating inside the sills and rails. Where to look first: the rear sills behind the plastic bodykit, the rear chassis rails just behind the trailing arm mounts, the rear body mounts and the spring seats. Rear body mounts that are too far gone can be remade from flat and box steel using the old ones as a pattern before the old ones are cut off. Patch chassis holes with new steel let into sound metal, not plates over rot. When it's welded and painted, wax the inside of the rails and sills through the factory holes.
 Tools: Jack stands · pick or screwdriver · angle grinder · MIG welder · panel clamps · seam sealer · cavity-spray wand.
 
 #### V6 idles badly or stalls: check the idle control, TPS and airflow sensor
@@ -23772,7 +23772,7 @@ Tools: Torch · basic hand tools · multimeter
 #### Front wheel hub and bearing
 Difficulty 3 / 5 · time ≈ 2 hours per side · cost Parts plus labor
 Symptoms: A hum or grinding that rises with road speed, vibration through the wheel, or an ABS light.
-Fix: The Y62's front bearing comes as a hub assembly with the bearing pre-greased and the ABS speed sensor attached. Patrolapart's unit fits either side. Remove the wheel, caliper and rotor and the axle nut, unplug the ABS sensor, unbolt the hub from the knuckle and fit the new assembly. Torque the hub bolts and axle nut to the manual.
+Fix: The Y62's front bearing comes as a hub assembly with the bearing pre-greased and the ABS speed sensor attached. Patrolapart's unit fits either side. Remove the wheel, caliper and rotor and the axle nut, unplug the ABS sensor, unbolt the hub from the knuckle and fit the new assembly. Torque the hub bolts and axle nut to the manual. Before buying a hub, make sure the noise is a bearing. Nissan's bulletin NTB12-055I (amended September 2022) covers a clicking noise from the front or rear axle on take-off or acceleration on 2017–2022 Armadas, the US Y62. The fix there is not a hub: remove the cotter pin and axle lock nut, push the axle back, put a moderate coat of Molykote M77 grease (Nissan 44003-7S000) on the hub's bearing face, then fit the lock nut and a new cotter pin to the service manual's torque. A steady hum or growl that rises with speed points to the bearing; a click as you pull away points to the bulletin. To narrow down the side, jack the wheel up, rock it top to bottom by hand for play and spin it to feel for roughness.
 Tools: Axle nut socket · breaker bar · torque wrench · puller if the hub is seized
 
 #### Serpentine belt and tensioner
