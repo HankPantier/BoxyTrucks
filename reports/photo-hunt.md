@@ -251,3 +251,15 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 4. 6th Gen 4Runner.
 5. GX 550.
 6. Range Rover Classic (non-event off-road).
+
+## 2026-12-26 (8:17 pm run)
+- **Grenadier station wagon (spec sheet held):** Pexels "ineos grenadier". The Oman aerial set (34901309/34901311/34901313, Eslam Mohammed Abdelmaksoud) looks like a Grenadier at thumbnail size but the grille reads JETOUR (a Jetour T2): rejected. 38446767/38446780 are the Ineos cycling-team support trucks on a race road with crowds and plates: rejected (event). 30666610 (Erbil desert) is already on the page. No keeper.
+- Lesson: zoom on the grille/badge before adding any Pexels "boxy SUV" result; Jetour T2 and Tank 300 get tagged as Grenadier/Defender.
+
+**Next run:**
+1. Grenadier: Commons category "Ineos Grenadier" (non-show, off-road), Unsplash "ineos grenadier".
+2. Early Bronco: Commons "Ford Bronco (first generation)", Unsplash "1970s ford bronco trail".
+3. Land Cruiser 250.
+4. 6th Gen 4Runner.
+5. GX 550.
+6. Delica L300 (kit Reel/pin have no photo).
