@@ -263,3 +263,16 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 4. 6th Gen 4Runner.
 5. GX 550.
 6. Delica L300 (kit Reel/pin have no photo).
+
+## 2026-12-27 (evening run, finished Dec 28)
+- New holds today: Lexus GX 470 Worth Short (every photo parked on a street/driveway) and Range Rover Classic Worth Short (parked-by-ruin, person by parked truck, rally-event shot).
+- GX 470: Openverse (CC0/BY/BY-SA) "lexus gx470", "gx470 trail", "lexus gx470 off road", "lexus gx 470 overland": only okchomeseller listing photos (parked); Unsplash free "lexus-gx470": parked cars/other models only. No keeper. Added to photo-outreach list.
+- Run cut short (session stalled overnight); Grenadier, Early Bronco, LC250, 6th Gen 4Runner, GX 550, Delica L300 not searched.
+
+### Next run
+1. Range Rover Classic (Worth Short held): Commons "Range Rover Classic off-road", Pexels, Unsplash
+2. Grenadier (on-trail, not a Jetour T2: zoom on the badge)
+3. Early Bronco
+4. LC250
+5. 6th Gen 4Runner
+6. GX 550
