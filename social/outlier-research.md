@@ -59,3 +59,32 @@ Read only, as @boxytrucks on Instagram. 8 accounts, oldest `last_checked` first:
 3. "jimny gvm upgrade" (7 impressions): answered by **/repairs/suzuki/jimny-jb74/upgrade-the-gvm-for-touring/**.
 
 **Format to try next week (F2): "Service interval in 15 seconds"**, one Reel/Short/TikTok built from **/models/bronco/sixth-gen/maintenance/**: the Bronco's sourced service schedule as three on-screen lines (the interval, what's due, the one people skip), one licensed photo, ending with the /r/ link. Tag the queue item `fmt_experiment: F2`. Measure 7-day views against this week's new-post averages (Instagram 158, YouTube 181, TikTok 88) and /r/ sessions. It answers a query that has shown up three weeks running and that no short video answers.
+
+## Dec 28, 2026
+
+Read only, as @boxytrucks on Instagram (no like, follow, comment or message). All 8 watchlist accounts, oldest `last_checked` first: mortysgarage (Dec 14) and the every-week the_landcruisers_official, then laurits_emil_, tomahawk.cruiser, lifeoffalkor, handsomemotors, outlandervehicles and riverhouselandrover. Dates come from each Reel's shortcode. **No TikTok grids read**: no TikTok handles are confirmed on the watchlist yet.
+
+| account | followers | median (last 12) | outliers (5x+, 5,000+ views, last 30 days) |
+|---|---|---|---|
+| the_landcruisers_official | 1,808 | 295 | none (7,006 at 24x is from Nov 19, past 30 days; newest 290) |
+| mortysgarage | 24.5K | 52,800 | none in 30 days (the 1.8M Reel is from Oct 31; newest 12.4K) |
+| laurits_emil_ | 6,933 | 18,500 | none (best recent 61.5K, 3.3x) |
+| tomahawk.cruiser | 2,549 | ~2,800 | none; no Reel since Oct 29 |
+| lifeoffalkor | 2,030 | ~4,700 | none; no Reel in the last 30 days |
+| handsomemotors | 31.5K | 68,500 | none (newest 99.4K, 1.5x) |
+| outlandervehicles | 83.3K | ~6,400 | none; no Reel since early November |
+| riverhouselandrover | 40.9K | 23,800 | none (best 106K, 4.5x) |
+
+**Outliers that pass Fit:** none, for the second week. Three accounts haven't posted a Reel in 30 days (tomahawk.cruiser, lifeoffalkor, outlandervehicles); if they stay quiet to the 60-day mark (early January) they drop. The watchlist still needs small, active accounts; next run should add two or three weekly posters from social/follow-targets.json (e.g. the GX 470 and Pajero owners followed Dec 22–26) and confirm TikTok handles.
+
+**Formats:** on YouTube, the "why/how" explainer and the cost/"worth it" reveal are both in the top 3 again (youtube-research.md); our own "Why?" #01 was the week's best post (948 across platforms). The "Keep only one" lineup has not reappeared since Dec 14.
+
+**F1 result (Keep only one, Land Cruiser, Dec 18, 10 days):** Instagram 169, YouTube 147, TikTok 122; 0 follows, 0 /r/ sessions. Against the averages of its week (158 / 181 / 88): ahead on Instagram (+7%) and TikTok (+39%), behind on YouTube (−19%). A modest win, no visits; not repeated yet.
+**F2 result (How often?, Grenadier, Dec 25, 3 days, tagged F2):** Instagram 133, YouTube 210, TikTok 127 against this week's averages 82 / 209 / 108: ahead on Instagram and TikTok, level on YouTube. The whole How often? series (Gladiator Dec 21, Bronco Dec 22, Grenadier Dec 25): YouTube 134, TikTok 75, Instagram 107; **1 /r/ session** (svc-gladiator-jt). It answers real queries ("ford bronco service intervals" no longer shows in Search Console's top 10 this week).
+
+**Demand without supply** (no outlier comment section had a repeated question; these come from this week's Bing and Search Console queries):
+1. "best year for international scout" (Bing, 4 impressions, 1 click): answered by **/models/scout/best-years/**. No short video gives the one-line answer.
+2. "landcruiser 100 series problems" (Bing, 4 impressions): answered by **/models/land-cruiser/100-series/problems/**.
+3. "lexus gx 550 years to avoid" (Google, 15 impressions, the top query for the fourth week): answered by **/models/lexus/gx550/years/**. Still no GX 550 years Short (needs licensed photos).
+
+**Format to try next week (F3): "Best year, one line".** One Reel/Short/TikTok built from **/models/scout/best-years/**: the buyer's question on screen ("Best year for an International Scout?"), one licensed off-road photo, the one-line answer and the reason from our page, ending with the /r/ link; tag `fmt_experiment: F3`. It turns a search query that Bing already sends us into a 10-second answer, and it needs one photo instead of a full years lineup. Measure 7-day views against this week's new-post averages (Instagram 82, all formats / 112 without kit Reels; YouTube 209; TikTok 108) and /r/ sessions.

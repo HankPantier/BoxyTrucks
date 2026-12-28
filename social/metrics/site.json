@@ -1734,5 +1734,309 @@
   "value": null,
   "period": "Not read: Bing Webmaster Tools showed its signed-out sign-up page (no account signed in on Chrome); never signed in",
   "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "search_clicks",
+  "label": "Search clicks",
+  "value": 6,
+  "period": "Dec 20–26",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "search_impressions",
+  "label": "Search impressions",
+  "value": 774,
+  "period": "Dec 20–26 (daily 104, 111, 73, 98, 138, 81, 169; 28 days Nov 29–Dec 26: 2.32K impressions, 21 clicks)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "search_position",
+  "label": "Average search position",
+  "value": 22.0,
+  "period": "Dec 20–26",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "pages_indexed",
+  "label": "Pages indexed",
+  "value": 1490,
+  "period": "as of Dec 28 (shown as 1.49K; 90 not indexed: 39 Discovered, 26 canonical alternates, 13 Crawled (validation failed), 9 noindex, 3 redirects)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "page_views",
+  "label": "Page views",
+  "value": 354,
+  "period": "Dec 21–27 (a Dec 27 burst of ~90 direct, low-engagement sessions from Chrome/US is in this number)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "users",
+  "label": "Users",
+  "value": 259,
+  "period": "Dec 21–27 (active users; 276 sessions, 256 first visits, 33% engaged)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_instagram",
+  "label": "Sessions from Instagram",
+  "value": 9,
+  "period": "Dec 21–27 (instagram 5 + instagram.com 3 + ig 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_x",
+  "label": "Sessions from X",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_pinterest",
+  "label": "Sessions from Pinterest",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_tiktok",
+  "label": "Sessions from TikTok",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_reddit",
+  "label": "Sessions from Reddit",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_youtube",
+  "label": "Sessions from YouTube",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_google",
+  "label": "Sessions from Google",
+  "value": 7,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_chatgpt",
+  "label": "Sessions from ChatGPT",
+  "value": 19,
+  "period": "Dec 21–27 (28 days Nov 30–Dec 27: 159)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_facebook",
+  "label": "Sessions from Facebook",
+  "value": 10,
+  "period": "Dec 21–27 (facebook.com 5 + facebook 4 + m.facebook.com 1; Page created Dec 23)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_bing",
+  "label": "Sessions from Bing",
+  "value": 30,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_duckduckgo",
+  "label": "Sessions from DuckDuckGo",
+  "value": 22,
+  "period": "Dec 21–27 (duckduckgo 21 + noai.duckduckgo.com 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_perplexity",
+  "label": "Sessions from Perplexity",
+  "value": 0,
+  "period": "Dec 21–27 (28 days: 10)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "sessions_ai_other",
+  "label": "Sessions from other AI assistants (Gemini, Copilot, Claude, Meta AI)",
+  "value": 0,
+  "period": "Dec 21–27 (none of the four appeared)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks",
+  "label": "Affiliate clicks",
+  "value": 5,
+  "period": "Dec 21–27 (5 users)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "newsletter_signups",
+  "label": "Newsletter signups",
+  "value": 1,
+  "period": "Dec 21–27 (newsletter_confirmed 6)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "deal_clicks",
+  "label": "Deal clicks",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "deal_code_copies",
+  "label": "Deal code copies",
+  "value": 0,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "form_submits",
+  "label": "Form submits",
+  "value": 2,
+  "period": "Dec 21–27 (5 form_start)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "buyers_kit_clicks",
+  "label": "Buyer's Kit clicks",
+  "value": 1,
+  "period": "Dec 21–27 (buyers_kit_view 89, buyers_kit_dismiss 1)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/4runner/2nd-gen/tires/",
+  "value": 1,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/land-cruiser/250-series/tires/",
+  "value": 1,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/land-cruiser/prado-120/tires/",
+  "value": 1,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /models/land-rover/lr4/tires/",
+  "value": 1,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "affiliate_clicks_page",
+  "label": "Affiliate clicks: /repairs/range-rover/classic/viscous-coupling-replacement/",
+  "value": 1,
+  "period": "Dec 21–27",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/fix-g-class-g500",
+  "value": 2,
+  "period": "Dec 21–27 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/gifts",
+  "value": 1,
+  "period": "Dec 21–27 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/svc-gladiator-jt",
+  "value": 1,
+  "period": "Dec 21–27 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "shortlink_sessions",
+  "label": "Short-link sessions: /r/why-80-series",
+  "value": 1,
+  "period": "Dec 21–27 (utm_campaign)",
+  "source": "GA4"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "genai_impressions",
+  "label": "Google AI Overviews / AI Mode impressions",
+  "value": 74,
+  "period": "Dec 20–26 (1 click, Prado 120 tires; top pages: G-Class W463 26, Land Cruiser 300 4, Jimny JB74 4, K5 Blazer 1st gen 3, Land Cruiser 250 3)",
+  "source": "Search Console"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "bing_clicks",
+  "label": "Bing search clicks",
+  "value": 22,
+  "period": "Dec 21–26 (Bing Webmaster Tools \"7 D\" shows six days; top queries: pinzgauer 25 impressions, best year for international scout 4 (1 click), landcruiser 100 series problems 4, 1988/1989 4runners to avoid 4, land cruiser 70 years in the us 3)",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "bing_impressions",
+  "label": "Bing search impressions",
+  "value": 636,
+  "period": "Dec 21–26",
+  "source": "Bing Webmaster Tools"
+ },
+ {
+  "week": "2026-12-28",
+  "metric": "bing_ai_citations",
+  "label": "Bing AI citations",
+  "value": 647,
+  "period": "Dec 21–26 (was 251 for Dec 14–20; avg 15 cited pages a day; top cited: GX470 vs 4Runner 4th Gen 69, Cherokee XJ tires 38, LX450 28, TJ Unlimited specs 22, 6th Gen Bronco rear-shock corrosion 22; grounding queries: \"No data available\")",
+  "source": "Bing Webmaster Tools"
  }
 ]

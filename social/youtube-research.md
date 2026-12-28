@@ -173,3 +173,38 @@ The 80 Series dominates this week's grid (5 of the top relevant outliers), the w
 **Last week's experiments:** (1) **Experiment E (hidden detail) did not run for the second week**: E2 and E3 are still queued, no Short was tagged EXP-E. (2) "Why" titles as the tire default were **not applied** (1 of 5); this week the plain titles averaged 182 vs 147 for the one "why" title, so the plain title is not the problem it looked like last week (one post is not a test). (3) Years refill: **3 years Shorts went out (plan 7)** and the new-Short average rose from 146 to 181.
 
 **YouTube change for next week:** (1) **Years to avoid every day** at 12:47: they average 401 this week vs 175 tires and 123 Fix it. (2) Replace the finished tire series with a **"why/how" explainer** from our own data, YouTube's pattern 2 (e.g. "Why a Land Cruiser 80 has a locking center diff", from the 80 Series page), tagged EXP-F; measure 7-day views vs 181. (3) Post **E2 and E3** or drop Experiment E. Last week's experiment did not beat our average because it did not run.
+
+## Dec 28, 2026
+
+Read only, Boxy Trucks channel (UCDYI1l32dLwGjMLcoQvodGQ) → Insights → Research, Shorts. The page has a new layout: a filterable grid (publish date, outlier score, views, subscribers) and an **"Analyze videos"** button in place of "Analyze title patterns".
+
+**Relevant outliers (multiple · views · channel subscribers):**
+- "How the 80 Series Land Cruiser 4WD System Works" · >100x · 619K · Dan And Dave's Garage (19.6K). The same question as our "Why?" #01 (80 Series center diff).
+- "100 Series Toyota Land Cruiser Buyers Guide" · >100x · 187K · Jake Tiesler Auto (23.1K)
+- "Why I wouldn't buy a Jeep." · >100x · 692K · 4Runner Lifestyle (74.2K)
+- "My new triple locked 80 series Land Cruiser!" · 96x · 97K · shootandcruise (**3.21K subs**)
+- "I Love My Jeep Cherokee XJ" · 55x · 216K · Motor Mike Media (**4.38K subs**)
+- "This is how much it cost me to restore a 1983 Toyota Land Cruiser. No labor cost" · 35x · 317K · Morty's Garage (5.32K). The cost reveal, fourth week in the grid.
+- "The XJ Cherokee is Going Up in Value" · 30x · 354K · Dust Runners Automotive Journal (183K)
+- "What actually makes the 5th gen 4Runner so reliable?" · 18x · 247K · CarsNoCap (13.6K)
+- "Our 1984 Toyota Land Cruiser FJ60 with 255k miles" · 15x · 31K · Mission Off-Road (**1.86K subs**)
+- "One Fails: Jeep vs Ford vs Land Rover" · 15x · 874K · The Fast Lane Car (1.6M)
+- Pattern only (general auto): "SAME ENGINE. 10x PRICE." (64x, 2.8M), "My Land Cruiser Isn't Street Legal" (>100x, 1.3M), "Which one makes the most sense for the way you drive?" (>100x, 815K).
+
+**YouTube's pattern summary ("Analyze videos", 80 top Shorts in our niche, 68M+ views):**
+1. **Curiosity and contrarian hooks**: a surprising reason, hidden truth or counter-take the viewer wants resolved ("Here's why the Mercedes G Wagon is so expensive!", "Why I wouldn't buy a Jeep.").
+2. **Direct comparisons (X vs Y)**: two vehicles, trims or parts head to head ("One Fails: Jeep vs Ford vs Land Rover", "Jeep Wrangler VS Jeep Gladiator").
+3. **Buyer warnings and "worth it" framing**: for people researching a purchase ("Don't Waste $15K! Lexus GX 550 2nd Row Features", "Don't Buy A Jeep Until You Watch This!").
+Pattern 3 is new in the top 3 and is exactly our years-to-avoid and What's it worth formats; "why/how" explainers (pattern 2 for four weeks) now sit inside pattern 1.
+
+**How our Shorts did this week (Dec 21–27, 13 new Shorts, average 209 views, was 181):**
+- **Why? #01 (80 Series center diff, EXP-F):** **499** in 4 days, the best new Short (95% viewed, 20.0% stayed). 83% of its first 48 hours came from YouTube search.
+- **What's it worth (3):** G 500 429, 3rd Gen 4Runner 234, CJ-5 233 = 299 average (G 500 64% / 22.3%; 4Runner 76% / 16.9%).
+- **Years to avoid (1):** 4Runner 5th Gen 206 (5 days). Only one went out; the queue is empty (7 held for photos).
+- **How often? (F2 format, 3 in the week):** Grenadier 210, Bronco 112 (359% viewed, 22.9% stayed), Gladiator 80 (81% / 22.7%) = 134. Defender (Dec 28) 20 so far.
+- **Fix it (3):** 80 Series Birfield 169, G 500 connector 176, CJ-5 bearings 125 = 157. **Which would you buy? #03 (JL vs Bronco):** 162 in 1 day. **Holiday Willys:** 76 (13.2% stayed).
+- **Retention, top 3 vs bottom 3:** Why? 95% / 20.0%, G 500 worth 64% / 22.3%, 4Runner worth 76% / 16.9% against Willys (n/a) / 13.2%, Gladiator service 81% / 22.7%, Bronco service 359% / 22.9%. **Winners differ on reach, not retention**, for the fourth week: the short service clips held as well or better.
+
+**Last week's experiments:** (1) Years to avoid every day: **not done** (1 of 7; queue empty). (2) **"Why/how" explainer (EXP-F): done once, and it beat our average: 499 vs 181 (+176%)**, and 948 across the three platforms, the week's best post. (3) Experiment E: not posted for the third week; dropped.
+
+**YouTube change for next week:** (1) Make **"Why?"** a series: **3 a week** in the midday slot (e.g. why a Prado 120 has a Torsen center diff, why a G 500's three lockers engage in order, why the 100 Series IFS was a trade-off), each from its own page, tagged EXP-F2..F4; measure 7-day views vs 209 (this week's average) and vs 499 (Why? #01). (2) Use YouTube's new pattern 3 on the years Shorts that come back: lead with the warning ("Don't buy a … until …") from our own sourced data. (3) Experiment E is dropped.
