@@ -134,3 +134,8 @@ Next run: continue from land-rover/discovery-1/years/.
 - Queue top: 14 URLs inspected (Land Rover years/tires/problems, Lexus GX460/years pages) — all already on Google, marked indexed.
 - Pages report: Discovered - currently not indexed 52, Crawled - currently not indexed 15 (validation Failed), canonical alternates 26, noindex 5, redirects 3. Requested indexing for /buyers-kits/, /buying/, 3 field notes, Full-Size Bronco years, and W460 maintenance (already on Google). 11 requests total; no Quota Exceeded.
 - Next run: page through the rest of the 52 Discovered URLs (only 10 shown per page) and the 15 Crawled-not-indexed, then continue the queue from lexus/gx460/tires/.
+
+## 2026-12-28 run (13:37)
+- Re-requested 3 deepened guides (all on Google): G63 plugs/coils, Y62 inner CV boot, SJ tailgate window.
+- From Pages > Discovered - currently not indexed: requested CJ-5, CJ-7, CJ-8 and Comanche MJ maintenance pages (all "URL is not on Google").
+- 7 requests, no Quota Exceeded. The Discovered list only shows 10 rows per page; next run: set rows to 100 and work further down.

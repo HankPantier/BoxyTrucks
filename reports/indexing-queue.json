@@ -1831,10 +1831,11 @@
  },
  {
   "url": "https://boxytrucks.com/models/jeep/cj-5/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-26",
   "src": "deep-dive-2026-11-26",
-  "note": "new or updated page Nov 26"
+  "note": "new or updated page Nov 26",
+  "result": "2026-12-28: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/cj-7/fuel-gauge-reads-wrong-or-dead-sender-ground-and/",
@@ -1852,10 +1853,11 @@
  },
  {
   "url": "https://boxytrucks.com/models/jeep/cj-7/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-26",
   "src": "deep-dive-2026-11-26",
-  "note": "new or updated page Nov 26"
+  "note": "new or updated page Nov 26",
+  "result": "2026-12-28: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/cj-8/t-5-jumping-out-of-gear-rebuild-or-swap/",
@@ -1887,10 +1889,11 @@
  },
  {
   "url": "https://boxytrucks.com/models/jeep/cj-8/maintenance/",
-  "status": "todo",
+  "status": "requested",
   "date": "2026-11-26",
   "src": "deep-dive-2026-11-26",
-  "note": "new or updated page Nov 26"
+  "note": "new or updated page Nov 26",
+  "result": "2026-12-28: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/pajero/pajero-gen1/rear-trailing-arm-bolts-and-bushes/",
@@ -3011,8 +3014,9 @@
  },
  {
   "url": "https://boxytrucks.com/models/jeep/comanche-mj/maintenance/",
-  "status": "todo",
-  "date": "2026-11-27"
+  "status": "requested",
+  "date": "2026-11-27",
+  "result": "2026-12-28: Indexing requested"
  },
  {
   "url": "https://boxytrucks.com/models/jeep/grand-wagoneer/maintenance/",
@@ -3332,18 +3336,21 @@
   "url": "https://boxytrucks.com/repairs/g-class/g63-amg/spark-plugs-and-ignition-coils/",
   "note": "deepened, re-request",
   "added": "2026-12-28",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-28: on Google; deepened, indexing re-requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/nissan-patrol/y62/front-inner-cv-boot/",
   "note": "deepened, re-request",
   "added": "2026-12-28",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-28: on Google; deepened, indexing re-requested"
  },
  {
   "url": "https://boxytrucks.com/repairs/jeep/sj-wagoneer/fix-the-power-tailgate-window/",
   "note": "deepened, re-request",
   "added": "2026-12-28",
-  "status": "queued"
+  "status": "requested",
+  "result": "2026-12-28: on Google; deepened, indexing re-requested"
  }
 ]
