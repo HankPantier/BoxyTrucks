@@ -56,3 +56,12 @@ One draft this week (the IH8MUD 100-to-80 thread above; only page 1 of 3 could b
 - MBWorld/ClubGWagen, Toyota-4Runner.org: search returned only 2025-or-older threads
 - Reddit: site-restricted searches were refused by the search proxy
 
+
+## Checked and skipped (2026-12-28)
+No drafts this week: nothing fresh, open, unanswered and on a topic our pages cover could be read and confirmed.
+- 4Runner6G: stock-tires-sizes-trim-appearances.13879 (Dec 18, 13 replies, already answered: offset, wheel width and fascia differences); 1st-drive-1st-impressions.13803 (Dec 11, impressions, ESE question answered); heated-cooled-seats-not-working-well.13867 (Dec 16, 2 pages, not a topic our 6th-gen pages cover, and Hank's 4Runner is a 2024); has-anyone-upgraded-their-battery-to-an-agm-battery.13889 (Dec 20) could not be opened (fetch blocked, not indexed by search)
+- IH8MUD 100 Series listing loaded (Dec 28) with fresh threads: 1998-lc100-no-cabin-heat-despite-clear-heater-cores-and-hot-supply-hoses-stumped.1387537 (Dec 27, 6 replies), 99-lc-maxing-out-at-4k-rpm.1387557 (Dec 28, 0 replies), need-help-identifying-oil-leak-oil-pump-cover.1387567 (Dec 28, 0 replies). None could be opened (fetch blocked, not yet indexed by search), so not suggested. Worth a manual look. what-was-the-reasoning-for-a-timing-belt-and-not-a-chain.1387546 (Dec 27, 16 replies, answered). new-to-me-2005-lx470-clear-coolant...1387395 blocked again. hokies-2005-lx470-here-we-go-again.1384444 (Aug–Dec, ownership recap, no question)
+- IH8MUD 100-to-80 thread (1387296) already suggested Dec 21
+- Toyota-4Runner.org: new-4runner-owner-looking-for-advice.317914 and able-to-buy-less-than-stick-on-2026.317817 returned site errors; gen-5-or-6-thoughts-on-this.313611 (2024, opinion thread)
+- MBWorld/ClubGWagen, Expedition Portal: search returned only 2025-or-older threads
+- Reddit: site-restricted search was refused by the search proxy; a plain search returned no Reddit results
