@@ -170,7 +170,7 @@
    "time": "2–3 hours",
    "cost": "Parts plus labor",
    "symptoms": "Misfire codes (P0300-series), rough idle, hesitation under boost. Often the plugs' age is simply unknown.",
-   "fix": "Remove the engine covers and intake trim, pull each coil, and replace all eight plugs with Mercedes-spec plugs torqued to the service manual figure. Euro Premium Parts' M157 guide recommends inspecting or replacing the coils at the same time, at about 40,000–50,000 miles. Before replacing a coil, check its connector and boot for oil.",
+   "fix": "Remove the engine covers and intake trim, pull each coil, and replace all eight plugs with Mercedes-spec plugs torqued to the service manual figure. Euro Premium Parts' M157 guide recommends inspecting or replacing the coils at the same time, at about 40,000–50,000 miles. Before replacing a coil, check its connector and boot for oil. 8020 Automotive's M157 guide, which lists the 2013–2018 G63 among the trucks using this engine, says to expect plugs about every 40,000 miles on a stock engine and as often as every 15,000–25,000 miles on a tuned one, and recommends changing all eight at once. On a misfire, swap the suspect cylinder's coil with a neighbour's and clear the codes: if the misfire follows the coil, the coil is bad; if it stays put, look at the plug, the boot and the connector.",
    "tools": "Thin-wall spark plug socket · extensions and swivel · torque wrench · dielectric grease",
    "parts": [
     {
@@ -182,6 +182,27 @@
      "name": "Bosch ignition coil kit 276 906 05 01 (×8, listed 2013–18 G63)",
      "supplier": "FCP Euro",
      "url": "https://www.fcpeuro.com/products/mercedes-ignition-coil-kit-bosch-2769060501-kit-iskm278e"
+    }
+   ],
+   "know": [
+    "8020 Automotive lists plugs among the M157's common problems alongside the timing chain, timing cover and coolant hoses.",
+    "Tuned M157s misfire on the factory plugs more often; 8020 Automotive says heavily tuned engines may need colder plugs to prevent pre-ignition.",
+    "On MBWorld's GL63 forum, owners point out that Bosch's plug kit for the M278, M157 and M152 includes the special socket, and that indexing shouldn't be needed with those plugs.",
+    "A misfire left alone can damage the catalytic converters, so don't drive on a flashing check-engine light."
+   ],
+   "mistakes": [
+    "Changing only the misfiring cylinder's plug instead of all eight.",
+    "Replacing a coil without checking its boot and connector for oil from the camshaft magnets.",
+    "Guessing the plug torque: take it from the service manual."
+   ],
+   "refs": [
+    {
+     "name": "8020 Automotive: The 5 most common Mercedes M157 AMG engine problems",
+     "url": "https://8020automotive.com/the-5-most-common-mercedes-m157-amg-engine-problems/"
+    },
+    {
+     "name": "MBWorld (GL63/GLS63 forum): Spark plug R&R",
+     "url": "https://mbworld.org/forums/gl63-amg-gls63-x166-x167/776325-spark-plug-r-r.html"
     }
    ]
   },

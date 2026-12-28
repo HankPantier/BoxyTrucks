@@ -1,6 +1,6 @@
 # BoxyTrucks: full model guides
 
-Source: https://boxytrucks.com/ · generated 2026-12-27
+Source: https://boxytrucks.com/ · generated 2026-12-28
 
 Verify every fluid, capacity and torque figure against the factory manual for the exact vehicle. Disclaimer: https://boxytrucks.com/about/disclaimer/
 
@@ -5779,7 +5779,7 @@ Under the AMG trim, the G 63 is still a W463. The body sits on a separate ladder
 #### Spark plugs & ignition coils (M157)
 Difficulty 2 / 5 · time 2–3 hours · cost Parts plus labor
 Symptoms: Misfire codes (P0300-series), rough idle, hesitation under boost. Often the plugs' age is simply unknown.
-Fix: Remove the engine covers and intake trim, pull each coil, and replace all eight plugs with Mercedes-spec plugs torqued to the service manual figure. Euro Premium Parts' M157 guide recommends inspecting or replacing the coils at the same time, at about 40,000–50,000 miles. Before replacing a coil, check its connector and boot for oil.
+Fix: Remove the engine covers and intake trim, pull each coil, and replace all eight plugs with Mercedes-spec plugs torqued to the service manual figure. Euro Premium Parts' M157 guide recommends inspecting or replacing the coils at the same time, at about 40,000–50,000 miles. Before replacing a coil, check its connector and boot for oil. 8020 Automotive's M157 guide, which lists the 2013–2018 G63 among the trucks using this engine, says to expect plugs about every 40,000 miles on a stock engine and as often as every 15,000–25,000 miles on a tuned one, and recommends changing all eight at once. On a misfire, swap the suspect cylinder's coil with a neighbour's and clear the codes: if the misfire follows the coil, the coil is bad; if it stays put, look at the plug, the boot and the connector.
 Tools: Thin-wall spark plug socket · extensions and swivel · torque wrench · dielectric grease
 
 #### Camshaft-adjuster magnets leaking oil
@@ -9690,7 +9690,7 @@ Tools: Carb kit with specs · carb cleaner · vacuum gauge · timing light · fo
 #### Fix the power tailgate window
 Difficulty 2 / 5 · time ≈ 2–4 hours · cost Parts plus labor
 Symptoms: The rear glass won't drop, so the tailgate can't be opened, or the glass binds and stalls. On 1970–83 trucks the key switch could stick on (recall 87V-178).
-Fix: Test the dash switch and the key switch in the tailgate first. If the motor hums but nothing moves, lower the glass by hand, open the inner panel and inspect the lifter cushions, lifter bar and glass channels. Replace worn cushions and channels, lube the tracks, and fit a new switch kit if the old one is intermittent. Ask a dealer whether the recall work was ever done.
+Fix: Test the dash switch and the key switch in the tailgate first. If the motor hums but nothing moves, lower the glass by hand, open the inner panel and inspect the lifter cushions, lifter bar and glass channels. Replace worn cushions and channels, lube the tracks, and fit a new switch kit if the old one is intermittent. Ask a dealer whether the recall work was ever done. Michael Baxter's tailgate guide, hosted by the International Full Size Jeep Association, starts from how the circuit works: the whole system grounds through the dash switch, and the chain runs through the safety switch in the upper left of the tailgate, the window motor and the regulator that actually moves the glass. IFSJA's switch procedure checks the tailgate key switch with a test lamp on each wire as the switch is turned up and down, and replaces the switch if the lamp doesn't light. A dead tailgate matters more on these trucks than most: as Jalopnik's Grand Wagoneer project put it, the tailgate won't open unless the glass is down.
 Tools: Trim tools · test light or multimeter · sockets · silicone or lithium lube
 
 #### Patch floors, rockers and lower quarters
@@ -23790,7 +23790,7 @@ Tools: Socket set · drain tray · coolant funnel · torque wrench
 #### Front inner CV boot
 Difficulty 3 / 5 · time ≈ 3 hours per side · cost Parts plus labor
 Symptoms: Grease flung around the inside of the wheel or on the suspension, or a clicking CV joint on full lock.
-Fix: Replace a split boot before dirt gets into the joint. Remove the driveshaft from the hub and diff, cut off the old boot, clean out the old grease, pack the joint with the sachet of CV grease supplied, and fit the new boot and clamps. Patrolapart says lifted trucks put extra strain on the boots.
+Fix: Replace a split boot before dirt gets into the joint. Remove the driveshaft from the hub and diff, cut off the old boot, clean out the old grease, pack the joint with the sachet of CV grease supplied, and fit the new boot and clamps. Patrolapart says lifted trucks put extra strain on the boots. While the shaft is out, look at the outer boot on the same shaft and at the boots on the other side; Repco's CV-boot guide notes damage isn't always obvious. If the old boot has been split for a while and the joint clicks or the grease is gritty, a boot alone won't save it: replace the joint or the shaft.
 Tools: Axle nut socket · CV clamp pliers · circlip pliers · torque wrench
 
 ### Baseline service

@@ -243,7 +243,7 @@
    "time": "≈ 2–4 hours",
    "cost": "Parts plus labor",
    "symptoms": "The rear glass won't drop, so the tailgate can't be opened, or the glass binds and stalls. On 1970–83 trucks the key switch could stick on (recall 87V-178).",
-   "fix": "Test the dash switch and the key switch in the tailgate first. If the motor hums but nothing moves, lower the glass by hand, open the inner panel and inspect the lifter cushions, lifter bar and glass channels. Replace worn cushions and channels, lube the tracks, and fit a new switch kit if the old one is intermittent. Ask a dealer whether the recall work was ever done.",
+   "fix": "Test the dash switch and the key switch in the tailgate first. If the motor hums but nothing moves, lower the glass by hand, open the inner panel and inspect the lifter cushions, lifter bar and glass channels. Replace worn cushions and channels, lube the tracks, and fit a new switch kit if the old one is intermittent. Ask a dealer whether the recall work was ever done. Michael Baxter's tailgate guide, hosted by the International Full Size Jeep Association, starts from how the circuit works: the whole system grounds through the dash switch, and the chain runs through the safety switch in the upper left of the tailgate, the window motor and the regulator that actually moves the glass. IFSJA's switch procedure checks the tailgate key switch with a test lamp on each wire as the switch is turned up and down, and replaces the switch if the lamp doesn't light. A dead tailgate matters more on these trucks than most: as Jalopnik's Grand Wagoneer project put it, the tailgate won't open unless the glass is down.",
    "tools": "Trim tools · test light or multimeter · sockets · silicone or lithium lube",
    "parts": [
     {
@@ -265,6 +265,38 @@
      "name": "Tailgate glass window channel, 1968–1991",
      "supplier": "Team Grand Wagoneer",
      "url": "https://teamgrandwagoneer.com/tailgate-glass-window-channel-gw-1968-1991/"
+    }
+   ],
+   "know": [
+    "IFSJA's switch discussion notes that the rear defroster's dash light is powered from the same tailgate feed, so if that light comes on, power is reaching the tailgate.",
+    "Jalopnik's 1986 Grand Wagoneer got its tailgate glass working again with a junkyard switch after a temporary electrical-tape fix.",
+    "On a 1977 Wagoneer, Jedi.com's owner found the motor wrapped in a rag behind the seat and the dash switch missing; a used switch plugged straight back into the original connector.",
+    "A CarGurus answer for a 1988 Grand Wagoneer says the rear switch can be reached without removing the glass: lower the tailgate, remove the trim strips, carpet and access panel, then unbolt the regulator."
+   ],
+   "mistakes": [
+    "Replacing the motor before testing the dash switch, the key switch and the safety switch.",
+    "Forcing the glass by hand at an angle; lower it slowly and evenly."
+   ],
+   "refs": [
+    {
+     "name": "IFSJA (Michael Baxter): How to troubleshoot an electric rear window problem and take your tailgate apart",
+     "url": "https://www.ifsja.org/tech/tailgate/tailgate.html"
+    },
+    {
+     "name": "IFSJA: Rear switch for tailgate window, test procedure",
+     "url": "https://ifsja.org/tech/tailgate/tgswitch2.html"
+    },
+    {
+     "name": "IFSJA: Rear switch for tailgate window, discussion",
+     "url": "https://www.ifsja.org/tech/tailgate/tgswitch.html"
+    },
+    {
+     "name": "Jalopnik: The electrical gremlins have left my $800 Jeep Grand Wagoneer",
+     "url": "https://jalopnik.com/praise-the-car-gods-the-electrical-gremlins-have-left-m-1823709129"
+    },
+    {
+     "name": "Jedi.com: '77 Wagoneer tailgate window motor repair",
+     "url": "https://jedi.com/wagoneer-tailgate-window-motor"
     }
    ]
   },

@@ -1248,10 +1248,11 @@
     "path": "nissan-patrol/y62/front-inner-cv-boot",
     "impr_pre_drop": 9,
     "words_main": 222,
-    "status": "todo",
+    "status": "done",
     "kind": "indexed",
     "note": "Dec 7: indexed guide under 600 words that earned impressions before the Nov 21 drop; deepen first (Hank: \"deepen the indexed guides before adding new ones\")",
-    "note2": "Dec 24: skipped; only Patrolapart product pages and non-Y62 manuals (2008 Armada TA60, GQ/GU) found; needs a Y62-specific procedure source"
+    "note2": "Dec 24: skipped; only Patrolapart product pages and non-Y62 manuals (2008 Armada TA60, GQ/GU) found; needs a Y62-specific procedure source",
+    "done": "2026-12-28"
    },
    {
     "path": "range-rover/l405/front-lower-control-arms",
@@ -1409,12 +1410,14 @@
    {
     "path": "jeep/sj-wagoneer/fix-the-power-tailgate-window",
     "impr_90d": 11,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-28"
    },
    {
     "path": "g-class/g63-amg/spark-plugs-and-ignition-coils",
     "impr_90d": 11,
-    "status": "todo"
+    "status": "done",
+    "done": "2026-12-28"
    },
    {
     "path": "jeep/yj/replace-leaf-springs-shackles-and-bushings",
@@ -1471,7 +1474,8 @@
    "2026-12-15: GX 470 exhaust manifold (CarSpec, 2 IH8MUD threads, ClubLexus; ~660 words) and GX 550 TPMS/rotation (2 Lexus GX Forum threads; ~600 words). Tire pass finished the same day.",
    "2026-12-16: deepened lx470 AHC sensor lift, TJ rear main seal, 4Runner 6th gen brake-squeal TSB (W460 diff locks skipped today: forum sources found were all W463).",
    "2026-12-17: 3 deepened (4Runner 5G ATF drain and fill, FJ Cruiser release bearing TSB, Y62 ATF service). W460 diff locks still skipped: sources found were W463 only.",
-   "2026-12-27: deepened Prado 150 1KD timing belt (Avtotachki procedure, Basco/Gates kits, interval conflict flagged), Y62 front hub (Nissan TSB NTB12-055I take-off click, Basco/FEBEST hubs), Pajero Gen2 sill and chassis rust (Autoshite Mk2 build, Retro Rides, Carsales), LX570 starter (2 IH8MUD threads). LX570 and Pajero rows removed from repair_noindex."
+   "2026-12-27: deepened Prado 150 1KD timing belt (Avtotachki procedure, Basco/Gates kits, interval conflict flagged), Y62 front hub (Nissan TSB NTB12-055I take-off click, Basco/FEBEST hubs), Pajero Gen2 sill and chassis rust (Autoshite Mk2 build, Retro Rides, Carsales), LX570 starter (2 IH8MUD threads). LX570 and Pajero rows removed from repair_noindex.",
+   "2026-12-28: deepened G63 M157 plugs and coils (8020 Automotive, MBWorld), Y62 front inner CV boot (Patrolapart genuine/FEBEST kits, Supercheap, Repco), SJ Wagoneer power tailgate window (IFSJA Baxter guide + switch test, Jalopnik, Jedi.com). 4Runner 1st-gen sunroof skipped: sources found were 3rd-gen/80-series only."
   ],
   "log": [
    "2026-12-18: deepened LX600 engine recall, Pajero Gen2 flashing 4WD light, square Suburban auto-to-manual hubs. Skipped W460 diff locks (sources found were W463 only) and 300 Series hatch (sources were LC250).",

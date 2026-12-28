@@ -507,13 +507,42 @@
    "time": "≈ 3 hours per side",
    "cost": "Parts plus labor",
    "symptoms": "Grease flung around the inside of the wheel or on the suspension, or a clicking CV joint on full lock.",
-   "fix": "Replace a split boot before dirt gets into the joint. Remove the driveshaft from the hub and diff, cut off the old boot, clean out the old grease, pack the joint with the sachet of CV grease supplied, and fit the new boot and clamps. Patrolapart says lifted trucks put extra strain on the boots.",
+   "fix": "Replace a split boot before dirt gets into the joint. Remove the driveshaft from the hub and diff, cut off the old boot, clean out the old grease, pack the joint with the sachet of CV grease supplied, and fit the new boot and clamps. Patrolapart says lifted trucks put extra strain on the boots. While the shaft is out, look at the outer boot on the same shaft and at the boots on the other side; Repco's CV-boot guide notes damage isn't always obvious. If the old boot has been split for a while and the joint clicks or the grease is gritty, a boot alone won't save it: replace the joint or the shaft.",
    "tools": "Axle nut socket · CV clamp pliers · circlip pliers · torque wrench",
    "parts": [
     {
      "name": "Right or left front inner CV boot kit, Y62 VK56 (Febest)",
      "supplier": "Patrolapart",
      "url": "https://patrolapart.com.au/product/right-or-left-front-inner-cv-boot-kit-nissan-patrol-y62-vk56"
+    }
+   ],
+   "know": [
+    "Patrolapart sells a genuine Nissan front inner boot kit for the Y62 (C9GDA1LB0B) and a FEBEST alternative (0215-Y62) listed at A$44.",
+    "Supercheap Auto lists the same FEBEST 0215-Y62 kit as 98.5 x 97 x 29 mm at A$44.99 (December 2026).",
+    "The front outer, rear inner and rear outer boots are separate kits, so order by position.",
+    "Patrolapart's rear-boot listing says Y62 boots can split, tear or perish from age, heat and off-road use, and that a split boot left alone leads to rapid joint failure."
+   ],
+   "mistakes": [
+    "Packing the new boot over old grease that has picked up grit.",
+    "Ordering an outer or rear kit for a front inner boot.",
+    "Leaving the clamp tails where they can catch on the suspension."
+   ],
+   "refs": [
+    {
+     "name": "Patrolapart: Front inner CV boot kit, Y62 VK56 (FEBEST 0215-Y62)",
+     "url": "https://patrolapart.com.au/product/cv-boot-kit-suit-nissan-patrol-y62-vk56-rh-or-lh-front-inner"
+    },
+    {
+     "name": "Patrolapart: Genuine Nissan front inner CV boot kit, Y62",
+     "url": "https://patrolapart.com.au/product/genuine-nissan-patrol-y62-vk56-rh-or-lh-front-inner-cv-boot-kit"
+    },
+    {
+     "name": "Patrolapart: Rear inner CV boot kit, Y62",
+     "url": "https://patrolapart.com.au/product/rear-cv-boot-kit-suit-nissan-y62-vk56-rh-or-lh-inner"
+    },
+    {
+     "name": "Repco NZ: CV boot kits and replacement",
+     "url": "https://www.repco.co.nz/c/1862918141"
     }
    ]
   }
