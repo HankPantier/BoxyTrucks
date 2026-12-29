@@ -269,7 +269,7 @@
    "diff": "3 / 5",
    "time": "≈ 1 hour per pair of bushings (ExtremeTerrain); longer for full springs",
    "cost": "Parts plus labor",
-   "symptoms": "Sagging or uneven ride height, clunks over bumps, cracked or squeezed-out bushings, broken leaves and rusted shackles.",
+   "symptoms": "Sagging or uneven ride height, clunks over bumps, cracked or squeezed-out bushings, broken leaves and rusted shackles. ExtremeTerrain adds a less obvious one: the rubber bushings inside the frame shackle mounts dry-rot with age, so the shackle bolt rattles around loose in the frame hole.",
    "fix": "Following Skyjacker's YJ instructions: support the frame on stands, remove the wheels, shocks and U-bolts, and hold the axle on a floor jack. Unbolt the old springs. Grease the new urethane bushings and sleeves and press them into the spring eyes. Factory rear springs put the small eye at the rear. Install the springs with the eye and shackle bolts loose, set the axle back on the spring center pins, and fit new U-bolts (the kit specifies 90 ft-lb at the front). Tighten the eye and shackle bolts only with the vehicle on the ground and loaded, then re-torque the U-bolts after 50 and 100 miles. For bushings alone, ExtremeTerrain says to clean the spring eyes and shackle brackets back to bare metal and grease every contact surface.",
    "tools": "Jack stands · floor jack · press or vise for bushings · wire brush · grease · torque wrench · new U-bolts.",
    "parts": [
@@ -292,6 +292,54 @@
      "name": "Crown leaf spring service kit (rear), 87–95 YJ",
      "supplier": "Quadratec",
      "url": "https://www.quadratec.com/p/crown-automotive/leaf-spring-service-kit-wrangler-yj/rear"
+    }
+   ],
+   "know": [
+    "A YJ has more bushings than most people expect. ExtremeTerrain says a full refresh takes 16 shackle bushings, two per eye, and Omix sells them individually, so count before you order.",
+    "Don't forget the frame end. Energy Suspension makes separate frame shackle bushings for the front and rear mounts because, per ExtremeTerrain, those rubber bushings deteriorate on their own and let the shackle bolt move in the frame.",
+    "The two spring eyes take different bushings. Quadratec lists the Crown J5355369 main eye bushing for the pivot end, opposite the shackle; one buyer measured its inside diameter at 9/16 inch.",
+    "Crown's full leaf spring service kit covers the springs and shackles but not the main eye bolts, and Quadratec says you need a hydraulic press or a strong vise to drive the main bushings into the springs.",
+    "Re-torquing is part of the job, not an option. Skyjacker's YJ instructions say to re-torque all nuts, bolts and especially U-bolts after the first 50 miles, again after another 100, then check them periodically."
+   ],
+   "mistakes": [
+    "Tightening the eye and shackle bolts with the axle hanging. Skyjacker has you leave them loose until the Jeep sits at ride height, so the bushings aren't preloaded twisted.",
+    "Reusing the old U-bolts. Spring kits come with new ones for a reason; RCD's YJ instructions torque them to 90 ft-lb.",
+    "Skipping the cleanup. ExtremeTerrain's urethane install guide says to wire-brush the spring eye and the frame shackle brackets back to clean metal and to dry-fit everything first: \"If something doesn't easily fit together, find out why\", because old bolts may be bent.",
+    "Installing urethane dry. Grease the spring eye bore, the bushing's inside and flange, the frame brackets and the outside of the sleeve, or it will squeak."
+   ],
+   "cost_note": "Parts range from a single Omix main eye bushing ($9.99 at Quadratec) to bushing kits like the Rugged Ridge shackle kit ($41.99 at ExtremeTerrain) and full spring packs. No source gives a shop labor price.",
+   "refs": [
+    {
+     "name": "Skyjacker: YJ 2.5 and 4 in. lift instructions (via ExtremeTerrain)",
+     "url": "https://lib.extremeterrain.com/guides/J10228_Guide.pdf"
+    },
+    {
+     "name": "Skyjacker 6 in. YJ instructions: re-torque at 50 and 100 miles (ExtremeTerrain)",
+     "url": "https://www.extremeterrain.com/skyjacker-6-rock-ready-monolinear-suspension-lift-kit-w-shocks-8795-yj-manu-install-J109375.html"
+    },
+    {
+     "name": "ExtremeTerrain: installing urethane spring eye and shackle bushings, 87–95 YJ",
+     "url": "https://www.extremeterrain.com/daystar-front-or-rear-leaf-spring-shackle-bushings-8795-yj-manu-install-j109774.html"
+    },
+    {
+     "name": "ExtremeTerrain: Omix shackle bushing (16 per YJ, two per eye)",
+     "url": "https://www.extremeterrain.com/crown-automotive-shackle-bushing-8795-yj.html"
+    },
+    {
+     "name": "ExtremeTerrain: Energy Suspension frame shackle bushings",
+     "url": "https://extremeterrain.com/energy-suspension-jeep-wrangler-frame-shackle-bushings-black-22110g.html"
+    },
+    {
+     "name": "Quadratec: Crown J5355369 main eye bushing",
+     "url": "https://www.quadratec.com/products/56001-01"
+    },
+    {
+     "name": "Quadratec: Crown full leaf spring service kit LSK4",
+     "url": "https://www.quadratec.com/p/crown-automotive/full-leaf-spring-service-kit-wrangler-yj-lsk4"
+    },
+    {
+     "name": "RCD Suspension: '87–'94 Wrangler 3 in. lift instructions (U-bolts 90 ft-lb)",
+     "url": "https://www.quadratec.com/sites/default/files/installation_instructions/125262.pdf"
     }
    ]
   },

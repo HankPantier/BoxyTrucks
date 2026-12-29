@@ -332,7 +332,7 @@
       "time": "A day; Trail4R's first axle removal alone took 2 hours",
       "cost": "OEM boot kit plus grease; a shop if the axle won't release",
       "symptoms": "Grease flung around the wheel well, a split boot, clicking on turns once dirt gets in. Lifted trucks with excessive droop tear boots on the lower control arm.",
-      "fix": "Jack only the side you're working on (keeps diff oil in), pull the wheel, unbolt the brake-line bracket (10 mm) and ABS sensor (12 mm), free the tie-rod end (19 mm castle nut) and remove the 35 mm axle nut. Unbolt the LCA (2 × 19 mm), swing the hub away and release the axle from the diff by tapping the inner cup while rotating it until the internal clip lines up. Mark the tripod and rollers, remove the C-clip, swap both boots with the kit's yellow (inner) and black (outer) grease, crimp the clamps with proper pliers — over-tightening tore Trail4R's on the trail — and refit with red Loctite on the LCA bolts and anti-seize on the hub splines.",
+      "fix": "Jack only the side you're working on (keeps diff oil in), pull the wheel, unbolt the brake-line bracket (10 mm) and ABS sensor (12 mm), free the tie-rod end (19 mm castle nut) and remove the 35 mm axle nut. Unbolt the LCA (2 × 19 mm), swing the hub away and release the axle from the diff by tapping the inner cup while rotating it until the internal clip lines up. Mark the tripod and rollers, remove the C-clip, swap both boots with the kit's yellow (inner) and black (outer) grease, crimp the clamps with proper pliers — over-tightening tore Trail4R's on the trail — and refit with red Loctite on the LCA bolts and anti-seize on the hub splines. Trail4R's reassembly torques: LCA bolts 118 lb-ft (19 mm, red Loctite 263), axle nut 174 lb-ft (35 mm, new cotter pin), tie-rod end 67 lb-ft (19 mm, new cotter pin) and OEM lug nuts 85 lb-ft in a star pattern. Pack the outer joint with the black grease and the inner with the yellow, push the air out of each boot before crimping, and fit the new C-clip with its open side facing down before you pop the axle back into the diff.",
       "tools": "OEM CV boot kit 04427-60131 · optional dust cover 41336-35020 and axle nut 90178-28002 · 19/35 mm sockets · impact or breaker bar · CV clamp pliers · retaining-ring pliers · torque wrench (50–250 ft-lb)",
       "parts": [
         {
@@ -349,6 +349,50 @@
           "name": "Front axle nut (optional) (Toyota 90178-28002)",
           "supplier": "ToyotaPartsDeal (Toyota OEM)",
           "url": "https://www.toyotapartsdeal.com/oem/toyota~nut~for~front~axle~shaft~rh~90178-28002.html"
+        }
+      ],
+      "know": [
+        "Lift and droop are the usual cause. Trail4R tore the passenger outer boot three times in two months and changed boots five times in total; the culprit was long travel without limit straps, letting the CV hit the lower control arm. Welding on clevises and fitting limit straps fixed it.",
+        "Go-Parts says lifts of 2 inches or more accelerate boot wear, because the steeper axle angle is what tears them.",
+        "Re-boot or replace? Go-Parts and Expedition Portal owners both say a torn boot on a quiet, smooth OEM axle is worth re-booting with the OEM kit. If the joint already clicks or the grease has metal or grit in it, replace the axle.",
+        "The axle nut isn't a good-and-tight fastener. A toyota-4runner.org member points out that it preloads the hub bearing, which is why the 174 ft-lb figure matters; you'll need a torque wrench that reaches it.",
+        "Jack only the side you're working on: Trail4R uses gravity to keep the front diff oil from running out when the axle comes out."
+      ],
+      "mistakes": [
+        "Over-crimping the clamps. Trail4R tore a fresh boot on the trail by over-tightening the clamp; it calls clamp pliers (Lisle 30800) \"highly recommended\".",
+        "Re-booting without fixing the droop. On a lifted truck without limit straps, the new boot can tear the same way.",
+        "Driving on a split boot. Once dirt and water get in, a boot job can become a whole axle, as the toyota-4runner.org owner who found metal shavings in the grease discovered.",
+        "Using a split \"quick boot\" as a permanent fix on a truck that sees mud and water; AutoReviewNest calls it an emergency repair only."
+      ],
+      "cost_note": "Trail4R used Toyota's OEM boot kit (04427-60131); prices vary by seller. A shop or a full replacement axle costs more if the joint is already worn.",
+      "refs": [
+        {
+          "name": "Trail4R: How to replace CV boots on the 5th Gen 4Runner",
+          "url": "https://trail4runner.com/2023/08/30/cv-boot-replacement-guide-5th-gen-4runner/"
+        },
+        {
+          "name": "Trail4R: Front axle seal replacement (axle nut 174 ft-lb)",
+          "url": "https://trail4runner.com/?p=34927"
+        },
+        {
+          "name": "Go-Parts: 2003–2015 4Runner CV axle guide",
+          "url": "https://www.go-parts.com/garage/ps-2003-2015-toyota-4runner-cv-axle-shaft"
+        },
+        {
+          "name": "Expedition Portal: Torn CV boot",
+          "url": "https://forum.expeditionportal.com/goto/post?id=1813656"
+        },
+        {
+          "name": "toyota-4runner.org: CV axle replacement (axle nut preload)",
+          "url": "https://www.toyota-4runner.org/threads/cv-axle-replacement.159242/"
+        },
+        {
+          "name": "AutoReviewNest: 4Runner CV axle boot replacement overview",
+          "url": "https://autoreviewnest.com/runner-cv-axle-boot-replacement-overview/"
+        },
+        {
+          "name": "toyota-4runner.org: CV axles (torn boot, metal shavings in the grease)",
+          "url": "https://www.toyota-4runner.org/4th-gen-t4rs/287011-cv-axles-3.html"
         }
       ]
     },

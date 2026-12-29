@@ -377,14 +377,53 @@
     "diff": "1 / 5",
     "time": "Dealer visit",
     "cost": "Free under recall",
-    "symptoms": "Exterior door button stays pressed in, door doesn't fully latch, or the head unit shows a door-open warning that turns red with chimes once you're moving.",
-    "fix": "Ineos found the door button mechanisms on 7,022 US 2024 Grenadiers (built July 6, 2023 to April 19, 2024) may lack grease. Dealers replace the door button assemblies. Until then, check every door is fully shut before driving and take the head unit warning seriously.",
+    "symptoms": "The exterior door button stays pressed in after you open the door from outside, the door doesn't fully latch, or the head unit shows a door-open warning that turns red with chimes once you're moving. Ineos's recall report adds that the door sounds different when it closes, because the metal latch isn't engaging as it should.",
+    "fix": "Ineos found that the door button mechanisms on 7,022 US 2024 Grenadiers may have been assembled without enough grease, so the button can stay depressed and the door may not latch. The recall covers vehicles built before April 19, 2024. Dealers replace the door button assemblies free of charge. Ineos's dealer instruction (IARCM004189) lists separate latch buttons for the left and right doors and the split rear door, and tells technicians to check the position of the QR code on the new button to confirm it's the revised part. Until the recall is done, check that every door is fully shut before driving, listen for the normal latch sound, and take the head unit warning seriously.",
     "tools": "VIN check at nhtsa.gov/recalls · dealer appointment",
     "parts": [
      {
       "name": "Recall 25V147 door button remedy parts (dealer-supplied, free)",
       "supplier": "INEOS Grenadier service centre",
       "url": "https://ineosgrenadier.com/en/us/servicing-your-grenadier"
+     }
+    ],
+    "know": [
+     "This wasn't new in 2025. Ineos's chronology filed with NHTSA says warranty claims for sticking door buttons started in October 2023, and a February 15, 2024 service bulletin told dealers to re-grease the mechanism.",
+     "Ineos traced it to its supplier: a process change at the supplier's plant left too little grease on parts of the mechanism.",
+     "Between February and June 2024 Ineos received two reports of doors opening while driving in the US, and by the end of February 2025 it knew of four owner complaints to NHTSA. No injuries were reported, and none involved the driver's door.",
+     "A truck re-greased under the 2024 bulletin still needs the recall. The remedy is new door button assemblies, not more grease.",
+     "Owner letters were scheduled for March 31 to May 4, 2025 (Kelley Blue Book); Ineos customer service is 1-833-494-4748. Check any used 2024 by VIN at nhtsa.gov/recalls before you buy."
+    ],
+    "mistakes": [
+     "Assuming a door that \"usually\" latches is fine. A door that hasn't latched can open while you're moving.",
+     "Spraying lubricant into the button yourself as the fix. It may free the button for a while, but it isn't the recall remedy, and Ineos's interim re-grease didn't end the problem.",
+     "Buying a used 2024 without a VIN check. Recalls stay open until a dealer does the work."
+    ],
+    "cost_note": "Free under recall 25V147 at an INEOS service centre.",
+    "refs": [
+     {
+      "name": "NHTSA: Part 573 recall report 25V147",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V147-3786.PDF"
+     },
+     {
+      "name": "NHTSA: Ineos chronology for 25V147",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RMISC-25V147-6334.pdf"
+     },
+     {
+      "name": "NHTSA: Ineos dealer instruction IARCM004189 (door button mechanism replace)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCRIT-25V147-7748.pdf"
+     },
+     {
+      "name": "NHTSA: recall acknowledgement (7,022 vehicles)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V147-7908.pdf"
+     },
+     {
+      "name": "Kelley Blue Book: Ineos recalls",
+      "url": "https://www.kbb.com/ineos/recall"
+     },
+     {
+      "name": "The Drive: Grenadier recalled for doors that don't latch",
+      "url": "https://www.thedrive.com/news/ineos-grenadier-recalled-for-doors-that-dont-latch-fly-open-while-driving"
      }
     ]
    },
