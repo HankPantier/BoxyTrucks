@@ -139,3 +139,10 @@ Next run: continue from land-rover/discovery-1/years/.
 - Re-requested 3 deepened guides (all on Google): G63 plugs/coils, Y62 inner CV boot, SJ tailgate window.
 - From Pages > Discovered - currently not indexed: requested CJ-5, CJ-7, CJ-8 and Comanche MJ maintenance pages (all "URL is not on Google").
 - 7 requests, no Quota Exceeded. The Discovered list only shows 10 rows per page; next run: set rows to 100 and work further down.
+
+## 2026-12-29 run (13:37)
+- Re-requested 5 changed pages (all on Google): 4Runner 5th-gen CV boot, Grenadier door latch (recall 25V147), YJ leaf springs, 70 Series model page, /importing/.
+- Pages report: Discovered - currently not indexed down to 39 (from 52), Crawled - currently not indexed 13 (from 15), noindex 9, canonical alternates 26, redirects 3. All 39 Discovered URLs fit on one view.
+- Found 11 queue rows marked skip-noindex whose pages are now "index, follow" (deepened since); switched them to todo.
+- Requested 6 from Discovered: CJ-5 front wheel bearings/hubs, CJ-7 clutch bellcrank, Grand Wagoneer maintenance, P38 blend motor, ZJ heater core, SJ running hot. 12th (Comanche AW4) hit Quota Exceeded. 11 requests total.
+- Next run: the Discovered todo rows now at the top of the queue, starting with Comanche AW4.
