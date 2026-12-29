@@ -1,0 +1,153 @@
+{
+ "slug": "lr3-vs-100-series-vs-lx470",
+ "eyebrow": "Which would you buy? · Big V8 4x4s",
+ "title": "LR3, 100 Series or LX 470?",
+ "url": "boxytrucks.com/compare",
+ "sources": [
+  "data/compare/lr3-vs-100-series.json",
+  "data/compare/lx470-vs-100-series.json"
+ ],
+ "trucks": [
+  {
+   "name": "Land Rover LR3",
+   "years": "2005–09",
+   "photo": "site/img/land-rover/lr3-forest-track.jpg",
+   "pos": "50% 50%",
+   "credit": "txomcs / Pexels",
+   "specs": [
+    [
+     "engine",
+     "4.4 V8 300 hp · 4.0 V6 216 hp (2005–07)"
+    ],
+    [
+     "gears",
+     "ZF 6-spd auto (V8)"
+    ],
+    [
+     "axle",
+     "Independent, air springs at all four corners"
+    ],
+    [
+     "lock",
+     "Electronic rear locker optional"
+    ],
+    [
+     "tow",
+     "7,716 lb braked towing"
+    ],
+    [
+     "tire",
+     "≈31 in, no lift"
+    ],
+    [
+     "price",
+     "$7k–13k driver · $15k–23k excellent"
+    ]
+   ],
+   "blur": [
+    [
+     325,
+     182,
+     110,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Land Cruiser 100",
+   "years": "1998–2007",
+   "photo": "site/img/land-cruiser/lc100-dune-descent.jpg",
+   "pos": "60% 50%",
+   "credit": "Andries Oudshoorn · CC BY-SA 2.0",
+   "specs": [
+    [
+     "engine",
+     "4.7 V8 2UZ-FE 230 hp · 275 hp ('06–07)"
+    ],
+    [
+     "gears",
+     "4-spd auto · 5-spd from 2003"
+    ],
+    [
+     "axle",
+     "Torsion-bar IFS · live rear axle on coils"
+    ],
+    [
+     "lock",
+     "Rear locker optional, 1998–99 only"
+    ],
+    [
+     "tow",
+     "6,500 lb towing (2002–06)"
+    ],
+    [
+     "tire",
+     "≈33 in, no lift"
+    ],
+    [
+     "price",
+     "$15k–36k driver · $40k–65k excellent"
+    ]
+   ],
+   "blur": [
+    [
+     200,
+     150,
+     45,
+     28
+    ],
+    [
+     310,
+     100,
+     50,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Lexus LX 470",
+   "years": "1998–2007",
+   "photo": "site/img/lexus/lx470-water-splash.jpg",
+   "pos": "50% 50%",
+   "credit": "Pareekshith Indeever / Pexels",
+   "specs": [
+    [
+     "engine",
+     "4.7 V8 2UZ-FE 230 hp · 275 hp ('06–07)"
+    ],
+    [
+     "gears",
+     "4-spd auto · 5-spd from 2003"
+    ],
+    [
+     "axle",
+     "Torsion-bar IFS · solid rear, AHC hydraulics"
+    ],
+    [
+     "lock",
+     "Center locker only in the US"
+    ],
+    [
+     "tow",
+     "6,500 lb towing (tow package)"
+    ],
+    [
+     "tire",
+     "≈33 in, no lift"
+    ],
+    [
+     "price",
+     "$16k–25k driver · $27k–35k excellent"
+    ]
+   ],
+   "blur": [
+    [
+     200,
+     158,
+     80,
+     55
+    ]
+   ]
+  }
+ ]
+}
