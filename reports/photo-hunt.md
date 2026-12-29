@@ -276,3 +276,14 @@ Nothing usable found. New blocks today: the GX470 exhaust-manifold Fix it (all G
 4. LC250
 5. 6th Gen 4Runner
 6. GX 550
+
+## 2026-12-28 (evening run, 20:17)
+No search: Chrome upload and approval prompts timed out twice this evening with Hank away, and every search runs through Chrome. Non-browser work only: re-counted holds. Most-blocking: Bronco II (6 items, including today's tires v2 pin; the b2-snow-forest-switzerland photo has no recorded licence), Range Rover Classic (3), Early Bronco (3), GX 470 (3), Delica Space Gear (2), Comanche MJ (2).
+
+### Next run
+1. Bronco II: Commons "Ford Bronco II" off-road/trail, Openverse, Pexels, Unsplash; also trace the licence of b2-snow-forest-switzerland.jpg (keep it off posts until a licence is found)
+2. Range Rover Classic (Worth Short held): Commons "Range Rover Classic off-road", Pexels, Unsplash
+3. Early Bronco
+4. GX 470
+5. Delica Space Gear
+6. Grenadier (on-trail, not a Jetour T2: zoom on the badge)
