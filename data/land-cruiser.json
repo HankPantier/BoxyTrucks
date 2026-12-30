@@ -729,7 +729,7 @@
     "time": "≈ 1 hour",
     "cost": "No parts needed",
     "symptoms": "Weak rear braking or a changed pedal feel after lifting the truck, because the load-sensing proportioning valve (LSPV) now reads the truck as lightly loaded.",
-    "fix": "An owner's measurement in Slee's guide: the LSPV contact point sits 38 mm from the pivot on a rod about 600 mm long, so movement at the rod end is about 1/15.75 of the movement at the valve body. For a 75 mm lift, lower the LSPV body by about 4.8 mm, then fine-tune with the rod-end adjuster (about ±6 mm). Mark the original position before you move anything.",
+    "fix": "The LSPV (load-sensing proportioning valve) is bolted to the frame crossmember, and a rod runs down to the rear axle, as one IH8MUD member points out. As the rear of the truck squats under load, the rod moves the valve and lets more pressure reach the rear brakes. A lift holds the body higher, so the valve reads the truck as lightly loaded and cuts rear pressure. The fix is to bring the valve back into its normal range. An owner's measurement in Slee's guide: the LSPV contact point sits 38 mm from the pivot on a rod about 600 mm long, so movement at the rod end is about 1/15.75 of the movement at the valve body. For a 75 mm lift, lower the LSPV body by about 4.8 mm, then fine-tune with the rod-end adjuster (about ±6 mm). A rule of thumb that gets repeated in the IH8MUD 'LSPV adjustment with pictures' thread is about 0.25 in of adjustment per 2.5 in of lift, roughly 0.1 in per inch, as a starting point before you test. Mark the original position with a paint pen before you loosen anything, move it in small steps, and test on a loose surface between changes. If the valve body is rusted to its mount, free it first: one owner's was.",
     "tools": "Wrenches · ruler or calipers · paint pen to mark the start point.",
     "parts": [
      {
@@ -741,6 +741,50 @@
       "name": "DOT 3 brake fluid for the post-adjustment bleed (1995 4.5L)",
       "supplier": "RockAuto",
       "url": "https://www.rockauto.com/en/catalog/toyota,1995,land+cruiser,4.5l+l6,1276680,brake+&+wheel+hub,brake+fluid,11389"
+     }
+    ],
+    "know": [
+     "The valve lives on the frame, not the axle. On an 80 Series only the operating arm attaches to the rear axle (IH8MUD).",
+     "On bigger lifts the factory adjustment can run out. Dobinsons and others sell a drop bracket or arm extension for the LSPV; Exit Offroad lists one as 'necessary on any lift over 2.0 in' on an 80 Series and suits 0–6 in of lift.",
+     "One owner who moved his frame bracket down 0.25 in after a 3 in lift warned that an axle-side extender can let the rod bottom out on the Panhard rod and bend.",
+     "Adjusting it changes how hard the rears work. One owner noticed straight away: in neutral in the garage the truck started to roll backward, which it had never done before, because the brakes were no longer dragging the same way.",
+     "The factory service manual has a pressure-gauge method for checking the valve, which owners in the IH8MUD threads mention for anyone who wants numbers rather than feel."
+    ],
+    "mistakes": [
+     "Moving the valve without marking where it started, so there's no way back to a known setting.",
+     "Winding it all the way out and calling it done. An AUS80 owner who used all the adjustment still couldn't lock the rears on gravel; test after each small change.",
+     "Fitting an axle-side extender without checking clearance to the Panhard rod at full droop.",
+     "Leaving it alone after a big lift. Exit Offroad and Dobinsons both note the 80's rear brakes are easily affected by lifts over about 2 in."
+    ],
+    "cost_note": "No parts if the factory adjustment is enough. Bigger lifts may need an LSPV drop bracket or arm extension (Dobinsons and similar), and extended brake lines (Metal Tech sells 80 Series lines for 3–6 in lifts). Bleed the brakes with fresh DOT 3 if you open any lines.",
+    "refs": [
+     {
+      "name": "IH8MUD: LSPV adjustment with pictures (80 Series tech)",
+      "url": "https://forum.ih8mud.com/threads/lspv-adjustment-with-pictures.165499/page-2"
+     },
+     {
+      "name": "IH8MUD: LSPV adjustment after a 4 in lift",
+      "url": "https://forum.ih8mud.com/threads/lspv-adjustment-after-4-lift.1008030/page-2"
+     },
+     {
+      "name": "IH8MUD: LSVP adjustment (rusted mount, rolling in neutral)",
+      "url": "https://forum.ih8mud.com/threads/lsvp-adjustment.411392/"
+     },
+     {
+      "name": "IH8MUD: LSPV question KZJ78 (frame bracket moved 0.25 in, Panhard clearance)",
+      "url": "https://forum.ih8mud.com/threads/lspv-question-kzj78.1034033/"
+     },
+     {
+      "name": "AUS80: LSPV adjustment after lift",
+      "url": "https://www.tapatalk.com/groups/aus80/lspv-adjustment-after-lift-t2422.html"
+     },
+     {
+      "name": "Vivid Racing: Dobinsons brake proportioning valve adjuster",
+      "url": "https://www.vividracing.com/dobinsons-brake-extension-proportioning-valve-adjuster-p-152742834.html"
+     },
+     {
+      "name": "Exit Offroad: LSPV brake adjuster bracket listing",
+      "url": "https://exitoffroad.com/product-category/sale-products/0/page/508"
      }
     ]
    },

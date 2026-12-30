@@ -264,6 +264,59 @@
           "supplier": "HD Automotive",
           "url": "https://hdautomotive.com.au/product/genuine-thermostat-and-gasket-suitable-for-hilux-prado-1kz-1kd-1gd/"
         }
+      ],
+      "know": [
+        "Why it matters: AustralianCar.Reviews says 1KZ-TE overheating 'requires urgent attention' because the engine is susceptible to cracked heads. It lists the usual causes as a failing viscous fan hub (temperatures rising on hills or in stop-start traffic on hot days), a blocked radiator, and a seized wastegate actuator causing overboost.",
+        "Signs the head may already be cracked, per the same source: small bubbles in the cooling system pushing coolant into the overflow bottle. One IH8MUD owner who found air bubbles in his overflow after an overheat later found cylinders 2 and 3 cracked.",
+        "A quick fan-clutch check from an AUS80 member: switch off a hot engine and the fan should stop almost at once. If it keeps spinning freely, the viscous clutch needs attention, usually a top-up of its fluid.",
+        "Check the shroud. A South African owner's overheating Prado turned out to be missing part of the radiator shroud that guides air through the core, and an IH8MUD member says the shroud must be perfectly placed and sealed.",
+        "Thermostats vary. A Norwegian owner on IH8MUD says the stock 1KZ thermostat sits on the inlet side at 82 °C, and an Australian member notes that not all OEM 1KZ thermostats are the same, with 71 °C units common there. Fit the one Toyota specifies for your truck rather than a hotter one.",
+        "On automatics the radiator also cools the transmission fluid, which a Horizons Unlimited contributor flags as an extra load on the 1KZ-TE's cooling."
+      ],
+      "mistakes": [
+        "Fitting a cheap aluminum radiator. IH8MUD members found one that didn't fit the mounts or take the factory cap.",
+        "Replacing the radiator but not the viscous hub, or the reverse. One Toyota-4Runner.org owner's cracked head came from a blocked radiator, a dead viscous fan and the wrong thermostat all at once.",
+        "Ignoring a gauge that has started to wander. Treat it as urgent on this engine.",
+        "Leaving out the small coolant hoses to the turbo, which one owner learned about the hard way."
+      ],
+      "cost_note": "A Koyorad KZJ95 automatic radiator lists at AUD $379 at HD Automotive; one IH8MUD owner paid AUD $200 for a Koyo locally. HD Automotive also sells an upgraded viscous hub and 10-blade fan for the 1KZ-TE and a genuine thermostat and gasket. A cracked head costs far more than any of these.",
+      "refs": [
+        {
+          "name": "AustralianCar.Reviews: 120 Prado 1KZ-TE overheating and cracked heads",
+          "url": "https://australiancar.reviews/?p=47885"
+        },
+        {
+          "name": "IH8MUD: 1KZ-TE cracked head",
+          "url": "https://forum.ih8mud.com/threads/1kz-te-cracked-head.1093232"
+        },
+        {
+          "name": "IH8MUD: 1KZ-TE reliability (shroud, cooling upkeep)",
+          "url": "https://forum.ih8mud.com/threads/1kz-te-reliability.1274834/page-2"
+        },
+        {
+          "name": "IH8MUD: Overheating issues (1KZ thermostat)",
+          "url": "https://forum.ih8mud.com/threads/overheating-issues.1059245"
+        },
+        {
+          "name": "IH8MUD: 1KZ-TE overheating (thermostat ratings)",
+          "url": "https://forum.ih8mud.com/threads/1kz-te-overheating.1315621"
+        },
+        {
+          "name": "AUS80: overheating 1HZ (viscous fan check)",
+          "url": "https://www.tapatalk.com/groups/aus80/overheating-1-hz-t15198.html"
+        },
+        {
+          "name": "4x4 Community: Old Prado overheating problems (missing shroud)",
+          "url": "https://www.4x4community.co.za/forum/showthread.php?p=4137278"
+        },
+        {
+          "name": "Toyota-4Runner.org: 1KZ cracked head (blocked radiator, dead fan, wrong thermostat)",
+          "url": "https://www.toyota-4runner.org/2957015-post10.html"
+        },
+        {
+          "name": "Horizons Unlimited: 1KZ-TE cooling and automatics",
+          "url": "https://horizonsunlimited.com/hubb/light-overland-vehicle-tech/1kz-te-engine-how-works-72312"
+        }
       ]
     },
     {

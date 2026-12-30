@@ -251,12 +251,47 @@
    "time": "Unsealed 4X4 calls the cleaning 'extremely laborious'",
    "cost": "HD Automotive's 1KD intake-clean gasket kit lists at AUD $230",
    "symptoms": "Reduced performance and a choked, flat feel on a high-kilometer common-rail diesel.",
-   "fix": "Oily exhaust gas fed back through the EGR coats the intake in carbon on any common-rail diesel with EGR, the 1KD included. Remove the intake plumbing and EGR parts, scrape and clean them (or use a chemical clean), and refit with new gaskets. Then fit an oil separator (catch can) so oil mist is trapped before it gets back into the intake. Unsealed points out that blanking the EGR is illegal for road use.",
+   "fix": "On a common-rail diesel with EGR, the 1KD included, oily blow-by from the crankcase breather meets soot from the EGR in the intake and bakes into a hard, layered crust that slowly narrows the manifold. To clean it you take off a short section of intake piping, the throttle body and the intake manifold itself; 4x4 Australia notes the EGR pipe has to come off too before the manifold will. Scrape and soak the parts, or use a chemical clean, and refit with new gaskets (HD Automotive sells a 1KD intake-clean gasket kit). Then stop it coming back: fit an oil separator (catch can) in the breather line so the oil mist is caught before it reaches the intake. Unsealed 4X4 and 4x4 Australia both point out that blanking the EGR is illegal for road use.",
    "tools": "Metric sockets · scrapers and solvent · new intake gaskets · catch-can kit",
    "parts": [
     {
      "name": "Intake clean gasket kit, 1KD Hilux/Prado",
      "supplier": "HD Automotive",
+     "url": "https://hdautomotive.com.au/product/intake-clean-gasket-kit-suitable-for-toyota-hilux-prado-1kd-engine/"
+    }
+   ],
+   "know": [
+    "A chemical intake clean is an option. AutoGuru describes the workshop version: the engine is warmed up and a solvent is fed into the intake to dissolve and flush deposits without pulling things apart. It won't shift heavy, baked-on buildup the way removing and scraping does.",
+    "A catch can is the long-term fix. One Kiwi owner of a 1KD Hilux kept the EGR working, fitted a catch can, and at 150,000 km reported no need to remove the intake manifold, concluding that the can stops the hard layer-by-layer deposits forming.",
+    "Catch cans are sold for this engine in the 120 Prado. SC Diesel Tuning lists an HPD billet can for the Prado 120 3.0 L that it says suits both the 1KD-FTV and 1KZ-TE, as a complete kit with hoses and brackets.",
+    "The symptom is gradual. AutoGuru notes carbon builds slowly, so you may not notice performance dropping until it's well advanced."
+   ],
+   "mistakes": [
+    "Blanking or deleting the EGR to stop the carbon. It's illegal for road use (4x4 Australia, Unsealed 4X4), and the catch can tackles the oil half of the problem legally.",
+    "Reusing old intake gaskets after a clean.",
+    "Cleaning the intake but leaving the breather routed straight back in, so the buildup starts again.",
+    "Draining a catch can never. Check and empty it at services."
+   ],
+   "cost_note": "HD Automotive's 1KD intake-clean gasket kit lists at AUD $230. SC Diesel Tuning lists the HPD catch can kit for the Prado 120 3.0 L at $410. Workshop chemical intake cleans are quoted through AutoGuru.",
+   "refs": [
+    {
+     "name": "4x4 Australia: diesel engine catch can and carbon cleaning guide",
+     "url": "https://www.4x4australia.com.au/gear/diesel-engine-catch-can-carbon-cleaning-4x4-maintenance-guide"
+    },
+    {
+     "name": "NZ Hunting and Shooting: Provent 200 outcome after 150,000 km (1KD Hilux)",
+     "url": "https://nzhuntingandshooting.co.nz/f18/provent-200-outcome-after-150-000km-104087"
+    },
+    {
+     "name": "SC Diesel Tuning: Toyota Prado 120 Series 3L HPD catch can",
+     "url": "https://scdieseltuning.com.au/?p=5114"
+    },
+    {
+     "name": "AutoGuru: Toyota LandCruiser Prado diesel intake clean",
+     "url": "https://www.autoguru.com.au/repairs/diesel-intake-clean/toyota/landcruiser-prado"
+    },
+    {
+     "name": "HD Automotive: intake clean gasket kit, 1KD Hilux/Prado",
      "url": "https://hdautomotive.com.au/product/intake-clean-gasket-kit-suitable-for-toyota-hilux-prado-1kd-engine/"
     }
    ]
