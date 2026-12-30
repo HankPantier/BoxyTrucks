@@ -287,3 +287,18 @@ No search: Chrome upload and approval prompts timed out twice this evening with 
 4. GX 470
 5. Delica Space Gear
 6. Grenadier (on-trail, not a Jetour T2: zoom on the badge)
+
+## 2026-12-29 (evening run, 20:17)
+Searched CJ-7, Bronco II, Early Bronco and Range Rover Classic on Openverse (cc0/by/by-sa) and Pexels ("jeep cj7"). Nothing added.
+- CJ-7: best find is "Steady Descent" by mindfrieze (Flickr 2148500561, CC BY-SA 2.0, tagged cj7, on a sandy trail in Wildomar). It's a real off-road action shot but live.staticflickr.com is blocked from the shell (403 at the proxy), so it can't be downloaded here. Check Commons for a copy, or Hank could save it. Pexels 20807245 (black CJ on a rocky hilltop) is stationary, and CJ-5 vs CJ-7 isn't certain. Pexels 30313336 is a CJ on the highway, not off-road. The rest are Mahindras, Willys, a JK and a mud event with spectators.
+- Bronco II and early Bronco: Openverse had nothing usable ("Bronco Buster" is a statue).
+- Range Rover Classic: Openverse results are all show/lawn/street shots, or new-model Range Rover Sport press photos.
+- Pinterest is out of pins because of these trucks: CJ-7 tires v2, early Bronco tires v2, H2 tires v2 and Prado 90 tires v2 all need an unused off-road action photo.
+
+### Next run
+1. CJ-7: Commons search for "Steady Descent" / mindfrieze, Unsplash "cj7"
+2. Bronco II: Commons, Unsplash
+3. Early Bronco: Unsplash "early bronco", Pexels "ford bronco 1970"
+4. Hummer H2 off-road: Pexels, Unsplash
+5. Land Cruiser Prado 90 off-road: Pexels "prado 90", Commons
+6. Range Rover Classic: Unsplash
