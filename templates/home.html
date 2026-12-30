@@ -1,15 +1,16 @@
 {% extends "base.html" %}
 {% block content %}
-{# Home A/B test (Hank, Dec 2, 2026: "can we do some A/B testing of home page layouts?"). Each visitor gets layout A (the
-   original: full hero, no truck cards) or B (short hero on phones + six truck cards), kept in localStorage so returning visitors
-   see the same one. GA4 gets plain event names, no custom dimensions needed: home_a / home_b on view, home_a_click / home_b_click
-   on the first internal link click. Compare clicks / views per variant in Reports > Engagement > Events. #}
-<script>(function(){var v;try{v=localStorage.getItem('bt_home_ab')}catch(e){}if(v!=='a'&&v!=='b'){v=Math.random()<.5?'a':'b';try{localStorage.setItem('bt_home_ab',v)}catch(e){}}
-document.documentElement.setAttribute('data-hv',v);
-function ev(n){if(window.gtag)gtag('event',n,{home_variant:v});}
-ev('home_'+v);var sent=false;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||sent)return;var h=a.getAttribute('href');if(/^(https?:)?\/\//.test(h)&&h.indexOf('boxytrucks.com')<0)return;sent=true;ev('home_'+v+'_click');},true);})();</script>
+{# Dec 29, 2026 (Hank: "make it a carousel with multiple featured vehicles and messages"): the hero photo is now a five-slide
+   carousel; the headline, years picker and buttons stay put. The Dec 2 home A/B test ended here and the six truck cards show to
+   everyone. GA4: home_slide_click with slide=<n> on a slide's link. Slides: licensed action photos only (photo rule). #}
 <section class="hero" style="min-height:600px">
-  <img src="{{ root }}img/home/lc80-georgia.jpg" alt="A Toyota Land Cruiser 80 Series with a roof rack on a grassy hillside under a stormy sky" fetchpriority="high">
+  <div class="hs" aria-roledescription="carousel" aria-label="Featured trucks">
+    <img class="hs-img is-on" src="{{ root }}img/home/carousel/lc80-georgia-1600.webp" srcset="{{ root }}img/home/carousel/lc80-georgia-800.webp 800w, {{ root }}img/home/carousel/lc80-georgia-1600.webp 1600w" sizes="100vw" alt="A Toyota Land Cruiser 80 Series with a roof rack on a grassy hillside under a stormy sky" style="object-position:50% 60%" fetchpriority="high">
+    <img class="hs-img" data-src="{{ root }}img/home/carousel/eb-moon-rocks-1600.webp" data-srcset="{{ root }}img/home/carousel/eb-moon-rocks-800.webp 800w, {{ root }}img/home/carousel/eb-moon-rocks-1600.webp 1600w" sizes="100vw" alt="A blue early Ford Bronco with a red tube bumper climbing a sandstone ledge at Moon Rocks OHV Area" style="object-position:50% 50%" aria-hidden="true">
+    <img class="hs-img" data-src="{{ root }}img/home/carousel/gen3-charleston-1600.webp" data-srcset="{{ root }}img/home/carousel/gen3-charleston-800.webp 800w, {{ root }}img/home/carousel/gen3-charleston-1600.webp 1600w" sizes="100vw" alt="A lifted silver third-generation 4Runner throwing dust on a desert dirt track" style="object-position:50% 60%" aria-hidden="true">
+    <img class="hs-img" data-src="{{ root }}img/home/carousel/red5-g-snow-1600.webp" data-srcset="{{ root }}img/home/carousel/red5-g-snow-800.webp 800w, {{ root }}img/home/carousel/red5-g-snow-1600.webp 1600w" sizes="100vw" alt="A red 2021 Mercedes G-Class with a brush guard and round driving lights on a snowy mountain road" style="object-position:50% 55%" aria-hidden="true">
+    <img class="hs-img" data-src="{{ root }}img/home/carousel/lc80-snow-climb-1600.webp" data-srcset="{{ root }}img/home/carousel/lc80-snow-climb-800.webp 800w, {{ root }}img/home/carousel/lc80-snow-climb-1600.webp 1600w" sizes="100vw" alt="A Land Cruiser 80 Series with lifted suspension climbing a snowy rutted forest trail" style="object-position:50% 55%" aria-hidden="true">
+  </div>
   <div class="wrap">
     <div></div>
     <div class="hero-panel" style="max-width:640px">
@@ -23,8 +24,38 @@ ev('home_'+v);var sent=false;document.addEventListener('click',function(e){var a
       <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn light" href="{{ root }}which-4x4/index.html" data-track="home-quiz">Not sure which? Take the 5-question quiz →</a><a class="btn ghost-brass" href="{{ root }}models/index.html">Explore the models</a></div>
     </div>
   </div>
-  <div class="hero-tag">LAND CRUISER 80 SERIES · CAUCASUS, GEORGIA</div>
+  <div class="hs-box">
+      <div class="hs-cap is-on" role="group" aria-roledescription="slide" aria-label="1 of 5"><span class="hs-tag">Land Cruiser 80 Series · Caucasus, Georgia</span><a class="hs-msg" href="{{ root }}models/land-cruiser/best-years.html" data-slide="1">Which years to buy, and which to skip →</a></div>
+      <div class="hs-cap" role="group" aria-roledescription="slide" aria-label="2 of 5" hidden><span class="hs-tag">Early Bronco · Moon Rocks, Nevada</span><a class="hs-msg" href="{{ root }}buyers-kits/index.html" data-slide="2">Buying one? Take a Buyer’s Kit to the seller. Pay what you want, from $5 →</a><span class="hs-cred">Photo: BLM Nevada · CC BY 2.0</span></div>
+      <div class="hs-cap" role="group" aria-roledescription="slide" aria-label="3 of 5" hidden><span class="hs-tag">3rd-gen 4Runner · Mount Charleston, Nevada</span><a class="hs-msg" href="{{ root }}which-4x4/index.html" data-slide="3">Not sure which boxy 4x4 fits you? Take the 5-question quiz →</a><span class="hs-cred">Photo: NeONBRAND · CC0</span></div>
+      <div class="hs-cap" role="group" aria-roledescription="slide" aria-label="4 of 5" hidden><span class="hs-tag">Reader rig · Red5, a 2021 G-Class</span><a class="hs-msg" href="{{ root }}field-notes/reader-rig-red5-g-class/index.html" data-slide="4">Meet Red5, then show us yours →</a><span class="hs-cred">Photo: Ferdinand, the owner</span></div>
+      <div class="hs-cap" role="group" aria-roledescription="slide" aria-label="5 of 5" hidden><span class="hs-tag">Land Cruiser 80 Series · Snow trail</span><a class="hs-msg" href="{{ root }}repairs/index.html" data-slide="5">Fix it yourself: step-by-step repair guides →</a><span class="hs-cred">Photo: Rhys Abel</span></div>
+    <div class="hs-ctl"><button type="button" class="hs-prev" aria-label="Previous slide">‹</button><span class="hs-dots"><button type="button" class="hs-dot is-on" aria-label="Slide 1"></button><button type="button" class="hs-dot" aria-label="Slide 2"></button><button type="button" class="hs-dot" aria-label="Slide 3"></button><button type="button" class="hs-dot" aria-label="Slide 4"></button><button type="button" class="hs-dot" aria-label="Slide 5"></button></span><button type="button" class="hs-next" aria-label="Next slide">›</button><button type="button" class="hs-pause" aria-label="Pause slideshow">❚❚</button></div>
+  </div>
 </section>
+<script>(function(){var h=document.querySelector('.hero .hs');if(!h)return;h=h.closest('.hero');
+var im=[].slice.call(h.querySelectorAll('.hs-img')),cp=[].slice.call(h.querySelectorAll('.hs-cap')),dt=[].slice.call(h.querySelectorAll('.hs-dot')),i=0,t=null,paused=false,
+red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,pb=h.querySelector('.hs-pause'),box=h.querySelector('.hs-box');
+function load(n){var x=im[n];if(x&&x.dataset.src){x.srcset=x.dataset.srcset;x.src=x.dataset.src;delete x.dataset.src}}
+function show(n,on){[im,cp,dt].forEach(function(a){a[n].classList.toggle('is-on',on)});if(on){im[n].removeAttribute('aria-hidden')}else{im[n].setAttribute('aria-hidden','true')}cp[n].hidden=!on}
+function go(n){n=(n+im.length)%im.length;if(n===i)return;load(n);load((n+1)%im.length);show(i,false);i=n;show(i,true)}
+function stop(){if(t){clearInterval(t);t=null}}
+function play(){stop();if(!paused)t=setInterval(function(){go(i+1)},7000)}
+function setPaused(p){paused=p;pb.textContent=p?'▶':'❚❚';pb.setAttribute('aria-label',p?'Play slideshow':'Pause slideshow');p?stop():play()}
+h.querySelector('.hs-next').addEventListener('click',function(){go(i+1);play()});
+h.querySelector('.hs-prev').addEventListener('click',function(){go(i-1);play()});
+dt.forEach(function(d,n){d.addEventListener('click',function(){go(n);play()})});
+pb.addEventListener('click',function(){setPaused(!paused)});
+box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',function(){if(!paused)play()});
+box.addEventListener('focusin',stop);box.addEventListener('focusout',function(){if(!paused)play()});
+var x0=null;h.addEventListener('touchstart',function(e){x0=e.target.closest('.hero-panel,select,form')?null:e.touches[0].clientX},{passive:true});
+h.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50){go(dx<0?i+1:i-1);play()}},{passive:true});
+[].forEach.call(h.querySelectorAll('.hs-msg'),function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','home_slide_click',{slide:a.dataset.slide})})});
+if(red){setPaused(true)}
+function start(){load(1);if(!paused)play()}
+if(document.readyState==='complete')start();else window.addEventListener('load',start);
+})();
+</script>
 
 {# Dec 2, 2026 audit: home engagement fell to 2 s (35 users, mostly first visits). Test: on phones, a shorter hero and six photo
    cards for the most-searched trucks right under it, so the first screen offers trucks to tap, not a paragraph. #}
