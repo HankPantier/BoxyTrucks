@@ -218,7 +218,7 @@
    "diff": "2 / 5",
    "time": "≈ 1 hour",
    "cost": "Regulator about £80 (discovery2.co.uk, 2008)",
-   "symptoms": "Diesel leaking from the back of the engine on the driver's side; fuel smell.",
+   "symptoms": "Diesel dripping from the back of the engine on the driver's side (the far left corner looking at the front of the engine on a right-hand-drive truck), a fuel smell, and on some trucks a long fuel-pump run before it fires or poor running at low revs.",
    "fix": "Remove the acoustic cover and the engine lifting bracket for room. Loosen the top two bolts, unplug the sensor, remove the hidden bottom bolt with a long extension, then release the two quick-release fuel pipes and the last bolt. Don't lose the small gauze filter and O-ring behind the regulator. Fit a new gasket and O-ring, torque the three bolts to 25 Nm (18 lb-ft), reconnect and prime the system. Order the regulator by chassis number: the 2003-on version has an extra return pipe.",
    "tools": "1/4-in ratchet and extensions, 10 and 13 mm ratcheting spanners, torque wrench · regulator, gasket and O-ring",
    "parts": [
@@ -231,6 +231,57 @@
      "name": "Td5 fuel pressure regulator (search)",
      "supplier": "Rovers North",
      "url": "https://roversnorth.com/search.aspx?q=td5+fuel+pressure+regulator"
+    }
+   ],
+   "know": [
+    "The regulator sits in a block on the cylinder head and holds the fuel supply at a constant 4 bar, according to a regulator-kit supplier's Instructables guide.",
+    "That same guide says the block itself rarely fails: it's usually the regulator's internal diaphragm or its O-rings. Fuel coming out of the small hole in the regulator itself points to a failed diaphragm.",
+    "An AULRO member who has diagnosed several explains that an outer O-ring leak lets diesel out of the block, while an inner O-ring leak lets fuel bypass the regulator valve, which drops rail pressure and hurts performance. New O-rings only cure those two failures; a failed valve insert needs a new insert or a whole block.",
+    "AULRO owners warn that diesel leaking from the regulator runs down onto the starter motor and can kill the starter solenoid, so a 'small' drip is worth fixing promptly.",
+    "Back in 2004 an AULRO owner noted Land Rover only sold the regulator as a complete unit (housing and regulator). Rebuild kits and inserts are now sold separately, but forum members question the quality of some cheap online versions.",
+    "The 2003-on (D2a) regulator has an extra return connection, so order by chassis number, as discovery2.co.uk advises."
+   ],
+   "mistakes": [
+    "Ignoring a slow drip: the diesel ends up on the starter (AULRO).",
+    "Losing the small gauze strainer and its O-ring that sit behind the regulator in the head.",
+    "Reusing the old metal gasket; one AULRO owner still had a leak at the lower bolt after a regulator swap, so check that face is clean and the gasket seated before torquing.",
+    "Buying a pre-2003 regulator for a D2a, or the reverse.",
+    "Assuming the regulator explains every hard start: a 4x4 Community owner had both the pump and the regulator replaced and still had intermittent long cranking.",
+    "Working near the leak with a hot exhaust or naked flame; Auto Express's Td5 fuel-leak guide puts 'no naked flames or smoking around exposed fuel' at the top of its safety list."
+   ],
+   "cost_note": "discovery2.co.uk quoted about £80 for a regulator in 2008. A seal or diaphragm rebuild kit is the cheapest route if the block body is sound; a complete block costs more. Labor is about an hour for a confident DIYer.",
+   "refs": [
+    {
+     "name": "Instructables: Td5 fuel pressure regulator block rebuild kit (symptoms, 4 bar, diaphragm)",
+     "url": "https://www.instructables.com/Land-Rover-Discovery-2-MK2-II-Defender-TD5-25-Dies/"
+    },
+    {
+     "name": "AULRO: Td5 fuel pressure regulator leak (starter solenoid warning)",
+     "url": "https://www.aulro.com/afvb/discovery-2-a/154839-td5-fuel-pressure-regulator-leak.html"
+    },
+    {
+     "name": "AULRO: 2nd FPR coming up (O-ring vs insert failures)",
+     "url": "https://www.aulro.com/afvb/archive/index.php/t-149132.html"
+    },
+    {
+     "name": "AULRO: Td5 regulator leak from bottom bolt",
+     "url": "https://www.aulro.com/afvb/archive/index.php/t-192225.html"
+    },
+    {
+     "name": "AULRO: Td5 leaking fuel pressure regulator (2004)",
+     "url": "https://www.aulro.com/afvb/archive/index.php/t-19094.html"
+    },
+    {
+     "name": "4x4 Community: Td5 fuel problem (pump and regulator replaced)",
+     "url": "https://www.4x4community.co.za/forum/showthread.php/131961-TD5-fuel-problem"
+    },
+    {
+     "name": "Auto Express: How to eliminate Td5 fuel leaks",
+     "url": "https://www.autoexpress.co.uk/land-rover/100755/how-to-eliminate-td5-fuel-leaks"
+    },
+    {
+     "name": "discovery2.co.uk workshop: fuel pressure regulator",
+     "url": "https://www.discovery2.co.uk/"
     }
    ]
   },

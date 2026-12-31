@@ -318,6 +318,40 @@
      "supplier": "RockAuto",
      "url": "https://www.rockauto.com/en/catalog/lexus,2015,gx460,4.6l+v8,3310217,transmission-automatic,fluid+pan+gasket,8612"
     }
+   ],
+   "know": [
+    "What the codes mean: a ClubLexus member's shop report reads P0761 as 'Shift solenoid C performance or stuck off (SL3)' and P2714 as 'Pressure Control Solenoid D performance or stuck off' (the SLT line-pressure solenoid).",
+    "That shop's first recommendation was to replace the SLT and SL3 solenoids, the transmission filter and the pan gasket, clear the codes and road-test before going any further.",
+    "An IH8MUD member who works with emissions code types says P2714 is the one to chase: fix it first (solenoid, filter, drain and fill), and if P0761 remains afterwards, both had failed.",
+    "Dealer outcomes vary. One IH8MUD owner's 2013 GX at 187k miles had Lexus drop the pan, find no shavings or major metal debris, and replace just a solenoid under a powertrain warranty; another owner replaced the valve body and S3/SLT solenoids (and then 7 of the 9 solenoids) and still saw the codes.",
+    "It's mostly a cold-weather fault. The thread starter says it happens in the first 5–15 minutes, and one owner noticed slow shifts only below about 50°F. Several owners keep it at bay with remote start or by shifting manually (or in sport mode) until 3–4 has happened.",
+    "Once reverse is weak or slipping on a cold start, or first slips on take-off, IH8MUD owners in the thread generally found a rebuild or replacement was coming.",
+    "IH8MUD members quote a reman Lexus transmission at about $2,900 on a discount, with labor usually $2,500–3,000; earlier posts cite $7–8k for a replacement."
+   ],
+   "mistakes": [
+    "Clearing the codes and driving on: the thread starter says you have to pull over and erase them, and the problem returns on the next cold start.",
+    "Doing a drain-and-fill without looking at the pan: the dealer in one owner's case decided on a solenoid only because there were no shavings.",
+    "Assuming new solenoids guarantee a cure; at least one owner still had codes after a valve body and most solenoids.",
+    "Buying a GX460 without a cold-start test drive. Ask the seller not to warm it up, and drive it through the 3–4 shift."
+   ],
+   "cost_note": "Fluid, a filter, a pan gasket and one or two solenoids is the cheap end. A reman transmission plus labor is the expensive end: IH8MUD owners quote about $2,900 for a discounted reman unit and $2,500–3,000 labor.",
+   "refs": [
+    {
+     "name": "IH8MUD: GX460 P2714 P0761 Ultimate Summary and Hope For A Fix thread",
+     "url": "https://forum.ih8mud.com/threads/gx460-p2714-p0761-ultimate-summary-and-hope-for-a-fix-thread.1328266/"
+    },
+    {
+     "name": "IH8MUD: same thread, page 8 (dealer solenoid replacement under warranty)",
+     "url": "https://forum.ih8mud.com/threads/gx460-p2714-p0761-ultimate-summary-and-hope-for-a-fix-thread.1328266/page-8"
+    },
+    {
+     "name": "IH8MUD: same thread, page 21 (reman and labor prices)",
+     "url": "https://forum.ih8mud.com/threads/gx460-p2714-p0761-ultimate-summary-and-hope-for-a-fix-thread.1328266/page-21"
+    },
+    {
+     "name": "ClubLexus: GX460 transmission failure or issues (shop report, SLT and SL3)",
+     "url": "https://www.clublexus.com/forums/gx-2nd-gen-2010-2023/908680-transmission-failure-or-issues-45.html"
+    }
    ]
   },
   {

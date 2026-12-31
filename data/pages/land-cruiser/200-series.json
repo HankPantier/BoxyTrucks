@@ -429,7 +429,7 @@
    "diff": "5 / 5",
    "time": "≈ A long day or more",
    "cost": "About A$4,000 in parts for a DIY job, plus a few thousand more for labor, per Unsealed",
-   "symptoms": "Rough idle, smoke, poor fuel economy, sludge in the intake and DPF trouble, often caused by leaking injector seat washers.",
+   "symptoms": "Rough or lumpy idle, a diesel smell, poor fuel economy, black smoke under load and, over time, sludge in the intake. In bad cases Unsealed 4x4 says the extra fuel stopped the DPF burning off and led to major engine damage.",
    "fix": "Unsealed's advice is to replace all eight injectors with updated seat washers rather than one at a time, because single replacements often failed again within months. Do it under warranty where possible. Out of warranty, many specialists will do it for less than a dealer.",
    "tools": "Workshop manual · injector puller · new injectors and updated washers (all eight) · a diagnostic tool to code the injectors.",
    "parts": [
@@ -437,6 +437,43 @@
      "name": "1VD-FTV engine gaskets and seals (search)",
      "supplier": "Supercheap Auto (AU)",
      "url": "https://www.supercheapauto.com.au/search?q=1vd-ftv"
+    },
+    {
+     "name": "Genuine 1VD injector pipe and seal kit (all 8 cylinders)",
+     "supplier": "Trundles Automotive (NZ)",
+     "url": "https://trundlesautomotive.co.nz/products/genuine-injector-pipe-seal-kit-to-suit-1vd-engines-2007-onwards"
+    }
+   ],
+   "know": [
+    "Unsealed 4x4 calls injector trouble 'arguably the biggest problem' with diesel 200s, and names the injector seat (seating) washers as the most common culprit: they let fuel and combustion gas past the injector.",
+    "When the DPF arrived with the 2015 update, Toyota moved to piezo injectors. Unsealed says this 'didn't fix the problems (some would argue it made it worse)'.",
+    "Under warranty Toyota often replaced only the faulty injector, and Unsealed says the problem often came back 'a few months later', which is why owners and specialists push for all eight with updated washers.",
+    "TL Ranger Diesel, a Land Cruiser diesel specialist, lists the checks before condemning injectors: scan for codes, run an injector balance test, look at fuel trims, check for smoke under acceleration and listen for knock.",
+    "Misfires aren't always injectors. TL Ranger Diesel points out carbon in the intake or a piston problem can mimic them, and says a compression difference of more than 10% between cylinders may point to a cracked piston.",
+    "Genuine 1VD injector seal kits from Trundles Automotive (NZ) list, for all eight cylinders, the injector seals, base washers, clamp washers, spill-rail gaskets and O-rings, plus clamp gaskets and rocker-cover gaskets: the full set of seals that should be renewed whenever injectors come out.",
+    "The 1VD was never sold in the US 200 Series; this applies to diesel trucks in Australia, the Middle East, Europe and elsewhere, and to grey imports."
+   ],
+   "mistakes": [
+    "Replacing one injector and calling it fixed; per Unsealed, single replacements often failed again within months.",
+    "Refitting injectors without new seat washers, clamp washers and O-rings.",
+    "Skipping seat cleaning: TL Ranger Diesel lists seat cutting along with washer replacement so the injectors seal properly.",
+    "Condemning injectors without a balance test and a compression check.",
+    "Ignoring a rough idle until the DPF is in trouble; Unsealed advises investigating early.",
+    "Running long fuel-filter intervals or poor fuel: TL Ranger Diesel lists contaminated diesel and long service intervals among the causes."
+   ],
+   "cost_note": "Unsealed 4x4 puts a full set at around A$4,000 in parts for a DIY job, plus 'another few grand's labour' at a workshop. Seat washers and a seal kit are a small part of that; the injectors themselves are the big cost.",
+   "refs": [
+    {
+     "name": "Unsealed 4x4: Common Toyota LandCruiser 200 Series problems",
+     "url": "https://unsealed4x4.com.au/?p=179076"
+    },
+    {
+     "name": "TL Ranger Diesel: Common injector issues in the 1VD engine",
+     "url": "https://tlrangerdiesel.com/blogs/news/landcruiser-injector-issues-1vd-engine-70-and-200-series"
+    },
+    {
+     "name": "Trundles Automotive: Genuine injector pipe seal kit, 1VD (contents)",
+     "url": "https://trundlesautomotive.co.nz/products/genuine-injector-pipe-seal-kit-to-suit-1vd-engines-2007-onwards"
     }
    ]
   },
