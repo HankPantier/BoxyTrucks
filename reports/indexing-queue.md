@@ -146,3 +146,6 @@ Next run: continue from land-rover/discovery-1/years/.
 - Found 11 queue rows marked skip-noindex whose pages are now "index, follow" (deepened since); switched them to todo.
 - Requested 6 from Discovered: CJ-5 front wheel bearings/hubs, CJ-7 clutch bellcrank, Grand Wagoneer maintenance, P38 blend motor, ZJ heater core, SJ running hot. 12th (Comanche AW4) hit Quota Exceeded. 11 requests total.
 - Next run: the Discovered todo rows now at the top of the queue, starting with Comanche AW4.
+
+## 2026-12-31
+11 requested (Td5 FPR, 1VD injectors, GX460 P2714, The Bantha, Prado 90 cooling, Prado 120 intake/EGR, LC80 LSPV, Comanche AW4, Comanche defrost, CJ-5 and CJ-7 fuel gauge). Quota Exceeded on the 12th (CJ-8 front wheel bearings, unknown to Google). Indexing > Pages not checked this run.
