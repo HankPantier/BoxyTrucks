@@ -95,3 +95,4 @@ From Oct 30, 2026, X gets a daily post that mirrors that day's Instagram post (H
 - Don't press Escape in the composer: it opens "Save post?" (press Escape again to back out).
 
 - Nov 22, 2026: media kit post https://x.com/boxytrucks/status/2124597183836021210 (accidental duplicate 2124597334311145855 deleted, Hank approved).
+| Dec 30, 2026 | Kit posts (late, Hank: "do it all"): Jeep Wagoneer (WS) 2138485295712702767, Land Cruiser FJ25 2138485383767748768, Toyota Mega Cruiser 2138485462734176504 (kit card + Gumroad link, pay what you want from $5). | https://x.com/boxytrucks |
