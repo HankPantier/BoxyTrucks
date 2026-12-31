@@ -48,3 +48,6 @@ Midday (12:47), shorts-years.json then shorts-compare.json:
 - Dec 28: nothing queued (Hank said yes to filling with service and Why? Shorts; the LC250, GX550 and 6th Gen 4Runner pages only have parked/show/street photos).
 Evening (6:23): What's it worth #02 onward (skipped Dec 22 because #01 went out at noon).
 Experiment E dropped: E2 (LJ rust) and E3 (H1 hub) were held for photos three weeks running. Range Rover Classic air-to-coil Fix it held (rally photo).
+
+## Facebook (Hank, Dec 30, 2026: "please post to facebook as well always")
+Every Reel/Short/video that goes to Instagram also goes to the Boxy Trucks Facebook Page (facebook.com/boxytruckscom, page id 61598204090993), same caption, links with utm_source=facebook. Switch the Facebook profile to Boxy Trucks first, post from the Page's composer "Reel" button (hidden file-input), type the description with shift+Return, Next, wait for "Checking for copyrighted content" to clear, Post; verify in Meta Business Suite > Content. Never post as Frederick Storage or Robert Pantier; switch back to Frederick Storage after. Instagram's "Share to Facebook" toggle stays OFF (it points at the personal profile).
