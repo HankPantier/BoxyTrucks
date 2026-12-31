@@ -52,11 +52,12 @@ def items():
 
 def spec_for(fam, g, page, v, rng, photos):
     lab = label(fam, page, g)
+    art = 'an' if lab[:1].upper() in 'AEIOU' else 'a'
     fg = f"{fam['slug']}/{g['slug']}"
     url = f'boxytrucks.com/models/{fg}'
     ph = lambda i: f'site/img/{fam["slug"]}/{photos[i % len(photos)]["file"]}'
     sc = [{'photo': ph(0), 'pos': page.get('hero_focus') or '50% 55%', 'dur': 2.0, 'align': 'top', 'hook': True,
-           'eyebrow': f'Prices checked {v["checked"]}', 'title': f"What's a {lab} worth?", 'zoom': [1.0, 1.18]}]
+           'eyebrow': f'Prices checked {v["checked"]}', 'title': f"What's {art} {lab} worth?", 'zoom': [1.0, 1.18]}]
     for i, r in enumerate(rng, start=1):
         sc.append({'photo': ph(i), 'pos': '50% 55%', 'dur': 2.4, 'eyebrow': r['cond'], 'title': r['range'], 'zoom': [1.05, 1.15]})
     sc.append({'photo': ph(len(sc)), 'pos': '50% 55%', 'dur': 3.6, 'eyebrow': 'What moves the price', 'title': '',
@@ -83,14 +84,14 @@ def spec_for(fam, g, page, v, rng, photos):
     return gid, spec, {
         'id': gid, 'fam': fam['slug'], 'gen': g['slug'], 'label': lab, 'has_kit': fg in KITS, 'spec': f'social/reels/shorts/{gid}.json',
         'video': spec['out'], 'link': link,
-        'yt_title': f"What's a {lab} worth? Project, driver and excellent prices"[:100],
+        'yt_title': f"What's {art} {lab} worth? Project, driver and excellent prices"[:100],
         'yt_description': kit_links.with_kit(f'{lab} values, checked {v["checked"]}:\n{lines}\n\n{intro}\n\nThe full guide, with years to avoid and what to check: {utm("youtube")}\n\n'
                                              f'Subscribe for a new boxy truck every day.\n\n{spec["credit"]}', fg, 'youtube'),
-        'tt_description': kit_links.with_kit(f"What's a {lab} worth? {short} (checked {v['checked']}). Follow for a new truck every day ", fg, 'tiktok'),
+        'tt_description': kit_links.with_kit(f"What's {art} {lab} worth? {short} (checked {v['checked']}). Follow for a new truck every day ", fg, 'tiktok'),
         'tt_hashtags': [tag, '#offroad', '#carbuying'],
-        'ig_caption': kit_links.with_kit(f"What's a {lab} worth?\n\n{lines}\n(checked {v['checked']})\n\n{intro}\n\nWhat would you pay for one?\n\nFollow for a new truck every day.\n\n{spec['credit']}\n\n"
+        'ig_caption': kit_links.with_kit(f"What's {art} {lab} worth?\n\n{lines}\n(checked {v['checked']})\n\n{intro}\n\nWhat would you pay for one?\n\nFollow for a new truck every day.\n\n{spec['credit']}\n\n"
                                          + ' '.join([tag, '#offroad', '#carbuying', '#overland']), fg, 'instagram', top=True),
-        'pin_title': f"What's a {lab} worth? Prices for project, driver and excellent trucks"[:100],
+        'pin_title': f"What's {art} {lab} worth? Prices for project, driver and excellent trucks"[:100],
         'pin_description': f'{lab} values (checked {v["checked"]}): {short}. {intro}'[:480],
         'pin_link': utm('pinterest'),
         'status': 'queued'}
