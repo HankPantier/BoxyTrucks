@@ -414,3 +414,4 @@ Plates blurred in source this run: fj60-ingeegoodbee, jimny-jb74-grassy-hillside
 - 2027-01-01 evening: Now 25 X 2139143213932003530. X kit posts: Pinzgauer 716/718 2139143389161640311, 1st Gen Ramcharger 2139143723036385475, 2nd Gen Ramcharger 2139143859712008203.
 - 2027-01-01 evening: Pinterest Trooper worth video pin 1128292512949973142 (links to the Trooper kit), v2 pins Samurai 1128292512949973190, 3rd Gen Pajero 1128292512949973233.
 - 2027-01-01 evening: Facebook Page Reels posted: Now 25, Best year Scout II, Worth #08 Trooper, K5 Blazer kit, G63 kit (all 5 confirmed in Business Suite published posts); switched back to Frederick Storage.
+- 2027-01-01: Rig ask posted to @tomcanda (Hank-approved revised wording). Deleted duplicate LR3 stack pin 1128292512949729354 and the image-only Discovery 2 X post 2137956593698259137 (Hank: yes).
