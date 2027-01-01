@@ -302,3 +302,17 @@ Searched CJ-7, Bronco II, Early Bronco and Range Rover Classic on Openverse (cc0
 4. Hummer H2 off-road: Pexels, Unsplash
 5. Land Cruiser Prado 90 off-road: Pexels "prado 90", Commons
 6. Range Rover Classic: Unsplash
+
+## 2026-12-31 (evening run, 20:17)
+Holds added today by the worth-Short check: Hummer H1 (h1-wagon-snow is a park-lawn shot), 1st-gen Pajero (misiones-lodge: parked, people, readable plate; swb-gravel: parked by a building), Delica L300 (cathedral-grove: man posing beside the van).
+- Hummer H1: added h1-ice-marsh.jpg, "Hummer H1 ice 1" by C.P.Storm (Commons, CC BY 2.0), an H1 wagon driving through an icy reed marsh. It replaces h1-wagon-snow in the worth Short (pos 44% 50%, front bar slightly cropped at 9:16), and wagon-snow moves to the end of the gallery. worth-hummer-h1 is back to queued and will be #09.
+- Delica L300 and 1st-gen Pajero: Commons and Openverse (cc0/by/by-sa) return only parked or street shots. The only action shot ("Fangooooooo!", cristianocani, Flickr) is from a motor show and Flickr is blocked from the shell anyway.
+- Still to fix on the site: pajero-gen1-misiones-lodge.jpg shows a readable plate (RYB 835) and should be blurred.
+
+### Next run
+1. Pajero 1st gen: Pexels "mitsubishi pajero old", Unsplash "pajero"; blur the misiones-lodge plate
+2. Delica L300: Unsplash "delica", Pexels "mitsubishi delica"
+3. CJ-7: Commons copy of "Steady Descent" (mindfrieze), Unsplash "cj7"
+4. Bronco II: Commons, Unsplash
+5. Early Bronco: Unsplash "early bronco"
+6. Range Rover Classic: Unsplash
