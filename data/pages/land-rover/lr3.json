@@ -258,6 +258,56 @@
      "supplier": "Lucky8",
      "url": "https://lucky8llc.com/products/height-sensor-wiring-harness-plug-repair-kit-genuine"
     }
+   ],
+   "know": [
+    "The LR3 workshop manual (procedure 60.36.01, as reproduced on workshop-manuals.com) says the right-hand sensor has a black lever and the left-hand sensor a white one. It warns against using excessive force to disconnect the link arm and gives 2.2 Nm (1.5 lb-ft) for the two Torx screws.",
+    "The same manual says a height calibration with Land Rover's T4 tool must always be carried out if the sensor fixings are removed.",
+    "Atlantic British says a ride height calibration must be done on the LR3 after a height sensor is replaced, and demonstrates it with the iLAND app through the ride level control module's special functions. DISCO3.CO.UK members do it with a Nanocom or the IIDTool's guided calibration, clearing all faults first.",
+    "Land Rover's service message SSM45714 (filed with NHTSA) was written for 2010-model-year LR4 (L319), Range Rover and Range Rover Sport, but its checklist suits any of them: before replacing a sensor, rule out damaged or water-corroded harnesses and connectors, loose fixings, problems with the link to the suspension arm, a damaged bracket and incorrect calibration.",
+    "Sensors are handed and the rods differ front to rear, a DISCO3.CO.UK member points out, so a suspension fault that survives a new sensor may mean the wrong one was fitted.",
+    "On DISCO3.CO.UK, owners of later replacement sensors reported that they didn't fit quite like the originals, and were told the TSB covering the new sensor type lists which part number goes where."
+   ],
+   "mistakes": [
+    "Skipping the calibration. One LR3 owner on landroverforums.com replaced a rear right sensor for a C1A06 code and was left with that corner stuck in extended height.",
+    "Forcing the link arm off the sensor (the manual's caution).",
+    "Overtightening the small Torx screws past the manual's 2.2 Nm.",
+    "Fitting a left sensor on the right, or a front sensor at the rear.",
+    "Calibrating without clearing the stored faults first, which DISCO3.CO.UK members put ahead of the guided calibration."
+   ],
+   "cost_note": "The cost is the sensor plus a tool that can run the height calibration (a Nanocom, IIDTool or iLAND-type app, or Land Rover's own system at a dealer or specialist). Without one, a specialist can do the calibration after you fit the sensor.",
+   "refs": [
+    {
+     "name": "LR3/Disco 3 workshop manual: suspension height sensor (60.36.01), via workshop-manuals.com",
+     "url": "https://workshop-manuals.com/landrover/lr3/204-05_vehicle_dynamic_suspension/height_sensor(60.36.01)/"
+    },
+    {
+     "name": "Atlantic British: iLAND ride height calibration on LR3, Range Rover Sport and L322",
+     "url": "https://www.roverparts.com/resources/videos/iland-ride-height-calibration-range-rover/"
+    },
+    {
+     "name": "Land Rover SSM45714: height sensor replacement (via NHTSA)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10106023-9340.pdf"
+    },
+    {
+     "name": "DISCO3.CO.UK: clear faults and use the guided calibration",
+     "url": "https://disco3.co.uk/forum/topic194375-15.html"
+    },
+    {
+     "name": "DISCO3.CO.UK: replace the sensor then calibrate with a Nanocom",
+     "url": "https://www.disco3.co.uk/forum/topic134512.html"
+    },
+    {
+     "name": "DISCO3.CO.UK: sensors differ side to side and front to rear",
+     "url": "https://disco3.co.uk/forum/suspension-fault-replace-harness-194886.html"
+    },
+    {
+     "name": "DISCO3.CO.UK: new height sensors don't really fit properly",
+     "url": "https://disco3.co.uk/forum/topic193275.html"
+    },
+    {
+     "name": "landroverforums.com: replaced height sensor, now a corner stuck in extended",
+     "url": "https://landroverforums.com/forum/lr3-28/replace-height-sensor-now-chaos-106590/"
+    }
    ]
   },
   {

@@ -195,6 +195,55 @@
           "supplier": "Atlantic British",
           "url": "https://www.roverparts.com/search/?q=Range+Rover+L322+ride+height+sensor"
         }
+      ],
+      "know": [
+        "Atlantic British technician Gareth says that when an early L322 stops making height changes, the ride height sensors have most likely corroded and seized. He adds that the rear sensor bodies crack, which lets water in and sends corrupt data back to the ride height control module.",
+        "Land Rover's own service message SSM45714 (filed with NHTSA) warns against replacing height sensors unnecessarily. Before fitting one, it says to rule out damaged or water-corroded harnesses and connectors, loose sensor-to-bracket fixings, a problem with the link to the suspension arm, a damaged mounting bracket and incorrect calibration in the ride level module.",
+        "Each sensor is a simple potentiometer. A fullfatrr.com member explains that a new one may read close enough to the old one to work, but that's hit or miss, which is why Land Rover's official procedure calls for a calibration after a sensor is replaced.",
+        "Opinions on calibration differ. A LandyZone member says a calibration is needed whenever a new sensor is fitted. Atlantic British says you don't always have to calibrate and suggests testing first, because the height data is stored in the control module. One Atlantic British customer reported that no calibration was needed on his 2006.",
+        "The calibration runs through a diagnostic tool. Atlantic British demonstrates it with the iLAND app on the ride level control module's special functions, and fullfatrr.com owners report doing a guided height recalibration with the IID tool.",
+        "A fault on one corner can move the whole truck. One fullfatrr.com owner saw the front on the bump stops with the rear in extended height, and traced it to the left front sensor."
+      ],
+      "mistakes": [
+        "Replacing a sensor before checking the harness, connector, fixings, link and bracket, all of which Land Rover lists as causes of false height-sensor faults (SSM45714).",
+        "Fitting the sensor upside down. On one fullfatrr.com owner's 2009 L322, the shop had fitted the right sensor inverted; turning it over and recalibrating cleared the fault.",
+        "Skipping the calibration when the truck still doesn't sit level after the swap.",
+        "Assuming the sensor is the cause every time. A fullfatrr.com owner jacked his truck up to change a sensor that had logged a fault and found a hole in the air spring instead."
+      ],
+      "cost_note": "The cost is the sensor itself plus access to a diagnostic tool that can run the ride height calibration if the truck won't settle level afterwards. Fitting the sensor is a spanner job; an independent specialist can do the calibration if you don't own a tool.",
+      "refs": [
+        {
+          "name": "Atlantic British (RoverParts): ride height sensor replacement, Range Rover 2003–2005 (L322)",
+          "url": "https://www.roverparts.com/resources/videos/ride-height-sensor-replacement-range-rover-l322/"
+        },
+        {
+          "name": "Land Rover SSM45714: height sensor replacement (via NHTSA)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10106023-9340.pdf"
+        },
+        {
+          "name": "Atlantic British: iLAND ride height calibration on LR3, Range Rover Sport and L322",
+          "url": "https://www.roverparts.com/resources/videos/iland-ride-height-calibration-range-rover/"
+        },
+        {
+          "name": "LandyZone: L322 air suspension ride height fault (calibration needed)",
+          "url": "https://www.landyzone.co.uk/land-rover/hi-l322-air-suspension-ride-height-fault.362950"
+        },
+        {
+          "name": "fullfatrr.com: height sensors are potentiometers; official procedure is to calibrate",
+          "url": "https://www.fullfatrr.com/forum/post106179.html"
+        },
+        {
+          "name": "fullfatrr.com: height sensor fitted upside down on a 2009 L322",
+          "url": "https://www.fullfatrr.com/forum/topic9171.html?view=next"
+        },
+        {
+          "name": "fullfatrr.com: front on bump stops, rear extended (LH front sensor)",
+          "url": "https://fullfatrr.com/forum/post695974.html"
+        },
+        {
+          "name": "fullfatrr.com: sensor fault that was really a holed air spring",
+          "url": "https://www.fullfatrr.com/forum/post524564.html"
+        }
       ]
     },
     {

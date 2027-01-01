@@ -1485,7 +1485,8 @@
    {
     "path": "range-rover/l322/ride-height-sensor-replacement",
     "impr_90d": 9,
-    "status": "todo"
+    "status": "done",
+    "done": "2027-01-01"
    }
   ],
   "progress": [
@@ -1498,7 +1499,15 @@
   ],
   "log": [
    "2026-12-18: deepened LX600 engine recall, Pajero Gen2 flashing 4WD light, square Suburban auto-to-manual hubs. Skipped W460 diff locks (sources found were W463 only) and 300 Series hatch (sources were LC250).",
-   "2026-12-19: deepened 4Runner 5th-gen brake pads and rotors (Trail4R + Paul's Travel Pictures; reader torque figures flagged to check against the FSM), L322 5.0 V8 timing chains (FullFatRR x2, Land Rover World), Pajero Gen2 front torsion bars (ExplorOz x3)."
+   "2026-12-19: deepened 4Runner 5th-gen brake pads and rotors (Trail4R + Paul's Travel Pictures; reader torque figures flagged to check against the FSM), L322 5.0 V8 timing chains (FullFatRR x2, Land Rover World), Pajero Gen2 front torsion bars (ExplorOz x3).",
+   {
+    "date": "2027-01-01",
+    "done": [
+     "range-rover/l322/ride-height-sensor-replacement",
+     "land-rover/lr3/ride-height-sensor-replacement (extra, was noindexed)"
+    ],
+    "note": "queue now only holds 4runner/1st-gen sunroof drain (skipped: sources cover other generations); refill from noindex list next run"
+   }
   ]
  },
  "tire_pass": {
