@@ -316,3 +316,15 @@ Holds added today by the worth-Short check: Hummer H1 (h1-wagon-snow is a park-l
 4. Bronco II: Commons, Unsplash
 5. Early Bronco: Unsplash "early bronco"
 6. Range Rover Classic: Unsplash
+
+## 2027-01-01 (evening run, 20:17)
+- Blurred the readable plate on pajero-gen1-misiones-lodge.jpg and deleted its _r variants. The photo is still a parked shot with people, so worth-pajero-pajero-gen1 stays held.
+- No search done: Chrome was not connected, because the extension couldn't be reached.
+
+### Next run
+1. Pajero 1st gen: Unsplash "pajero", Pexels "mitsubishi pajero old" (needs 2 action shots)
+2. Delica L300: Unsplash "delica", Pexels "mitsubishi delica" (needs 1)
+3. CJ-7: Commons copy of "Steady Descent" (mindfrieze), Unsplash "cj7"
+4. Bronco II: Commons, Unsplash
+5. Early Bronco: Unsplash "early bronco"
+6. Range Rover Classic: Unsplash
