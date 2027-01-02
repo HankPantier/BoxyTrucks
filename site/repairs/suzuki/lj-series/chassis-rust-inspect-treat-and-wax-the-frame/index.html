@@ -123,7 +123,7 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
     
 
 
-<aside class="bk-strip" aria-label="Buyer's Kits" style="border:1px solid var(--line,#d8d2c4);border-left:4px solid #C9A24A;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
+<aside class="bk-strip" aria-label="Buyer's Kits" data-bks-strip="repair-side" data-kits="suzuki/lj-series" style="border:1px solid var(--line,#d8d2c4);border-left:4px solid #C9A24A;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
   <div style="display:flex;flex-direction:column;gap:4px"><span class="eyebrow" style="color:#9A7A2E">Buying one? · Printable PDF</span>
     <span style="font-size:15px;line-height:1.5">Which years to buy, what it&#39;s worth, a tick-box inspection checklist, the known problems and what they cost, recalls and tires, in one PDF you can take to the seller.</span></div>
   
@@ -133,6 +133,8 @@ btAfterLoad(function(){var s=document.createElement('script');s.async=true;s.src
   </div>
   <a href="/buyers-kits/?utm_source=boxytrucks&amp;utm_medium=site&amp;utm_campaign=buyers-kit&amp;utm_content=repair-side-all" data-kitbar style="font-size:14px;color:#9A7A2E;text-decoration:none">See all 67 Buyer's Kits →</a>
 </aside>
+
+<script>(function(){if(window.__bksv||!("IntersectionObserver" in window))return;window.__bksv=1;var sent=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(sent||!e.isIntersecting)return;sent=true;io.disconnect();var a=e.target;if(window.gtag)gtag("event","kit_strip_view",{kit:a.getAttribute("data-kits"),placement:a.getAttribute("data-bks-strip"),non_interaction:true});});},{threshold:0.5});function go(){var l=document.querySelectorAll("aside[data-bks-strip]");for(var i=0;i<l.length;i++)io.observe(l[i]);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>
 <script>(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-bks]');if(!a)return;if(window.gtag)gtag('event','buyers_kit_click',{kit:a.getAttribute('data-kit'),placement:a.getAttribute('data-bks'),link_url:a.href});});})();</script>
 
     <a class="card rp-back" href="/models/suzuki/lj-series/"><span class="eyebrow">The full guide</span><strong>Suzuki Jimny LJ series</strong><span>History, best years to buy, buying checks, service, fitment and every repair →</span></a>
